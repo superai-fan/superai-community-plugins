@@ -1,0 +1,30 @@
+{
+  "id": "superai-dsp-wave-filters",
+  "slug": "dsp-wave-filters",
+  "name_en": "DSP Wave Filters",
+  "name_zh": "数字信号滤波工具箱",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dsp",
+    "fir-filter",
+    "iir-filter",
+    "savitzky-golay",
+    "convolution",
+    "数字滤波",
+    "信号处理",
+    "卷积平滑"
+  ],
+  "summary_en": "Pure-Python digital signal filter kit: moving-average, FIR convolution, first-order IIR low/high-pass, Savitzky-Golay smoothing, frequency magnitude response, and linear resampling.",
+  "summary_zh": "纯 Python 数字信号滤波工具箱：支持移动平均、FIR 卷积、一阶 IIR 低通/高通、Savitzky-Golay 平滑、频率幅值响应分析及线性重采样。",
+  "homepage": "https://superai.fan/plugins/dsp-wave-filters",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/dsp-wave-filters",
+  "zero_trust_verified": true
+}

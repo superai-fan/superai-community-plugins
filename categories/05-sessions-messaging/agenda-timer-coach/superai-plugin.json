@@ -1,0 +1,30 @@
+{
+  "id": "superai-agenda-timer-coach",
+  "slug": "agenda-timer-coach",
+  "name_en": "Agenda Timer Coach",
+  "name_zh": "议程节奏与发言教练",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agenda-pacing",
+    "meeting-timer",
+    "speaker-balance",
+    "talk-ratio-gini",
+    "overrun-coach",
+    "议程节奏",
+    "发言占比",
+    "会议复盘"
+  ],
+  "summary_en": "Compare planned vs actual meeting agenda durations, compute speaker domination Gini coefficient, detect overrun causes, and score recap quality with coaching actions.",
+  "summary_zh": "对比会议议程计划与实际耗时，计算发言时长基尼系数，识别超时成因并评估复盘纪要质量与改进建议。",
+  "homepage": "https://superai.fan/plugins/agenda-timer-coach",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/agenda-timer-coach",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-data-mask-synth",
+  "slug": "data-mask-synth",
+  "name_en": "Data Masking & Synthetic Generator",
+  "name_zh": "数据脱敏与合成测试生成器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pii-masking",
+    "synthetic-data",
+    "de-identification",
+    "luhn",
+    "privacy",
+    "数据脱敏",
+    "隐私保护",
+    "测试数据生成"
+  ],
+  "summary_en": "Offline format-preserving PII masking and deterministic synthetic test-data generator covering emails, phones, IDs, Luhn-valid cards, names, and dates with salted tokenization and zero-leak verification audits.",
+  "summary_zh": "离线格式保留 PII 脱敏与确定性合成测试数据生成插件，支持邮箱、电话、证件号、Luhn 校验卡号、姓名与日期加盐替换，并提供零残留泄漏核验与审计报告。",
+  "homepage": "https://superai.fan/plugins/data-mask-synth",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/data-mask-synth",
+  "zero_trust_verified": true
+}

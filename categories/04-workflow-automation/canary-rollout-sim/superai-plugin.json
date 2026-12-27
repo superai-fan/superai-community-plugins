@@ -1,0 +1,31 @@
+{
+  "id": "superai-canary-rollout-sim",
+  "slug": "canary-rollout-sim",
+  "name_en": "Canary Rollout Guardrail Simulator",
+  "name_zh": "金丝雀发布门控模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "canary",
+    "progressive-delivery",
+    "guardrails",
+    "z-test",
+    "rollback",
+    "金丝雀发布",
+    "灰度门控",
+    "自动回滚",
+    "工作流自动化"
+  ],
+  "summary_en": "Progressive canary release guardrail evaluator comparing error rates and latency via two-proportion z-test and relative delta gates, driving promote/hold/rollback state machines, and computing traffic-split exposure risk.",
+  "summary_zh": "渐进式金丝雀发布门控评估器，基于双比例 Z 检验与延迟相对增量判定门控、驱动 promote/hold/rollback 状态机并量化流量暴露风险与爆炸半径。",
+  "homepage": "https://superai.fan/plugins/canary-rollout-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/canary-rollout-sim",
+  "zero_trust_verified": true
+}

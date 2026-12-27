@@ -1,0 +1,30 @@
+{
+  "id": "superai-firewall-rule-lint",
+  "slug": "firewall-rule-lint",
+  "name_en": "Firewall & Security-Group Rule Linter",
+  "name_zh": "防火墙与安全组规则冲突审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "firewall",
+    "security-group",
+    "cidr",
+    "acl-audit",
+    "shadowed-rules",
+    "防火墙审计",
+    "安全组规则",
+    "最小权限"
+  ],
+  "summary_en": "Offline cloud security-group and firewall rule auditor detecting over-broad any-any rules, shadowed/redundant/conflicting ACL entries, simulating first-match packet evaluation, diffing rule revisions, and suggesting least-privilege tightenings.",
+  "summary_zh": "离线云安全组与防火墙规则审计插件，检测全通规则、遮蔽/冗余/冲突条目，支持首匹配数据包模拟、规则集差异对比与最小权限收敛建议。",
+  "homepage": "https://superai.fan/plugins/firewall-rule-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/firewall-rule-lint",
+  "zero_trust_verified": true
+}

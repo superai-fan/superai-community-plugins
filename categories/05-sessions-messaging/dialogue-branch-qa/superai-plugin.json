@@ -1,0 +1,30 @@
+{
+  "id": "superai-dialogue-branch-qa",
+  "slug": "dialogue-branch-qa",
+  "name_en": "Dialogue Branch QA",
+  "name_zh": "对话流程分支图质检器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dialog-flow",
+    "ivr",
+    "chatbot",
+    "graph-audit",
+    "dead-end",
+    "对话流质检",
+    "死胡同检测",
+    "循环检测"
+  ],
+  "summary_en": "Validate chatbot and IVR dialog flow graphs: detect unreachable states, dead-end nodes, broken targets, infinite prompt loops, and missing fallback edges, compute path depth metrics, and simulate traversals.",
+  "summary_zh": "校验机器人与 IVR 对话状态机流程图，检测不可达节点、死胡同、失效跳转目标、无限提示循环及缺失兜底分支，统计路径深度与覆盖率并模拟用户路径。",
+  "homepage": "https://superai.fan/plugins/dialogue-branch-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/dialogue-branch-qa",
+  "zero_trust_verified": true
+}

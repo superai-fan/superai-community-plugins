@@ -1,0 +1,30 @@
+{
+  "id": "superai-content-type-guard",
+  "slug": "content-type-guard",
+  "name_en": "Upload MIME & Magic-Byte Guard",
+  "name_zh": "上传文件魔数与 MIME 防伪守卫",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "magic-bytes",
+    "mime-sniffer",
+    "upload-security",
+    "polyglot",
+    "spoof-detection",
+    "文件上传安全",
+    "魔数检测",
+    "类型防伪"
+  ],
+  "summary_en": "Offline file-upload MIME magic-byte sniffer and extension-spoof validator inspecting header byte signatures (PNG/JPEG/GIF/PDF/ZIP/WAV/WebP/ELF/MZ/shebangs), detecting mismatches and polyglot cues, and enforcing upload allowlists.",
+  "summary_zh": "离线文件上传魔数与 MIME 防伪校验插件，识别 PNG/JPEG/GIF/PDF/ZIP/WAV/WebP/ELF/MZ/脚本头签名，检测扩展名伪造、双扩展名与多态文件特征并执行白名单策略。",
+  "homepage": "https://superai.fan/plugins/content-type-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/content-type-guard",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-hash-pwd-policy",
+  "slug": "hash-pwd-policy",
+  "name_en": "Password Strength & KDF Policy Auditor",
+  "name_zh": "密码强度与 KDF 策略审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "password-strength",
+    "entropy",
+    "kdf",
+    "argon2",
+    "pbkdf2",
+    "密码安全",
+    "口令审计",
+    "哈希策略"
+  ],
+  "summary_en": "Offline password-strength and KDF-policy auditor estimating Shannon/pattern/keyboard-walk entropy, checking common words and repetition, auditing PBKDF2/scrypt/Argon2 cost parameters, and recommending NIST-aligned baselines.",
+  "summary_zh": "离线密码强度与 KDF 策略审计插件，估算香农熵及键盘连击/重复/序列扣分，检测常见弱口令，审计 PBKDF2/scrypt/Argon2 成本参数并给出合规升级基线。",
+  "homepage": "https://superai.fan/plugins/hash-pwd-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/hash-pwd-policy",
+  "zero_trust_verified": true
+}

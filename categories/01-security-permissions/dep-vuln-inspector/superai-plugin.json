@@ -1,0 +1,30 @@
+{
+  "id": "superai-dep-vuln-inspector",
+  "slug": "dep-vuln-inspector",
+  "name_en": "Dependency Vulnerability Inspector",
+  "name_zh": "离线依赖安全检查器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "security",
+    "dependencies",
+    "supply-chain",
+    "typosquatting",
+    "advisory",
+    "依赖审计",
+    "供应链安全",
+    "离线漏洞"
+  ],
+  "summary_en": "Offline dependency auditor for requirements.txt, pyproject.toml, and package.json checking version pinning, Levenshtein typosquatting, and built-in advisories.",
+  "summary_zh": "离线依赖审计插件，支持 requirements.txt、pyproject.toml 与 package.json 的版本锁定检查、Levenshtein 仿冒包检测及内置漏洞通告匹配。",
+  "homepage": "https://superai.fan/plugins/dep-vuln-inspector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/dep-vuln-inspector",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-diff-patch-studio",
+  "slug": "diff-patch-studio",
+  "name_en": "Diff & Patch Studio",
+  "name_zh": "差异比对与补丁工坊",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "diff",
+    "patch",
+    "unified-diff",
+    "json-patch",
+    "rfc6902",
+    "差异比对",
+    "补丁应用",
+    "结构化对比"
+  ],
+  "summary_en": "Unified diff and semantic JSON RFC 6902 diff/patch engine with hunk parsing, safe context-verified forward and reverse patching, atomic JSON patching, and side-by-side summary stats.",
+  "summary_zh": "统一差异与语义化 JSON RFC 6902 差分/补丁引擎，支持 hunk 解析、带上下文校验的安全正向与反向打补丁、原子 JSON 补丁及并排对比统计。",
+  "homepage": "https://superai.fan/plugins/diff-patch-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/diff-patch-studio",
+  "zero_trust_verified": true
+}

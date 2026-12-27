@@ -1,0 +1,31 @@
+{
+  "id": "superai-dag-critical-path",
+  "slug": "dag-critical-path",
+  "name_en": "DAG Critical Path Analyzer",
+  "name_zh": "工作流关键路径与松弛分析器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dag",
+    "critical-path",
+    "cpm",
+    "pert",
+    "scheduling",
+    "关键路径",
+    "松弛时间",
+    "工期压缩",
+    "工作流自动化"
+  ],
+  "summary_en": "Workflow DAG PERT/CPM critical-path and float analyzer computing earliest/latest start and finish, total/free slack, cycle detection, PERT expected duration and completion probability, and cost-ranked crashing suggestions.",
+  "summary_zh": "工作流 DAG 的 PERT/CPM 关键路径与松弛分析器，计算最早/最晚起止时间、总松弛与自由松弛、环依赖检测、PERT 完工概率以及按成本排序的工期压缩建议。",
+  "homepage": "https://superai.fan/plugins/dag-critical-path",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/dag-critical-path",
+  "zero_trust_verified": true
+}

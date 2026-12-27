@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-badge-svg",
+  "slug": "catalog-badge-svg",
+  "name_en": "Catalog Badge SVG",
+  "name_zh": "插件徽章与卡片SVG生成器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-badge",
+    "listing-card",
+    "tier-shield",
+    "accessible-svg",
+    "zero-trust-ui",
+    "徽章生成",
+    "卡片渲染",
+    "零信任盾牌"
+  ],
+  "summary_en": "Accessible SVG marketplace listing-card and zero-trust tier-shield generator from INDEX.json entries with strict escaping, zero scripts, and zero external assets.",
+  "summary_zh": "面向插件市场 INDEX.json 条目的无障碍 SVG 列表卡片与零信任盾牌徽章生成器，严格转义且零脚本、零外部资源。",
+  "homepage": "https://superai.fan/plugins/catalog-badge-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-badge-svg",
+  "zero_trust_verified": true
+}

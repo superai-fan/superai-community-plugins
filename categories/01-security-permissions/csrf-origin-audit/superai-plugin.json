@@ -1,0 +1,30 @@
+{
+  "id": "superai-csrf-origin-audit",
+  "slug": "csrf-origin-audit",
+  "name_en": "CSRF Defense & Origin Policy Auditor",
+  "name_zh": "CSRF 防护与 Origin 策略审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csrf",
+    "origin-check",
+    "samesite",
+    "sec-fetch-site",
+    "web-security",
+    "跨站请求伪造",
+    "同源策略",
+    "Cookie安全"
+  ],
+  "summary_en": "CSRF defense policy auditor validating Origin, Referer, Sec-Fetch-Site, SameSite cookies, double-submit tokens, and token entropy with cross-site request simulation.",
+  "summary_zh": "CSRF 防护策略审计器：核验 Origin、Referer、Sec-Fetch-Site、SameSite Cookie、双提交令牌与熵值，并模拟跨站请求裁决。",
+  "homepage": "https://superai.fan/plugins/csrf-origin-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/csrf-origin-audit",
+  "zero_trust_verified": true
+}

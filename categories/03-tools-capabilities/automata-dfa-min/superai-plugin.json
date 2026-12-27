@@ -1,0 +1,30 @@
+{
+  "id": "superai-automata-dfa-min",
+  "slug": "automata-dfa-min",
+  "name_en": "Automata DFA Minimizer",
+  "name_zh": "正则 NFA/DFA 构造与最小化",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "automata",
+    "dfa-minimization",
+    "thompson-nfa",
+    "hopcroft",
+    "regex-equivalence",
+    "有限自动机",
+    "子集构造",
+    "最小化"
+  ],
+  "summary_en": "Pure-Python finite automata toolkit: Thompson regex-to-NFA, subset-construction DFA, Hopcroft state minimization, string simulation, and BFS language-equivalence checking with counterexamples.",
+  "summary_zh": "纯 Python 有限自动机工具箱：支持正则 Thompson 构造 NFA、子集构造转 DFA、Hopcroft 状态最小化、字符串识别仿真以及带反例的正则语言等价性判定。",
+  "homepage": "https://superai.fan/plugins/automata-dfa-min",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/automata-dfa-min",
+  "zero_trust_verified": true
+}

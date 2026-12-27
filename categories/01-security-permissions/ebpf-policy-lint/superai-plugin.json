@@ -1,0 +1,30 @@
+{
+  "id": "superai-ebpf-policy-lint",
+  "slug": "ebpf-policy-lint",
+  "name_en": "eBPF / Cilium L3-L7 & Syscall Policy Linter",
+  "name_zh": "eBPF/Cilium 网络与系统调用策略审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ebpf",
+    "cilium",
+    "l7-policy",
+    "syscall-audit",
+    "container-network",
+    "网络策略",
+    "系统调用",
+    "最小权限"
+  ],
+  "summary_en": "Container and Cilium-style L3/L4/L7 network and syscall policy auditor with dry-run verdict simulation, wildcard detection, and least-privilege narrowing suggestions.",
+  "summary_zh": "容器与 Cilium 风格 L3/L4/L7 网络及系统调用策略审计器：支持演练裁决模拟、通配符风险检测与最小权限收紧建议。",
+  "homepage": "https://superai.fan/plugins/ebpf-policy-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/ebpf-policy-lint",
+  "zero_trust_verified": true
+}

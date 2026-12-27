@@ -1,0 +1,30 @@
+{
+  "id": "superai-bigint-prime-lab",
+  "slug": "bigint-prime-lab",
+  "name_en": "BigInt Prime Lab",
+  "name_zh": "大整数数论与素数工具箱",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "miller-rabin",
+    "number-theory",
+    "chinese-remainder",
+    "factorization",
+    "modular-inverse",
+    "素数判定",
+    "中国剩余定理",
+    "数论计算"
+  ],
+  "summary_en": "Pure-Python number-theory toolkit: deterministic Miller-Rabin primality testing, Pollard's rho factorization, extended Euclidean GCD/LCM and modular inverse, Chinese Remainder Theorem, and Euler totient.",
+  "summary_zh": "纯 Python 数论计算工具箱：支持 Miller-Rabin 素性检测、Pollard Rho 质因数分解、扩展欧几里得最大公约数与模逆元、中国剩余定理 (CRT) 及欧拉函数计算。",
+  "homepage": "https://superai.fan/plugins/bigint-prime-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/bigint-prime-lab",
+  "zero_trust_verified": true
+}

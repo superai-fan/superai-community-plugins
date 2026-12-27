@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-link-audit",
+  "slug": "catalog-link-audit",
+  "name_en": "Catalog Link Hygiene Auditor",
+  "name_zh": "注册表链接与域名规范审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "url-audit",
+    "homepage",
+    "https",
+    "canonical",
+    "registry",
+    "链接审计",
+    "规范校验",
+    "域名策略"
+  ],
+  "summary_en": "Plugin registry URL hygiene auditor enforcing HTTPS, allowed domains, canonical slug paths, duplicate-homepage detection, and clean query/fragment policies.",
+  "summary_zh": "插件注册表链接卫生审计器，校验 HTTPS 强制、域名白名单、规范化标识路径、重复主页检测及冗余查询参数治理。",
+  "homepage": "https://superai.fan/plugins/catalog-link-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-link-audit",
+  "zero_trust_verified": true
+}

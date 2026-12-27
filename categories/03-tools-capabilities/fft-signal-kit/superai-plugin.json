@@ -1,0 +1,30 @@
+{
+  "id": "superai-fft-signal-kit",
+  "slug": "fft-signal-kit",
+  "name_en": "FFT Spectral Signal Analyzer",
+  "name_zh": "FFT 频谱与信号滤波分析器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fft",
+    "spectrum",
+    "signal-processing",
+    "bandpass",
+    "psd",
+    "频谱分析",
+    "傅里叶变换",
+    "数字滤波"
+  ],
+  "summary_en": "Pure-Python radix-2 FFT and DFT spectral analyzer supporting Hann/Hamming/Blackman windows, power spectral density, dominant frequency detection, harmonic ratios, and frequency-domain band-pass filtering.",
+  "summary_zh": "纯 Python 基-2 FFT 与 DFT 频谱分析工具，支持 Hann/Hamming/Blackman 窗函数、功率谱密度、主频检测、谐波失真比及频域带通滤波。",
+  "homepage": "https://superai.fan/plugins/fft-signal-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/fft-signal-kit",
+  "zero_trust_verified": true
+}

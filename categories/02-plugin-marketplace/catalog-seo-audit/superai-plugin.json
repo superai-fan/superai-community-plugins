@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-seo-audit",
+  "slug": "catalog-seo-audit",
+  "name_en": "Catalog SEO & Copy Auditor",
+  "name_zh": "插件市场上架文案与检索审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "catalog",
+    "seo",
+    "copy-quality",
+    "discoverability",
+    "listing",
+    "上架文案",
+    "搜索优化",
+    "重复检测"
+  ],
+  "summary_en": "Marketplace listing copy and discoverability auditor scoring titles, summaries, and tags for length, EN/ZH parity, actionability, jargon density, and duplicate descriptions.",
+  "summary_zh": "插件市场上架文案与可发现性审计器，评估标题、简介与标签长度、双语对齐、动词清晰度、术语密度及重复描述并输出优化建议。",
+  "homepage": "https://superai.fan/plugins/catalog-seo-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-seo-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-search-sim",
+  "slug": "catalog-search-sim",
+  "name_en": "Catalog Search Relevance Sim",
+  "name_zh": "插件市场检索相关性评测器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "search-eval",
+    "relevance",
+    "ndcg",
+    "mrr",
+    "benchmark",
+    "检索评估",
+    "相关性",
+    "排序调优"
+  ],
+  "summary_en": "Marketplace bilingual search relevance evaluator running labeled queries over plugin catalogs to compute Hit@K, MRR, NDCG, zero-result rates, and EN/ZH intent-tag boost suggestions.",
+  "summary_zh": "插件市场双语检索相关性评测器，执行标注查询集并计算 Hit@K、MRR、NDCG 与零结果率，定位盲区并推荐中英意图标签增强项。",
+  "homepage": "https://superai.fan/plugins/catalog-search-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-search-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-sentiment-arc",
+  "slug": "chat-sentiment-arc",
+  "name_en": "Chat Sentiment Arc",
+  "name_zh": "对话情绪曲线分析",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sentiment-arc",
+    "empathy-tracking",
+    "frustration-valley",
+    "escalation-turns",
+    "closing-csat",
+    "情绪曲线",
+    "共情评分",
+    "升级检测"
+  ],
+  "summary_en": "Analyze turn-by-turn lexical sentiment and empathy trajectories in bilingual chats; detect frustration valleys, recovery slopes, escalation turns, and closing satisfaction scores.",
+  "summary_zh": "按轮次分析双语对话的词典情绪与共情变化曲线，识别挫败低谷、情绪回升斜率、升级冲突轮次与收尾满意度得分。",
+  "homepage": "https://superai.fan/plugins/chat-sentiment-arc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/chat-sentiment-arc",
+  "zero_trust_verified": true
+}

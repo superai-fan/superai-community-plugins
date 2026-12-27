@@ -1,0 +1,30 @@
+{
+  "id": "superai-audit-cis-bench",
+  "slug": "audit-cis-bench",
+  "name_en": "CIS Benchmark Hardening Auditor",
+  "name_zh": "CIS 基准加固审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cis-benchmark",
+    "hardening",
+    "compliance",
+    "drift-diff",
+    "remediation",
+    "基线加固",
+    "安全基准",
+    "配置审计"
+  ],
+  "summary_en": "Offline CIS-benchmark-style hardening checklist and weighted scorer across Linux, container, database, and cloud config dicts with drift diff and remediation planning.",
+  "summary_zh": "面向 Linux、容器、数据库与云配置的离线 CIS 基准加固清单与加权评分工具，支持漂移对比与修复路线图生成。",
+  "homepage": "https://superai.fan/plugins/audit-cis-bench",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/audit-cis-bench",
+  "zero_trust_verified": true
+}

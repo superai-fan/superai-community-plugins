@@ -1,0 +1,30 @@
+{
+  "id": "superai-delaunay-tri-2d",
+  "slug": "delaunay-tri-2d",
+  "name_en": "Delaunay Triangulation 2D",
+  "name_zh": "二维 Delaunay 三角剖分",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "delaunay",
+    "triangulation",
+    "bowyer-watson",
+    "mesh-quality",
+    "circumcircle",
+    "三角剖分",
+    "计算几何",
+    "网格质量"
+  ],
+  "summary_en": "Pure-Python Bowyer-Watson 2D Delaunay triangulation kit: compute triangles, circumcircles, adjacency edges, aspect-ratio quality metrics, nearest-triangle lookup, and SVG-ready mesh coordinates.",
+  "summary_zh": "纯 Python Bowyer-Watson 二维 Delaunay 三角剖分工具箱：计算三角形、外接圆、邻接边、长宽比质量指标、包含点三角形查询以及可直接用于 SVG 渲染的网格坐标。",
+  "homepage": "https://superai.fan/plugins/delaunay-tri-2d",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/delaunay-tri-2d",
+  "zero_trust_verified": true
+}

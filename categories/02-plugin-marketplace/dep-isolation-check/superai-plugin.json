@@ -1,0 +1,31 @@
+{
+  "id": "superai-dep-isolation-check",
+  "slug": "dep-isolation-check",
+  "name_en": "Dependency & Isolation Checker",
+  "name_zh": "依赖冲突与隔离健康检查器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dependency",
+    "semver",
+    "pep440",
+    "conflict-solver",
+    "isolation",
+    "依赖冲突",
+    "隔离检查",
+    "版本约束",
+    "健康评估"
+  ],
+  "summary_en": "SemVer/PEP440 dependency constraint conflict solver, cycle detector, load-order planner, and plugin isolation health checker.",
+  "summary_zh": "支持 SemVer/PEP440 约束解析的依赖冲突求解、环依赖检测、加载排序与插件隔离健康度检查工具。",
+  "homepage": "https://superai.fan/plugins/dep-isolation-check",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/dep-isolation-check",
+  "zero_trust_verified": true
+}

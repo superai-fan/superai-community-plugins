@@ -1,0 +1,31 @@
+{
+  "id": "superai-config-rollout-dag",
+  "slug": "config-rollout-dag",
+  "name_en": "Config Rollout Ring Planner",
+  "name_zh": "多环配置灰度发布规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "config-rollout",
+    "deployment-rings",
+    "soak-time",
+    "blast-radius",
+    "auto-halt",
+    "多环发布",
+    "配置灰度",
+    "浸泡期",
+    "工作流自动化"
+  ],
+  "summary_en": "Multi-ring and multi-region phased configuration deployment planner validating ring dependencies, computing soak timelines and critical paths, enforcing blast-radius percentage caps, and evaluating auto-halt criteria.",
+  "summary_zh": "多环/多区域分阶段配置发布规划器，校验发布环依赖、计算浸泡期与关键路径时间线、执行爆炸半径百分比上限控制并评估自动中止条件。",
+  "homepage": "https://superai.fan/plugins/config-rollout-dag",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/config-rollout-dag",
+  "zero_trust_verified": true
+}

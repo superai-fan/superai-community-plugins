@@ -1,0 +1,31 @@
+{
+  "id": "superai-multi-registry-hub",
+  "slug": "multi-registry-hub",
+  "name_en": "Multi-Registry Hub",
+  "name_zh": "多源插件索引聚合中心",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "registry",
+    "plugin-search",
+    "deduplication",
+    "ranking",
+    "index-merge",
+    "插件索引",
+    "多源聚合",
+    "插件搜索",
+    "去重排序"
+  ],
+  "summary_en": "Multi-source plugin index merger, SemVer-aware deduplicator, bilingual intent search, ranking engine, and registry diff analyzer.",
+  "summary_zh": "多源插件索引合并、语义版本去重、中英文意图检索、排序打分与索引差异比对工具。",
+  "homepage": "https://superai.fan/plugins/multi-registry-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/multi-registry-hub",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-dialog-intent-route",
+  "slug": "dialog-intent-route",
+  "name_en": "Dialog Intent Route",
+  "name_zh": "多轮意图识别与路由",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "intent-classification",
+    "slot-filling",
+    "plugin-routing",
+    "bilingual-nlu",
+    "意图识别",
+    "槽位提取",
+    "插件路由",
+    "多轮对话"
+  ],
+  "summary_en": "Bilingual CN/EN multi-turn intent and slot classifier with calibrated confidence scores, context carryover, and structured SuperAI plugin routing output.",
+  "summary_zh": "中英双语多轮对话意图与槽位识别器，输出置信度评分、上下文继承结果及标准化的 SuperAI 插件路由建议。",
+  "homepage": "https://superai.fan/plugins/dialog-intent-route",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/dialog-intent-route",
+  "zero_trust_verified": true
+}

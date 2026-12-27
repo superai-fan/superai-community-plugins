@@ -1,0 +1,30 @@
+{
+  "id": "superai-exec-brief-gen",
+  "slug": "exec-brief-gen",
+  "name_en": "Exec Brief Gen",
+  "name_zh": "高管一页纸BLUF简报",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "exec-brief",
+    "bluf-summary",
+    "one-pager",
+    "word-cap",
+    "appendix-refs",
+    "高管简报",
+    "一页纸摘要",
+    "结论前置"
+  ],
+  "summary_en": "Synthesize long discussion threads into 1-page executive BLUF briefs with key metrics, decisions, asks, risks, appendix turn references, and strict word-cap enforcement.",
+  "summary_zh": "将长讨论串提炼为结论前置（BLUF）的高管一页纸简报，包含关键指标、决策、求助项、风险、附录出处并严格执行字数上限。",
+  "homepage": "https://superai.fan/plugins/exec-brief-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/exec-brief-gen",
+  "zero_trust_verified": true
+}

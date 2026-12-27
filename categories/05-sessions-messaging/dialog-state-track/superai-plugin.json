@@ -1,0 +1,30 @@
+{
+  "id": "superai-dialog-state-track",
+  "slug": "dialog-state-track",
+  "name_en": "Dialog State Tracker",
+  "name_zh": "多轮对话状态追踪器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dialog-state",
+    "slot-filling",
+    "intent-tracking",
+    "multi-turn",
+    "clarification",
+    "对话状态",
+    "槽位填充",
+    "意图追踪"
+  ],
+  "summary_en": "Track structured intents, slot values, confirmations, and mid-dialog corrections across multi-turn conversations, validate required slot schemas, emit targeted clarifying prompts, and render completion summaries.",
+  "summary_zh": "跨多轮对话追踪意图、槽位取值、用户确认及中途修正覆盖，校验必填槽位与类型约束，生成澄清追问提示并输出完成态摘要。",
+  "homepage": "https://superai.fan/plugins/dialog-state-track",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/dialog-state-track",
+  "zero_trust_verified": true
+}

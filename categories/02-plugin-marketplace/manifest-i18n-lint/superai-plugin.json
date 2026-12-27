@@ -1,0 +1,30 @@
+{
+  "id": "superai-manifest-i18n-lint",
+  "slug": "manifest-i18n-lint",
+  "name_en": "Manifest i18n Linter",
+  "name_zh": "插件清单双语本地化检查器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "manifest",
+    "i18n",
+    "localization",
+    "glossary",
+    "translation-qa",
+    "本地化",
+    "术语一致",
+    "翻译质检"
+  ],
+  "summary_en": "Multi-plugin manifest EN/ZH localization auditor checking missing translations, glossary term consistency, length-ratio bounds, brand casing, and emitting translation QA sheets.",
+  "summary_zh": "多插件清单中英双语本地化检查器，核对缺失译文、术语表一致性、长度比例、品牌与缩写大小写并输出翻译质检表。",
+  "homepage": "https://superai.fan/plugins/manifest-i18n-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/manifest-i18n-lint",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-i18n-gap",
+  "slug": "catalog-i18n-gap",
+  "name_en": "Catalog I18n Gap Auditor",
+  "name_zh": "目录双语本地化审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n-audit",
+    "bilingual-qa",
+    "glossary-check",
+    "en-zh-parity",
+    "localization",
+    "双语审计",
+    "术语一致",
+    "本地化缺口"
+  ],
+  "summary_en": "Cross-registry EN/ZH localization completeness and glossary-consistency auditor per category detecting missing translations, untranslated fields, and terminology drift.",
+  "summary_zh": "跨注册表按分类检查中英双语本地化完整度与术语一致性的审计工具，可识别缺失翻译、未译字段与术语漂移。",
+  "homepage": "https://superai.fan/plugins/catalog-i18n-gap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-i18n-gap",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-mirror-qa",
+  "slug": "catalog-mirror-qa",
+  "name_en": "Catalog Mirror QA",
+  "name_zh": "注册表镜像一致性校验器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mirror-qa",
+    "digest-drift",
+    "sync-lag",
+    "failover-ready",
+    "resync-plan",
+    "镜像校验",
+    "摘要比对",
+    "同步延迟"
+  ],
+  "summary_en": "Multi-region registry mirror consistency verifier that compares manifest digests, evaluates sync lag seconds, flags missing or stale artifacts, and checks failover readiness.",
+  "summary_zh": "多区插件注册表镜像一致性校验工具，比对清单与制品摘要、评估同步延迟、识别缺失或陈旧制品并核查容灾切换就绪度。",
+  "homepage": "https://superai.fan/plugins/catalog-mirror-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-mirror-qa",
+  "zero_trust_verified": true
+}

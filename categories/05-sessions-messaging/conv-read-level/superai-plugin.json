@@ -1,0 +1,30 @@
+{
+  "id": "superai-conv-read-level",
+  "slug": "conv-read-level",
+  "name_en": "Conversation Readability Level",
+  "name_zh": "双语会话可读性与认知负荷分析器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "readability",
+    "cognitive-load",
+    "plain-language",
+    "bilingual",
+    "jargon",
+    "可读性评估",
+    "认知负荷",
+    "平实改写"
+  ],
+  "summary_en": "Analyze EN/ZH conversation readability and cognitive load: measure sentence and clause length, passive voice, jargon and acronym density, Flesch-like reading grade, and suggest plain-language rewrites.",
+  "summary_zh": "分析中英文会话的可读性与认知负荷，测量句长与分句长度、被动语态、黑话术语及缩写密度，估算阅读等级并给出通俗平实改写建议。",
+  "homepage": "https://superai.fan/plugins/conv-read-level",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/conv-read-level",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-dijkstra-astar-2d",
+  "slug": "dijkstra-astar-2d",
+  "name_en": "Dijkstra & A* 2D Grid",
+  "name_zh": "二维栅格 A* 与 Dijkstra 寻路",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "astar",
+    "dijkstra",
+    "pathfinding",
+    "grid-search",
+    "heuristic",
+    "寻路算法",
+    "栅格地图",
+    "路径平滑"
+  ],
+  "summary_en": "Pure-Python 2D grid pathfinding engine supporting A*, Dijkstra, and BFS over weighted terrain with Manhattan/Octile/Euclidean heuristics, line-of-sight path smoothing, and ASCII/SVG previews.",
+  "summary_zh": "纯 Python 二维栅格寻路引擎：支持带权地形上的 A*、Dijkstra 与 BFS 搜索，内置曼哈顿/八方向/欧氏启发函数、视线路径平滑与 ASCII/SVG 可视化预览。",
+  "homepage": "https://superai.fan/plugins/dijkstra-astar-2d",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/dijkstra-astar-2d",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-mcp-schema-bridge",
+  "slug": "mcp-schema-bridge",
+  "name_en": "MCP Schema Bridge",
+  "name_zh": "MCP 工具契约桥接器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp",
+    "schema",
+    "openai",
+    "anthropic",
+    "dsh",
+    "协议转换",
+    "工具校验",
+    "破坏性变更"
+  ],
+  "summary_en": "Bidirectional converter and validator between MCP tool specs, OpenAI/Anthropic function schemas, and DSH tool descriptors with breaking-change diffing and sample payload generation.",
+  "summary_zh": "在 MCP 工具规范、OpenAI/Anthropic 函数调用 schema 与 DSH 工具描述符之间进行双向转换、JSON Schema 校验、破坏性变更比对与最小示例载荷生成。",
+  "homepage": "https://superai.fan/plugins/mcp-schema-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/mcp-schema-bridge",
+  "zero_trust_verified": true
+}

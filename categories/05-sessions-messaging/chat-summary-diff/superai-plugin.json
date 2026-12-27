@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-summary-diff",
+  "slug": "chat-summary-diff",
+  "name_en": "Chat Summary Diff",
+  "name_zh": "对话滚动摘要审计",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "summary-audit",
+    "rolling-summary",
+    "fact-retention",
+    "numeric-drift",
+    "polarity-flip",
+    "摘要审计",
+    "数值漂移",
+    "事实遗漏"
+  ],
+  "summary_en": "Audit incremental rolling summaries against full transcripts: detect dropped decisions and dates, numerical drift, ungrounded figures, polarity flips, and compression quality.",
+  "summary_zh": "审计滚动摘要与完整对话原文之间的差异，检测遗漏决策与日期、数值漂移、无依据数字、极性翻转与压缩质量。",
+  "homepage": "https://superai.fan/plugins/chat-summary-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/chat-summary-diff",
+  "zero_trust_verified": true
+}

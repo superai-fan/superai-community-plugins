@@ -1,0 +1,30 @@
+{
+  "id": "superai-bezier-geom-2d",
+  "slug": "bezier-geom-2d",
+  "name_en": "Bezier Geom 2D",
+  "name_zh": "二维贝塞尔曲线几何工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bezier",
+    "de-casteljau",
+    "arc-length",
+    "curvature",
+    "bounding-box",
+    "贝塞尔曲线",
+    "弧长积分",
+    "曲率分析"
+  ],
+  "summary_en": "Pure-Python 2D quadratic and cubic Bezier geometry kit: de Casteljau evaluation and subdivision, Gauss-Legendre arc length, exact tight bounding box, curvature/inflection points, and curve intersections.",
+  "summary_zh": "纯 Python 二维二/三次贝塞尔曲线几何工具箱：支持 de Casteljau 求值与细分、Gauss-Legendre 弧长积分、精确紧包围盒、曲率与拐点求解及曲线求交。",
+  "homepage": "https://superai.fan/plugins/bezier-geom-2d",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/bezier-geom-2d",
+  "zero_trust_verified": true
+}

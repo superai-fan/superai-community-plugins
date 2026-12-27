@@ -1,0 +1,30 @@
+{
+  "id": "superai-fft-lomb-scargle",
+  "slug": "fft-lomb-scargle",
+  "name_en": "Lomb-Scargle Periodogram",
+  "name_zh": "非均匀采样 Lomb-Scargle 周期图",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lomb-scargle",
+    "periodogram",
+    "uneven-sampling",
+    "phase-folding",
+    "false-alarm-prob",
+    "周期图",
+    "非均匀采样",
+    "相位折叠"
+  ],
+  "summary_en": "Pure-Python Lomb-Scargle periodogram for unevenly-sampled time series: normalized spectral power, dominant periods, Baluev-lite false-alarm probability, and phase-folded binned profiles.",
+  "summary_zh": "纯 Python 非均匀采样时间序列 Lomb-Scargle 周期图分析工具：计算归一化谱功率、主导周期、虚警概率（FAP）以及相位折叠分箱轮廓。",
+  "homepage": "https://superai.fan/plugins/fft-lomb-scargle",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/fft-lomb-scargle",
+  "zero_trust_verified": true
+}

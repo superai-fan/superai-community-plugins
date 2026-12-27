@@ -1,0 +1,30 @@
+{
+  "id": "superai-deprecation-planner",
+  "slug": "deprecation-planner",
+  "name_en": "Deprecation Lifecycle Planner",
+  "name_zh": "插件接口弃用与日落规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "deprecation",
+    "sunset",
+    "lifecycle",
+    "migration",
+    "notices",
+    "弃用治理",
+    "日落计划",
+    "迁移通知"
+  ],
+  "summary_en": "Plugin tool and field deprecation lifecycle tracker validating sunset dates and replacements, scoring consumer impact, staging notice schedules, and rendering bilingual bulletins.",
+  "summary_zh": "插件工具与字段弃用生命周期跟踪器，校验日落日期与替代映射、评估消费方影响面、排期分阶段通知并生成双语弃用公告。",
+  "homepage": "https://superai.fan/plugins/deprecation-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/deprecation-planner",
+  "zero_trust_verified": true
+}

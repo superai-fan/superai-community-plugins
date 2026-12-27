@@ -1,0 +1,30 @@
+{
+  "id": "superai-expr-calc-sandbox",
+  "slug": "expr-calc-sandbox",
+  "name_en": "Safe AST Expression Calculator",
+  "name_zh": "安全 AST 表达式计算沙盒",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "calculator",
+    "math",
+    "ast",
+    "sandbox",
+    "expression",
+    "表达式计算",
+    "安全沙盒",
+    "布尔运算"
+  ],
+  "summary_en": "Safe AST-based mathematical and boolean expression calculator supporting arithmetic, comparisons, ternary branches, allowlisted math functions, variable binding, rounding, and syntax error pointers.",
+  "summary_zh": "基于 Python AST 白名单的安全数学与布尔表达式计算沙盒，支持四则与幂运算、比较与三元分支、常用数学函数、变量绑定、精度控制及语法错误定位。",
+  "homepage": "https://superai.fan/plugins/expr-calc-sandbox",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/expr-calc-sandbox",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-dag-pipeline-runner",
+  "slug": "dag-pipeline-runner",
+  "name_en": "DAG Pipeline Runner",
+  "name_zh": "DAG 流水线引擎",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dag",
+    "pipeline",
+    "workflow",
+    "topological",
+    "retry",
+    "流水线",
+    "工作流引擎",
+    "拓扑排序",
+    "链路追踪"
+  ],
+  "summary_en": "Multi-step DAG workflow engine with Kahn topological sort, cycle detection, declarative conditional steps, retry policies, structured trace export, and Mermaid flowchart output.",
+  "summary_zh": "多步骤 DAG 工作流引擎，支持拓扑排序、循环检测、声明式条件分支、重试策略、结构化追踪导出与 Mermaid 流程图生成。",
+  "homepage": "https://superai.fan/plugins/dag-pipeline-runner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/dag-pipeline-runner",
+  "zero_trust_verified": true
+}

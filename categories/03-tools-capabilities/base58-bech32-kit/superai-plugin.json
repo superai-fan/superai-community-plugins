@@ -1,0 +1,30 @@
+{
+  "id": "superai-base58-bech32-kit",
+  "slug": "base58-bech32-kit",
+  "name_en": "Base58Check, Bech32 & Checksum Kit",
+  "name_zh": "Base58Check / Bech32 与校验和工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "base58check",
+    "bech32",
+    "bech32m",
+    "luhn",
+    "checksum",
+    "校验和",
+    "编码校验",
+    "错误诊断"
+  ],
+  "summary_en": "Pure-Python Base58Check, Bech32/Bech32m (BIP-173/350), and checksum toolkit supporting Luhn, Damm, ISO-7064 mod-97, CRC32, and Adler32 with single-digit error diagnostics and batch validation.",
+  "summary_zh": "纯 Python Base58Check、Bech32/Bech32m 与校验和工具包，支持 Luhn、Damm、ISO-7064 mod-97、CRC32 与 Adler32 计算、单字符错位诊断及批量验证。",
+  "homepage": "https://superai.fan/plugins/base58-bech32-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/base58-bech32-kit",
+  "zero_trust_verified": true
+}

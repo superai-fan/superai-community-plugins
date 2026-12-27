@@ -1,0 +1,30 @@
+{
+  "id": "superai-bundle-manifest-qa",
+  "slug": "bundle-manifest-qa",
+  "name_en": "Bundle Release Gate QA",
+  "name_zh": "多插件发布包预审门禁器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-gate",
+    "bundle-qa",
+    "integrity",
+    "spdx",
+    "certificate",
+    "发布门禁",
+    "完整性核验",
+    "发布证书"
+  ],
+  "summary_en": "Multi-plugin release-bundle pre-publish gate verifying SHA-256 integrity hashes, SPDX license mix, category balance, capability overlaps, and issuing pass/fail release certificates.",
+  "summary_zh": "多插件发布包预审门禁器，校验 SHA-256 完整性摘要、SPDX 协议合规分布、分类均衡度、能力重叠项并签发确定性发布检查证书。",
+  "homepage": "https://superai.fan/plugins/bundle-manifest-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/bundle-manifest-qa",
+  "zero_trust_verified": true
+}

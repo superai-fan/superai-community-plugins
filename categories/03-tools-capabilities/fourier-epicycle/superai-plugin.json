@@ -1,0 +1,30 @@
+{
+  "id": "superai-fourier-epicycle",
+  "slug": "fourier-epicycle",
+  "name_en": "Fourier Epicycle Lab",
+  "name_zh": "二维轮廓傅里叶描述子工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fourier-descriptor",
+    "epicycle",
+    "shape-matching",
+    "contour-dft",
+    "harmonic-analysis",
+    "傅里叶描述子",
+    "轮廓匹配",
+    "谐波重建"
+  ],
+  "summary_en": "Pure-Python 2D closed-contour Fourier descriptor toolkit: extract epicycle harmonics, normalize translation/scale/rotation invariance, reconstruct low-harmonic shapes, and measure shape similarity.",
+  "summary_zh": "纯 Python 二维闭合轮廓傅里叶描述子工具箱：提取本轮谐波系数，实现平移/缩放/旋转归一化不变性，支持低阶谐波轮廓重构与形状相似度距离计算。",
+  "homepage": "https://superai.fan/plugins/fourier-epicycle",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/fourier-epicycle",
+  "zero_trust_verified": true
+}

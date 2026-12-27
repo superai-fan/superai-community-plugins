@@ -1,0 +1,30 @@
+{
+  "id": "superai-compression-bench",
+  "slug": "compression-bench",
+  "name_en": "Stdlib Compression Benchmark",
+  "name_zh": "标准库压缩算法基准分析器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "compression",
+    "zlib",
+    "gzip",
+    "bz2",
+    "lzma",
+    "压缩基准",
+    "信息熵",
+    "分块评估"
+  ],
+  "summary_en": "Pure-stdlib compression benchmark for zlib, gzip, bz2, and lzma measuring compression ratios, throughput, SHA-256 round-trip integrity, level sweeps, chunked streaming tradeoffs, and Shannon entropy.",
+  "summary_zh": "纯标准库压缩基准分析工具，覆盖 zlib/gzip/bz2/lzma 的压缩比、吞吐耗时、往返完整性校验、压缩级别扫描、分块流式损耗分析与香农熵估算。",
+  "homepage": "https://superai.fan/plugins/compression-bench",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/compression-bench",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-circuit-bulkhead",
+  "slug": "circuit-bulkhead",
+  "name_en": "Bulkhead Isolation Simulator",
+  "name_zh": "舱壁隔离仿真器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bulkhead",
+    "fault-isolation",
+    "thread-pool",
+    "blast-radius",
+    "resilience",
+    "舱壁隔离",
+    "故障域隔离",
+    "线程池划分"
+  ],
+  "summary_en": "Pure-stdlib shared-pool vs partitioned-bulkhead isolation simulator. Compare cascading failure spread, queue contention, pool utilization, optimal bulkhead sizing splits, and bulkhead policy audits.",
+  "summary_zh": "纯标准库共享池与分区舱壁隔离仿真器，对比级联故障扩散、队列争用与资源利用率，计算最优池大小切分方案并审计舱壁隔离策略。",
+  "homepage": "https://superai.fan/plugins/circuit-bulkhead",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/circuit-bulkhead",
+  "zero_trust_verified": true
+}

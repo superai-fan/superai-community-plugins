@@ -1,0 +1,30 @@
+{
+  "id": "superai-csv-schema-infer",
+  "slug": "csv-schema-infer",
+  "name_en": "CSV Dialect & Schema Inferer",
+  "name_zh": "CSV 方言探测与模式推断器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csv",
+    "schema-inference",
+    "dialect",
+    "json-schema",
+    "ddl",
+    "模式推断",
+    "脏数据检测",
+    "建表语句"
+  ],
+  "summary_en": "Pure-stdlib CSV/TSV dialect sniffer and schema profiler detecting semantic column types (int/float/bool/date/iso/email/enum/uuid), skew/outliers, dirty rows, and exporting JSON Schema or SQL DDL.",
+  "summary_zh": "纯标准库 CSV/TSV 方言探测与模式推断工具，自动识别整数/浮点/布尔/日期/ISO时间/邮箱/枚举/UUID 等语义类型、检测偏度异常与脏行，并生成 JSON Schema 与 SQL DDL。",
+  "homepage": "https://superai.fan/plugins/csv-schema-infer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/csv-schema-infer",
+  "zero_trust_verified": true
+}

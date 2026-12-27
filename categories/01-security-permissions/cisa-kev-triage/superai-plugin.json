@@ -1,0 +1,30 @@
+{
+  "id": "superai-cisa-kev-triage",
+  "slug": "cisa-kev-triage",
+  "name_en": "CISA-KEV & EPSS Vulnerability Triage Matrix",
+  "name_zh": "CISA-KEV 与 EPSS 漏洞优先级分诊矩阵",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cisa-kev",
+    "epss",
+    "ssvc",
+    "vuln-prioritization",
+    "patch-sla",
+    "漏洞优先级",
+    "在野利用",
+    "修复SLA"
+  ],
+  "summary_en": "Offline CISA-KEV and EPSS-style vulnerability prioritization matrix combining active-exploit flags, asset criticality, internet exposure, and SLA remediation deadlines.",
+  "summary_zh": "离线 CISA-KEV 与 EPSS 风格漏洞优先级分诊矩阵：结合在野利用标志、资产关键性、暴露面与修复 SLA 期限自动排期。",
+  "homepage": "https://superai.fan/plugins/cisa-kev-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/cisa-kev-triage",
+  "zero_trust_verified": true
+}

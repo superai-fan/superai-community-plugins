@@ -1,0 +1,30 @@
+{
+  "id": "superai-data-class-tagger",
+  "slug": "data-class-tagger",
+  "name_en": "Sensitive Data Classification Tagger",
+  "name_zh": "敏感数据分级分类标签器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-classification",
+    "pii",
+    "phi",
+    "pci",
+    "governance",
+    "数据分级",
+    "敏感识别",
+    "合规矩阵"
+  ],
+  "summary_en": "Offline schema and sample sensitive-data classifier tagging fields into public/internal/confidential/PII/PHI/PCI tiers using name and value heuristics, recommending security controls, and exporting compliance matrices.",
+  "summary_zh": "离线数据表结构与样本敏感分级插件，基于字段名与值启发式识别 public/internal/confidential/PII/PHI/PCI 等级，推荐加密脱敏控制并导出合规矩阵。",
+  "homepage": "https://superai.fan/plugins/data-class-tagger",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/data-class-tagger",
+  "zero_trust_verified": true
+}

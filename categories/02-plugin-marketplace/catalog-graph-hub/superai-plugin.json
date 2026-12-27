@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-graph-hub",
+  "slug": "catalog-graph-hub",
+  "name_en": "Catalog Graph Hub",
+  "name_zh": "生态依赖枢纽分析器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hub-centrality",
+    "pagerank",
+    "singleton-scan",
+    "bridge-category",
+    "starter-kits",
+    "枢纽分析",
+    "中心度计算",
+    "跨类桥接"
+  ],
+  "summary_en": "Ecosystem dependency-hub and centrality analyzer that detects core shared utilities, isolated singletons, bridge categories, and hub-anchored starter kits.",
+  "summary_zh": "生态依赖枢纽与中心度分析工具，用于识别核心共享插件、孤立单点插件、跨分类桥接节点及以枢纽为核心的新手套装。",
+  "homepage": "https://superai.fan/plugins/catalog-graph-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-graph-hub",
+  "zero_trust_verified": true
+}

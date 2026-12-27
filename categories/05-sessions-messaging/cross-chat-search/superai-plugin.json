@@ -1,0 +1,30 @@
+{
+  "id": "superai-cross-chat-search",
+  "slug": "cross-chat-search",
+  "name_en": "Cross Chat Search",
+  "name_zh": "跨会话全文检索引擎",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bm25-search",
+    "chat-history",
+    "full-text",
+    "transcript-search",
+    "跨会话搜索",
+    "全文检索",
+    "高亮摘要",
+    "标签过滤"
+  ],
+  "summary_en": "BM25 full-text search engine with role, date range, and tag filters plus highlighted context snippets across multi-session chat transcripts.",
+  "summary_zh": "支持 BM25 相关性排序、角色/日期/标签过滤与上下文高亮片段的跨会话聊天记录检索引擎。",
+  "homepage": "https://superai.fan/plugins/cross-chat-search",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/cross-chat-search",
+  "zero_trust_verified": true
+}

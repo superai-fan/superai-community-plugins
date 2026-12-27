@@ -1,0 +1,29 @@
+{
+  "id": "superai-cron-time-toolkit",
+  "slug": "cron-time-toolkit",
+  "name_en": "Cron Time Toolkit",
+  "name_zh": "Cron 与时区时间工具箱",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cron",
+    "schedule",
+    "timezone",
+    "iso8601",
+    "datetime",
+    "定时任务",
+    "时区转换"
+  ],
+  "summary_en": "Five-field cron expression parser, bilingual schedule explainer, next-N run calculator, and ISO-8601 timezone converter.",
+  "summary_zh": "五段式 Cron 表达式解析器、中英文调度说明生成器、未来 N 次运行时间计算器及 ISO-8601 时区转换工具。",
+  "homepage": "https://superai.fan/plugins/cron-time-toolkit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/cron-time-toolkit",
+  "zero_trust_verified": true
+}

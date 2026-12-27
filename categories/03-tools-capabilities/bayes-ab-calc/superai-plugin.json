@@ -1,0 +1,30 @@
+{
+  "id": "superai-bayes-ab-calc",
+  "slug": "bayes-ab-calc",
+  "name_en": "Bayesian & Frequentist A/B Calculator",
+  "name_zh": "贝叶斯与频率派 A/B 检验计算器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bayesian",
+    "beta-binomial",
+    "ab-testing",
+    "chi-square",
+    "power-curve",
+    "贝叶斯检验",
+    "卡方检验",
+    "预期损失"
+  ],
+  "summary_en": "Deterministic Bayesian Beta-Binomial and frequentist z/chi-square A/B testing calculator computing probability-to-beat-control, expected loss, credible intervals, MDE, and power curves.",
+  "summary_zh": "确定性贝叶斯 Beta-二项与频率派 Z/卡方 A/B 检验计算器，支持胜率估计、预期损失、置信/可信区间、MDE 敏感性曲线与功效规划。",
+  "homepage": "https://superai.fan/plugins/bayes-ab-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/bayes-ab-calc",
+  "zero_trust_verified": true
+}

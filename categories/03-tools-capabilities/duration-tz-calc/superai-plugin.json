@@ -1,0 +1,30 @@
+{
+  "id": "superai-duration-tz-calc",
+  "slug": "duration-tz-calc",
+  "name_en": "Duration & Timezone Planner",
+  "name_zh": "时长与多时区规划计算器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "iso8601",
+    "duration",
+    "timezone",
+    "business-days",
+    "scheduling",
+    "时区换算",
+    "工作日计算",
+    "会议排期"
+  ],
+  "summary_en": "ISO-8601 duration, business-day SLA offset, and multi-timezone meeting planner using stdlib zoneinfo with holiday exclusions and human relative duration conversion.",
+  "summary_zh": "ISO-8601 时长、工作日 SLA 偏移与多时区会议规划器，基于标准库 zoneinfo 支持节假日剔除、跨时区重叠时段查找与自然时长字符串换算。",
+  "homepage": "https://superai.fan/plugins/duration-tz-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/duration-tz-calc",
+  "zero_trust_verified": true
+}

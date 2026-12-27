@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-freshness",
+  "slug": "catalog-freshness",
+  "name_en": "Catalog Freshness Tracker",
+  "name_zh": "插件目录新鲜度追踪器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "freshness",
+    "staleness-audit",
+    "maintenance-health",
+    "archive-plan",
+    "deprecation",
+    "新鲜度追踪",
+    "陈旧审计",
+    "归档建议"
+  ],
+  "summary_en": "Plugin staleness and maintenance-health tracker that evaluates release age, SemVer cadence, open-issue risk, deprecation windows, and archive recommendations.",
+  "summary_zh": "插件目录陈旧度与维护健康追踪工具，综合发版间隔、SemVer 节奏、未关闭问题风险与弃用窗口输出健康评分及归档建议。",
+  "homepage": "https://superai.fan/plugins/catalog-freshness",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-freshness",
+  "zero_trust_verified": true
+}

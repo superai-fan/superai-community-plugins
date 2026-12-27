@@ -1,0 +1,5 @@
+"""Catalog Facet Generator package exports."""
+
+from .catalog_facet_gen import PLUGIN_ID, TOOL_SPEC, handle_tool, main
+
+__all__ = ["PLUGIN_ID", "TOOL_SPEC", "handle_tool", "main"]

@@ -1,0 +1,30 @@
+{
+  "id": "superai-cert-x509-auditor",
+  "slug": "cert-x509-auditor",
+  "name_en": "X.509 Certificate & Chain Auditor",
+  "name_zh": "X.509 证书与信任链审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "x509",
+    "tls",
+    "certificate",
+    "san-matching",
+    "pki",
+    "证书审计",
+    "过期预警",
+    "信任链校验"
+  ],
+  "summary_en": "Offline X.509/TLS certificate metadata and chain auditor validating validity windows, RFC 6125 SAN wildcard matching, key strength and signature algorithms, issuer chain linkage, expiry urgency scoring, and renewal checklists.",
+  "summary_zh": "离线 X.509/TLS 证书元数据与信任链审计插件，支持有效期校验、SAN 通配符主机名匹配、密钥强度与签名算法审计、签发链联动检查、过期紧急度评分及续期清单生成。",
+  "homepage": "https://superai.fan/plugins/cert-x509-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/cert-x509-auditor",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-usage-sim",
+  "slug": "catalog-usage-sim",
+  "name_en": "Catalog Usage Simulator",
+  "name_zh": "市场发现漏斗模拟器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "discovery-funnel",
+    "retention-sim",
+    "shelf-lift",
+    "featured-rotation",
+    "conversion",
+    "发现漏斗",
+    "留存模拟",
+    "精选轮换"
+  ],
+  "summary_en": "Marketplace discovery-funnel simulator modeling impression-to-click-to-install-to-D30 retention, shelf-placement lift, and fair featured-slot rotation.",
+  "summary_zh": "插件市场发现漏斗模拟器，建模曝光、点击、安装到 D30 留存各阶段转化，支持货架展位增益测算与精选位轮换规划。",
+  "homepage": "https://superai.fan/plugins/catalog-usage-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-usage-sim",
+  "zero_trust_verified": true
+}

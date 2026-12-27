@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-entity-track",
+  "slug": "chat-entity-track",
+  "name_en": "Chat Entity Track",
+  "name_zh": "对话实体与属性追踪",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "entity-tracking",
+    "coreference-ledger",
+    "alias-resolution",
+    "attribute-drift",
+    "mention-timeline",
+    "实体追踪",
+    "别名消解",
+    "属性漂移"
+  ],
+  "summary_en": "Maintain a multi-turn entity state ledger across conversations: track people, projects, versions, and dates; resolve aliases, build mention timelines, and flag attribute drift.",
+  "summary_zh": "在多轮对话中维护实体状态账本，追踪人员、项目、版本与日期，支持别名消解、提及时间线构建与跨轮属性漂移告警。",
+  "homepage": "https://superai.fan/plugins/chat-entity-track",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/chat-entity-track",
+  "zero_trust_verified": true
+}

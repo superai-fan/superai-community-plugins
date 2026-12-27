@@ -1,0 +1,31 @@
+{
+  "id": "superai-bulk-import-plan",
+  "slug": "bulk-import-plan",
+  "name_en": "Bulk Import Wave Planner",
+  "name_zh": "批量数据导入分片规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bulk-import",
+    "data-migration",
+    "fk-waves",
+    "chunking",
+    "error-budget",
+    "批量导入",
+    "外键拓扑",
+    "分片检查点",
+    "工作流自动化"
+  ],
+  "summary_en": "Bulk data migration and import chunking planner ordering tables by foreign-key dependency waves, calculating row/byte-bounded batch sizes, error budgets, checkpoint offsets, and total runtime estimates.",
+  "summary_zh": "批量数据迁移与导入分片规划器，按外键依赖拓扑排布导入波次、计算行/字节双约束批次大小、错误预算与检查点偏移并估算总耗时。",
+  "homepage": "https://superai.fan/plugins/bulk-import-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/bulk-import-plan",
+  "zero_trust_verified": true
+}

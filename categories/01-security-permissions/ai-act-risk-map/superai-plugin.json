@@ -1,0 +1,30 @@
+{
+  "id": "superai-ai-act-risk-map",
+  "slug": "ai-act-risk-map",
+  "name_en": "EU AI Act Risk-Tier & Governance Mapper",
+  "name_zh": "欧盟 AI 法案风险分级与治理映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eu-ai-act",
+    "ai-governance",
+    "risk-tier",
+    "conformity",
+    "transparency",
+    "人工智能合规",
+    "风险分级",
+    "模型治理"
+  ],
+  "summary_en": "EU AI Act risk-tier classifier (minimal, limited, high-risk, prohibited) with transparency obligations, conformity checklists, and weighted AI governance scoring.",
+  "summary_zh": "欧盟 AI 法案风险分级器（极低/有限/高风险/禁止）：生成透明度义务、合格评定核查清单并计算加权 AI 治理评分。",
+  "homepage": "https://superai.fan/plugins/ai-act-risk-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/ai-act-risk-map",
+  "zero_trust_verified": true
+}

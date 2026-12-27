@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-auto-compact",
+  "slug": "chat-auto-compact",
+  "name_en": "Chat Auto Compact",
+  "name_zh": "长对话自动压缩器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chat-compact",
+    "context-window",
+    "summarization",
+    "token-budget",
+    "对话压缩",
+    "上下文裁剪",
+    "要点提取",
+    "长会话治理"
+  ],
+  "summary_en": "Sliding-window and extractive key-point compactor that shrinks long conversations under a token budget while preserving decisions, action items, and entities.",
+  "summary_zh": "基于滑动窗口与抽取式要点评分的长对话压缩工具，在 token 预算内保留关键决策、待办事项与核心实体。",
+  "homepage": "https://superai.fan/plugins/chat-auto-compact",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/chat-auto-compact",
+  "zero_trust_verified": true
+}

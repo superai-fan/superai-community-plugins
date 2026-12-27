@@ -1,0 +1,30 @@
+{
+  "id": "superai-copy-compliance",
+  "slug": "copy-compliance",
+  "name_en": "Copy Compliance",
+  "name_zh": "文案合规与无障碍审计",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "copy-compliance",
+    "a11y-copy",
+    "inclusive-lang",
+    "disclaimers",
+    "link-clarity",
+    "文案合规",
+    "无障碍文案",
+    "包容性用语"
+  ],
+  "summary_en": "Audit documentation and marketing copy for accessibility, inclusive language, ambiguous link labels, and missing regulated-domain disclaimers (finance, health, AI, beta).",
+  "summary_zh": "审计文档与营销文案的合规与无障碍质量，检测模糊链接文本、非包容性用语以及金融/医疗/AI/测试版缺少的免责声明。",
+  "homepage": "https://superai.fan/plugins/copy-compliance",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/copy-compliance",
+  "zero_trust_verified": true
+}

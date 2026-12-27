@@ -1,0 +1,30 @@
+{
+  "id": "superai-csv-sql-query",
+  "slug": "csv-sql-query",
+  "name_en": "CSV SQL Query Engine",
+  "name_zh": "CSV 内存 SQL 查询引擎",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csv",
+    "tsv",
+    "sqlite",
+    "sql",
+    "analytics",
+    "表格查询",
+    "数据分析",
+    "格式转换"
+  ],
+  "summary_en": "Pure-stdlib in-memory SQLite-backed CSV/TSV query engine with type inference, strict read-only SELECT/CTE/JOIN/window guardrails, column profiling, and JSON/Markdown/CSV export.",
+  "summary_zh": "纯标准库内存 SQLite 驱动的 CSV/TSV 查询引擎，支持自动类型推断、严格只读 SQL 安全防护、列统计画像以及 JSON/Markdown/CSV 导出。",
+  "homepage": "https://superai.fan/plugins/csv-sql-query",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/csv-sql-query",
+  "zero_trust_verified": true
+}

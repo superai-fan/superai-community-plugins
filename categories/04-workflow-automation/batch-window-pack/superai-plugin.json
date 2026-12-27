@@ -1,0 +1,31 @@
+{
+  "id": "superai-batch-window-pack",
+  "slug": "batch-window-pack",
+  "name_en": "Batch Windowing & Rate Planner",
+  "name_zh": "流式微批窗口与削峰规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "micro-batching",
+    "windowing",
+    "tumbling-window",
+    "rate-smoothing",
+    "streaming",
+    "微批打包",
+    "滑动窗口",
+    "削峰填谷",
+    "工作流自动化"
+  ],
+  "summary_en": "Streaming micro-batch windowing and rate-smoothing planner supporting tumbling, sliding, and session-gap windows, max-count/max-bytes/max-wait batch packing, flush latency percentiles, and overhead-savings analytics.",
+  "summary_zh": "流式微批窗口与速率平滑规划器，支持滚动/滑动/会话间隙窗口、按条数/字节数/等待时间打包、刷写延迟分位数统计、削峰效果评估与参数推荐。",
+  "homepage": "https://superai.fan/plugins/batch-window-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/batch-window-pack",
+  "zero_trust_verified": true
+}

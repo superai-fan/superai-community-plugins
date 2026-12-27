@@ -1,0 +1,30 @@
+{
+  "id": "superai-gdpr-dsr-tracker",
+  "slug": "gdpr-dsr-tracker",
+  "name_en": "GDPR/CCPA DSR SLA Workflow Tracker",
+  "name_zh": "GDPR/CCPA 数据主体请求 SLA 追踪器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gdpr",
+    "ccpa",
+    "dsr",
+    "privacy-sla",
+    "erasure-audit",
+    "隐私合规",
+    "数据删除",
+    "主体请求"
+  ],
+  "summary_en": "GDPR and CCPA Data Subject Request (access, erasure, portability) SLA workflow tracker covering statutory deadlines, extensions, system-deletion receipts, and compliance scorecard.",
+  "summary_zh": "GDPR/CCPA 数据主体请求（访问、删除、可携）SLA 工作流追踪器：管理法定期限、合法延期、下游系统删除回执并输出合规评分卡。",
+  "homepage": "https://superai.fan/plugins/gdpr-dsr-tracker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/gdpr-dsr-tracker",
+  "zero_trust_verified": true
+}

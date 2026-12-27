@@ -1,0 +1,31 @@
+{
+  "id": "superai-binpack-load-plan",
+  "slug": "binpack-load-plan",
+  "name_en": "Bin-Pack Load Scheduler",
+  "name_zh": "多维装箱与节点调度规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bin-packing",
+    "scheduling",
+    "cpu-ram",
+    "ffd-bfd-wfd",
+    "node-sizing",
+    "装箱算法",
+    "节点调度",
+    "碎片分析",
+    "工作流自动化"
+  ],
+  "summary_en": "Multi-dimensional 1D and 2D bin-packing scheduler packing jobs into fixed CPU/RAM nodes using FFD, BFD, and WFD heuristics, reporting utilization, slack, fragmentation, lower bounds, and lowest-cost node shapes.",
+  "summary_zh": "多维 1D/2D 装箱调度规划器，支持 FFD/BFD/WFD 启发式将任务排布至固定 CPU/RAM 节点，输出利用率、空闲余量、碎片率、理论下界及最低成本机型推荐。",
+  "homepage": "https://superai.fan/plugins/binpack-load-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/binpack-load-plan",
+  "zero_trust_verified": true
+}

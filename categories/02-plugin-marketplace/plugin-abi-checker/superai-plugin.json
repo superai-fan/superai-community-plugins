@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-abi-checker",
+  "slug": "plugin-abi-checker",
+  "name_en": "Plugin ABI Compatibility Checker",
+  "name_zh": "插件契约 ABI 兼容性检查器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "abi",
+    "contract",
+    "tool-spec",
+    "compatibility",
+    "semver",
+    "契约兼容",
+    "接口差异",
+    "版本影响"
+  ],
+  "summary_en": "Plugin TOOL_SPEC and handler contract compatibility checker diffing v1 vs v2 specs, detecting breaking parameter or envelope drift, and computing recommended SemVer impact.",
+  "summary_zh": "插件 TOOL_SPEC 与处理函数契约兼容性检查器，对比新旧版本工具规范、检测移除工具与参数收紧、核对返回信封漂移并计算 SemVer 影响级别。",
+  "homepage": "https://superai.fan/plugins/plugin-abi-checker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-abi-checker",
+  "zero_trust_verified": true
+}

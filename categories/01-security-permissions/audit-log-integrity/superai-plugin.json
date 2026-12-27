@@ -1,0 +1,30 @@
+{
+  "id": "superai-audit-log-integrity",
+  "slug": "audit-log-integrity",
+  "name_en": "Audit Log Hash-Chain & Merkle Verifier",
+  "name_zh": "审计日志哈希链与默克尔校验器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audit-log",
+    "hash-chain",
+    "merkle-tree",
+    "tamper-evident",
+    "integrity",
+    "审计日志",
+    "防篡改",
+    "默克尔证明"
+  ],
+  "summary_en": "Offline tamper-evident SHA-256 hash-chain and Merkle tree audit-log builder and verifier that appends canonical events, pinpoints tampered/reordered/deleted entries, generates inclusion proofs, and exports checkpoints.",
+  "summary_zh": "离线防篡改 SHA-256 哈希链与默克尔树审计日志构建校验插件，支持规范事件追加、篡改/重排/删除精确定位、包含性证明生成校验及可验证检查点导出。",
+  "homepage": "https://superai.fan/plugins/audit-log-integrity",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/audit-log-integrity",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-calendar-rrule-math",
+  "slug": "calendar-rrule-math",
+  "name_en": "Calendar & Solar Math",
+  "name_zh": "历法儒略日与天文周期工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "julian-day",
+    "iso-week",
+    "solar-noon",
+    "lunar-phase",
+    "recurrence-rule",
+    "儒略日",
+    "日出日落",
+    "月相周期"
+  ],
+  "summary_en": "Pure-Python calendrical and solar math toolkit: Julian Day Number conversions, ISO week/leap rules, approximate sunrise/sunset and daylight duration, lunar phase estimation, business-day diffs, and RRULE-lite expansion.",
+  "summary_zh": "纯 Python 历法与太阳周期工具箱：支持儒略日/MJD 互转、ISO 周与闰年规则、日出日落与昼长近似、月相与照明度估算、工作日差值计算及轻量 RRULE 展开。",
+  "homepage": "https://superai.fan/plugins/calendar-rrule-math",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/calendar-rrule-math",
+  "zero_trust_verified": true
+}

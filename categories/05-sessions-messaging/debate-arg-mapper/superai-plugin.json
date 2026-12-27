@@ -1,0 +1,30 @@
+{
+  "id": "superai-debate-arg-mapper",
+  "slug": "debate-arg-mapper",
+  "name_en": "Debate Argument Mapper",
+  "name_zh": "讨论论证图谱提取器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "argument-map",
+    "debate",
+    "fallacy",
+    "synthesis",
+    "claims",
+    "论证图谱",
+    "反驳分析",
+    "谬误检测"
+  ],
+  "summary_en": "Extract claims, supporting evidence, counterarguments, and implicit assumptions from discussion threads; flag common rhetorical fallacies; compute debate balance; and emit balanced Markdown syntheses.",
+  "summary_zh": "从讨论记录中提取论点、支撑论据、反驳意见与隐含假设，识别常见逻辑谬误提示，评估正反方均衡度并生成客观的 Markdown 综合结论。",
+  "homepage": "https://superai.fan/plugins/debate-arg-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/debate-arg-mapper",
+  "zero_trust_verified": true
+}

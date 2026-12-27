@@ -1,0 +1,31 @@
+{
+  "id": "superai-cron-overlap-audit",
+  "slug": "cron-overlap-audit",
+  "name_en": "Cron Overlap & Herd Auditor",
+  "name_zh": "Cron 调度冲突与惊群审计器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cron",
+    "scheduling",
+    "collision-audit",
+    "thundering-herd",
+    "blackout-window",
+    "定时调度",
+    "冲突检测",
+    "错峰建议",
+    "工作流自动化"
+  ],
+  "summary_en": "Cron schedule collision, thundering-herd, and blackout-window simulator expanding 5-field cron expressions over time horizons, detecting concurrent spikes, checking maintenance overlaps, and suggesting staggered minute offsets.",
+  "summary_zh": "Cron 定时调度冲突、惊群与维护窗口模拟器，在指定时间窗内展开 5 字段 Cron 表达式，检测并发尖峰与维护窗冲突并给出错峰分钟建议。",
+  "homepage": "https://superai.fan/plugins/cron-overlap-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/cron-overlap-audit",
+  "zero_trust_verified": true
+}

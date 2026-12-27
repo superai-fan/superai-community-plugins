@@ -1,0 +1,30 @@
+{
+  "id": "superai-decision-matrix-chat",
+  "slug": "decision-matrix-chat",
+  "name_en": "Decision Matrix Chat",
+  "name_zh": "对话决策矩阵提取",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "decision-matrix",
+    "tradeoff-miner",
+    "weighted-scoring",
+    "consensus-index",
+    "sensitivity-flips",
+    "决策矩阵",
+    "权衡分析",
+    "共识指数"
+  ],
+  "summary_en": "Extract options, criteria, pros/cons, and stances from team threads; compute weighted trade-off scores, stakeholder consensus index, and weight-sensitivity rank flips.",
+  "summary_zh": "从团队讨论中提取备选方案、评估维度、优缺点与成员立场，计算加权得分、共识指数以及权重敏感性排名翻转。",
+  "homepage": "https://superai.fan/plugins/decision-matrix-chat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/decision-matrix-chat",
+  "zero_trust_verified": true
+}

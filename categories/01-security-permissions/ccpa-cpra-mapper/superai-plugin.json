@@ -1,0 +1,30 @@
+{
+  "id": "superai-ccpa-cpra-mapper",
+  "slug": "ccpa-cpra-mapper",
+  "name_en": "CCPA/CPRA Privacy Rights & GPC Mapper",
+  "name_zh": "CCPA/CPRA 隐私权利与 GPC 合规映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ccpa",
+    "cpra",
+    "gpc-signal",
+    "privacy-rights",
+    "opt-out",
+    "加州隐私法",
+    "敏感信息",
+    "合规评分"
+  ],
+  "summary_en": "CCPA/CPRA California privacy-rights mapper tracking Global Privacy Control (GPC) opt-out signals, sensitive-PI limits, notice-at-collection checks, and readiness scoring.",
+  "summary_zh": "CCPA/CPRA 加州隐私权利映射器：核验全球隐私控制（GPC）退出信号、敏感个人信息限制、收集告知清单与合规就绪度评分。",
+  "homepage": "https://superai.fan/plugins/ccpa-cpra-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/ccpa-cpra-mapper",
+  "zero_trust_verified": true
+}

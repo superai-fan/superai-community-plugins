@@ -1,0 +1,30 @@
+{
+  "id": "superai-alias-route-planner",
+  "slug": "alias-route-planner",
+  "name_en": "Alias & Intent Route Planner",
+  "name_zh": "插件意图标签冲突与路由规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "routing",
+    "intent-tags",
+    "disambiguation",
+    "collision",
+    "top-k",
+    "路由规划",
+    "标签冲突",
+    "消歧分析"
+  ],
+  "summary_en": "Plugin intent-tag collision analyzer and dynamic-router disambiguator computing tag overlap matrices, query ambiguity, distinguishing tags, Top-K accuracy, and alias route tables.",
+  "summary_zh": "插件意图标签冲突分析与动态路由消歧器，计算标签重叠矩阵、检测高歧义查询、推荐差异化双语标签并评估 Top-K 路由准确率。",
+  "homepage": "https://superai.fan/plugins/alias-route-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/alias-route-planner",
+  "zero_trust_verified": true
+}

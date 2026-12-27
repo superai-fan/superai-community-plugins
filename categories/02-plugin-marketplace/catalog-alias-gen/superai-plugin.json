@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-alias-gen",
+  "slug": "catalog-alias-gen",
+  "name_en": "Catalog Alias Generator",
+  "name_zh": "插件别名重定向校验器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slug-alias",
+    "redirect-lint",
+    "cycle-detect",
+    "fuzzy-resolve",
+    "legacy-slug",
+    "别名生成",
+    "重定向校验",
+    "环路检测"
+  ],
+  "summary_en": "Marketplace synonym, fuzzy-redirect, and legacy-slug-alias table builder and validator preventing redirect loops, multi-hop chains, and dead redirects.",
+  "summary_zh": "插件市场同义词、模糊重定向与旧标识别名表构建校验工具，防止重定向环路、多跳链路与死链失效。",
+  "homepage": "https://superai.fan/plugins/catalog-alias-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-alias-gen",
+  "zero_trust_verified": true
+}

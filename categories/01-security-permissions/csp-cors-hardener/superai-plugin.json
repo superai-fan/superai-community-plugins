@@ -1,0 +1,30 @@
+{
+  "id": "superai-csp-cors-hardener",
+  "slug": "csp-cors-hardener",
+  "name_en": "CSP & CORS Security Hardener",
+  "name_zh": "CSP 与 CORS 安全加固器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csp",
+    "cors",
+    "http-headers",
+    "xss",
+    "clickjacking",
+    "安全响应头",
+    "跨域策略",
+    "Web加固"
+  ],
+  "summary_en": "Offline HTTP security header, CSP, and CORS policy analyzer and generator that scores XSS/clickjacking/MIME risks, flags unsafe wildcard+credentials combos, generates hardened presets, and diffs before/after policies.",
+  "summary_zh": "离线 HTTP 安全响应头、CSP 与 CORS 策略分析及加固插件，支持 XSS/点击劫持/MIME 风险评分、危险通配符跨域检测、多场景预设生成与加固前后对比。",
+  "homepage": "https://superai.fan/plugins/csp-cors-hardener",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/csp-cors-hardener",
+  "zero_trust_verified": true
+}

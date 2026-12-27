@@ -1,0 +1,30 @@
+{
+  "id": "superai-container-cap-lint",
+  "slug": "container-cap-lint",
+  "name_en": "Container Capability & SecurityContext Linter",
+  "name_zh": "容器权限能力与安全上下文审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "container-security",
+    "capabilities",
+    "seccomp",
+    "securitycontext",
+    "kubernetes",
+    "容器安全",
+    "权限能力",
+    "内核加固"
+  ],
+  "summary_en": "Offline container and Kubernetes securityContext auditor checking Linux capabilities (SYS_ADMIN/NET_ADMIN/ALL), privileged mode, allowPrivilegeEscalation, runAsNonRoot, readOnlyRootFilesystem, and seccomp with hardened patches.",
+  "summary_zh": "离线容器与 Kubernetes securityContext 审计插件，检查 Linux 能力位、特权模式、提权开关、非 root 运行、只读根文件系统与 seccomp 配置，并生成加固补丁。",
+  "homepage": "https://superai.fan/plugins/container-cap-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/container-cap-lint",
+  "zero_trust_verified": true
+}

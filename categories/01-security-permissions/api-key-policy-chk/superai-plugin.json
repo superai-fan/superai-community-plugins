@@ -1,0 +1,30 @@
+{
+  "id": "superai-api-key-policy-chk",
+  "slug": "api-key-policy-chk",
+  "name_en": "API Key Lifecycle & Rotation Auditor",
+  "name_zh": "API 密钥生命周期与轮换审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-key",
+    "key-rotation",
+    "lifecycle",
+    "least-privilege",
+    "governance",
+    "密钥轮换",
+    "生命周期审计",
+    "访问治理"
+  ],
+  "summary_en": "Offline API-key lifecycle and rotation policy auditor checking prefix conventions, expiry/max-age TTLs, scope narrowness, owner attribution, stale unused keys, and generating rotation schedules and scorecards.",
+  "summary_zh": "离线 API 密钥生命周期与轮换策略审计插件，检查前缀规范、有效期与最大存活时长、权限最小化、归属责任人与长期未用密钥，并生成轮换排期与合规评分。",
+  "homepage": "https://superai.fan/plugins/api-key-policy-chk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/api-key-policy-chk",
+  "zero_trust_verified": true
+}

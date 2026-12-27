@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-export-studio",
+  "slug": "chat-export-studio",
+  "name_en": "Chat Export Studio",
+  "name_zh": "会话多格式导出工坊",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chat-export",
+    "markdown",
+    "html-report",
+    "csv-export",
+    "会话导出",
+    "聊天记录归档",
+    "打印版HTML",
+    "结构化表格"
+  ],
+  "summary_en": "Safe offline chat transcript exporter generating formatted Markdown, printable self-contained HTML with inline CSS and escaped content, and structured CSV.",
+  "summary_zh": "安全离线会话导出工具，支持生成排版 Markdown、内置样式且全面转义的可打印 HTML 以及结构化 CSV 文件。",
+  "homepage": "https://superai.fan/plugins/chat-export-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/chat-export-studio",
+  "zero_trust_verified": true
+}

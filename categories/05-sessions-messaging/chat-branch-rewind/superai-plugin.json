@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-branch-rewind",
+  "slug": "chat-branch-rewind",
+  "name_en": "Chat Branch Rewind",
+  "name_zh": "对话分支与安全回溯",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chat-branch",
+    "rewind",
+    "checkpoint",
+    "branch-diff",
+    "对话分支",
+    "快照回溯",
+    "安全回退",
+    "分支对比"
+  ],
+  "summary_en": "Tree-structured conversation branch manager supporting SHA-256 checkpointing, branch creation, structural diffing, and safe rewind with automatic backup branches.",
+  "summary_zh": "树状对话分支管理工具，支持 SHA-256 检查点快照、创建分支、分支差异对比以及自动保留备份的安全回溯。",
+  "homepage": "https://superai.fan/plugins/chat-branch-rewind",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/chat-branch-rewind",
+  "zero_trust_verified": true
+}

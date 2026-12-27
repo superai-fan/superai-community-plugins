@@ -1,0 +1,30 @@
+{
+  "id": "superai-fuzzy-match-kit",
+  "slug": "fuzzy-match-kit",
+  "name_en": "Fuzzy String Match & Ranker",
+  "name_zh": "多算法模糊匹配与排序器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fuzzy-match",
+    "jaro-winkler",
+    "damerau-levenshtein",
+    "soundex",
+    "autocomplete",
+    "模糊匹配",
+    "近似去重",
+    "自动补全"
+  ],
+  "summary_en": "Multi-algorithm fuzzy string matcher and autocomplete ranker supporting Jaro-Winkler, Damerau-Levenshtein, trigram Jaccard, Soundex/Metaphone-lite phonetics, subsequence scoring, and near-duplicate clustering.",
+  "summary_zh": "多算法模糊字符串匹配与自动补全排序工具，支持 Jaro-Winkler、Damerau-Levenshtein、Trigram Jaccard、Soundex/Metaphone 语音编码、子序列打分与近似去重聚类。",
+  "homepage": "https://superai.fan/plugins/fuzzy-match-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/fuzzy-match-kit",
+  "zero_trust_verified": true
+}

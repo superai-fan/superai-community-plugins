@@ -1,0 +1,30 @@
+{
+  "id": "superai-dialog-turn-budget",
+  "slug": "dialog-turn-budget",
+  "name_en": "Dialog Turn Budget",
+  "name_zh": "对话轮次预算裁剪器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "token-budget",
+    "context-window",
+    "truncation",
+    "compaction",
+    "tool-calls",
+    "Token预算",
+    "上下文裁剪",
+    "对话压缩"
+  ],
+  "summary_en": "Estimate bilingual CJK/Latin token usage with role and tool overhead, validate tool-call/tool-result pairing invariants, plan and apply safe truncation strategies, and report compaction telemetry.",
+  "summary_zh": "面向中英文混合对话的 Token 预算规划与裁剪插件，支持角色与工具开销估算、工具调用配对不变量校验、四种安全裁剪策略及压缩遥测统计。",
+  "homepage": "https://superai.fan/plugins/dialog-turn-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/dialog-turn-budget",
+  "zero_trust_verified": true
+}

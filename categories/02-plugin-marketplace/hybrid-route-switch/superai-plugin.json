@@ -1,0 +1,31 @@
+{
+  "id": "superai-hybrid-route-switch",
+  "slug": "hybrid-route-switch",
+  "name_en": "Hybrid Route Switch",
+  "name_zh": "云端本地混合路由切换器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "routing",
+    "hybrid",
+    "circuit-breaker",
+    "privacy-policy",
+    "latency",
+    "混合路由",
+    "熔断器",
+    "隐私策略",
+    "延迟切换"
+  ],
+  "summary_en": "Dynamic cloud_mcp vs local_bridge routing engine with privacy guards, latency thresholds, offline fallback, and circuit breaker state transitions.",
+  "summary_zh": "面向 cloud_mcp 与 local_bridge 的动态混合路由引擎，支持隐私规则、延迟阈值、离线降级与熔断状态机。",
+  "homepage": "https://superai.fan/plugins/hybrid-route-switch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/hybrid-route-switch",
+  "zero_trust_verified": true
+}

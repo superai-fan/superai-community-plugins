@@ -1,0 +1,30 @@
+{
+  "id": "superai-bundle-size-auditor",
+  "slug": "bundle-size-auditor",
+  "name_en": "Bundle Size Auditor",
+  "name_zh": "插件包体与资源预算审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bundle-size",
+    "footprint",
+    "zlib",
+    "compression",
+    "asset-budget",
+    "包体审计",
+    "压缩评估",
+    "体积预算"
+  ],
+  "summary_en": "Offline plugin package footprint and size-budget auditor estimating zlib compression ratios, detecting duplicate blobs, checking hygiene, and ranking byte-saving optimizations.",
+  "summary_zh": "离线插件包体与依赖体积审计器，评估 zlib 压缩比、检测重复文件内容、检查必需文件规范并生成字节瘦身优化清单。",
+  "homepage": "https://superai.fan/plugins/bundle-size-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/bundle-size-auditor",
+  "zero_trust_verified": true
+}

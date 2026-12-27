@@ -1,0 +1,30 @@
+{
+  "id": "superai-changelog-diff-hub",
+  "slug": "changelog-diff-hub",
+  "name_en": "Changelog Diff Hub",
+  "name_zh": "多插件变更日志聚合中心",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "release-notes",
+    "aggregator",
+    "keep-a-changelog",
+    "breaking-change",
+    "变更日志",
+    "版本汇总",
+    "发布公告"
+  ],
+  "summary_en": "Multi-plugin Keep-a-Changelog parser, filter, breaking-change and security-fix extractor, format linter, and unified bilingual release bulletin generator.",
+  "summary_zh": "多插件变更日志聚合器，解析 Keep-a-Changelog 文档，按版本与日期筛选，提取破坏性变更与安全修复并生成统一双语发布公告。",
+  "homepage": "https://superai.fan/plugins/changelog-diff-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/changelog-diff-hub",
+  "zero_trust_verified": true
+}

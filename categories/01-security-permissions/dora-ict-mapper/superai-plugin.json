@@ -1,0 +1,30 @@
+{
+  "id": "superai-dora-ict-mapper",
+  "slug": "dora-ict-mapper",
+  "name_en": "EU DORA ICT Resilience Mapper",
+  "name_zh": "欧盟 DORA ICT 运营韧性映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dora",
+    "ict-resilience",
+    "concentration-risk",
+    "incident-reporting",
+    "eu-regulation",
+    "运营韧性",
+    "监管报告",
+    "集中度风险"
+  ],
+  "summary_en": "EU DORA ICT operational-resilience mapper auditing risk management, major incident reporting windows, resilience testing, and third-party ICT concentration risk.",
+  "summary_zh": "欧盟 DORA 数字运营韧性映射器：审计 ICT 风险管理、重大事件报告时限、韧性测试计划及第三方供应商集中度风险。",
+  "homepage": "https://superai.fan/plugins/dora-ict-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/dora-ict-mapper",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-approval-gate-flow",
+  "slug": "approval-gate-flow",
+  "name_en": "Approval Gate Flow Engine",
+  "name_zh": "多级审批门控引擎",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "approval",
+    "hitl",
+    "workflow-gate",
+    "quorum",
+    "escalation",
+    "多级审批",
+    "仲裁规则",
+    "审计链",
+    "工作流自动化"
+  ],
+  "summary_en": "Multi-stage human-in-the-loop approval policy engine supporting sequential/parallel/quorum gates, escalation timers, delegation and conflict-of-interest checks, and deterministic hash-chained audit logs.",
+  "summary_zh": "多级人工审批门控策略引擎，支持串行/并行/法定人数审批规则、超时升级计时、委托与利益冲突校验（申请人不可自批）及确定性哈希链审计日志。",
+  "homepage": "https://superai.fan/plugins/approval-gate-flow",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/approval-gate-flow",
+  "zero_trust_verified": true
+}

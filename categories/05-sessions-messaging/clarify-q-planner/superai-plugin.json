@@ -1,0 +1,30 @@
+{
+  "id": "superai-clarify-q-planner",
+  "slug": "clarify-q-planner",
+  "name_en": "Clarifying Question Planner",
+  "name_zh": "需求澄清追问规划器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ambiguity",
+    "clarification",
+    "requirements",
+    "ticket-intake",
+    "scoping",
+    "模糊检测",
+    "澄清追问",
+    "需求补全"
+  ],
+  "summary_en": "Detect missing scope, constraints, metrics, output format, deadlines, audience, and edge-case specifications in underspecified prompts or tickets, score ambiguity dimensions, and emit ranked bilingual clarifying questions.",
+  "summary_zh": "检测模糊需求或工单中缺失的范围、约束、指标、输出格式、截止时间、受众与边界条件，评估模糊度维度并输出按优先级排序的双语澄清问题清单。",
+  "homepage": "https://superai.fan/plugins/clarify-q-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/clarify-q-planner",
+  "zero_trust_verified": true
+}

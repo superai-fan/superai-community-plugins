@@ -1,0 +1,30 @@
+{
+  "id": "superai-crypto-policy-lint",
+  "slug": "crypto-policy-lint",
+  "name_en": "Cryptographic Policy Linter",
+  "name_zh": "密码学配置合规审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cryptography",
+    "tls-ciphers",
+    "kdf",
+    "nist-compliance",
+    "algorithm-audit",
+    "密码合规",
+    "加密审计",
+    "算法加固"
+  ],
+  "summary_en": "Offline cryptographic configuration and algorithm policy linter auditing TLS cipher suites, hash/MAC/KDF/mode settings, and key sizes while flagging deprecated MD5/SHA1/RC4/DES/ECB/weak-PBKDF2/short-RSA and suggesting modern upgrades.",
+  "summary_zh": "离线密码学配置与算法策略审计插件，检查 TLS 加密套件、哈希/KDF/对称模式与密钥长度，识别 MD5/SHA1/RC4/DES/ECB/弱 PBKDF2/短 RSA 并提供升级建议。",
+  "homepage": "https://superai.fan/plugins/crypto-policy-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/crypto-policy-lint",
+  "zero_trust_verified": true
+}

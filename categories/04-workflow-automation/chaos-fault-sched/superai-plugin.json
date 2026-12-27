@@ -1,0 +1,31 @@
+{
+  "id": "superai-chaos-fault-sched",
+  "slug": "chaos-fault-sched",
+  "name_en": "Chaos Fault Schedule Planner",
+  "name_zh": "混沌故障注入计划编排器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chaos-engineering",
+    "fault-injection",
+    "blast-radius",
+    "abort-triggers",
+    "resilience",
+    "混沌演练",
+    "故障注入",
+    "中止保护",
+    "工作流自动化"
+  ],
+  "summary_en": "Deterministic workflow fault-injection schedule planner generating seeded latency-spike, error-drop, and partition windows under blast-radius caps, verifying abort triggers, detecting overlaps, and scoring resilience coverage.",
+  "summary_zh": "确定性工作流故障注入计划编排器，按爆炸半径上限生成可复现的延迟尖峰、错误丢弃与网络分区窗口，校验中止触发器、检测窗口冲突并评估弹性覆盖度。",
+  "homepage": "https://superai.fan/plugins/chaos-fault-sched",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/chaos-fault-sched",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-facet-gen",
+  "slug": "catalog-facet-gen",
+  "name_en": "Catalog Facet Generator",
+  "name_zh": "插件市场分面导航生成器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "search-facets",
+    "navigation-tree",
+    "starter-shelves",
+    "synonym-pack",
+    "catalog-index",
+    "分面导航",
+    "精选货架",
+    "同义词包"
+  ],
+  "summary_en": "Marketplace navigation shelf and search-facet generator that builds category trees, mode and compat facets, curated starter shelves, and synonym packs from INDEX.json entries.",
+  "summary_zh": "插件市场导航货架与检索分面生成器，基于 INDEX.json 构建分类树、执行模式与宿主分面、精选新手货架及检索同义词包。",
+  "homepage": "https://superai.fan/plugins/catalog-facet-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-facet-gen",
+  "zero_trust_verified": true
+}

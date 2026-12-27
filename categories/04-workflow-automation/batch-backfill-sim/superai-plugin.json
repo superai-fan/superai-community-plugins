@@ -1,0 +1,31 @@
+{
+  "id": "superai-batch-backfill-sim",
+  "slug": "batch-backfill-sim",
+  "name_en": "Data Backfill Catch-Up Planner",
+  "name_zh": "历史数据回填与限速规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "backfill",
+    "partitioning",
+    "rate-throttle",
+    "checkpoint",
+    "eta",
+    "数据回填",
+    "分片规划",
+    "限速追平",
+    "工作流自动化"
+  ],
+  "summary_en": "Historical data-backfill planner slicing date and ID ranges into partitions, calculating rate-throttled catch-up ETAs, checkpoint resume points, cost estimates, and live-traffic contention guardrails.",
+  "summary_zh": "历史数据回填规划器，支持日期与 ID 范围分片、限速追平 ETA 测算、可恢复检查点规划、成本估算及在线流量竞争护栏审计。",
+  "homepage": "https://superai.fan/plugins/batch-backfill-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/batch-backfill-sim",
+  "zero_trust_verified": true
+}

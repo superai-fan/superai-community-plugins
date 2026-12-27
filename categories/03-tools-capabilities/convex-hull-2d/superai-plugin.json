@@ -1,0 +1,30 @@
+{
+  "id": "superai-convex-hull-2d",
+  "slug": "convex-hull-2d",
+  "name_en": "Convex Hull 2D",
+  "name_zh": "二维凸包几何工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "convex-hull",
+    "computational-geometry",
+    "point-in-polygon",
+    "rotating-calipers",
+    "closest-pair",
+    "二维凸包",
+    "计算几何",
+    "多边形面积"
+  ],
+  "summary_en": "Offline 2D computational geometry kit: Andrew's monotone chain convex hull, rotating-calipers diameter, shoelace polygon metrics, raycast point-in-polygon with boundary checks, and divide-and-conquer closest pair.",
+  "summary_zh": "离线二维计算几何工具箱：支持 Andrew 单调链凸包、旋转卡壳直径、鞋带公式多边形面积与质心、含边界判定的射线法点在多边形内检测，以及分治法最近点对求解。",
+  "homepage": "https://superai.fan/plugins/convex-hull-2d",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/convex-hull-2d",
+  "zero_trust_verified": true
+}

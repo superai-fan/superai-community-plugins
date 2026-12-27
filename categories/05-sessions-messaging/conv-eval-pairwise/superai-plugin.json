@@ -1,0 +1,30 @@
+{
+  "id": "superai-conv-eval-pairwise",
+  "slug": "conv-eval-pairwise",
+  "name_en": "Conv Eval Pairwise",
+  "name_zh": "对话回复成对评测器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pairwise-eval",
+    "ab-grading",
+    "verbosity-bias",
+    "position-swap",
+    "win-rate-table",
+    "成对评测",
+    "位置偏差",
+    "胜率统计"
+  ],
+  "summary_en": "Grade pairwise A/B assistant responses for instruction adherence and format consistency; detect verbosity bias, position-swap flips, and compute win-rate summary tables.",
+  "summary_zh": "对成对的助手回复进行指令遵循与格式一致性评分，检测冗长偏好、位置交换翻转现象并生成胜率汇总表。",
+  "homepage": "https://superai.fan/plugins/conv-eval-pairwise",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/conv-eval-pairwise",
+  "zero_trust_verified": true
+}

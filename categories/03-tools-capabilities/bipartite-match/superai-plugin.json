@@ -1,0 +1,30 @@
+{
+  "id": "superai-bipartite-match",
+  "slug": "bipartite-match",
+  "name_en": "Bipartite Match & DM",
+  "name_zh": "二分图最大匹配与分解工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hopcroft-karp",
+    "bipartite-matching",
+    "konig-theorem",
+    "dulmage-mendelsohn",
+    "halls-marriage",
+    "二分图匹配",
+    "最小点覆盖",
+    "霍尔定理"
+  ],
+  "summary_en": "Pure-Python bipartite matching toolkit: Hopcroft-Karp maximum-cardinality matching, König minimum vertex cover and maximum independent set, Dulmage-Mendelsohn decomposition, and Hall's marriage theorem deficit checks.",
+  "summary_zh": "纯 Python 二分图匹配分析工具箱：实现 Hopcroft-Karp 最大基数匹配、König 最小点覆盖与最大独立集、Dulmage-Mendelsohn 规范分解及 Hall 婚姻定理亏损集判定。",
+  "homepage": "https://superai.fan/plugins/bipartite-match",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/bipartite-match",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-action-sync-diff",
+  "slug": "action-sync-diff",
+  "name_en": "Action Sync Diff",
+  "name_zh": "会议行动项追踪与差异对比器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "action-tracking",
+    "meeting-diff",
+    "velocity",
+    "overdue",
+    "follow-up",
+    "行动项追踪",
+    "会议对比",
+    "逾期检测"
+  ],
+  "summary_en": "Track meeting action-item snapshots across sequential syncs: match carried-over tasks by ID or similarity, detect completed, added, overdue, stalled, and reassigned items, compute velocity, and render follow-up briefs.",
+  "summary_zh": "跨多次会议快照追踪行动项演变，按 ID 或相似度匹配延续任务，识别已完成、新增、逾期、停滞与改派项，计算完成速率并输出跟进简报。",
+  "homepage": "https://superai.fan/plugins/action-sync-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/action-sync-diff",
+  "zero_trust_verified": true
+}

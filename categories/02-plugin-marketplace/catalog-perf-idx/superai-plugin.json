@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-perf-idx",
+  "slug": "catalog-perf-idx",
+  "name_en": "Catalog Perf Indexer",
+  "name_zh": "检索索引性能画像器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "search-perf",
+    "index-sizing",
+    "query-p95",
+    "shard-rebalance",
+    "latency-model",
+    "索引性能",
+    "分片均衡",
+    "延迟预测"
+  ],
+  "summary_en": "Marketplace search-index latency and memory profiler that estimates inverted-index size, models query p95 latency, and detects shard rebalance triggers.",
+  "summary_zh": "插件市场检索索引延迟与内存性能画像工具，用于估算倒排索引体积、预测查询 p95 延迟并检测分片倾斜与重均衡触发条件。",
+  "homepage": "https://superai.fan/plugins/catalog-perf-idx",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-perf-idx",
+  "zero_trust_verified": true
+}

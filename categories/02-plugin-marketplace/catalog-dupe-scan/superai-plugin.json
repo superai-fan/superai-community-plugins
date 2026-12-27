@@ -1,0 +1,30 @@
+{
+  "id": "superai-catalog-dupe-scan",
+  "slug": "catalog-dupe-scan",
+  "name_en": "Catalog Duplicate Scanner",
+  "name_zh": "注册表近重复插件查重器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dedupe",
+    "similarity",
+    "trigram",
+    "jaccard",
+    "catalog",
+    "查重检测",
+    "相似插件",
+    "目录去重"
+  ],
+  "summary_en": "Near-duplicate plugin detector across registries comparing slug, name, summary, and intent_tags with character-trigram and token Jaccard similarity plus cluster grouping.",
+  "summary_zh": "跨注册表近重复插件查重器，基于字符三元组与词元 Jaccard 相似度综合比对标识、名称、简介与标签并聚类输出整合建议。",
+  "homepage": "https://superai.fan/plugins/catalog-dupe-scan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/catalog-dupe-scan",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-dnssec-zone-audit",
+  "slug": "dnssec-zone-audit",
+  "name_en": "DNS Zonefile & DNSSEC Auditor",
+  "name_zh": "DNS 区域文件与 DNSSEC 审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dnssec",
+    "zonefile",
+    "soa",
+    "caa",
+    "rrsig",
+    "DNS安全",
+    "域名审计",
+    "区域文件"
+  ],
+  "summary_en": "Offline RFC 4034/4035 DNS zonefile and DNSSEC record linter validating SOA serials and timers, TTL bounds, MX priorities, CAA issuers, dangling CNAMEs, DS/DNSKEY algorithm strength, and RRSIG expiration.",
+  "summary_zh": "离线 RFC 4034/4035 DNS 区域文件与 DNSSEC 审计插件，校验 SOA 序列号与计时器、TTL 范围、MX 优先级、CAA 签发约束、悬空 CNAME、DS/DNSKEY 算法强度与 RRSIG 过期。",
+  "homepage": "https://superai.fan/plugins/dnssec-zone-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/dnssec-zone-audit",
+  "zero_trust_verified": true
+}

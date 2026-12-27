@@ -1,0 +1,30 @@
+{
+  "id": "superai-fedramp-ctrl-map",
+  "slug": "fedramp-ctrl-map",
+  "name_en": "FedRAMP NIST 800-53 Baseline & POA&M Mapper",
+  "name_zh": "FedRAMP NIST 800-53 基线与整改映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fedramp",
+    "nist-800-53",
+    "ssp",
+    "poam",
+    "ato-readiness",
+    "联邦合规",
+    "安全基线",
+    "缺陷整改"
+  ],
+  "summary_en": "FedRAMP Low, Moderate, and High NIST 800-53 baseline mapper featuring SSP evidence tracking, POA&M overdue SLA monitoring, and ATO readiness scoring.",
+  "summary_zh": "FedRAMP 低/中/高三级 NIST 800-53 基线映射器：支持 SSP 证据追踪、POA&M 逾期 SLA 监控及 ATO 授权就绪度评分。",
+  "homepage": "https://superai.fan/plugins/fedramp-ctrl-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/fedramp-ctrl-map",
+  "zero_trust_verified": true
+}

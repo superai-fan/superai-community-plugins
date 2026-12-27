@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-reply-guard",
+  "slug": "email-reply-guard",
+  "name_en": "Email Reply Guard",
+  "name_zh": "外发回复防错守卫",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-guard",
+    "preflight-check",
+    "placeholder-lint",
+    "attachment-check",
+    "reply-all-risk",
+    "外发检查",
+    "附件漏发",
+    "占位符检测"
+  ],
+  "summary_en": "Pre-send sanity guard for outbound replies: detect missing-attachment cues, leftover template placeholders, risky urgent/hostile tone, reply-all exposure, and length limits.",
+  "summary_zh": "外发邮件与消息发送前防错检查器，识别漏带附件提示、残留模板占位符、过激或高压语气、全员回复风险与长度超限。",
+  "homepage": "https://superai.fan/plugins/email-reply-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/email-reply-guard",
+  "zero_trust_verified": true
+}

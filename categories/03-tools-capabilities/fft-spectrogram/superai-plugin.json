@@ -1,0 +1,30 @@
+{
+  "id": "superai-fft-spectrogram",
+  "slug": "fft-spectrogram",
+  "name_en": "FFT Spectrogram Kit",
+  "name_zh": "短时傅里叶频谱图分析工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "stft",
+    "spectrogram",
+    "spectral-centroid",
+    "spectral-flatness",
+    "audio-features",
+    "频谱图",
+    "短时傅里叶",
+    "频域特征"
+  ],
+  "summary_en": "Pure-Python STFT spectrogram builder and spectral-feature analyzer: Hann/Hamming/Blackman window framing, spectral centroid/rolloff/flatness, dominant peak tracks, and energy matrix summaries.",
+  "summary_zh": "纯 Python 短时傅里叶（STFT）频谱图与频域特征分析工具：支持 Hann/Hamming/Blackman 加窗分帧、频谱质心/滚降点/平坦度、主频轨迹追踪与能量矩阵统计。",
+  "homepage": "https://superai.fan/plugins/fft-spectrogram",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/fft-spectrogram",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-decision-log",
+  "slug": "chat-decision-log",
+  "name_en": "Chat Decision Log",
+  "name_zh": "会话决策记录与替代台账",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "decision-log",
+    "supersession",
+    "rationale",
+    "governance",
+    "transcript",
+    "决策台账",
+    "决议提取",
+    "替代追踪"
+  ],
+  "summary_en": "Extract structured decision records with rationale, alternatives, owner, and date from transcripts; detect reversed or superseded decisions across meetings; query active rulings; and export Markdown decision logs.",
+  "summary_zh": "从双语会话记录中提取含理由、备选方案、决策人与日期的结构化决策记录，检测被推翻或替代的历史决议，查询生效结论并导出 Markdown 决策台账。",
+  "homepage": "https://superai.fan/plugins/chat-decision-log",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/chat-decision-log",
+  "zero_trust_verified": true
+}

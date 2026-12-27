@@ -1,0 +1,30 @@
+{
+  "id": "superai-base-radix-codec",
+  "slug": "base-radix-codec",
+  "name_en": "Base & Radix Binary Codec",
+  "name_zh": "多进制与位运算编解码器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "radix",
+    "base58",
+    "varint",
+    "zigzag",
+    "bitmask",
+    "进制转换",
+    "位标志",
+    "十六进制"
+  ],
+  "summary_en": "Multi-radix, bitmask, and binary codec converting integers and byte sequences across hex, binary, octal, base32, base36, base58, varint, zigzag, and VLQ, plus bitflag inspection and hex dumps.",
+  "summary_zh": "多进制、位掩码与二进制编码工具，支持十进制/十六进制/二进制/八进制/Base32/Base36/Base58/Varint/ZigZag/VLQ 互转、位标志解析、字节序查看与十六进制转储。",
+  "homepage": "https://superai.fan/plugins/base-radix-codec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/base-radix-codec",
+  "zero_trust_verified": true
+}

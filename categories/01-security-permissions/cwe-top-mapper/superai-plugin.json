@@ -1,0 +1,30 @@
+{
+  "id": "superai-cwe-top-mapper",
+  "slug": "cwe-top-mapper",
+  "name_en": "CWE Hierarchy Mapper & Deduplicator",
+  "name_zh": "CWE 弱点层级映射与去重分析器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cwe",
+    "appsec",
+    "finding-dedupe",
+    "risk-burndown",
+    "vulnerability",
+    "CWE映射",
+    "漏洞去重",
+    "修复排期"
+  ],
+  "summary_en": "Offline CWE weakness-hierarchy mapper and static-finding deduplicator grouping scanner findings by parent pillar, estimating remediation effort, calculating risk burndown plans, and rendering Markdown summaries.",
+  "summary_zh": "离线 CWE 弱点层级映射与静态扫描结果去重插件，按父级类别归并漏洞发现、估算修复工时、计算风险燃尽计划并导出 Markdown 汇总报告。",
+  "homepage": "https://superai.fan/plugins/cwe-top-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/cwe-top-mapper",
+  "zero_trust_verified": true
+}

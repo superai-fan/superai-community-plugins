@@ -1,0 +1,30 @@
+{
+  "id": "superai-manifest-migrate-v2",
+  "slug": "manifest-migrate-v2",
+  "name_en": "Manifest Migrator v2",
+  "name_zh": "插件清单 v2 迁移与规范化器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "manifest",
+    "migration",
+    "normalizer",
+    "schema-v2",
+    "legacy",
+    "清单迁移",
+    "规范化",
+    "字段映射"
+  ],
+  "summary_en": "Offline migrator and normalizer converting legacy v1, MCP, npm-style, or custom manifests into the exact 14-key SuperAI v2 schema with validation, diffs, and manual-review flags.",
+  "summary_zh": "离线插件清单迁移与规范化器，将 v1、MCP、npm 风格或自定义清单映射为标准 14 键 SuperAI v2 规范，并输出字段差异与人工复核项。",
+  "homepage": "https://superai.fan/plugins/manifest-migrate-v2",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/manifest-migrate-v2",
+  "zero_trust_verified": true
+}

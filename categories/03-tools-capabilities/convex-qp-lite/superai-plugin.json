@@ -1,0 +1,30 @@
+{
+  "id": "superai-convex-qp-lite",
+  "slug": "convex-qp-lite",
+  "name_en": "Convex QP & Lasso Lite",
+  "name_zh": "凸二次规划与正则优化器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quadratic-program",
+    "projected-gradient",
+    "frank-wolfe",
+    "lasso-ridge",
+    "kkt-residual",
+    "二次规划",
+    "投影梯度",
+    "正则化回归"
+  ],
+  "summary_en": "Pure-Python convex quadratic programming toolkit: projected gradient descent on boxes/simplexes, Frank-Wolfe optimization, Ridge/Lasso regression solvers, and KKT optimality residual checks.",
+  "summary_zh": "纯 Python 凸二次规划（QP）优化器：支持盒约束/单纯形上的投影梯度下降、Frank-Wolfe 条件梯度、Ridge/Lasso 正则回归以及 KKT 最优性残差检验。",
+  "homepage": "https://superai.fan/plugins/convex-qp-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/convex-qp-lite",
+  "zero_trust_verified": true
+}

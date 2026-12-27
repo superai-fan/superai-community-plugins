@@ -1,0 +1,30 @@
+{
+  "id": "superai-cidr-subnet-planner",
+  "slug": "cidr-subnet-planner",
+  "name_en": "CIDR Subnet Planner",
+  "name_zh": "CIDR 子网与 VLSM 规划器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cidr",
+    "subnet",
+    "vlsm",
+    "ipv4",
+    "ipv6",
+    "子网划分",
+    "地址聚合",
+    "重叠检测"
+  ],
+  "summary_en": "Pure-stdlib IPv4 and IPv6 CIDR planner using ipaddress for inspecting usable host ranges, splitting subnets, summarizing contiguous blocks, detecting overlaps, and computing VLSM allocations.",
+  "summary_zh": "基于标准库 ipaddress 的纯离线 IPv4/IPv6 CIDR 规划工具，支持可用主机范围计算、子网拆分、连续网段聚合、重叠检测与 VLSM 变长子网分配。",
+  "homepage": "https://superai.fan/plugins/cidr-subnet-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/cidr-subnet-planner",
+  "zero_trust_verified": true
+}

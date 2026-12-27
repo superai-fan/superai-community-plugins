@@ -1,0 +1,30 @@
+{
+  "id": "superai-changelog-from-chat",
+  "slug": "changelog-from-chat",
+  "name_en": "Changelog From Chat",
+  "name_zh": "会话变更日志提取器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "release-notes",
+    "bugfixes",
+    "breaking-changes",
+    "known-issues",
+    "变更日志",
+    "发布说明",
+    "已知问题"
+  ],
+  "summary_en": "Mine features, bugfixes, breaking changes, deprecations, and known issues from engineering and support threads with confidence scores, deduplicate entries, and render Keep-a-Changelog Markdown.",
+  "summary_zh": "从研发与客服会话中挖掘新功能、缺陷修复、破坏性变更、废弃通知及已知问题，输出置信度并去重，生成符合 Keep-a-Changelog 规范的 Markdown 发布日志。",
+  "homepage": "https://superai.fan/plugins/changelog-from-chat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/changelog-from-chat",
+  "zero_trust_verified": true
+}

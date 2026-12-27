@@ -1,0 +1,30 @@
+{
+  "id": "superai-customer-churn-qa",
+  "slug": "customer-churn-qa",
+  "name_en": "Customer Churn QA",
+  "name_zh": "客户流失信号提取器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "churn-risk",
+    "save-playbooks",
+    "competitor-signal",
+    "sponsor-change",
+    "renewal-health",
+    "流失风险",
+    "竞品提及",
+    "挽留策略"
+  ],
+  "summary_en": "Extract churn-risk indicators from support and call transcripts: detect competitor mentions, budget cuts, adoption drops, sponsor departures, and recommend concrete save plays.",
+  "summary_zh": "从客服与客户沟通逐字稿中提取流失风险信号，识别竞品提及、预算削减、活跃度下降、关键推动者离职并输出挽留动作清单。",
+  "homepage": "https://superai.fan/plugins/customer-churn-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/customer-churn-qa",
+  "zero_trust_verified": true
+}

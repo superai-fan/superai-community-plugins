@@ -1,0 +1,30 @@
+{
+  "id": "superai-helm-sec-auditor",
+  "slug": "helm-sec-auditor",
+  "name_en": "Helm Chart Security Auditor",
+  "name_zh": "Helm Chart 安全配置审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "helm",
+    "kubernetes",
+    "chart-audit",
+    "ingress-tls",
+    "networkpolicy",
+    "Helm审计",
+    "云原生安全",
+    "部署加固"
+  ],
+  "summary_en": "Offline Helm values and chart security linter flagging unpinned or :latest images, missing securityContext/runAsNonRoot, open Ingress TLS gaps, missing NetworkPolicy, weak default credentials, and generating hardened overlays.",
+  "summary_zh": "离线 Helm values 与 Chart 安全审计插件，检测未锁定或 :latest 镜像、缺失安全上下文/非 root 运行、Ingress TLS 缺失、未启用 NetworkPolicy 与弱默认凭据，并生成加固覆盖配置。",
+  "homepage": "https://superai.fan/plugins/helm-sec-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/helm-sec-auditor",
+  "zero_trust_verified": true
+}

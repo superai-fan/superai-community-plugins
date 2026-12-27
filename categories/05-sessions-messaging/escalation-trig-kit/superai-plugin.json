@@ -1,0 +1,30 @@
+{
+  "id": "superai-escalation-trig-kit",
+  "slug": "escalation-trig-kit",
+  "name_en": "Escalation Trigger Kit",
+  "name_zh": "会话升级触发与分诊器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "escalation",
+    "triage",
+    "urgency",
+    "churn-risk",
+    "warm-handoff",
+    "升级触发",
+    "优先级分诊",
+    "热交接"
+  ],
+  "summary_en": "Score support and conversation escalation triggers across urgency, frustration, legal, churn, and repeat-issue signals; route P1-P4 priority tiers; batch-rank queues; and generate warm-handoff notes.",
+  "summary_zh": "从紧急度、情绪挫败、法务合规、流失风险与重复报障信号中评估会话升级触发分值，路由 P1-P4 优先级，批量排序队列并生成热交接摘要。",
+  "homepage": "https://superai.fan/plugins/escalation-trig-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/escalation-trig-kit",
+  "zero_trust_verified": true
+}

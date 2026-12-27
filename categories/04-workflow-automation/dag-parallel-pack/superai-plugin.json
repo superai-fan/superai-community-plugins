@@ -1,0 +1,31 @@
+{
+  "id": "superai-dag-parallel-pack",
+  "slug": "dag-parallel-pack",
+  "name_en": "Bounded DAG Parallel Scheduler",
+  "name_zh": "限宽 DAG 并行波次调度器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dag-scheduler",
+    "parallel-waves",
+    "width-bounded",
+    "critical-ratio",
+    "gantt",
+    "限宽调度",
+    "并行波次",
+    "甘特规划",
+    "工作流自动化"
+  ],
+  "summary_en": "Width-bounded DAG topological level-set scheduler assigning tasks across K workers via critical-ratio, shortest-first, or FIFO priorities, detecting bottleneck widths, sweeping worker efficiency, and rendering ASCII Gantt waves.",
+  "summary_zh": "限宽 DAG 拓扑层级调度器，支持关键比、短作业优先与 FIFO 策略将任务排布到 K 个工作节点，识别并发瓶颈宽度、扫描节点效率并输出文本甘特波次。",
+  "homepage": "https://superai.fan/plugins/dag-parallel-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/dag-parallel-pack",
+  "zero_trust_verified": true
+}

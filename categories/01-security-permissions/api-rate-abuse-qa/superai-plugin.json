@@ -1,0 +1,30 @@
+{
+  "id": "superai-api-rate-abuse-qa",
+  "slug": "api-rate-abuse-qa",
+  "name_en": "API Abuse & Enumeration Policy Analyzer",
+  "name_zh": "API 滥用与枚举防护分析器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-security",
+    "enumeration",
+    "credential-stuffing",
+    "lockout-policy",
+    "abuse-detection",
+    "接口防滥用",
+    "撞库防护",
+    "枚举检测"
+  ],
+  "summary_en": "API abuse, account enumeration, and credential-stuffing policy analyzer evaluating endpoint rate rules, lockout jitter, burst thresholds, and synthetic request traces.",
+  "summary_zh": "API 滥用、账号枚举与撞库防护策略分析器：评估接口限速规则、锁定抖动、突发阈值并对合成请求轨迹执行异常检测。",
+  "homepage": "https://superai.fan/plugins/api-rate-abuse-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/api-rate-abuse-qa",
+  "zero_trust_verified": true
+}

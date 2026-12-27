@@ -1,0 +1,30 @@
+{
+  "id": "superai-doc-qa-flashcards",
+  "slug": "doc-qa-flashcards",
+  "name_en": "Doc QA Flashcards",
+  "name_zh": "对话转复习闪卡生成器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "flashcards",
+    "cloze-deletion",
+    "qa-pairs",
+    "study-deck",
+    "spaced-review",
+    "复习闪卡",
+    "完形填空",
+    "问答卡片"
+  ],
+  "summary_en": "Convert transcripts and docs into spaced-review study decks: extract Q&A pairs, generate cloze-deletion cards, isolate key dates and figures, and export structured deck JSON.",
+  "summary_zh": "将逐字稿与文档转为间隔复习闪卡组：自动提取问答对、生成完形填空卡片、抽取关键日期与数值并导出结构化卡组 JSON。",
+  "homepage": "https://superai.fan/plugins/doc-qa-flashcards",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/doc-qa-flashcards",
+  "zero_trust_verified": true
+}
