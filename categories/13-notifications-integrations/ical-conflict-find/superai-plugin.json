@@ -1,0 +1,30 @@
+{
+  "id": "superai-ical-conflict-find",
+  "slug": "ical-conflict-find",
+  "name_en": "Multi-Calendar Busy-Slot & Meeting Finder",
+  "name_zh": "多日历冲突检测与会议选时器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "calendar",
+    "ical",
+    "scheduling",
+    "timezone",
+    "日历冲突",
+    "会议选时",
+    "跨时区",
+    "排期优化"
+  ],
+  "summary_en": "Parse multi-member event schedules with timezone offsets, detect overlaps and back-to-back fatigue, rank optimal shared meeting slots, and export clean RFC 5545 ICS calendar blocks.",
+  "summary_zh": "解析含时区偏移的多人日程，检测时间重叠与连轴开会疲劳，智能排序共同空闲会议时段，并导出标准 RFC 5545 ICS 日历片段。",
+  "homepage": "https://superai.fan/plugins/ical-conflict-find",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/ical-conflict-find",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-dkim-canon",
+  "slug": "email-dkim-canon",
+  "name_en": "DKIM Canonicalizer & Hasher",
+  "name_zh": "DKIM 规范化与哈希调试器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dkim-canonicalizer",
+    "rfc6376-tool",
+    "body-hash-bh",
+    "relaxed-simple-mode",
+    "whitespace-drift",
+    "email-sig-debug",
+    "DKIM规范化",
+    "邮件哈希调试"
+  ],
+  "summary_en": "Offline pure-Python RFC 6376 DKIM header and body canonicalizer supporting simple and relaxed modes, base64 SHA-256 body hash (bh=) computation, and whitespace-drift debugging.",
+  "summary_zh": "离线纯 Python RFC 6376 DKIM 邮件头与正文规范化调试器，支持 simple 与 relaxed 双模式、SHA-256 正文哈希（bh=）计算及转发空白字符漂移诊断。",
+  "homepage": "https://superai.fan/plugins/email-dkim-canon",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-dkim-canon",
+  "zero_trust_verified": true
+}

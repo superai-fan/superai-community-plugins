@@ -1,0 +1,30 @@
+{
+  "id": "superai-calendar-ics-lint",
+  "slug": "calendar-ics-lint",
+  "name_en": "RFC 5545 ICS Compliance Linter",
+  "name_zh": "RFC 5545 ICS 日历合规校验器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "icalendar",
+    "rfc5545",
+    "ics-lint",
+    "vtimezone",
+    "attendee",
+    "日历合规",
+    "行折叠",
+    "参会校验"
+  ],
+  "summary_en": "RFC 5545 .ics compliance linter checking VCALENDAR/VEVENT required properties, duplicate UIDs, VTIMEZONE references, 75-octet line folding, and organizer/attendee RSVP hygiene.",
+  "summary_zh": "RFC 5545 .ics 日历文件合规校验器，检查必填属性、重复 UID、VTIMEZONE 时区引用、75 字节行折叠规则与组织者/参会人 RSVP 规范。",
+  "homepage": "https://superai.fan/plugins/calendar-ics-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/calendar-ics-lint",
+  "zero_trust_verified": true
+}

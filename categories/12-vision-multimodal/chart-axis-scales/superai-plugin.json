@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-axis-scales",
+  "slug": "chart-axis-scales",
+  "name_en": "Chart Axis Scales & Tick Planner",
+  "name_zh": "图表坐标轴刻度与分箱规划工具",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "axis",
+    "ticks",
+    "scales",
+    "histogram",
+    "visualization",
+    "坐标轴刻度",
+    "直方图分箱",
+    "可视化数学"
+  ],
+  "summary_en": "Pure-math data visualization scale and tick generator computing Heckbert nice linear ticks, log10/symlog/sqrt scales, histogram bins (Sturges/Scott/FD/quantile), label collision thinning, and 45-degree banking aspect ratios.",
+  "summary_zh": "纯数学数据可视化坐标轴与刻度规划插件，支持 Heckbert 规整线性刻度、对数/对称对数/平方根刻度、多种直方图分箱规则、标签防重叠抽稀与 45 度黄金宽高比计算。",
+  "homepage": "https://superai.fan/plugins/chart-axis-scales",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-axis-scales",
+  "zero_trust_verified": true
+}

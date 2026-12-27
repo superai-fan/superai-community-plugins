@@ -1,0 +1,30 @@
+{
+  "id": "superai-bezier-motion-lab",
+  "slug": "bezier-motion-lab",
+  "name_en": "Bezier & Spring Motion Lab",
+  "name_zh": "贝塞尔缓动与弹簧动效曲线实验室",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bezier",
+    "easing",
+    "spring",
+    "animation",
+    "svg",
+    "动效曲线",
+    "缓动函数",
+    "弹簧物理"
+  ],
+  "summary_en": "Pure-Python CSS/SVG cubic-bezier easing and damped-spring physics toolkit that samples curves, classifies overshoot and monotonicity, emits CSS timing snippets, and renders accessible SVG curve previews.",
+  "summary_zh": "纯 Python CSS/SVG 三次贝塞尔缓动与阻尼弹簧曲线工具包，支持曲线采样、过冲与单调性分类、关键帧与 CSS linear() 近似、SVG 预览图与样式片段生成。",
+  "homepage": "https://superai.fan/plugins/bezier-motion-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/bezier-motion-lab",
+  "zero_trust_verified": true
+}

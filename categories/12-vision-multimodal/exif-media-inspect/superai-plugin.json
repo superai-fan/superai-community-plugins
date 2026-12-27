@@ -1,0 +1,30 @@
+{
+  "id": "superai-exif-media-inspect",
+  "slug": "exif-media-inspect",
+  "name_en": "EXIF & Media Header Inspector",
+  "name_zh": "媒体头与 EXIF 元数据检测器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "exif",
+    "metadata",
+    "image",
+    "audio",
+    "privacy",
+    "元数据检测",
+    "隐私脱敏",
+    "媒体解析"
+  ],
+  "summary_en": "Pure-Python binary header and metadata inspector for PNG, JPEG, GIF, BMP, WebP, and WAV with EXIF/ICC/GPS privacy detection, animation frame hints, and clean PNG/JPEG metadata stripping.",
+  "summary_zh": "纯 Python 离线媒体头与元数据检测插件，支持 PNG、JPEG、GIF、BMP、WebP 与 WAV 的尺寸、位深、EXIF/ICC/GPS 隐私标记、动画帧分析及无损 PNG/JPEG 元数据清理。",
+  "homepage": "https://superai.fan/plugins/exif-media-inspect",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/exif-media-inspect",
+  "zero_trust_verified": true
+}

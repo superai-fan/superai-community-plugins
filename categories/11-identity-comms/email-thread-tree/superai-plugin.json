@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-thread-tree",
+  "slug": "email-thread-tree",
+  "name_en": "Email Header & Thread Tree",
+  "name_zh": "邮件头与会话树重建器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email",
+    "rfc5322",
+    "threading",
+    "spoofing",
+    "headers",
+    "邮件会话树",
+    "邮件头解析",
+    "回复伪造"
+  ],
+  "summary_en": "RFC 5322 email header parser and conversation-thread reconstructor rebuilding reply trees from Message-ID/In-Reply-To/References, detecting reply-to spoofing cues, and summarizing timelines.",
+  "summary_zh": "RFC 5322 邮件头解析与会话树重建工具，基于 Message-ID/In-Reply-To/References 还原回复树、识别 Reply-To 与展示名伪造线索并生成会话时间线摘要。",
+  "homepage": "https://superai.fan/plugins/email-thread-tree",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-thread-tree",
+  "zero_trust_verified": true
+}

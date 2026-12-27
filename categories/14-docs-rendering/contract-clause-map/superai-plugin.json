@@ -1,0 +1,32 @@
+{
+  "id": "superai-contract-clause-map",
+  "slug": "contract-clause-map",
+  "name_en": "Contract Clause Map & Diff Checklist",
+  "name_zh": "合同条款结构映射与比对清单",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "contract",
+    "clause-map",
+    "diff-html",
+    "checklist",
+    "obligations",
+    "legal-ops",
+    "合同",
+    "条款比对",
+    "义务提取",
+    "清单校验"
+  ],
+  "summary_en": "Parse contract text into hierarchical clause trees, check missing clauses against template profiles, extract party obligations and deadlines, and render zero-CDN side-by-side clause diff HTML.",
+  "summary_zh": "将合同文本解析为多级条款树，按模板清单核查缺失条款，提取各方义务与期限节点，并渲染零外链并排条款差异 HTML 报告。",
+  "homepage": "https://superai.fan/plugins/contract-clause-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/contract-clause-map",
+  "zero_trust_verified": true
+}

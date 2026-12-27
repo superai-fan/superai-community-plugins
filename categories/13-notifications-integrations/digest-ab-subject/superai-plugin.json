@@ -1,0 +1,30 @@
+{
+  "id": "superai-digest-ab-subject",
+  "slug": "digest-ab-subject",
+  "name_en": "Email Digest Subject-Line & Preview QA",
+  "name_zh": "简报邮件主题行长度与预览文本体检器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-digest",
+    "subject-line",
+    "preheader",
+    "ab-testing",
+    "邮件主题",
+    "预览文本",
+    "截断审计",
+    "双语体检"
+  ],
+  "summary_en": "Audits email digest subject lines and preheader text offline for iOS, Android, and desktop truncation caps, spam-trigger punctuation, bilingual width, and A/B variant ranking.",
+  "summary_zh": "离线体检简报邮件主题行与预览文本，检查移动端及桌面端截断宽度、垃圾词与过度标点、中英混排可读性并完成 A/B 候选排序。",
+  "homepage": "https://superai.fan/plugins/digest-ab-subject",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/digest-ab-subject",
+  "zero_trust_verified": true
+}

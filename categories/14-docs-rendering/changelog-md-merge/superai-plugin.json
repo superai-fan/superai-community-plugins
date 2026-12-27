@@ -1,0 +1,32 @@
+{
+  "id": "superai-changelog-md-merge",
+  "slug": "changelog-md-merge",
+  "name_en": "Monorepo Changelog Aggregator & Linter",
+  "name_zh": "多仓变更日志汇总与格式化器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "monorepo",
+    "semver",
+    "release-notes",
+    "keep-a-changelog",
+    "html-portal",
+    "变更日志",
+    "版本汇总",
+    "语义化版本",
+    "发布门户"
+  ],
+  "summary_en": "Parse, lint, and merge Keep-a-Changelog Markdown files across monorepo packages with SemVer and date-order validation, deduplication, and zero-CDN HTML release portal rendering.",
+  "summary_zh": "解析、校验并汇总多包 Monorepo 的 Keep-a-Changelog 变更日志，支持 SemVer 与日期顺序校验、条目去重，以及零外链 HTML 发布门户页面渲染。",
+  "homepage": "https://superai.fan/plugins/changelog-md-merge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/changelog-md-merge",
+  "zero_trust_verified": true
+}

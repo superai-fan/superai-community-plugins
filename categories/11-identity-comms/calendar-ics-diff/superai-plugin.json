@@ -1,0 +1,30 @@
+{
+  "id": "superai-calendar-ics-diff",
+  "slug": "calendar-ics-diff",
+  "name_en": "Calendar ICS Snapshot Differ",
+  "name_zh": "ICS 日历快照差异对比器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ics-calendar-diff",
+    "icalendar-compare",
+    "event-reschedule",
+    "attendee-churn",
+    "calendar-changelog",
+    "rfc5545-parser",
+    "ICS日历对比",
+    "日程变更追踪"
+  ],
+  "summary_en": "Offline pure-stdlib RFC 5545 .ics calendar snapshot differ that detects added, cancelled, rescheduled, location/summary-changed, and attendee-churned events and builds concise changelogs.",
+  "summary_zh": "离线纯标准库 RFC 5545 .ics 日历快照差异对比器，识别新增、取消、改期、标题或地点变更及参会人变动事件，并生成简洁变更日志。",
+  "homepage": "https://superai.fan/plugins/calendar-ics-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/calendar-ics-diff",
+  "zero_trust_verified": true
+}

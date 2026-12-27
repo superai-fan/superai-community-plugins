@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-bump-rank",
+  "slug": "chart-bump-rank",
+  "name_en": "Bump Rank Chart SVG",
+  "name_zh": "排名演变凹凸图 SVG",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bump-chart",
+    "rank-evolution",
+    "swap-callouts",
+    "leader-emphasis",
+    "排名演变图",
+    "凹凸图SVG",
+    "名次变化",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible ordinal rank-evolution bump chart SVG generator with smooth Bezier trajectories, rank swap callouts, leader streak emphasis, dark/light themes, and tooltip titles.",
+  "summary_zh": "纯 Python 无障碍序数排名演变凹凸图 SVG 生成插件，支持平滑贝塞尔轨迹、名次反超标注、榜首加粗强调、领跑连冠统计、明暗主题与悬停提示。",
+  "homepage": "https://superai.fan/plugins/chart-bump-rank",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-bump-rank",
+  "zero_trust_verified": true
+}

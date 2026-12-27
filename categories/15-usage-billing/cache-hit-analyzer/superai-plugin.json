@@ -1,0 +1,30 @@
+{
+  "id": "superai-cache-hit-analyzer",
+  "slug": "cache-hit-analyzer",
+  "name_en": "Prompt Cache Hit Analyzer",
+  "name_zh": "提示词缓存命中分析器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cache",
+    "prompt-cache",
+    "ttl",
+    "roi",
+    "hit-rate",
+    "savings",
+    "缓存命中",
+    "成本优化"
+  ],
+  "summary_en": "Prompt-cache hit-rate analyzer that calculates prefix-cache savings and net ROI, diagnoses volatile tokens causing cache misses, and recommends optimal cache TTL tiers.",
+  "summary_zh": "提示词缓存命中率分析器：计算前缀缓存节省金额与净 ROI，诊断时间戳、UUID 等动态字段导致的缓存未命中根因，并推荐最优 TTL 策略。",
+  "homepage": "https://superai.fan/plugins/cache-hit-analyzer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cache-hit-analyzer",
+  "zero_trust_verified": true
+}

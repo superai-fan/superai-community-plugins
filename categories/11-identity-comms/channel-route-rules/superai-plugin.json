@@ -1,0 +1,30 @@
+{
+  "id": "superai-channel-route-rules",
+  "slug": "channel-route-rules",
+  "name_en": "Channel Routing Rule Engine",
+  "name_zh": "全渠道通知路由规则引擎",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "routing",
+    "notifications",
+    "omnichannel",
+    "throttling",
+    "escalation",
+    "全渠道路由",
+    "通知规则",
+    "死规则检测"
+  ],
+  "summary_en": "Omnichannel notification routing and escalation rule engine matching prioritized rules with quiet-hours, throttling, dedupe windows, delivery trace simulation, and dead-rule auditing.",
+  "summary_zh": "全渠道通知路由与升级规则引擎，支持优先级条件匹配、免打扰窗、限流与去重窗口、投递链路仿真以及被遮蔽死规则检测与版本差异对比。",
+  "homepage": "https://superai.fan/plugins/channel-route-rules",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/channel-route-rules",
+  "zero_trust_verified": true
+}

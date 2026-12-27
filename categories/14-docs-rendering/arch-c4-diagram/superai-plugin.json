@@ -1,0 +1,32 @@
+{
+  "id": "superai-arch-c4-diagram",
+  "slug": "arch-c4-diagram",
+  "name_en": "C4 Architecture Model to Mermaid & SVG",
+  "name_zh": "C4 架构模型转 Mermaid 与 SVG 渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "c4-model",
+    "architecture",
+    "mermaid",
+    "svg",
+    "system-design",
+    "diagrams",
+    "架构模型",
+    "系统设计",
+    "边界校验",
+    "矢量图"
+  ],
+  "summary_en": "Validate C4 Context, Container, and Component JSON models for orphan nodes, dangling edges, and missing metadata, then render Mermaid flowcharts and zero-CDN pure-SVG architecture diagrams.",
+  "summary_zh": "校验 C4 Context/Container/Component 架构 JSON 模型的孤立节点、悬空连线与缺失技术说明，并渲染 Mermaid 架构图与零外链纯 SVG 矢量图。",
+  "homepage": "https://superai.fan/plugins/arch-c4-diagram",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/arch-c4-diagram",
+  "zero_trust_verified": true
+}

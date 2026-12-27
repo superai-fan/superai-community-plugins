@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-warmup-plan",
+  "slug": "email-warmup-plan",
+  "name_en": "Email Warmup Ramp Planner",
+  "name_zh": "多ISP邮件预热爬坡规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-warmup-plan",
+    "isp-ramp-schedule",
+    "complaint-ceiling",
+    "sender-reputation",
+    "bounce-pause-gate",
+    "volume-ramp-curve",
+    "邮件预热爬坡",
+    "信誉熔断门禁"
+  ],
+  "summary_en": "Offline multi-ISP and domain sender warm-up ramp planner that builds daily volume ramp curves, enforces bounce and complaint ceilings, triggers pause/step-back gates, and estimates full-volume completion day.",
+  "summary_zh": "离线多 ISP 与域名发件预热爬坡规划器，支持生成每日放量曲线、校验投诉率与退信率上限、触发暂停或回退门禁及预估达成目标量天数。",
+  "homepage": "https://superai.fan/plugins/email-warmup-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-warmup-plan",
+  "zero_trust_verified": true
+}

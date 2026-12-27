@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-list-hygiene",
+  "slug": "email-list-hygiene",
+  "name_en": "Email List Hygiene Auditor",
+  "name_zh": "邮件列表清洗与角色账号审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-list-hygiene",
+    "role-account-check",
+    "domain-typo-fixer",
+    "canonical-dedup",
+    "disposable-domain",
+    "list-suppression",
+    "邮件列表清洗",
+    "邮箱去重校验"
+  ],
+  "summary_en": "Offline mailing-list hygiene and role-account auditor that validates RFC-style syntax, flags role and disposable addresses, suggests domain typo fixes, performs canonical deduplication, and summarizes list health.",
+  "summary_zh": "离线邮件列表清洗与角色账号审计器，支持语法校验、角色与一次性邮箱识别、常见域名拼写纠错建议、规范化去重及 Markdown 健康度报告导出。",
+  "homepage": "https://superai.fan/plugins/email-list-hygiene",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-list-hygiene",
+  "zero_trust_verified": true
+}

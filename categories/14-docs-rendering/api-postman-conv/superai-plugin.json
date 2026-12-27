@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-postman-conv",
+  "slug": "api-postman-conv",
+  "name_en": "OpenAPI to Declarative Request Collection",
+  "name_zh": "OpenAPI 转接口调试集合编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openapi",
+    "api-collection",
+    "smoke-test",
+    "api-docs",
+    "environment",
+    "json-export",
+    "接口集合",
+    "冒烟清单",
+    "调试模板",
+    "契约转换"
+  ],
+  "summary_en": "Convert OpenAPI 3.x specs into declarative API collection JSON with tag folders and sample bodies, emit environment variable maps, and render Markdown smoke-test checklists.",
+  "summary_zh": "将 OpenAPI 3.x 规范转换为按标签分组的声明式接口调试集合 JSON（含合成示例载荷），导出环境变量占位字典，并生成 Markdown 冒烟测试检查清单。",
+  "homepage": "https://superai.fan/plugins/api-postman-conv",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-postman-conv",
+  "zero_trust_verified": true
+}

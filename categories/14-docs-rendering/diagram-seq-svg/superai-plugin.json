@@ -1,0 +1,32 @@
+{
+  "id": "superai-diagram-seq-svg",
+  "slug": "diagram-seq-svg",
+  "name_en": "Declarative Sequence Diagram SVG Engine",
+  "name_zh": "声明式时序图纯 SVG 渲染引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sequence-diagram",
+    "svg",
+    "mermaid",
+    "architecture",
+    "uml",
+    "时序图",
+    "纯SVG",
+    "架构文档",
+    "泳道",
+    "流程图"
+  ],
+  "summary_en": "Compiles declarative actor, message, note, and alt-block JSON specs into clean standalone zero-CDN SVG sequence diagrams and Mermaid equivalents.",
+  "summary_zh": "将包含参与者、消息、注释与分支块的 JSON 时序图规范编译为零外部依赖的纯 SVG 矢量图及等价 Mermaid 文本。",
+  "homepage": "https://superai.fan/plugins/diagram-seq-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/diagram-seq-svg",
+  "zero_trust_verified": true
+}

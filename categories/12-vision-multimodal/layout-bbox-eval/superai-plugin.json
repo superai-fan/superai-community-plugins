@@ -1,0 +1,30 @@
+{
+  "id": "superai-layout-bbox-eval",
+  "slug": "layout-bbox-eval",
+  "name_en": "Layout & Bounding Box Evaluator",
+  "name_zh": "版面与边界框评估工具包",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bbox",
+    "object-detection",
+    "iou",
+    "nms",
+    "layout",
+    "目标检测",
+    "版面分析",
+    "边界框评估"
+  ],
+  "summary_en": "Pure-Python document layout and object-detection bounding-box toolkit supporting format conversion, IoU/GIoU matrices, NMS/Soft-NMS, precision/recall/AP evaluation, multi-column reading order, and UI clipping audits.",
+  "summary_zh": "纯 Python 文档版面与目标检测边界框评估插件，支持坐标格式转换、IoU/GIoU 矩阵、NMS/Soft-NMS、精确率/召回率/AP 评估、多栏阅读顺序排序及重叠裁剪审计。",
+  "homepage": "https://superai.fan/plugins/layout-bbox-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/layout-bbox-eval",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-sprite-atlas-pack",
+  "slug": "sprite-atlas-pack",
+  "name_en": "Sprite Atlas 2D Packer",
+  "name_zh": "2D 精灵图集打包与坐标映射工具",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sprite-atlas",
+    "packing",
+    "2d-layout",
+    "css-sprites",
+    "uv-map",
+    "精灵图集",
+    "矩形装箱",
+    "纹理映射"
+  ],
+  "summary_en": "Pure-Python 2D rectangle and sprite atlas packer supporting Shelf and MaxRects-lite algorithms, power-of-two sizing, padding/extrusion, rotation, CSS/JSON UV map export, and accessible preview SVG.",
+  "summary_zh": "纯 Python 2D 矩形与精灵图集打包插件，支持 Shelf 与 MaxRects-lite 装箱算法、2 的幂次图集尺寸、边距防渗色、旋转、CSS/JSON UV 坐标导出及无障碍预览 SVG。",
+  "homepage": "https://superai.fan/plugins/sprite-atlas-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/sprite-atlas-pack",
+  "zero_trust_verified": true
+}

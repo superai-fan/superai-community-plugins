@@ -1,0 +1,31 @@
+{
+  "id": "superai-cloud-nat-egress",
+  "slug": "cloud-nat-egress",
+  "name_en": "NAT Gateway vs VPC Endpoint Optimizer",
+  "name_zh": "NAT 网关与私网终端节点流量成本优化器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "nat-gateway",
+    "vpc-endpoint",
+    "egress-savings",
+    "cloud-networking",
+    "finops",
+    "NAT网关",
+    "私网终端节点",
+    "流量优化",
+    "网络成本"
+  ],
+  "summary_en": "Compares NAT gateway hourly and per-GB processing bills against VPC gateway and interface endpoints to compute exact break-even GB and migration savings per service.",
+  "summary_zh": "对比 NAT 网关固定小时费及按 GB 流量处理费与 VPC 网关/接口终端节点成本，精确求解盈亏平衡流量阈值与分服务迁移省费空间。",
+  "homepage": "https://superai.fan/plugins/cloud-nat-egress",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-nat-egress",
+  "zero_trust_verified": true
+}

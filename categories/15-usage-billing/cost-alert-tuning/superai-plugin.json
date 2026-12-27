@@ -1,0 +1,32 @@
+{
+  "id": "superai-cost-alert-tuning",
+  "slug": "cost-alert-tuning",
+  "name_en": "Billing Anomaly Threshold & Alert Tuner",
+  "name_zh": "账单异常告警阈值与误报调优器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alert-tuning",
+    "billing-anomaly",
+    "false-positives",
+    "precision-recall",
+    "f1-score",
+    "告警调优",
+    "误报降噪",
+    "阈值回测",
+    "异常检测",
+    "精确率"
+  ],
+  "summary_en": "Backtests absolute, percent-jump, and seasonal-baseline billing alert rules against historical spend and labeled incidents, tuning thresholds for high spike recall and minimal false alarms.",
+  "summary_zh": "基于历史消费序列与已标注异常事件回测绝对值、环比涨幅与季节基线告警规则，调优阈值以兼顾高召回率与低误报。",
+  "homepage": "https://superai.fan/plugins/cost-alert-tuning",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cost-alert-tuning",
+  "zero_trust_verified": true
+}

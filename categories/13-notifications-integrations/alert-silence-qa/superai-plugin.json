@@ -1,0 +1,30 @@
+{
+  "id": "superai-alert-silence-qa",
+  "slug": "alert-silence-qa",
+  "name_en": "Maintenance Silence Scope & Expiry Audit",
+  "name_zh": "告警静默规则作用域与过期审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alert-silence",
+    "maintenance",
+    "observability",
+    "risk-audit",
+    "告警静默",
+    "作用域审计",
+    "过期清理",
+    "生产保护"
+  ],
+  "summary_en": "Audits alert silence rules offline to catch overly broad regex matchers, unbounded durations, expired orphan silences, missing comments, and accidental production-tier masking.",
+  "summary_zh": "离线审计告警静默规则配置，拦截过度宽泛的正则匹配、无期限静默、已过期残留规则、缺少备注及误屏蔽生产核心告警风险。",
+  "homepage": "https://superai.fan/plugins/alert-silence-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/alert-silence-qa",
+  "zero_trust_verified": true
+}

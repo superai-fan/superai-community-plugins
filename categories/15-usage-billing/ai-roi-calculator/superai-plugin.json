@@ -1,0 +1,32 @@
+{
+  "id": "superai-ai-roi-calculator",
+  "slug": "ai-roi-calculator",
+  "name_en": "AI Feature Productivity & Payback Modeler",
+  "name_zh": "AI 功能人效收益与回本周期测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ai-roi",
+    "payback-period",
+    "npv-model",
+    "productivity",
+    "tco-analysis",
+    "人效收益",
+    "投资回报",
+    "回本周期",
+    "净现值",
+    "敏感性分析"
+  ],
+  "summary_en": "Models hours saved and value delivered versus inference, integration, and maintenance TCO, computing NPV, payback month, ROI percentage, and adoption-rate sensitivity tables.",
+  "summary_zh": "测算 AI 功能节省工时收益与推理、集成及运维总拥有成本，输出净现值（NPV）、回本月份、投资回报率及采用率敏感性矩阵。",
+  "homepage": "https://superai.fan/plugins/ai-roi-calculator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/ai-roi-calculator",
+  "zero_trust_verified": true
+}

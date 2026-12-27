@@ -1,0 +1,30 @@
+{
+  "id": "superai-calendar-room-opt",
+  "slug": "calendar-room-opt",
+  "name_en": "Calendar Room Optimizer",
+  "name_zh": "会议室资源调度优化器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting-room-scheduler",
+    "calendar-bin-packing",
+    "av-equipment-matching",
+    "conflict-resolution",
+    "room-fragmentation",
+    "workspace-booking",
+    "会议室调度",
+    "日历冲突优化"
+  ],
+  "summary_en": "Offline meeting-room and AV resource scheduler that bin-packs bookings across capacity and equipment constraints, detects overlaps, reduces fragmentation gaps, suggests relocations, and exports Markdown schedules.",
+  "summary_zh": "离线会议室与音视频设备资源调度优化器，支持按容量与设备约束装箱分配、重叠冲突检测、碎片空档分析、换房建议及 Markdown 日程导出。",
+  "homepage": "https://superai.fan/plugins/calendar-room-opt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/calendar-room-opt",
+  "zero_trust_verified": true
+}

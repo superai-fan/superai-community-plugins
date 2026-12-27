@@ -1,0 +1,31 @@
+{
+  "id": "superai-cloud-egress-map",
+  "slug": "cloud-egress-map",
+  "name_en": "Cross-AZ & Cross-Region Transfer Optimizer",
+  "name_zh": "跨可用区与跨地域流量传输成本优化器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "egress-cost",
+    "cross-az",
+    "cross-region",
+    "colocation",
+    "finops",
+    "跨可用区",
+    "跨地域流量",
+    "带宽成本",
+    "就近部署"
+  ],
+  "summary_en": "Analyzes service-to-service data transfer matrices across availability zones and regions to expose costly cross-AZ chatter and quantify colocation or caching savings.",
+  "summary_zh": "分析多服务跨可用区与跨地域流量矩阵，精准识别高额跨区调用链路并测算就近部署与缓存优化后的节省空间。",
+  "homepage": "https://superai.fan/plugins/cloud-egress-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-egress-map",
+  "zero_trust_verified": true
+}

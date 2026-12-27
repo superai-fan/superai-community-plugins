@@ -1,0 +1,30 @@
+{
+  "id": "superai-approval-sla-router",
+  "slug": "approval-sla-router",
+  "name_en": "Multi-Stage Approval & Escalation Router",
+  "name_zh": "多级审批流与超时催办路由器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "approval",
+    "workflow",
+    "escalation",
+    "sla",
+    "多级审批",
+    "超时催办",
+    "代理委派",
+    "审计轨迹"
+  ],
+  "summary_en": "Evaluate multi-stage approval DAGs with quorum rules, out-of-office delegation chains, SLA timeout escalations, full audit trails, and actionable reminder payloads.",
+  "summary_zh": "评估支持会签法定人数、休假代理委派、超时升级与完整审计轨迹的多级审批 DAG，并自动生成催办提醒载荷。",
+  "homepage": "https://superai.fan/plugins/approval-sla-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/approval-sla-router",
+  "zero_trust_verified": true
+}

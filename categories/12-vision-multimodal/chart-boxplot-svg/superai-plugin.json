@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-boxplot-svg",
+  "slug": "chart-boxplot-svg",
+  "name_en": "Statistical Boxplot SVG Generator",
+  "name_zh": "统计箱线图与分布点图 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "boxplot",
+    "statistics",
+    "outliers",
+    "distribution",
+    "svg",
+    "箱线图",
+    "分布可视化",
+    "离群点"
+  ],
+  "summary_en": "Pure-Python statistical boxplot and strip-distribution SVG generator computing quartiles, IQR whiskers, Tukey outliers, mean markers, Bowley skewness, group comparisons, and accessible dark/light SVGs.",
+  "summary_zh": "纯 Python 统计箱线图与分布散点 SVG 生成插件，计算四分位数、IQR 须线、Tukey 离群点、均值菱形、偏度与组间对比，并输出无障碍明暗主题 SVG。",
+  "homepage": "https://superai.fan/plugins/chart-boxplot-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-boxplot-svg",
+  "zero_trust_verified": true
+}

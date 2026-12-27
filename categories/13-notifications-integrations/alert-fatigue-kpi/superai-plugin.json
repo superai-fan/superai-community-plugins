@@ -1,0 +1,30 @@
+{
+  "id": "superai-alert-fatigue-kpi",
+  "slug": "alert-fatigue-kpi",
+  "name_en": "On-Call Alert Noise & Actionability KPI",
+  "name_zh": "告警噪音率与可操作性度量看板",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alert-fatigue",
+    "kpi",
+    "actionability",
+    "sre",
+    "告警噪音",
+    "可操作率",
+    "值班度量",
+    "改进目标"
+  ],
+  "summary_en": "Compute on-call alert fatigue KPIs including auto-resolve, acknowledgement, and noise ratios, off-hours concentration, noisy-service Gini inequality, and weekly signal-improvement targets.",
+  "summary_zh": "计算值班告警疲劳度核心 KPI，包含自动恢复率、响应率、噪音占比、非工作时间集中度、服务分布基尼系数以及每周治理目标。",
+  "homepage": "https://superai.fan/plugins/alert-fatigue-kpi",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/alert-fatigue-kpi",
+  "zero_trust_verified": true
+}

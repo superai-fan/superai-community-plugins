@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-checklist-md",
+  "slug": "doc-checklist-md",
+  "name_en": "Interactive Markdown Task-List Rollup QA",
+  "name_zh": "Markdown 任务清单进度统计与阻塞追踪器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "checklist",
+    "tasks",
+    "progress",
+    "blockers",
+    "任务清单",
+    "进度统计",
+    "阻塞追踪",
+    "负责人汇总",
+    "发版核对"
+  ],
+  "summary_en": "Parses - [x] and - [ ] Markdown task lists across sections to compute completion %, overdue items, owner rollups, and blocker digests.",
+  "summary_zh": "解析多章节 Markdown 复选框任务清单，自动计算完成率、逾期项、负责人负载统计与阻塞摘要报告。",
+  "homepage": "https://superai.fan/plugins/doc-checklist-md",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-checklist-md",
+  "zero_trust_verified": true
+}

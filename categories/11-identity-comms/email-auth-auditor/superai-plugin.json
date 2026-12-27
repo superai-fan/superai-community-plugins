@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-auth-auditor",
+  "slug": "email-auth-auditor",
+  "name_en": "Email Auth DNS Auditor",
+  "name_zh": "邮件认证 DNS 审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-auth",
+    "spf",
+    "dkim",
+    "dmarc",
+    "dns-audit",
+    "邮件认证",
+    "防伪造",
+    "域安全"
+  ],
+  "summary_en": "Offline SPF, DKIM, and DMARC DNS record parser and auditor checking RFC 7208 lookup budgets, key strength hints, alignment policies, spoofing scores, and hardened record generation.",
+  "summary_zh": "离线 SPF、DKIM 与 DMARC DNS 记录解析与审计工具，支持 RFC 7208 查询次数预算检查、公钥强度评估、对齐策略审计、防伪造评分及加固记录生成。",
+  "homepage": "https://superai.fan/plugins/email-auth-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-auth-auditor",
+  "zero_trust_verified": true
+}

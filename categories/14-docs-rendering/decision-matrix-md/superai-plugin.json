@@ -1,0 +1,32 @@
+{
+  "id": "superai-decision-matrix-md",
+  "slug": "decision-matrix-md",
+  "name_en": "Weighted Trade-off & RFC Decision Matrix",
+  "name_zh": "加权技术选型与决策矩阵渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "decision-matrix",
+    "trade-off",
+    "rfc",
+    "weighted-scoring",
+    "sensitivity",
+    "html-report",
+    "技术选型",
+    "加权评分",
+    "敏感性分析",
+    "决策报告"
+  ],
+  "summary_en": "Evaluate multi-option technical trade-offs with normalized weighted scoring, run weight-perturbation sensitivity checks for rank stability, and render Markdown or zero-CDN HTML scorecards.",
+  "summary_zh": "对多方案技术选型执行权重归一化加权评分，通过权重扰动敏感性分析检验排名稳定性，并输出适合 RFC 评审的 Markdown 或零外链 HTML 决策评分卡。",
+  "homepage": "https://superai.fan/plugins/decision-matrix-md",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/decision-matrix-md",
+  "zero_trust_verified": true
+}

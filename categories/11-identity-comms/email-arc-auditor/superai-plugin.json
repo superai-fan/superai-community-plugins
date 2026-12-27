@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-arc-auditor",
+  "slug": "email-arc-auditor",
+  "name_en": "Email ARC Chain Auditor",
+  "name_zh": "邮件 ARC 认证链审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-arc-auditor",
+    "rfc8617-parser",
+    "arc-seal-check",
+    "arc-message-sig",
+    "chain-validation",
+    "email-forwarding",
+    "邮件ARC认证链",
+    "转发信任校验"
+  ],
+  "summary_en": "Offline RFC 8617 email Authenticated Received Chain (ARC) header parser and validator checking ARC-Seal, ARC-Message-Signature, ARC-Authentication-Results, instance sequencing, cv= transitions, and trust scores.",
+  "summary_zh": "离线 RFC 8617 邮件 ARC 认证链头解析与校验器，检查 ARC-Seal、ARC-Message-Signature 与 ARC-Authentication-Results 完整性、实例序号、cv 状态跃迁及转发信任评分。",
+  "homepage": "https://superai.fan/plugins/email-arc-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-arc-auditor",
+  "zero_trust_verified": true
+}

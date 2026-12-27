@@ -1,0 +1,30 @@
+{
+  "id": "superai-escalation-path-sim",
+  "slug": "escalation-path-sim",
+  "name_en": "On-Call Escalation Simulator",
+  "name_zh": "值班升级路径与覆盖模拟",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "on-call",
+    "escalation",
+    "coverage",
+    "alert-fatigue",
+    "rotation",
+    "值班排班",
+    "告警升级",
+    "覆盖检查"
+  ],
+  "summary_en": "On-call escalation tree and 24x7 coverage-gap simulator modeling layered schedules, overrides, timezones, SPOF hours, alert-fatigue page loads, and balanced rotation drafts.",
+  "summary_zh": "值班升级树与 7x24 覆盖缺口模拟工具，支持多层排班、临时顶班覆盖、时区换算、单点风险小时统计、告警疲劳度评估与均衡轮换排班生成。",
+  "homepage": "https://superai.fan/plugins/escalation-path-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/escalation-path-sim",
+  "zero_trust_verified": true
+}

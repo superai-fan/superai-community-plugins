@@ -1,0 +1,32 @@
+{
+  "id": "superai-cloud-egress-calc",
+  "slug": "cloud-egress-calc",
+  "name_en": "Cloud Storage & Egress Cost Modeler",
+  "name_zh": "云存储与流量出口成本建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cloud-storage",
+    "egress-cost",
+    "lifecycle-tiering",
+    "replication",
+    "finops-forecast",
+    "云存储成本",
+    "流量出口",
+    "冷热分层",
+    "跨区复制",
+    "增长预测"
+  ],
+  "summary_en": "Models object storage tiers, lifecycle cold transitions, replication overhead, and progressive egress fee curves across multi-month growth scenarios with CDN offload estimates.",
+  "summary_zh": "建模对象存储冷热分层、生命周期转存、跨区复制开销与阶梯出口流量费用，并预测多月增长场景及 CDN 分流节省。",
+  "homepage": "https://superai.fan/plugins/cloud-egress-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-egress-calc",
+  "zero_trust_verified": true
+}

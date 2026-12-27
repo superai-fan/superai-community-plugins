@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-bot-cmd-lint",
+  "slug": "chat-bot-cmd-lint",
+  "name_en": "Bot Slash-Command Linter",
+  "name_zh": "机器人斜杠命令校验器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slash-commands",
+    "chatbot",
+    "menu-schema",
+    "aliases",
+    "permissions",
+    "斜杠命令",
+    "菜单校验",
+    "别名冲突"
+  ],
+  "summary_en": "Slash-command and bot-menu schema linter validating command naming regexes, duplicate aliases, required-before-optional argument ordering, help-text limits, permission scopes, and catalog diffs.",
+  "summary_zh": "斜杠命令与机器人菜单结构校验器，检查命令命名规范、重复与易混别名、必填参数前置顺序、帮助文本长度上限、权限范围及版本差异对比。",
+  "homepage": "https://superai.fan/plugins/chat-bot-cmd-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/chat-bot-cmd-lint",
+  "zero_trust_verified": true
+}

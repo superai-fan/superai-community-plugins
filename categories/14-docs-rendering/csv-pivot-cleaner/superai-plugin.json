@@ -1,0 +1,30 @@
+{
+  "id": "superai-csv-pivot-cleaner",
+  "slug": "csv-pivot-cleaner",
+  "name_en": "CSV Pivot Cleaner",
+  "name_zh": "CSV 清洗与透视表工具",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csv",
+    "tsv",
+    "pivot-table",
+    "data-cleaning",
+    "profiler",
+    "数据清洗",
+    "透视表",
+    "表格分析"
+  ],
+  "summary_en": "Profile, clean (trim, deduplicate, fill missing, type-coerce, normalize dates), and aggregate CSV/TSV tables into pivot tables with CSV, Markdown, or JSON output.",
+  "summary_zh": "支持 CSV/TSV 数据画像、清洗（去空格、去重、补缺失、类型转换、日期标准化）以及透视表聚合（sum/count/avg/min/max），输出 CSV/Markdown/JSON。",
+  "homepage": "https://superai.fan/plugins/csv-pivot-cleaner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/csv-pivot-cleaner",
+  "zero_trust_verified": true
+}

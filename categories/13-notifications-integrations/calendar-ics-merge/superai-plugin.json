@@ -1,0 +1,30 @@
+{
+  "id": "superai-calendar-ics-merge",
+  "slug": "calendar-ics-merge",
+  "name_en": "Multi-Source ICS Feed Merger & Deduper",
+  "name_zh": "多源日历 ICS 合并去重与冲突整理器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "calendar",
+    "ics",
+    "merge",
+    "dedup",
+    "日历合并",
+    "ICS去重",
+    "冲突整理",
+    "重复日程"
+  ],
+  "summary_en": "Merge multiple RFC 5545 ICS calendar feeds, deduplicate events by UID and revision sequence, normalize UTC/TZID timestamps, expand simple recurrences, and flag overlapping bookings.",
+  "summary_zh": "合并多个 RFC 5545 ICS 日历订阅源，按 UID 与修订序号去重，统一归一化 UTC/TZID 时间戳，展开基础重复规则并识别重叠日程冲突。",
+  "homepage": "https://superai.fan/plugins/calendar-ics-merge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/calendar-ics-merge",
+  "zero_trust_verified": true
+}

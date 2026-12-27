@@ -1,0 +1,30 @@
+{
+  "id": "superai-event-dedup-window",
+  "slug": "event-dedup-window",
+  "name_en": "Idempotent Event Stream & Outbox Simulator",
+  "name_zh": "幂等事件去重窗口与发件箱模拟器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "idempotency",
+    "outbox",
+    "watermark",
+    "dedup",
+    "幂等去重",
+    "发件箱模式",
+    "乱序水位线",
+    "死信重放"
+  ],
+  "summary_en": "Simulate at-least-once event delivery with sliding-window deduplication, out-of-order watermark lateness, transactional outbox relay lag, DLQ routing, and safe ordered replay planning.",
+  "summary_zh": "模拟至少一次事件投递的滑动窗口幂等去重、乱序水位线迟到处理、事务发件箱轮询延迟、死信队列路由以及安全的有序重放规划。",
+  "homepage": "https://superai.fan/plugins/event-dedup-window",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/event-dedup-window",
+  "zero_trust_verified": true
+}

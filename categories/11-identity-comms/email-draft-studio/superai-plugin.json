@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-draft-studio",
+  "slug": "email-draft-studio",
+  "name_en": "Email Draft Studio",
+  "name_zh": "双语邮件草稿工坊",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email",
+    "drafting",
+    "rfc2822",
+    "mime-preview",
+    "tone-adjuster",
+    "邮件草稿",
+    "双语邮件",
+    "邮件头校验"
+  ],
+  "summary_en": "Bilingual professional email draft generator covering follow-up, cold outreach, status reports, apologies, and escalations with RFC-2822 header validation, tone adjustment, and MIME preview.",
+  "summary_zh": "专业双语邮件草稿生成工坊，覆盖跟进、冷启动触达、进度汇报、致歉与升级通知场景，内置 RFC-2822 邮件头校验、语气调节与 MIME 预览。",
+  "homepage": "https://superai.fan/plugins/email-draft-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-draft-studio",
+  "zero_trust_verified": true
+}

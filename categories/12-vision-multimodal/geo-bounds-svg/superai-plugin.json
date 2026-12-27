@@ -1,0 +1,30 @@
+{
+  "id": "superai-geo-bounds-svg",
+  "slug": "geo-bounds-svg",
+  "name_en": "GeoJSON Geometry & SVG Map Kit",
+  "name_zh": "GeoJSON 几何计算与 SVG 地图预览",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "geojson",
+    "geometry",
+    "haversine",
+    "svg-map",
+    "simplify",
+    "地理几何",
+    "地图预览",
+    "坐标计算"
+  ],
+  "summary_en": "Pure-math GeoJSON-lite geometry toolkit and SVG map previewer computing bounding boxes, centroids, Haversine distances, bearings, polygon areas, Douglas-Peucker simplification, and equirectangular or Mercator SVGs.",
+  "summary_zh": "纯数学 GeoJSON 轻量几何工具与 SVG 地图预览插件，支持包围盒、质心、Haversine 球面距离、方位角、多边形面积、道格拉斯-普克抽稀及等距/墨卡托投影 SVG 渲染。",
+  "homepage": "https://superai.fan/plugins/geo-bounds-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/geo-bounds-svg",
+  "zero_trust_verified": true
+}

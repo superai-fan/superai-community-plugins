@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-deliver-calc",
+  "slug": "email-deliver-calc",
+  "name_en": "Email Warm-Up & Ramp Planner",
+  "name_zh": "邮件预热与送达规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email",
+    "warmup",
+    "deliverability",
+    "reputation",
+    "pacing",
+    "域名预热",
+    "发信爬坡",
+    "送达保护"
+  ],
+  "summary_en": "Email sender pool and domain warm-up ramp planner computing daily/hourly volume schedules, bounce/complaint safety ceilings, full-volume readiness days, and pause triggers.",
+  "summary_zh": "邮件发信池与域名预热爬坡规划工具，生成按日/按小时发信节奏、监控退信与投诉红线、预测满量就绪天数并输出安全暂停触发建议。",
+  "homepage": "https://superai.fan/plugins/email-deliver-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-deliver-calc",
+  "zero_trust_verified": true
+}

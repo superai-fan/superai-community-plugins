@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-acronym-audit",
+  "slug": "doc-acronym-audit",
+  "name_en": "Acronym Definition & Consistency Auditor",
+  "name_zh": "文档缩略词首次释义与一致性审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "acronym",
+    "glossary",
+    "technical-writing",
+    "linter",
+    "markdown",
+    "缩略词",
+    "首次释义",
+    "一致性审计",
+    "术语表",
+    "文档规范"
+  ],
+  "summary_en": "Scans technical Markdown docs for undefined uppercase acronyms, inconsistent expansions, and generates sorted Acronym Glossary Markdown tables.",
+  "summary_zh": "扫描技术文档中未定义的大写缩略词和前后不一致的全称展开，并自动生成按字母排序的 Markdown 缩略词对照表。",
+  "homepage": "https://superai.fan/plugins/doc-acronym-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-acronym-audit",
+  "zero_trust_verified": true
+}

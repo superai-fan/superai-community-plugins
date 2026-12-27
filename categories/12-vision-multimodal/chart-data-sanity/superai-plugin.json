@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-data-sanity",
+  "slug": "chart-data-sanity",
+  "name_en": "Chart Data Sanity Auditor",
+  "name_zh": "图表数据完整性与误用审计器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "visualization",
+    "data-integrity",
+    "chart-audit",
+    "outliers",
+    "bias",
+    "图表审查",
+    "数据可视化",
+    "误导检测"
+  ],
+  "summary_en": "Pure-Python visualization data-integrity and chart-misuse auditor checking pie sums, truncated bar baselines, dual-axis distortion, missing units, skewed histogram bins, outlier masking, and chart-type suitability.",
+  "summary_zh": "纯 Python 可视化数据完整性与误导检测插件，校验饼图总和、柱状图截断基线、双坐标轴失真、缺失单位、不等宽直方图分箱与极端离群点遮蔽，并推荐更合适的图表类型。",
+  "homepage": "https://superai.fan/plugins/chart-data-sanity",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-data-sanity",
+  "zero_trust_verified": true
+}

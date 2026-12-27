@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-bimi-audit",
+  "slug": "email-bimi-audit",
+  "name_en": "Email BIMI Auditor",
+  "name_zh": "邮件 BIMI 品牌标识审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-bimi-audit",
+    "bimi-dns-txt",
+    "svg-tiny-ps",
+    "vmc-readiness",
+    "dmarc-prereq",
+    "brand-indicator",
+    "邮件BIMI审计",
+    "SVGTiny校验"
+  ],
+  "summary_en": "Offline BIMI email brand-indicator DNS TXT and SVG Tiny PS validator that verifies DMARC quarantine/reject prerequisites, VMC certificate cues, square viewBox rules, disallowed SVG elements, and generates DNS records.",
+  "summary_zh": "离线邮件 BIMI 品牌标识 DNS TXT 与 SVG Tiny PS 校验器，检查 DMARC 隔离/拒绝前提、VMC 证书线索、正方形 viewBox 与禁用 SVG 元素，并生成合规 DNS 记录。",
+  "homepage": "https://superai.fan/plugins/email-bimi-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-bimi-audit",
+  "zero_trust_verified": true
+}

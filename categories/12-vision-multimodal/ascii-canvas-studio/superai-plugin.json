@@ -1,0 +1,30 @@
+{
+  "id": "superai-ascii-canvas-studio",
+  "slug": "ascii-canvas-studio",
+  "name_en": "ASCII & Unicode Canvas Studio",
+  "name_zh": "ASCII/Unicode 终端图表与排版工坊",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ascii",
+    "unicode",
+    "diagram",
+    "table",
+    "gantt",
+    "终端图表",
+    "流程图",
+    "CJK对齐"
+  ],
+  "summary_en": "Pure-Python ASCII and Unicode diagram renderer producing box-flowcharts, CJK-aligned tables, sparklines, progress bars, hierarchy trees, and Gantt timelines with width-budget wrapping.",
+  "summary_zh": "纯 Python ASCII/Unicode 终端图形与排版插件，支持框图流程、CJK 双宽对齐表格、迷你趋势图、进度条、树状视图与甘特时间轴渲染。",
+  "homepage": "https://superai.fan/plugins/ascii-canvas-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/ascii-canvas-studio",
+  "zero_trust_verified": true
+}

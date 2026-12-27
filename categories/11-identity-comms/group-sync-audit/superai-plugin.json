@@ -1,0 +1,30 @@
+{
+  "id": "superai-group-sync-audit",
+  "slug": "group-sync-audit",
+  "name_en": "Enterprise Group Sync Auditor",
+  "name_zh": "企业群组同步与治理审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "groups",
+    "identity-governance",
+    "nested-groups",
+    "guests",
+    "sync-diff",
+    "群组治理",
+    "嵌套环路",
+    "访客审计"
+  ],
+  "summary_en": "Enterprise group and team membership reconciler detecting circular nested groups, ownerless orphan groups, stale guest accounts, oversized groups, and computing safe sync diff operations.",
+  "summary_zh": "企业群组与团队成员治理工具，检测循环嵌套群组、无主孤儿群组、过期访客账号与超大群组，并计算带安全熔断阈值的成员同步差异操作。",
+  "homepage": "https://superai.fan/plugins/group-sync-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/group-sync-audit",
+  "zero_trust_verified": true
+}

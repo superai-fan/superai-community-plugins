@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-cost-diff",
+  "slug": "api-cost-diff",
+  "name_en": "Model Price-Sheet Change & Impact Differ",
+  "name_zh": "大模型价目表变动与账单影响测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "price-diff",
+    "pricing-sheet",
+    "bill-impact",
+    "token-mix",
+    "model-migration",
+    "价目表变动",
+    "账单影响",
+    "单价对比",
+    "成本波动",
+    "迁移测算"
+  ],
+  "summary_en": "Diffs old versus new LLM pricing sheets against historical token mixes, ranking largest line-item cost movers, highlighting savings opportunities, and solving break-even migration targets.",
+  "summary_zh": "结合历史 Token 用量结构对比新旧大模型价目表，定位核心涨跌明细、量化省费空间并计算模型迁移盈亏平衡点。",
+  "homepage": "https://superai.fan/plugins/api-cost-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/api-cost-diff",
+  "zero_trust_verified": true
+}

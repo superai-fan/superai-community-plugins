@@ -1,0 +1,30 @@
+{
+  "id": "superai-bib-citation-fmt",
+  "slug": "bib-citation-fmt",
+  "name_en": "BibTeX Citation Formatter",
+  "name_zh": "BibTeX 参考文献格式化器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bibtex",
+    "citation",
+    "apa",
+    "ieee",
+    "gbt7714",
+    "bibliography",
+    "参考文献",
+    "引用格式"
+  ],
+  "summary_en": "Parse BibTeX and format citations in APA, MLA, IEEE, Chicago, and GB/T 7714-2015 styles with duplicate DOI/title detection and missing-field linting.",
+  "summary_zh": "解析 BibTeX 并输出 APA、MLA、IEEE、Chicago 与 GB/T 7714-2015 格式引用，支持重复 DOI/标题检测与缺失字段检查。",
+  "homepage": "https://superai.fan/plugins/bib-citation-fmt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/bib-citation-fmt",
+  "zero_trust_verified": true
+}

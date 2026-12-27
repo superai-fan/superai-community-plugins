@@ -1,0 +1,32 @@
+{
+  "id": "superai-credit-burn-alert",
+  "slug": "credit-burn-alert",
+  "name_en": "Prepaid Grant & Commitment Burn Projector",
+  "name_zh": "预付代金券与承诺额度消耗预测器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prepaid-credits",
+    "grant-expiry",
+    "burn-projector",
+    "runway-alert",
+    "commitment-pace",
+    "预付代金券",
+    "额度到期",
+    "消耗预测",
+    "剩余天数",
+    "浪费预警"
+  ],
+  "summary_en": "Projects prepaid credit and commitment runway under linear, exponential, and seasonal burn models, flagging early exhaustion and expiring unused grant waste.",
+  "summary_zh": "基于线性、指数与季节性消耗模型预测预付代金券与承诺额度续航，预警提前耗尽风险与到期未使用浪费金额。",
+  "homepage": "https://superai.fan/plugins/credit-burn-alert",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/credit-burn-alert",
+  "zero_trust_verified": true
+}

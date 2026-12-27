@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-density-kde",
+  "slug": "chart-density-kde",
+  "name_en": "KDE Density & Ridgeline SVG Forge",
+  "name_zh": "核密度估计与山脊分布图 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kde",
+    "density-plot",
+    "ridgeline",
+    "statistics",
+    "svg",
+    "核密度估计",
+    "山脊图",
+    "分布曲线"
+  ],
+  "summary_en": "Pure-Python Kernel Density Estimation toolkit (Gaussian and Epanechnikov kernels) with Silverman/Scott bandwidth selection, overlap coefficient comparison, rug-tick density SVG, and ridgeline joyplots.",
+  "summary_zh": "纯 Python 核密度估计（Gaussian / Epanechnikov）与山脊分布图 SVG 生成插件，支持 Silverman/Scott 带宽选择、分布重叠系数、众数峰标记与无障碍明暗主题 SVG。",
+  "homepage": "https://superai.fan/plugins/chart-density-kde",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-density-kde",
+  "zero_trust_verified": true
+}

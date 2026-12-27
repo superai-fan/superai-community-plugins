@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-field-naming",
+  "slug": "api-field-naming",
+  "name_en": "REST JSON Field Naming & Case Linter",
+  "name_zh": "REST 接口字段命名风格一致性审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-design",
+    "naming",
+    "linter",
+    "json-schema",
+    "openapi",
+    "字段命名",
+    "风格一致性",
+    "驼峰下划线",
+    "接口规范",
+    "契约审计"
+  ],
+  "summary_en": "Scans OpenAPI and JSON schemas to enforce uniform snake_case, camelCase, or kebab-case field naming, boolean prefixes, and pluralized array names.",
+  "summary_zh": "扫描 OpenAPI 与 JSON Schema 属性名，校验 snake_case/camelCase/kebab-case 命名一致性、布尔前缀规范与数组复数化规则。",
+  "homepage": "https://superai.fan/plugins/api-field-naming",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-field-naming",
+  "zero_trust_verified": true
+}

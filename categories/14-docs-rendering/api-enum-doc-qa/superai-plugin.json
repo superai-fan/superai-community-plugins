@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-enum-doc-qa",
+  "slug": "api-enum-doc-qa",
+  "name_en": "OpenAPI Enum Coverage & Drift Auditor",
+  "name_zh": "OpenAPI 枚举值文档覆盖与一致性审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openapi",
+    "enum",
+    "schema-audit",
+    "api-docs",
+    "documentation",
+    "枚举审计",
+    "字段文档",
+    "命名一致性",
+    "接口规范",
+    "对照表"
+  ],
+  "summary_en": "Audits OpenAPI enum schemas for missing value descriptions, duplicate or case-drift entries, and deprecated values, and generates Markdown enum reference tables.",
+  "summary_zh": "审计 OpenAPI 规范中的枚举字段，检测缺失释义、重复值、大小写漂移与弃用项，并自动生成 Markdown 枚举参考表。",
+  "homepage": "https://superai.fan/plugins/api-enum-doc-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-enum-doc-qa",
+  "zero_trust_verified": true
+}

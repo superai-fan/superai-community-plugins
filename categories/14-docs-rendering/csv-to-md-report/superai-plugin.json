@@ -1,0 +1,32 @@
+{
+  "id": "superai-csv-to-md-report",
+  "slug": "csv-to-md-report",
+  "name_en": "CSV/JSON Dataset to Executive Markdown Report",
+  "name_zh": "数据表转高管摘要报表编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csv",
+    "json",
+    "report",
+    "analytics",
+    "markdown",
+    "html-report",
+    "高管摘要",
+    "数据报表",
+    "异常检测",
+    "分位数"
+  ],
+  "summary_en": "Profile CSV or JSON datasets with summary statistics, percentiles, IQR anomalies, and top-N rankings, then render polished bilingual executive reports in Markdown or zero-CDN HTML.",
+  "summary_zh": "对 CSV 或 JSON 数据集进行统计画像，计算分位数、均值方差、IQR 异常值与 Top-N 排名，并编译为精美的双语高管摘要 Markdown 或零外链 HTML 报表。",
+  "homepage": "https://superai.fan/plugins/csv-to-md-report",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/csv-to-md-report",
+  "zero_trust_verified": true
+}

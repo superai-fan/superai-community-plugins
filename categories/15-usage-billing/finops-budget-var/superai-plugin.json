@@ -1,0 +1,31 @@
+{
+  "id": "superai-finops-budget-var",
+  "slug": "finops-budget-var",
+  "name_en": "Monthly Cloud Forecast vs Actual Variance",
+  "name_zh": "月度云账单预算执行偏差与归因器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "budget-variance",
+    "forecast-vs-actual",
+    "run-rate",
+    "finops",
+    "cost-governance",
+    "预算偏差",
+    "执行率分析",
+    "月度预测",
+    "费用治理"
+  ],
+  "summary_en": "Computes monthly cloud and AI budget-vs-actual variance, linear run-rate projections, favorable and unfavorable team drivers, and threshold-based corrective action triggers.",
+  "summary_zh": "核算各团队月度云与 AI 预算执行偏差、线性月末预测值、有利/不利变动归因及分级纠偏触发建议。",
+  "homepage": "https://superai.fan/plugins/finops-budget-var",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/finops-budget-var",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-finops-anomaly-eye",
+  "slug": "finops-anomaly-eye",
+  "name_en": "AI FinOps Spend Anomaly Detector",
+  "name_zh": "AI 算力消费异常检测器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "finops",
+    "spend-anomaly",
+    "burn-rate",
+    "cost-monitoring",
+    "tier-drift",
+    "算力计费",
+    "异常检测",
+    "成本监控",
+    "预算预测",
+    "重试诊断"
+  ],
+  "summary_en": "Detects AI spend spikes with rolling Z-score, MAD, and IQR methods, diagnoses retry loops and model tier drift, and forecasts month-end burn rate with budget breach alerts.",
+  "summary_zh": "基于滚动 Z-score、MAD 与 IQR 检测 AI 算力消费异常，诊断重试风暴与模型档位漂移，并预测月末燃烧率与预算超支风险。",
+  "homepage": "https://superai.fan/plugins/finops-anomaly-eye",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/finops-anomaly-eye",
+  "zero_trust_verified": true
+}

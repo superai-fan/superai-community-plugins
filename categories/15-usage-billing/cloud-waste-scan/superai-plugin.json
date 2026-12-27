@@ -1,0 +1,31 @@
+{
+  "id": "superai-cloud-waste-scan",
+  "slug": "cloud-waste-scan",
+  "name_en": "Orphan Volume, Snapshot & Idle-IP Auditor",
+  "name_zh": "闲置磁盘快照与孤儿资源浪费审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cloud-waste",
+    "orphan-volumes",
+    "stale-snapshots",
+    "idle-ip",
+    "finops",
+    "闲置资源",
+    "孤儿磁盘",
+    "陈旧快照",
+    "成本清理"
+  ],
+  "summary_en": "Audits cloud resource inventory snapshots to detect unattached volumes, aged snapshots, idle static IPs, and zero-traffic load balancers with monthly waste rankings and cleanup plans.",
+  "summary_zh": "审计云资源清册快照，自动识别未挂载磁盘、超期快照、闲置公网 IP 与零流量负载均衡器，输出月度浪费排行与安全清理计划。",
+  "homepage": "https://superai.fan/plugins/cloud-waste-scan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-waste-scan",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-pixel-grid-codec",
+  "slug": "pixel-grid-codec",
+  "name_en": "Pixel Grid & Sprite Codec",
+  "name_zh": "像素网格与精灵编解码工坊",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pixel-art",
+    "bitmap",
+    "svg",
+    "rle",
+    "css",
+    "像素画",
+    "网格编码",
+    "SVG精灵"
+  ],
+  "summary_en": "Pure-Python pixel-art and bitmap icon grid codec that converts ASCII grids to RLE-merged SVG sprites, mirrors/rotates/crops/upscales, compresses rows with RLE, extracts color histograms, and exports CSS box-shadow snippets.",
+  "summary_zh": "纯 Python 像素画与位图图标网格编解码插件，支持 ASCII 网格转 SVG 精灵（可选行合并）、翻转旋转裁剪放大、RLE 游程压缩、色板直方图及 CSS box-shadow 导出。",
+  "homepage": "https://superai.fan/plugins/pixel-grid-codec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/pixel-grid-codec",
+  "zero_trust_verified": true
+}

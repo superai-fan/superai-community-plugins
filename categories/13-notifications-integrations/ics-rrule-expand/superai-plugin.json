@@ -1,0 +1,30 @@
+{
+  "id": "superai-ics-rrule-expand",
+  "slug": "ics-rrule-expand",
+  "name_en": "RFC 5545 RRULE Recurrence Expander Lab",
+  "name_zh": "RFC 5545 重复日程规则展开与冲突引擎",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "icalendar",
+    "rrule",
+    "rfc5545",
+    "recurrence",
+    "重复日程",
+    "规则展开",
+    "日历冲突",
+    "排班通知"
+  ],
+  "summary_en": "Pure-stdlib RFC 5545 RRULE expander supporting FREQ, INTERVAL, BYDAY, BYMONTHDAY, COUNT, UNTIL, and EXDATE rules with window previews and overlap conflict detection.",
+  "summary_zh": "纯标准库 RFC 5545 RRULE 重复日程展开引擎，支持 FREQ、INTERVAL、BYDAY、BYMONTHDAY、COUNT、UNTIL 与 EXDATE 排除，提供窗口预览及重叠冲突检测。",
+  "homepage": "https://superai.fan/plugins/ics-rrule-expand",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/ics-rrule-expand",
+  "zero_trust_verified": true
+}

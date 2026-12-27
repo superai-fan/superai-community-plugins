@@ -1,0 +1,30 @@
+{
+  "id": "superai-digest-card-builder",
+  "slug": "digest-card-builder",
+  "name_en": "Multi-Platform Digest Card Builder",
+  "name_zh": "多平台富文本卡片构建器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "card",
+    "digest",
+    "adaptive-card",
+    "webhook",
+    "富文本卡片",
+    "飞书卡片",
+    "钉钉卡片",
+    "通知模板"
+  ],
+  "summary_en": "Build a unified notification card AST and compile it to Adaptive Card JSON, Block-style JSON, Feishu/DingTalk card JSON, Markdown, and plain text with per-platform truncation and limit audits.",
+  "summary_zh": "构建统一的通知卡片 AST，一键编译为 Adaptive Card、Block 风格 JSON、飞书/钉钉卡片 JSON、Markdown 与纯文本，并执行平台字数截断与合规校验。",
+  "homepage": "https://superai.fan/plugins/digest-card-builder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/digest-card-builder",
+  "zero_trust_verified": true
+}

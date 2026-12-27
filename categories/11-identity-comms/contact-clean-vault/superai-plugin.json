@@ -1,0 +1,30 @@
+{
+  "id": "superai-contact-clean-vault",
+  "slug": "contact-clean-vault",
+  "name_en": "Contact Clean Vault",
+  "name_zh": "联系人清洗与脱敏金库",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "contacts",
+    "vcard",
+    "csv-normalizer",
+    "e164-phone",
+    "deduplication",
+    "pii-masking",
+    "联系人清洗",
+    "隐私脱敏"
+  ],
+  "summary_en": "Offline contact, vCard, and CSV normalizer with E.164 phone and email validation, fuzzy duplicate merging, and PII-masked directory export.",
+  "summary_zh": "离线联系人、vCard 与 CSV 标准化工具，支持 E.164 号码与邮箱校验、模糊去重合并及敏感信息脱敏通讯录导出。",
+  "homepage": "https://superai.fan/plugins/contact-clean-vault",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/contact-clean-vault",
+  "zero_trust_verified": true
+}

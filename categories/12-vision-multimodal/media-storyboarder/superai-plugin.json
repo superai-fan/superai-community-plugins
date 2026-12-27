@@ -1,0 +1,29 @@
+{
+  "id": "superai-media-storyboarder",
+  "slug": "media-storyboarder",
+  "name_en": "Media Storyboarder",
+  "name_zh": "媒体分镜规划器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "storyboard",
+    "video",
+    "script",
+    "pacing",
+    "framing",
+    "分镜",
+    "脚本规划"
+  ],
+  "summary_en": "Parses scripts into structured storyboard shots, computes timing and aspect-ratio framing, estimates pacing metrics, and exports JSON, Markdown, and SVG storyboard grids.",
+  "summary_zh": "将脚本解析为结构化分镜列表，自动计算镜头时长、画幅构图与节奏指标，并导出 JSON、Markdown 与矢量 SVG 分镜网格。",
+  "homepage": "https://superai.fan/plugins/media-storyboarder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/media-storyboarder",
+  "zero_trust_verified": true
+}

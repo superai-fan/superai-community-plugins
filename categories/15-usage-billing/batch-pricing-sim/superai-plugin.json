@@ -1,0 +1,32 @@
+{
+  "id": "superai-batch-pricing-sim",
+  "slug": "batch-pricing-sim",
+  "name_en": "Sync vs Batch LLM Pricing Simulator",
+  "name_zh": "同步与批处理推理计费模拟器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "batch-pricing",
+    "sync-vs-batch",
+    "off-peak",
+    "prompt-caching",
+    "latency-sla",
+    "批处理计费",
+    "推理成本",
+    "错峰折扣",
+    "缓存定价",
+    "盈亏平衡"
+  ],
+  "summary_en": "Compares realtime, batch, cached, and off-peak LLM inference pricing tiers, builds a latency-SLA cost trade-off matrix, and computes break-even workload splits.",
+  "summary_zh": "对比实时、批处理、缓存与错峰推理计费档位，构建时延 SLA 与成本权衡矩阵，并计算最优负载分流与盈亏平衡点。",
+  "homepage": "https://superai.fan/plugins/batch-pricing-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/batch-pricing-sim",
+  "zero_trust_verified": true
+}

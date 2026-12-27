@@ -1,0 +1,31 @@
+{
+  "id": "superai-budget-rollover",
+  "slug": "budget-rollover",
+  "name_en": "Quarterly Credit Pool & Rollover Simulator",
+  "name_zh": "季度预算结转与部门额度调剂模拟器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "budget-rollover",
+    "credit-pool",
+    "reallocation",
+    "finops-planning",
+    "expiry-alerts",
+    "预算结转",
+    "额度调剂",
+    "过期预警",
+    "季度预算"
+  ],
+  "summary_en": "Simulates quarterly AI and cloud budget rollover caps, cross-team credit reallocation transfers, use-it-or-lose-it expiry alerts, and net portfolio utilization KPIs.",
+  "summary_zh": "模拟季度云与 AI 算力预算的结转上限、跨部门额度调剂、到期作废预警及组合净利用率指标，减少预算浪费与超支风险。",
+  "homepage": "https://superai.fan/plugins/budget-rollover",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/budget-rollover",
+  "zero_trust_verified": true
+}

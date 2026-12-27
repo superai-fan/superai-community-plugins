@@ -1,0 +1,30 @@
+{
+  "id": "superai-alert-playbook-map",
+  "slug": "alert-playbook-map",
+  "name_en": "Alert-to-Runbook Link & Coverage Auditor",
+  "name_zh": "告警规则与应急手册覆盖度审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alert",
+    "runbook",
+    "playbook",
+    "coverage",
+    "应急手册",
+    "告警覆盖率",
+    "失效链接",
+    "责任人审计"
+  ],
+  "summary_en": "Cross-check alert rule registries against runbook catalogs to catch missing or broken playbook links, stale review dates, owner mismatches, orphan runbooks, and high-severity coverage gaps.",
+  "summary_zh": "交叉比对告警规则注册表与应急手册目录，识别缺失或失效的手册链接、过期复核日期、责任团队不一致、孤儿手册及高优告警覆盖缺口。",
+  "homepage": "https://superai.fan/plugins/alert-playbook-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/alert-playbook-map",
+  "zero_trust_verified": true
+}

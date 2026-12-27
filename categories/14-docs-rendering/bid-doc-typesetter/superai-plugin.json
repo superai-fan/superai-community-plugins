@@ -1,0 +1,32 @@
+{
+  "id": "superai-bid-doc-typesetter",
+  "slug": "bid-doc-typesetter",
+  "name_en": "Tender & Bid Document Typesetter",
+  "name_zh": "标书精排与合规校验器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bid",
+    "tender",
+    "rfp",
+    "compliance",
+    "typesetting",
+    "html-export",
+    "标书",
+    "投标",
+    "合规校验",
+    "排版渲染"
+  ],
+  "summary_en": "Verify bid and RFP compliance matrices, audit cross-section figure and date consistency, apply hierarchical clause numbering, and render print-ready HTML with an automatic table of contents.",
+  "summary_zh": "校验标书与招标文件响应矩阵、核查跨章节金额与日期一致性，自动生成多级条款编号及可打印 HTML 文档与目录。",
+  "homepage": "https://superai.fan/plugins/bid-doc-typesetter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/bid-doc-typesetter",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-digest-schedule-op",
+  "slug": "digest-schedule-op",
+  "name_en": "Notification Batching & Quiet-Hour Optimizer",
+  "name_zh": "通知聚合发送与免打扰时段优化器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "digest",
+    "batching",
+    "quiet-hours",
+    "notifications",
+    "通知聚合",
+    "免打扰",
+    "时区投递",
+    "频控优化"
+  ],
+  "summary_en": "Batch notifications into scheduled digest windows honoring recipient timezone offsets, quiet-hour policies, critical urgency bypass rules, and daily delivery-volume cap simulations.",
+  "summary_zh": "按接收者时区与免打扰时段将通知聚合至定时摘要窗口，支持高优先级紧急透传规则以及每日投递频控上限仿真。",
+  "homepage": "https://superai.fan/plugins/digest-schedule-op",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/digest-schedule-op",
+  "zero_trust_verified": true
+}

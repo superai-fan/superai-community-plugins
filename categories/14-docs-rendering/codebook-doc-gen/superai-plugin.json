@@ -1,0 +1,32 @@
+{
+  "id": "superai-codebook-doc-gen",
+  "slug": "codebook-doc-gen",
+  "name_en": "Dataset Schema & Data Dictionary Compiler",
+  "name_zh": "数据集字典与字段说明书编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-dictionary",
+    "codebook",
+    "schema-inference",
+    "pii-audit",
+    "csv-jsonl",
+    "html-docs",
+    "数据字典",
+    "字段说明",
+    "隐私检测",
+    "分位数"
+  ],
+  "summary_en": "Infer column types, null rates, cardinality, quantiles, and PII-risk flags from CSV or JSONL samples, then compile bilingual EN/ZH data dictionaries in Markdown or zero-CDN HTML.",
+  "summary_zh": "从 CSV 或 JSONL 样本自动推断字段类型、缺失率、基数、分位数及 PII 隐私风险标识，并编译生成双语 Markdown 或零外链 HTML 数据集字典说明书。",
+  "homepage": "https://superai.fan/plugins/codebook-doc-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/codebook-doc-gen",
+  "zero_trust_verified": true
+}

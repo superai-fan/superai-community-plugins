@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-mime-audit",
+  "slug": "email-mime-audit",
+  "name_en": "Email MIME & Attachment Auditor",
+  "name_zh": "邮件 MIME 与附件安全审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email",
+    "mime",
+    "rfc2045",
+    "attachments",
+    "safety",
+    "邮件结构",
+    "附件安全",
+    "双扩展名"
+  ],
+  "summary_en": "RFC 2045/2046 MIME message structure and attachment safety auditor inspecting multipart trees, text/html balance, risky or double-extension attachments, and RFC 5322 header/line limits.",
+  "summary_zh": "RFC 2045/2046 邮件 MIME 结构与附件安全审计工具，解析多部分树、检查纯文本与 HTML 平衡性、识别危险/双扩展名附件及邮件头行长合规问题。",
+  "homepage": "https://superai.fan/plugins/email-mime-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-mime-audit",
+  "zero_trust_verified": true
+}

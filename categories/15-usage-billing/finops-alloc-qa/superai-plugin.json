@@ -1,0 +1,31 @@
+{
+  "id": "superai-finops-alloc-qa",
+  "slug": "finops-alloc-qa",
+  "name_en": "Unallocated Cloud Spend & Tag Coverage",
+  "name_zh": "未分摊云支出比例与标签覆盖率审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tag-coverage",
+    "unallocated-spend",
+    "cost-allocation",
+    "finops-audit",
+    "chargeback",
+    "标签覆盖率",
+    "未分摊支出",
+    "成本分摊",
+    "账单审计"
+  ],
+  "summary_en": "Audits cloud billing exports to measure cost-weighted tag coverage, unallocated spend ratios, per-tag completeness, and prioritized remediation backlogs by offending service.",
+  "summary_zh": "审计云账单导出明细，量化按金额加权的标签覆盖率、未分摊支出占比与关键标签缺失分布，并输出按服务排序的补标修复清单。",
+  "homepage": "https://superai.fan/plugins/finops-alloc-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/finops-alloc-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-thread-clean",
+  "slug": "email-thread-clean",
+  "name_en": "Email Quote-Stripper & Thread Normalizer",
+  "name_zh": "邮件引用层清洗与会话整理器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email",
+    "thread",
+    "quote-strip",
+    "normalization",
+    "邮件清洗",
+    "引用剥离",
+    "会话整理",
+    "签名过滤"
+  ],
+  "summary_en": "Strip nested reply quotes, mobile signatures, and legal confidentiality footers from raw email text, normalize Re/Fwd subjects, and reconstruct clean chronological threads with compression stats.",
+  "summary_zh": "清洗原始邮件中的多层引用回复、移动端签名与法务免责声明，规范化主题前缀并按时间重构精简会话线程，同时统计压缩率。",
+  "homepage": "https://superai.fan/plugins/email-thread-clean",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/email-thread-clean",
+  "zero_trust_verified": true
+}

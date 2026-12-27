@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-bounce-sim",
+  "slug": "email-bounce-sim",
+  "name_en": "Email Bounce Lifecycle Simulator",
+  "name_zh": "邮件退信抑制生命周期模拟器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email-suppression-list",
+    "bounce-lifecycle",
+    "soft-bounce-retry",
+    "hard-bounce-purge",
+    "complaint-spike-audit",
+    "reactivation-gates",
+    "退信抑制管理",
+    "邮件送达健康"
+  ],
+  "summary_en": "Offline email suppression-list lifecycle simulator that models soft-bounce retries and cooldowns, hard-bounce purges, complaint spikes, cohort classification, and safe reactivation gates.",
+  "summary_zh": "离线邮件退信抑制名单生命周期模拟器，支持软退信重试冷却、硬退信清理、投诉尖峰审计、地址分群统计及安全重新激活门禁评估。",
+  "homepage": "https://superai.fan/plugins/email-bounce-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-bounce-sim",
+  "zero_trust_verified": true
+}

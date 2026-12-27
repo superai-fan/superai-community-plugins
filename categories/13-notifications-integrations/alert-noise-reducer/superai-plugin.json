@@ -1,0 +1,30 @@
+{
+  "id": "superai-alert-noise-reducer",
+  "slug": "alert-noise-reducer",
+  "name_en": "Alert Correlation & Fatigue Reducer",
+  "name_zh": "告警降噪与根因聚合引擎",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alerts",
+    "correlation",
+    "noise-reduction",
+    "silencing",
+    "告警降噪",
+    "根因聚合",
+    "静默规则",
+    "抖动抑制"
+  ],
+  "summary_en": "Reduce on-call alert fatigue by deduplicating duplicates, suppressing flapping alerts, applying maintenance-window silences, correlating alert storms by time and topology, and ranking noisy rules.",
+  "summary_zh": "通过重复告警去重、抖动规则抑制、维护窗口静默、时间与拓扑根因聚合以及高噪规则排行榜，显著降低值班告警疲劳。",
+  "homepage": "https://superai.fan/plugins/alert-noise-reducer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/alert-noise-reducer",
+  "zero_trust_verified": true
+}

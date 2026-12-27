@@ -1,0 +1,30 @@
+{
+  "id": "superai-acl-matrix-planner",
+  "slug": "acl-matrix-planner",
+  "name_en": "ACL & RBAC Matrix Planner",
+  "name_zh": "ACL/RBAC 访问控制规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rbac",
+    "abac",
+    "acl",
+    "least-privilege",
+    "sod",
+    "权限矩阵",
+    "职责分离",
+    "最小权限"
+  ],
+  "summary_en": "Hierarchical RBAC/ABAC access-control matrix analyzer and least-privilege planner with deny-overrides evaluation, redundant/shadowed grant detection, SoD conflict checks, and policy diffs.",
+  "summary_zh": "分层 RBAC/ABAC 访问控制矩阵分析与最小权限规划工具，支持拒绝优先裁决、冗余与遮蔽授权检测、职责分离（SoD）冲突检查、策略差异对比及最小权限收敛建议。",
+  "homepage": "https://superai.fan/plugins/acl-matrix-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/acl-matrix-planner",
+  "zero_trust_verified": true
+}

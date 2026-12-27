@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-broken-ref",
+  "slug": "doc-broken-ref",
+  "name_en": "Multi-File Cross-Ref & Asset Orphan QA",
+  "name_zh": "多文档图片附件孤儿与断链巡检器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docs",
+    "links",
+    "orphan-assets",
+    "cross-reference",
+    "case-sensitivity",
+    "断链巡检",
+    "孤儿资源",
+    "相对路径",
+    "大小写失配",
+    "多文档校验"
+  ],
+  "summary_en": "Inspects multi-file Markdown doc trees and asset inventories to detect broken relative links, unused orphan assets, and case-sensitive filename mismatches.",
+  "summary_zh": "巡检多文件 Markdown 文档树与资源清单，精确识别失效相对链接、孤儿图片附件及 Linux 大小写敏感路径失配问题。",
+  "homepage": "https://superai.fan/plugins/doc-broken-ref",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-broken-ref",
+  "zero_trust_verified": true
+}

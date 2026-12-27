@@ -1,0 +1,30 @@
+{
+  "id": "superai-cron-digest-align",
+  "slug": "cron-digest-align",
+  "name_en": "Cross-Timezone Digest Schedule Alignment Lab",
+  "name_zh": "跨时区简报定时发送对齐与合并分析器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cron",
+    "digest-schedule",
+    "timezone",
+    "quiet-hours",
+    "定时对齐",
+    "跨时区简报",
+    "发送窗口",
+    "合并调度"
+  ],
+  "summary_en": "Aligns daily and weekly notification digest cron schedules across regional timezones offline, checking morning-inbox windows, quiet hours, weekend drops, and burst collisions.",
+  "summary_zh": "离线对齐跨时区每日/每周简报 Cron 调度时间，校验收件箱晨间窗口、免打扰时段、周末发送风险及并发拥堵波峰。",
+  "homepage": "https://superai.fan/plugins/cron-digest-align",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/cron-digest-align",
+  "zero_trust_verified": true
+}

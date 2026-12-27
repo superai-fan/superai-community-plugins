@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-cadence-cap",
+  "slug": "email-cadence-cap",
+  "name_en": "Email Cadence Cap Planner",
+  "name_zh": "邮件发送频次与静默时段规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "frequency-cap",
+    "quiet-hours-planner",
+    "recipient-fatigue",
+    "suppression-check",
+    "send-slot-optimizer",
+    "notification-cadence",
+    "发送频次控制",
+    "免打扰时段规划"
+  ],
+  "summary_en": "Offline notification and outreach frequency-cap planner that enforces daily/weekly send limits, opt-out suppressions, and recipient quiet hours, audits fatigue risk, and picks optimal send slots.",
+  "summary_zh": "离线通知与外发邮件频次控制及静默时段规划器，支持日/周发送上限、退订抑制校验、收件人疲劳度审计、最佳发送窗口选择及 Markdown 报告导出。",
+  "homepage": "https://superai.fan/plugins/email-cadence-cap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/email-cadence-cap",
+  "zero_trust_verified": true
+}

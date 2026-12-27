@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-changelog-diff",
+  "slug": "api-changelog-diff",
+  "name_en": "REST Endpoint & Response Diff Doc Builder",
+  "name_zh": "REST 接口响应差异与迁移指南生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rest-api",
+    "api-diff",
+    "migration-guide",
+    "semver",
+    "breaking-changes",
+    "html-docs",
+    "接口变更",
+    "迁移指南",
+    "破坏性变更",
+    "响应对比"
+  ],
+  "summary_en": "Compare REST endpoint and response contract catalogs to detect breaking field removals and type shifts, recommend SemVer bumps, and generate bilingual migration guides in Markdown or HTML.",
+  "summary_zh": "对比新旧 REST 接口与响应契约目录，检测破坏性字段删除、类型变更与状态码移除，给出 SemVer 升版建议并生成中英文客户迁移指南 Markdown 或零外链 HTML。",
+  "homepage": "https://superai.fan/plugins/api-changelog-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-changelog-diff",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-csv-report-cards",
+  "slug": "csv-report-cards",
+  "name_en": "Row-Per-Card Printable HTML Report Forge",
+  "name_zh": "表格数据转卡片式打印报表引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csv",
+    "html-report",
+    "printable",
+    "cards",
+    "kpi",
+    "卡片报表",
+    "打印视图",
+    "表格转HTML",
+    "分组统计",
+    "零外部依赖"
+  ],
+  "summary_en": "Transforms structured CSV or JSON records into responsive zero-CDN printable HTML summary cards with KPI badges, grouping, and page-break CSS.",
+  "summary_zh": "将结构化 CSV 或 JSON 数据记录转换为响应式零外部依赖卡片式打印 HTML 报表，支持 KPI 徽章、分组渲染与分页样式。",
+  "homepage": "https://superai.fan/plugins/csv-report-cards",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/csv-report-cards",
+  "zero_trust_verified": true
+}

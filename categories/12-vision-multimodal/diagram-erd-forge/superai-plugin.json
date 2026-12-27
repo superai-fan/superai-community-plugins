@@ -1,0 +1,30 @@
+{
+  "id": "superai-diagram-erd-forge",
+  "slug": "diagram-erd-forge",
+  "name_en": "ERD Diagram Forge",
+  "name_zh": "实体关系图与 Schema 分析工坊",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "erd",
+    "schema",
+    "svg",
+    "mermaid",
+    "database-diagram",
+    "实体关系图",
+    "数据库建模",
+    "架构可视化"
+  ],
+  "summary_en": "Pure-Python Entity-Relationship Diagram analyzer and renderer that parses table specs or SQL DDL, checks referential integrity and orphan tables, auto-layouts grids, and emits accessible SVG and Mermaid erDiagram.",
+  "summary_zh": "纯 Python 实体关系图（ERD）分析与生成插件，支持解析表结构规范或 SQL DDL、校验外键引用完整性与孤立表、自动网格布局并输出无障碍 SVG 与 Mermaid erDiagram。",
+  "homepage": "https://superai.fan/plugins/diagram-erd-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/diagram-erd-forge",
+  "zero_trust_verified": true
+}

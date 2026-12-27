@@ -1,0 +1,30 @@
+{
+  "id": "superai-box-layout-solver",
+  "slug": "box-layout-solver",
+  "name_en": "Flex & Grid Box Layout Solver",
+  "name_zh": "Flex/Grid 盒模型约束布局求解器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "flexbox",
+    "css-grid",
+    "layout",
+    "wireframe",
+    "svg",
+    "盒模型布局",
+    "约束求解",
+    "线框图"
+  ],
+  "summary_en": "Pure-Python CSS Flexbox-lite and 2D Grid box-model constraint solver computing resolved rects with grow/shrink/gap/padding/min/max rules, overflow/clipping audits, viewport sweeps, and wireframe SVGs.",
+  "summary_zh": "纯 Python CSS Flexbox/Grid 盒模型约束布局求解插件，支持伸缩权重、间距内边距、最小最大尺寸、溢出与裁剪审计、多视口对比及线框图 SVG 输出。",
+  "homepage": "https://superai.fan/plugins/box-layout-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/box-layout-solver",
+  "zero_trust_verified": true
+}

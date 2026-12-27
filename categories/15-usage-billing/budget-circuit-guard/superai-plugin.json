@@ -1,0 +1,30 @@
+{
+  "id": "superai-budget-circuit-guard",
+  "slug": "budget-circuit-guard",
+  "name_en": "Budget Circuit Guard",
+  "name_zh": "预算熔断守卫",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "budget",
+    "circuit-breaker",
+    "quota",
+    "forecast",
+    "tenant",
+    "downgrade",
+    "预算熔断",
+    "限流降级"
+  ],
+  "summary_en": "Daily, monthly, and per-tenant AI budget tracker with soft-warning, throttle, and hard-trip circuit-breaker states, burn-rate forecasting, and automatic model-downgrade recommendations.",
+  "summary_zh": "支持日/月/租户维度的 AI 预算守卫，内置软告警、限流与硬熔断状态机、消耗速率预测、耗尽倒计时及自动模型降级建议。",
+  "homepage": "https://superai.fan/plugins/budget-circuit-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/budget-circuit-guard",
+  "zero_trust_verified": true
+}

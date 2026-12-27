@@ -1,0 +1,32 @@
+{
+  "id": "superai-cloud-spot-hedge",
+  "slug": "cloud-spot-hedge",
+  "name_en": "Spot vs On-Demand Fallback Cost Modeler",
+  "name_zh": "竞价实例与按需回退成本建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spot-instances",
+    "preemption",
+    "checkpoint-cost",
+    "on-demand-fallback",
+    "risk-adjusted",
+    "竞价实例",
+    "抢占中断",
+    "检查点开销",
+    "按需回退",
+    "风险折算"
+  ],
+  "summary_en": "Models spot-instance preemption rates, checkpoint and restart overhead, and automatic on-demand fallback mixes to compute risk-adjusted effective compute costs and optimal hedge ratios.",
+  "summary_zh": "建模竞价实例抢占中断率、检查点恢复开销与自动按需回退配比，计算经风险折算后的有效算力成本与最优对冲比例。",
+  "homepage": "https://superai.fan/plugins/cloud-spot-hedge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-spot-hedge",
+  "zero_trust_verified": true
+}

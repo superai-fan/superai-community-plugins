@@ -1,0 +1,30 @@
+{
+  "id": "superai-cron-notify-guard",
+  "slug": "cron-notify-guard",
+  "name_en": "Scheduled Job Missed-Heartbeat Watchdog",
+  "name_zh": "定时任务失联心跳与漏跑守卫引擎",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cron",
+    "heartbeat",
+    "watchdog",
+    "monitoring",
+    "定时任务",
+    "心跳守卫",
+    "漏跑告警",
+    "超时重叠"
+  ],
+  "summary_en": "Compare expected 5-field cron schedules against actual job heartbeat logs to detect missed runs, late starts, failures, and overrun overlaps, generating severity-ranked escalation alerts.",
+  "summary_zh": "对比五字段 Cron 预期计划与实际任务心跳日志，自动识别漏跑、延迟启动、失败与运行超时重叠，并生成分级升级告警通知。",
+  "homepage": "https://superai.fan/plugins/cron-notify-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/cron-notify-guard",
+  "zero_trust_verified": true
+}

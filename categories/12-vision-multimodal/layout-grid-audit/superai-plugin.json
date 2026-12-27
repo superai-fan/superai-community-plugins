@@ -1,0 +1,30 @@
+{
+  "id": "superai-layout-grid-audit",
+  "slug": "layout-grid-audit",
+  "name_en": "UI Spacing & Alignment Grid Auditor",
+  "name_zh": "UI 间距网格与对齐偏差审计器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-grid",
+    "spacing",
+    "alignment",
+    "ui-audit",
+    "svg",
+    "网格审计",
+    "对齐检查",
+    "UI规范"
+  ],
+  "summary_en": "Pure-Python UI spacing and alignment grid auditor checking boxes against 4px/8px base grids, detecting sub-pixel values, off-grid sizes, near-miss alignments, inconsistent gutters, overlaps, and snapping fixes.",
+  "summary_zh": "纯 Python UI 间距与对齐网格审计插件，校验元素坐标与尺寸是否符合 4px/8px 基准网格，检测亚像素、对齐微偏、间距不一致与重叠，并输出吸附修正坐标与叠加 SVG。",
+  "homepage": "https://superai.fan/plugins/layout-grid-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/layout-grid-audit",
+  "zero_trust_verified": true
+}

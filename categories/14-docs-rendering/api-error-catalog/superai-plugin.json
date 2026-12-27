@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-error-catalog",
+  "slug": "api-error-catalog",
+  "name_en": "Structured API Error Code & Doc Generator",
+  "name_zh": "接口错误码规范与文档生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "error-codes",
+    "rfc9457",
+    "problem-details",
+    "api-docs",
+    "troubleshooting",
+    "html-docs",
+    "错误码",
+    "接口规范",
+    "排障手册",
+    "双语文档"
+  ],
+  "summary_en": "Validate RFC 9457 Problem Details API error catalogs, detect status and code collisions, generate sample JSON payloads, and render bilingual EN/ZH troubleshooting Markdown or zero-CDN HTML docs.",
+  "summary_zh": "校验符合 RFC 9457 规范的接口错误码目录，检测状态码与错误标识冲突，生成标准 Problem Details 响应示例，并渲染中英文排障 Markdown 或零外链 HTML 文档。",
+  "homepage": "https://superai.fan/plugins/api-error-catalog",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-error-catalog",
+  "zero_trust_verified": true
+}

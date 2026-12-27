@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-error-matrix",
+  "slug": "api-error-matrix",
+  "name_en": "HTTP Status vs Error-Code Coverage Matrix",
+  "name_zh": "HTTP 状态码与业务错误码覆盖矩阵器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openapi",
+    "error-codes",
+    "http-status",
+    "matrix",
+    "api-docs",
+    "错误码矩阵",
+    "HTTP状态码",
+    "重试标记",
+    "契约审计",
+    "接口文档"
+  ],
+  "summary_en": "Audits OpenAPI 3.x specs to verify every operation documents 4xx/5xx error responses, consistent error-envelope schemas, and retryable flags.",
+  "summary_zh": "审计 OpenAPI 3.x 规范中每个端点的 4xx/5xx 错误响应覆盖率、错误信封 Schema 一致性与可重试标记，输出覆盖矩阵报告。",
+  "homepage": "https://superai.fan/plugins/api-error-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-error-matrix",
+  "zero_trust_verified": true
+}

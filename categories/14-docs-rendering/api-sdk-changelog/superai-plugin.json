@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-sdk-changelog",
+  "slug": "api-sdk-changelog",
+  "name_en": "Multi-Language SDK Release Parity Auditor",
+  "name_zh": "多语言 SDK 发版特性对齐审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sdk",
+    "changelog",
+    "parity",
+    "release-audit",
+    "api-docs",
+    "多语言SDK",
+    "发版对齐",
+    "版本漂移",
+    "弃用检测",
+    "更新日志"
+  ],
+  "summary_en": "Compares Python, TypeScript, Go, and Java SDK feature matrices and changelogs to flag lagging endpoints, SemVer drift, and pending deprecations.",
+  "summary_zh": "对比多语言 SDK（Python/TS/Go/Java）的接口特性矩阵与更新日志，自动标记滞后端点、SemVer 版本漂移与待弃用项。",
+  "homepage": "https://superai.fan/plugins/api-sdk-changelog",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-sdk-changelog",
+  "zero_trust_verified": true
+}

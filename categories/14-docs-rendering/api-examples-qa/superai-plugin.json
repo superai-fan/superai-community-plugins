@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-examples-qa",
+  "slug": "api-examples-qa",
+  "name_en": "OpenAPI Request/Response Example Validator",
+  "name_zh": "OpenAPI 请求响应示例与 Schema 一致性校验器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openapi",
+    "json-schema",
+    "examples",
+    "validator",
+    "api-docs",
+    "接口示例",
+    "契约校验",
+    "Schema一致性",
+    "类型漂移",
+    "文档质量"
+  ],
+  "summary_en": "Validates inline JSON request and response examples inside OpenAPI 3.x specs against component schemas, catching type, required-field, and enum drift.",
+  "summary_zh": "校验 OpenAPI 3.x 规范内联的请求与响应 JSON 示例与组件 Schema 的一致性，精准捕获类型、必填字段和枚举漂移。",
+  "homepage": "https://superai.fan/plugins/api-examples-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-examples-qa",
+  "zero_trust_verified": true
+}

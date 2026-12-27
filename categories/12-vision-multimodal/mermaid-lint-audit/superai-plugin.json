@@ -1,0 +1,30 @@
+{
+  "id": "superai-mermaid-lint-audit",
+  "slug": "mermaid-lint-audit",
+  "name_en": "Mermaid Diagram Linter & Auditor",
+  "name_zh": "Mermaid 图表语法审查与指标分析",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mermaid",
+    "diagram",
+    "lint",
+    "flowchart",
+    "architecture",
+    "图表审查",
+    "语法校验",
+    "流程图分析"
+  ],
+  "summary_en": "Pure-Python Mermaid diagram parser, linter, and metrics analyzer validating flowchart, sequence, state, and ER syntax, balanced blocks, label quoting, graph complexity, and safe auto-fixes.",
+  "summary_zh": "纯 Python Mermaid 图表解析、静态检查与复杂度分析插件，支持流程图、时序图、状态图与 ER 图语法校验、块配对、标签引号检查、环路检测及自动修复建议。",
+  "homepage": "https://superai.fan/plugins/mermaid-lint-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/mermaid-lint-audit",
+  "zero_trust_verified": true
+}

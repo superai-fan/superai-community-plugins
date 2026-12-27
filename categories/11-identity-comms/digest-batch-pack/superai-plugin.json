@@ -1,0 +1,30 @@
+{
+  "id": "superai-digest-batch-pack",
+  "slug": "digest-batch-pack",
+  "name_en": "Notification Digest Batcher",
+  "name_zh": "通知聚合与去重打包器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "notifications",
+    "digest",
+    "deduplication",
+    "quiet-hours",
+    "alerts",
+    "通知聚合",
+    "告警去重",
+    "免打扰"
+  ],
+  "summary_en": "Notification digest batcher and deduplication engine collapsing alert bursts, grouping by category/severity/project, enforcing quiet-hours priority bypass, and rendering bilingual digests.",
+  "summary_zh": "通知聚合去重与免打扰打包引擎，支持告警风暴指纹折叠、按项目/类别/级别分组、免打扰时段高优直通及双语 Markdown/纯文本摘要渲染。",
+  "homepage": "https://superai.fan/plugins/digest-batch-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/digest-batch-pack",
+  "zero_trust_verified": true
+}

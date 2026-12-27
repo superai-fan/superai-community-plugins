@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-glossary-diff",
+  "slug": "doc-glossary-diff",
+  "name_en": "Two-Version Project Glossary Differ",
+  "name_zh": "双版本项目术语表变更与重命名对比器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "glossary",
+    "diff",
+    "terminology",
+    "changelog",
+    "documentation",
+    "术语表对比",
+    "词汇演进",
+    "重命名检测",
+    "释义变更",
+    "变更日志"
+  ],
+  "summary_en": "Compares v1 and v2 project glossaries to detect added, removed, redefined, and likely renamed/aliased terms, outputting structured Markdown changelogs.",
+  "summary_zh": "对比双版本项目术语表，识别新增、删除、释义修改与疑似重命名/别名迁移术语，并生成结构化 Markdown 变更日志。",
+  "homepage": "https://superai.fan/plugins/doc-glossary-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-glossary-diff",
+  "zero_trust_verified": true
+}

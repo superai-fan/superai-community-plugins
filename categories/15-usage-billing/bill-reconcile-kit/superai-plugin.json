@@ -1,0 +1,32 @@
+{
+  "id": "superai-bill-reconcile-kit",
+  "slug": "bill-reconcile-kit",
+  "name_en": "Provider Usage vs Invoice Reconciler",
+  "name_zh": "模型账单与用量明细自动对账器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "invoice-reconciliation",
+    "billing-audit",
+    "rate-variance",
+    "duplicate-sku",
+    "finops",
+    "账单对账",
+    "发票核验",
+    "费率偏差",
+    "重复计费",
+    "缺失抵扣"
+  ],
+  "summary_en": "Reconciles raw AI usage logs against vendor invoice line items using exact Decimal arithmetic, flagging rate discrepancies, rounding drift, duplicate SKUs, and missing credits.",
+  "summary_zh": "使用精确 Decimal 算术核对原始模型用量日志与供应商发票明细，识别费率偏差、舍入漂移、重复 SKU 及缺失抵扣项。",
+  "homepage": "https://superai.fan/plugins/bill-reconcile-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/bill-reconcile-kit",
+  "zero_trust_verified": true
+}

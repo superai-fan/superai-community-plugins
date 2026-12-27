@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-version-diff",
+  "slug": "api-version-diff",
+  "name_en": "Multi-Version OpenAPI Matrix & Deprecate",
+  "name_zh": "多版本 OpenAPI 兼容矩阵与废弃追踪器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openapi",
+    "versioning",
+    "deprecation",
+    "compatibility",
+    "migration",
+    "多版本对比",
+    "兼容矩阵",
+    "废弃追踪",
+    "接口迁移",
+    "契约治理"
+  ],
+  "summary_en": "Compares multiple OpenAPI versions (v1/v2/v3) to build endpoint support matrices, track deprecation countdowns, and emit breaking-change migration guides.",
+  "summary_zh": "对比多版本 OpenAPI（v1/v2/v3）规范，生成端点兼容支持矩阵、废弃倒计时追踪表与字段移除迁移指引。",
+  "homepage": "https://superai.fan/plugins/api-version-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-version-diff",
+  "zero_trust_verified": true
+}

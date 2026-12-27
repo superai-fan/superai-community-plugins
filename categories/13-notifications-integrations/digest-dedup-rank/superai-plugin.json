@@ -1,0 +1,30 @@
+{
+  "id": "superai-digest-dedup-rank",
+  "slug": "digest-dedup-rank",
+  "name_en": "Multi-Source Feed Deduper & Priority Rank",
+  "name_zh": "多源资讯订阅去重与权重排序引擎",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "feeds",
+    "dedup",
+    "ranking",
+    "digest",
+    "资讯去重",
+    "权重排序",
+    "多源聚合",
+    "时效衰减"
+  ],
+  "summary_en": "Deduplicate cross-source feed items via URL canonicalization and Jaccard title similarity, rank entries by topic weights and exponential recency decay, and render concise Markdown digests.",
+  "summary_zh": "通过 URL 规范化与标题 Jaccard 相似度对多源资讯条目去重，结合主题权重与指数时效衰减进行排序，并输出精简 Markdown 简报。",
+  "homepage": "https://superai.fan/plugins/digest-dedup-rank",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/digest-dedup-rank",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-digest-cron-plan",
+  "slug": "digest-cron-plan",
+  "name_en": "Digest Cron Planner",
+  "name_zh": "全球摘要定时投递规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "digest-scheduler",
+    "timezone-delivery",
+    "queue-smoothing",
+    "cron-planning",
+    "throughput-bounds",
+    "notification-batching",
+    "摘要定时投递",
+    "队列削峰规划"
+  ],
+  "summary_en": "Offline global notification digest scheduler that aligns per-user timezone delivery windows, smooths hourly queue spikes, estimates worker throughput bounds, audits alignment drift, and renders Markdown plans.",
+  "summary_zh": "离线全球通知摘要定时投递规划器，支持按用户时区对齐发送窗口、平滑整点队列尖峰、估算并发吞吐边界、审计时区偏差及导出 Markdown 调度计划。",
+  "homepage": "https://superai.fan/plugins/digest-cron-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/digest-cron-plan",
+  "zero_trust_verified": true
+}

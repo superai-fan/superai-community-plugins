@@ -1,0 +1,31 @@
+{
+  "id": "superai-cloud-log-cost",
+  "slug": "cloud-log-cost",
+  "name_en": "Observability Log & Metric Ingestion Calc",
+  "name_zh": "可观测性日志与指标采集存储成本测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "observability-cost",
+    "log-ingestion",
+    "metrics-cardinality",
+    "sampling",
+    "finops",
+    "日志成本",
+    "指标基数",
+    "采集存储",
+    "采样降本"
+  ],
+  "summary_en": "Models daily log ingestion, retention storage, high-cardinality metric series, and trace sampling bills while quantifying exact savings from drop rules and tiered archival.",
+  "summary_zh": "测算日志采集量、留存存储、高基数指标时间序列与链路采样账单，精准量化丢弃规则、降采样与冷热分层归档的节省空间。",
+  "homepage": "https://superai.fan/plugins/cloud-log-cost",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-log-cost",
+  "zero_trust_verified": true
+}

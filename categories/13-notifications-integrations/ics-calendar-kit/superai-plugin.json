@@ -1,0 +1,32 @@
+{
+  "id": "superai-ics-calendar-kit",
+  "slug": "ics-calendar-kit",
+  "name_en": "ICS Calendar Kit",
+  "name_zh": "iCalendar 日程工具包",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "icalendar",
+    "rfc-5545",
+    "rrule",
+    "calendar-conflicts",
+    "agenda",
+    "日程解析",
+    "日历导出",
+    "重复规则",
+    "冲突检测",
+    "时区议程"
+  ],
+  "summary_en": "RFC 5545 iCalendar generator and parser with RRULE subset expansion, overlap conflict detection, and timezone-aware agenda export.",
+  "summary_zh": "符合 RFC 5545 的 iCalendar（.ics）生成与解析工具，支持 RRULE 重复规则展开、日程冲突检测及带时区议程导出。",
+  "homepage": "https://superai.fan/plugins/ics-calendar-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/ics-calendar-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-chat-webhook-lint",
+  "slug": "chat-webhook-lint",
+  "name_en": "Chat Bot Payload & Rate-Limit Linter",
+  "name_zh": "群机器人消息载荷与频控体检器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chatbot",
+    "webhook",
+    "rate-limit",
+    "lint",
+    "群机器人",
+    "载荷校验",
+    "频控模拟",
+    "防刷屏"
+  ],
+  "summary_en": "Validate IM bot markdown and card payloads against byte, character, and element quotas, detect mention-storm abuse, simulate rate-limit throttling, and safely split oversized messages.",
+  "summary_zh": "校验群机器人 Markdown 与卡片载荷的字节/字符/元素配额，检测 @all 刷屏滥用，模拟频控限流与排队节奏，并安全分片超长消息。",
+  "homepage": "https://superai.fan/plugins/chat-webhook-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/chat-webhook-lint",
+  "zero_trust_verified": true
+}

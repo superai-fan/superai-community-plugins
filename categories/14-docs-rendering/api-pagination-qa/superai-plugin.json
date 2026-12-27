@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-pagination-qa",
+  "slug": "api-pagination-qa",
+  "name_en": "REST Pagination & Filtering Contract QA",
+  "name_zh": "REST 分页排序与过滤契约规范审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rest-api",
+    "pagination",
+    "filtering",
+    "sorting",
+    "contract-qa",
+    "分页契约",
+    "游标分页",
+    "接口规范",
+    "排序稳定性",
+    "API审计"
+  ],
+  "summary_en": "Validates declarative REST list-endpoint specs for cursor/offset consistency, max-limit bounds, stable tie-breaker sorts, and typed filter definitions.",
+  "summary_zh": "审计 REST 列表接口契约中的游标/偏移分页一致性、最大 limit 边界、稳定二级排序键与过滤参数类型完整性。",
+  "homepage": "https://superai.fan/plugins/api-pagination-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-pagination-qa",
+  "zero_trust_verified": true
+}

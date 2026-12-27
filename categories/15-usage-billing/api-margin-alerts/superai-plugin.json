@@ -1,0 +1,31 @@
+{
+  "id": "superai-api-margin-alerts",
+  "slug": "api-margin-alerts",
+  "name_en": "Per-Customer Gross Margin & Whale Monitor",
+  "name_zh": "单客毛利监控与高消耗大户预警器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gross-margin",
+    "unit-economics",
+    "whale-monitor",
+    "finops",
+    "pricing-alerts",
+    "单客毛利",
+    "大户预警",
+    "成本监控",
+    "利润分析"
+  ],
+  "summary_en": "Computes per-tenant revenue against AI and compute COGS, flags negative-margin accounts, measures Pareto top-10% consumption concentration, and simulates pricing adjustments.",
+  "summary_zh": "核算各租户收入与 AI/算力直接成本，识别负毛利及低毛利账户，量化头部大户消费集中度，并提供调价与限额修复建议。",
+  "homepage": "https://superai.fan/plugins/api-margin-alerts",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/api-margin-alerts",
+  "zero_trust_verified": true
+}

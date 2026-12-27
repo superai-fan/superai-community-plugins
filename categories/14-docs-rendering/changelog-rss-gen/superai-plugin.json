@@ -1,0 +1,32 @@
+{
+  "id": "superai-changelog-rss-gen",
+  "slug": "changelog-rss-gen",
+  "name_en": "Keep-a-Changelog to Atom/JSON Feed Engine",
+  "name_zh": "变更日志转 Atom 与 JSON Feed 编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "atom-feed",
+    "json-feed",
+    "rss",
+    "keep-a-changelog",
+    "release-feed",
+    "订阅源",
+    "变更日志",
+    "版本推送",
+    "格式转换"
+  ],
+  "summary_en": "Parse Keep-a-Changelog Markdown files into valid Atom 1.0 XML and JSON Feed 1.1 release feeds with safe RFC 2606 links, stable entry IDs, and per-category summary counts.",
+  "summary_zh": "解析 Keep-a-Changelog Markdown 变更日志并编译为标准的 Atom 1.0 XML 与 JSON Feed 1.1 订阅源，使用安全 RFC 2606 链接、稳定条目 ID 并输出分类统计。",
+  "homepage": "https://superai.fan/plugins/changelog-rss-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/changelog-rss-gen",
+  "zero_trust_verified": true
+}

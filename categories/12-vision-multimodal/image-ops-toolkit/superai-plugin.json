@@ -1,0 +1,30 @@
+{
+  "id": "superai-image-ops-toolkit",
+  "slug": "image-ops-toolkit",
+  "name_en": "Image Ops Toolkit",
+  "name_zh": "图像操作工具箱",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "image",
+    "bmp",
+    "ppm",
+    "png",
+    "watermark",
+    "图像",
+    "水印",
+    "裁剪"
+  ],
+  "summary_en": "Pure-Python stdlib BMP/PPM/PNG header inspector and uncompressed BMP/PPM pixel processor supporting crop, resize, grayscale, invert, brightness, watermark overlay, and SVG badge export.",
+  "summary_zh": "纯 Python 标准库实现的 BMP/PPM/PNG 头部检测与未压缩 BMP/PPM 像素处理器，支持裁剪、最近邻缩放、灰度化、反色、亮度调整、平铺水印叠加与 SVG 徽章导出。",
+  "homepage": "https://superai.fan/plugins/image-ops-toolkit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/image-ops-toolkit",
+  "zero_trust_verified": true
+}

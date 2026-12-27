@@ -1,0 +1,31 @@
+{
+  "id": "superai-cost-spike-rca",
+  "slug": "cost-spike-rca",
+  "name_en": "Multi-Dimension Spend Variance Bridge",
+  "name_zh": "多维云账单环比波动归因瀑布分析器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "variance-bridge",
+    "cost-spike",
+    "bill-rca",
+    "waterfall-svg",
+    "finops",
+    "账单归因",
+    "波动分析",
+    "瀑布图",
+    "环比差异"
+  ],
+  "summary_en": "Decomposes period-over-period cloud and AI bill variances into price, volume, model-mix, and new/churned tenant effects with reconciliation tables and zero-CDN waterfall SVGs.",
+  "summary_zh": "将多维云与 AI 账单环比波动精确拆解为单价变动、调用量变化、模型结构偏移及新增/流失租户效应，并生成对账瀑布表与零外部依赖 SVG 图。",
+  "homepage": "https://superai.fan/plugins/cost-spike-rca",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cost-spike-rca",
+  "zero_trust_verified": true
+}

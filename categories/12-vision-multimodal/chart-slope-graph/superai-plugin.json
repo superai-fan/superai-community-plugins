@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-slope-graph",
+  "slug": "chart-slope-graph",
+  "name_en": "Slopegraph & Dumbbell Chart SVG",
+  "name_zh": "前后对比斜率图与哑铃图 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slopegraph",
+    "dumbbell-chart",
+    "comparison",
+    "rank-change",
+    "svg",
+    "斜率图",
+    "哑铃图",
+    "前后对比"
+  ],
+  "summary_en": "Pure-Python before-vs-after slopegraph and horizontal dumbbell variance chart SVG generator highlighting rank changes, rank-swap inversions, biggest movers, delta badges, and accessible dark/light themes.",
+  "summary_zh": "纯 Python 前后对比斜率图与水平哑铃差异图 SVG 生成插件，支持排名变化计算、名次反转检测、最大变动高亮、差值标注及无障碍明暗主题 SVG。",
+  "homepage": "https://superai.fan/plugins/chart-slope-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-slope-graph",
+  "zero_trust_verified": true
+}

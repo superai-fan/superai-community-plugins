@@ -1,0 +1,30 @@
+{
+  "id": "superai-color-contrast-kit",
+  "slug": "color-contrast-kit",
+  "name_en": "Color Contrast & Accessibility Kit",
+  "name_zh": "WCAG 色彩对比度与无障碍配色工具",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wcag",
+    "color-contrast",
+    "accessibility",
+    "palette",
+    "colorblind",
+    "色彩对比度",
+    "无障碍配色",
+    "色盲模拟"
+  ],
+  "summary_en": "Pure-Python WCAG 2.1/2.2 color contrast and palette accessibility toolkit supporting hex/rgb/hsl parsing, relative luminance, AA/AAA checks, color-blind simulation, accessible color tuning, and theme token ramps.",
+  "summary_zh": "纯 Python WCAG 2.1/2.2 色彩对比度与无障碍配色插件，支持 hex/rgb/hsl 解析、相对亮度计算、AA/AAA 评级、色盲模拟、自动调色建议及设计系统色阶生成。",
+  "homepage": "https://superai.fan/plugins/color-contrast-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/color-contrast-kit",
+  "zero_trust_verified": true
+}

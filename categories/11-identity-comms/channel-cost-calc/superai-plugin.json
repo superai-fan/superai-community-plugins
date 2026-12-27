@@ -1,0 +1,30 @@
+{
+  "id": "superai-channel-cost-calc",
+  "slug": "channel-cost-calc",
+  "name_en": "Channel Cost Optimizer",
+  "name_zh": "全渠道消息成本与回退优化器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "omnichannel-cost",
+    "messaging-waterfall",
+    "fallback-routing",
+    "delivery-cpa",
+    "sms-email-push",
+    "channel-budget",
+    "全渠道消息成本",
+    "回退路由优化"
+  ],
+  "summary_en": "Offline omnichannel messaging cost and fallback-waterfall optimizer across email, SMS, push, IM, and voice. Models unit rates, delivery success rates, blended cost per delivered message, and failover chains.",
+  "summary_zh": "离线全渠道消息（邮件、短信、推送、即时消息、语音）成本与回退瀑布流优化器，支持单价与送达率建模、混合单条送达成本核算、方案对比及预算预测。",
+  "homepage": "https://superai.fan/plugins/channel-cost-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/channel-cost-calc",
+  "zero_trust_verified": true
+}

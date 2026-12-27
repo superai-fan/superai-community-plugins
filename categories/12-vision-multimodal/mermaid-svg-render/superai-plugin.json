@@ -1,0 +1,29 @@
+{
+  "id": "superai-mermaid-svg-render",
+  "slug": "mermaid-svg-render",
+  "name_en": "Mermaid SVG Renderer",
+  "name_zh": "Mermaid SVG 渲染器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mermaid",
+    "svg",
+    "diagram",
+    "flowchart",
+    "sequence",
+    "流程图",
+    "时序图"
+  ],
+  "summary_en": "Pure-Python Mermaid subset parser and standalone vector SVG renderer supporting flowchart LR/TD and sequence diagrams with automatic layout and light/dark themes.",
+  "summary_zh": "纯 Python 实现的 Mermaid 子集解析器与独立矢量 SVG 渲染器，支持 flowchart LR/TD 流程图与简洁时序图，内置自动布局与明暗主题配色。",
+  "homepage": "https://superai.fan/plugins/mermaid-svg-render",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/mermaid-svg-render",
+  "zero_trust_verified": true
+}

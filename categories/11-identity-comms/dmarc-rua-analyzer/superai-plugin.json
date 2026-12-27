@@ -1,0 +1,30 @@
+{
+  "id": "superai-dmarc-rua-analyzer",
+  "slug": "dmarc-rua-analyzer",
+  "name_en": "DMARC RUA Report Analyzer",
+  "name_zh": "DMARC 聚合报告分析器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dmarc",
+    "rua",
+    "email-security",
+    "xml-report",
+    "spoofing",
+    "聚合报告",
+    "邮件对齐",
+    "防伪造"
+  ],
+  "summary_en": "Offline DMARC aggregate (RUA) XML report parser and auditor computing SPF/DKIM alignment pass rates, ranking sending sources, detecting spoofing anomalies, and assessing p=reject readiness.",
+  "summary_zh": "离线 DMARC 聚合（RUA）XML 报告解析与审计工具，支持 SPF/DKIM 对齐通过率统计、发信源排序、伪造异常识别及升级 p=reject 策略就绪度评估。",
+  "homepage": "https://superai.fan/plugins/dmarc-rua-analyzer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/dmarc-rua-analyzer",
+  "zero_trust_verified": true
+}

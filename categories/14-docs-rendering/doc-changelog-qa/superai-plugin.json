@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-changelog-qa",
+  "slug": "doc-changelog-qa",
+  "name_en": "Keep-a-Changelog Format & Link Auditor",
+  "name_zh": "Keep-a-Changelog 规范与版本日期审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "keep-a-changelog",
+    "semver",
+    "linter",
+    "release-notes",
+    "变更日志审计",
+    "版本顺序",
+    "ISO日期",
+    "对比链接",
+    "规范校验"
+  ],
+  "summary_en": "Validates CHANGELOG.md files for Keep-a-Changelog category taxonomy, ISO dates, descending SemVer order, duplicate versions, and bottom compare links.",
+  "summary_zh": "校验 CHANGELOG.md 是否符合 Keep-a-Changelog 规范，检查分类标题、ISO 日期、SemVer 降序排列、重复版本与底部对比链接完整性。",
+  "homepage": "https://superai.fan/plugins/doc-changelog-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-changelog-qa",
+  "zero_trust_verified": true
+}

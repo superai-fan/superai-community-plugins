@@ -1,0 +1,30 @@
+{
+  "id": "superai-bot-cmd-schema-qa",
+  "slug": "bot-cmd-schema-qa",
+  "name_en": "Slash-Command & Chat Bot Menu Auditor",
+  "name_zh": "斜杠指令与聊天机器人菜单审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slash-command",
+    "chatbot",
+    "schema-audit",
+    "docs",
+    "斜杠指令",
+    "机器人菜单",
+    "别名冲突",
+    "权限分级"
+  ],
+  "summary_en": "Audit chat-bot slash-command schemas for naming rules, argument types, option ordering, duplicate aliases, bilingual help strings, and permission tiers; validate sample invocations and export Markdown docs.",
+  "summary_zh": "审计聊天机器人斜杠指令的命名规范、参数类型、必填排序、别名冲突、双语帮助文案与权限分级，支持模拟解析指令输入并导出 Markdown 参考文档。",
+  "homepage": "https://superai.fan/plugins/bot-cmd-schema-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/bot-cmd-schema-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-credit-ledger-audit",
+  "slug": "credit-ledger-audit",
+  "name_en": "Prepaid Credit & Quota Ledger Auditor",
+  "name_zh": "预付额度账本与对账审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "credit-ledger",
+    "reconciliation",
+    "double-entry",
+    "quota-audit",
+    "billing-integrity",
+    "预付额度",
+    "复式记账",
+    "对账审计",
+    "余额泄漏",
+    "重复扣费"
+  ],
+  "summary_en": "Verifies double-entry prepaid credit ledgers for grant, burn, expiry, and refund invariants, catches negative-balance leaks, detects duplicate transactions, and reconciles balances.",
+  "summary_zh": "校验预付额度复式账本的发放、扣减、过期与退款不变量，识别透支泄漏、重复流水与账实差异，输出对账审计报告。",
+  "homepage": "https://superai.fan/plugins/credit-ledger-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/credit-ledger-audit",
+  "zero_trust_verified": true
+}

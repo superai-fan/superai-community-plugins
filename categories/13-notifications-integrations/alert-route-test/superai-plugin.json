@@ -1,0 +1,30 @@
+{
+  "id": "superai-alert-route-test",
+  "slug": "alert-route-test",
+  "name_en": "Alertmanager-Style Routing Tree Unit Tester",
+  "name_zh": "告警路由树规则单测与命中仿真器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alertmanager",
+    "routing-tree",
+    "unit-test",
+    "labels",
+    "告警路由",
+    "规则单测",
+    "遮蔽检测",
+    "接收组"
+  ],
+  "summary_en": "Evaluate hierarchical label-matching alert routing trees against unit-test assertion suites, simulate continue fan-out, and detect unreachable routes, shadowed matchers, and invalid receivers.",
+  "summary_zh": "针对层级标签匹配告警路由树执行单元测试断言验证，仿真 continue 多路扇出分发，并检测不可达分支、规则遮蔽及非法接收组。",
+  "homepage": "https://superai.fan/plugins/alert-route-test",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/alert-route-test",
+  "zero_trust_verified": true
+}

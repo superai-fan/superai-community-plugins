@@ -1,0 +1,30 @@
+{
+  "id": "superai-palette-color-lab",
+  "slug": "palette-color-lab",
+  "name_en": "Palette & Color Lab",
+  "name_zh": "配色与色彩实验室",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "color",
+    "palette",
+    "wcag",
+    "contrast",
+    "oklch",
+    "配色",
+    "对比度",
+    "色板"
+  ],
+  "summary_en": "Converts colors across HEX, RGB, HSL, and approximate OKLCH, checks WCAG 2.1 AA/AAA contrast ratios, generates harmonic palettes, and exports CSS variables and SVG swatches.",
+  "summary_zh": "支持 HEX/RGB/HSL/OKLCH 近似互转、WCAG 2.1 AA/AAA 对比度检测、互补/类比/三元和谐色板生成，以及 CSS 变量与 SVG 色卡导出。",
+  "homepage": "https://superai.fan/plugins/palette-color-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/palette-color-lab",
+  "zero_trust_verified": true
+}

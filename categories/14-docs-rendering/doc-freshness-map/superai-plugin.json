@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-freshness-map",
+  "slug": "doc-freshness-map",
+  "name_en": "Docs Review-Date & Ownership Decay Map",
+  "name_zh": "技术文档评审到期与维护归属看板",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docs-freshness",
+    "review-date",
+    "ownership",
+    "staleness",
+    "maintenance",
+    "html-dashboard",
+    "文档时效",
+    "评审到期",
+    "归属看板",
+    "刷新计划"
+  ],
+  "summary_en": "Audit documentation review metadata (owner, last_reviewed, ttl_days) to rank stale pages by traffic weight, summarize team ownership decay, build refresh schedules, and render HTML dashboards.",
+  "summary_zh": "审计技术文档评审元数据（负责人、上次评审日与有效期），按访问权重排序过期页面，汇总团队维护衰减度，制定季度刷新排期并渲染零外链 HTML 看板。",
+  "homepage": "https://superai.fan/plugins/doc-freshness-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-freshness-map",
+  "zero_trust_verified": true
+}

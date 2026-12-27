@@ -1,0 +1,30 @@
+{
+  "id": "superai-changelog-broadcast",
+  "slug": "changelog-broadcast",
+  "name_en": "Release Announcement & Multi-Channel Broadcast Builder",
+  "name_zh": "发版公告与多渠道播报生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "release",
+    "broadcast",
+    "rollout",
+    "发版公告",
+    "更新日志",
+    "多渠道播报",
+    "灰度发布"
+  ],
+  "summary_en": "Parse structured or Markdown release notes into executive, developer, and end-user digests, split messages cleanly within platform character limits, and generate rollout CTA broadcast cards.",
+  "summary_zh": "解析结构化或 Markdown 更新日志，生成面向管理层、开发者与终端用户的分众摘要，按平台字数上限智能分片，并输出灰度发布 CTA 播报卡片。",
+  "homepage": "https://superai.fan/plugins/changelog-broadcast",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/changelog-broadcast",
+  "zero_trust_verified": true
+}

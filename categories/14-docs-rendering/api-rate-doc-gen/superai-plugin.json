@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-rate-doc-gen",
+  "slug": "api-rate-doc-gen",
+  "name_en": "API Rate-Limit Policy & Tier Docs Forge",
+  "name_zh": "API 限流档位表与配额说明文档生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rate-limit",
+    "quotas",
+    "api-docs",
+    "tiers",
+    "markdown",
+    "限流文档",
+    "配额档位",
+    "429重试",
+    "响应头",
+    "HTML表格"
+  ],
+  "summary_en": "Compiles declarative API tier and endpoint rate-limit rules (RPM, TPM, burst, headers) into bilingual Markdown/HTML docs and 429 retry examples.",
+  "summary_zh": "将声明式 API 限流与配额规则（RPM/TPM/突发/响应头）编译为双语 Markdown 与零外部依赖 HTML 文档及 429 重试示例。",
+  "homepage": "https://superai.fan/plugins/api-rate-doc-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/api-rate-doc-gen",
+  "zero_trust_verified": true
+}

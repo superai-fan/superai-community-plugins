@@ -1,0 +1,32 @@
+{
+  "id": "superai-embed-cost-planner",
+  "slug": "embed-cost-planner",
+  "name_en": "Vector Embedding & Index Storage Cost Planner",
+  "name_zh": "向量嵌入与索引存储成本规划器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "vector-embedding",
+    "rag-cost",
+    "hnsw-index",
+    "quantization",
+    "index-storage",
+    "向量嵌入",
+    "索引存储",
+    "HNSW显存",
+    "向量量化",
+    "RAG成本"
+  ],
+  "summary_en": "Estimates document chunking, initial and churn re-embedding fees, and HNSW/IVF vector index RAM and disk footprints across dimensions (384-3072) and FP32/INT8/binary quantization.",
+  "summary_zh": "估算文档切片、全量与增量重嵌入费用，以及不同维度（384–3072）与 FP32/INT8/二值量化下的 HNSW/IVF 向量索引内存与磁盘成本。",
+  "homepage": "https://superai.fan/plugins/embed-cost-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/embed-cost-planner",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-alert-slo-mapper",
+  "slug": "alert-slo-mapper",
+  "name_en": "Service Catalog to SLO & Alert Coverage",
+  "name_zh": "服务目录与 SLO 告警覆盖度映射审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slo",
+    "alert-coverage",
+    "service-catalog",
+    "burn-rate",
+    "服务目录",
+    "告警审计",
+    "错误预算",
+    "可观测性"
+  ],
+  "summary_en": "Cross-maps service catalogs, SLO targets, and alert rules offline to flag unmonitored critical services, orphan alerts, missing fast/slow burn-rate tiers, and ownership gaps.",
+  "summary_zh": "离线交叉映射服务目录、SLO 目标与告警规则，识别未监控核心服务、孤儿告警、缺失的快慢烧率分级告警以及值班归属缺口。",
+  "homepage": "https://superai.fan/plugins/alert-slo-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/alert-slo-mapper",
+  "zero_trust_verified": true
+}

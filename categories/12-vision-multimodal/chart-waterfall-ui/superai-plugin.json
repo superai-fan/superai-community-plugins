@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-waterfall-ui",
+  "slug": "chart-waterfall-ui",
+  "name_en": "Waterfall Bridge Chart SVG",
+  "name_zh": "瀑布差异桥图 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "waterfall",
+    "bridge-chart",
+    "variance",
+    "svg",
+    "finance",
+    "瀑布图",
+    "差异分析",
+    "桥图可视化"
+  ],
+  "summary_en": "Pure-Python bridge and waterfall variance chart SVG generator rendering starting anchors, floating positive/negative deltas, subtotals, dashed connectors, reconciliation checks, and ARIA labels.",
+  "summary_zh": "纯 Python 瀑布差异桥图 SVG 生成插件，支持期初柱、正负浮动增量、小计锚点、虚线连接、勾稽校验、驱动因子排行及无障碍明暗主题 SVG 输出。",
+  "homepage": "https://superai.fan/plugins/chart-waterfall-ui",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-waterfall-ui",
+  "zero_trust_verified": true
+}

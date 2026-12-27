@@ -1,0 +1,30 @@
+{
+  "id": "superai-escalation-sim-lab",
+  "slug": "escalation-sim-lab",
+  "name_en": "Incident Paging Load & Burnout Simulator",
+  "name_zh": "值班告警负载与疲劳度模拟器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oncall",
+    "burnout",
+    "escalation",
+    "paging-load",
+    "值班负载",
+    "疲劳度模拟",
+    "升级链仿真",
+    "静默时段"
+  ],
+  "summary_en": "Simulate on-call paging load distributions, quiet-hour violations, escalation-chain acknowledgement latency, and responder burnout risk scores with actionable rotation recommendations.",
+  "summary_zh": "模拟值班告警负载分布、夜间静默时段违例、多级升级链响应时延与值班人员疲劳度风险评分，并给出轮班与降噪优化建议。",
+  "homepage": "https://superai.fan/plugins/escalation-sim-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/escalation-sim-lab",
+  "zero_trust_verified": true
+}

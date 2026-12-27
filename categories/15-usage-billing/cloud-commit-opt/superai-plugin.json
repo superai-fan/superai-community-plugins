@@ -1,0 +1,32 @@
+{
+  "id": "superai-cloud-commit-opt",
+  "slug": "cloud-commit-opt",
+  "name_en": "Reserved vs On-Demand Cloud Commit Advisor",
+  "name_zh": "包年预留与按需算力配比优化器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "reserved-instances",
+    "savings-plan",
+    "cloud-commit",
+    "on-demand",
+    "coverage-optimizer",
+    "预留实例",
+    "包年算力",
+    "按需混合",
+    "承诺覆盖率",
+    "闲置浪费"
+  ],
+  "summary_en": "Optimizes 1-year and 3-year cloud commitment coverage from hourly utilization curves, balancing reserved discounts against idle waste risk and payback breakeven.",
+  "summary_zh": "基于小时级资源利用率曲线求解 1 年/3 年包年预留与按需算力最优配比，权衡折扣收益、闲置浪费风险与回本周期。",
+  "homepage": "https://superai.fan/plugins/cloud-commit-opt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-commit-opt",
+  "zero_trust_verified": true
+}

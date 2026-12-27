@@ -1,0 +1,30 @@
+{
+  "id": "superai-alert-dedup-sim",
+  "slug": "alert-dedup-sim",
+  "name_en": "Alert Storm Aggregation & Cooldown Sim",
+  "name_zh": "告警风暴聚合窗口与冷却抑制模拟器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alert-storm",
+    "deduplication",
+    "cooldown",
+    "grouping-window",
+    "告警风暴",
+    "聚合窗口",
+    "冷却抑制",
+    "降噪模拟"
+  ],
+  "summary_en": "Replays alert burst streams offline comparing grouping windows, cooldown suppression, and re-notify intervals to quantify page-reduction percentages and detection delay trade-offs.",
+  "summary_zh": "离线回放告警风暴事件流，对比聚合等待窗口、冷却抑制期与重复提醒间隔，量化告警降噪比与响应延迟权衡。",
+  "homepage": "https://superai.fan/plugins/alert-dedup-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/alert-dedup-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-cloud-bill-split",
+  "slug": "cloud-bill-split",
+  "name_en": "Shared Kubernetes/Cluster Cost Splitter",
+  "name_zh": "共享集群与多命名空间成本分摊器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kubernetes-cost",
+    "cluster-chargeback",
+    "namespace-split",
+    "idle-overhead",
+    "finops",
+    "共享集群",
+    "成本分摊",
+    "命名空间",
+    "闲置开销"
+  ],
+  "summary_en": "Allocates shared cluster node, storage, and idle-overhead costs across namespaces by CPU and RAM request/usage weights with configurable idle-attribution modes.",
+  "summary_zh": "按 CPU 与内存申请/实耗权重将共享集群节点、存储及闲置开销精确分摊到各命名空间，支持多种闲置成本归因模式。",
+  "homepage": "https://superai.fan/plugins/cloud-bill-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cloud-bill-split",
+  "zero_trust_verified": true
+}

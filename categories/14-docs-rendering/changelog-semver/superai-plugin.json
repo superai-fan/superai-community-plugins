@@ -1,0 +1,32 @@
+{
+  "id": "superai-changelog-semver",
+  "slug": "changelog-semver",
+  "name_en": "SemVer Unreleased-to-Release Promoter",
+  "name_zh": "变更日志未发布段转正式发版晋升器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "semver",
+    "release",
+    "keep-a-changelog",
+    "markdown",
+    "变更日志",
+    "语义化版本",
+    "发版晋升",
+    "未发布段",
+    "对比链接"
+  ],
+  "summary_en": "Validates Keep-a-Changelog [Unreleased] sections, promotes entries into dated SemVer headings, updates RFC 2606 compare links, and recommends version bumps.",
+  "summary_zh": "校验 Keep-a-Changelog 的 [Unreleased] 段落，一键晋升为带日期的 SemVer 正式版本，自动更新 RFC 2606 对比链接并推荐版本号递增。",
+  "homepage": "https://superai.fan/plugins/changelog-semver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/changelog-semver",
+  "zero_trust_verified": true
+}

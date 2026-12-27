@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-pareto-svg",
+  "slug": "chart-pareto-svg",
+  "name_en": "Pareto 80/20 Chart SVG",
+  "name_zh": "帕累托 80/20 图 SVG",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pareto-chart",
+    "80-20-rule",
+    "cumulative-curve",
+    "dual-axis-svg",
+    "帕累托图",
+    "二八法则",
+    "累计占比曲线",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible 80/20 Pareto bar and cumulative-percentage curve SVG generator with dual scales, vital-few threshold highlighting, before/after comparison, and tooltip titles.",
+  "summary_zh": "纯 Python 无障碍 80/20 帕累托柱状与累计百分比曲线 SVG 生成插件，支持双纵轴刻度、关键少数阈值高亮、前后期对比与悬停提示，零外部脚本。",
+  "homepage": "https://superai.fan/plugins/chart-pareto-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/chart-pareto-svg",
+  "zero_trust_verified": true
+}

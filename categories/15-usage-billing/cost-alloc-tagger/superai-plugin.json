@@ -1,0 +1,32 @@
+{
+  "id": "superai-cost-alloc-tagger",
+  "slug": "cost-alloc-tagger",
+  "name_en": "FinOps Cost-Center Allocation & Tag Auditor",
+  "name_zh": "FinOps 成本中心分摊与标签审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cost-allocation",
+    "finops-tagging",
+    "chargeback",
+    "showback",
+    "shared-infra",
+    "成本分摊",
+    "标签审计",
+    "费用归属",
+    "共享成本",
+    "账务治理"
+  ],
+  "summary_en": "Audits cloud and AI usage records for missing team, env, and project tags, enforces allowed tag taxonomies, and proportionally allocates shared infrastructure spend across cost centers.",
+  "summary_zh": "审计云与 AI 用量明细中缺失的 team、env 与 project 标签，校验标签规范枚举，并按权重比例分摊共享基础设施费用至各成本中心。",
+  "homepage": "https://superai.fan/plugins/cost-alloc-tagger",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/cost-alloc-tagger",
+  "zero_trust_verified": true
+}

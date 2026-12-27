@@ -1,0 +1,30 @@
+{
+  "id": "superai-email-deliver-lint",
+  "slug": "email-deliver-lint",
+  "name_en": "Email HTML, SPF/DKIM & Deliverability Linter",
+  "name_zh": "邮件模板与送达率合规体检器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email",
+    "spf",
+    "dmarc",
+    "deliverability",
+    "邮件模板",
+    "送达率",
+    "合规体检",
+    "反垃圾"
+  ],
+  "summary_en": "Audit transactional email HTML for inline styles, dark-mode hints, accessibility, and unsubscribe compliance; validate SPF and DMARC record syntax; and score subject/body spam-trigger risk.",
+  "summary_zh": "审计事务邮件 HTML 的内联样式、深色模式、无障碍 alt 与退订合规性；校验 SPF 与 DMARC 记录语法；并评估标题与正文的反垃圾风控得分。",
+  "homepage": "https://superai.fan/plugins/email-deliver-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/email-deliver-lint",
+  "zero_trust_verified": true
+}
