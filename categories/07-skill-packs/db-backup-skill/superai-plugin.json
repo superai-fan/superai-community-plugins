@@ -1,0 +1,31 @@
+{
+  "id": "superai-db-backup-skill",
+  "slug": "db-backup-skill",
+  "name_en": "Database Backup & PITR Verification Skill",
+  "name_zh": "数据库备份与 PITR 恢复演练技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "db-backup",
+    "pitr-recovery",
+    "wal-archiving",
+    "rpo-rto",
+    "immutable-backup",
+    "restore-drill",
+    "数据库备份",
+    "恢复演练"
+  ],
+  "summary_en": "Database backup, PITR, and restore-verification skill auditing RPO and RTO targets, WAL archiving, immutable copies, restore-drill cadence, and encryption checklists.",
+  "summary_zh": "数据库备份、PITR 与恢复验证技能包：审计 RPO/RTO 目标、WAL 日志归档、不可变防篡改副本、定期恢复演练及备份加密检查表。",
+  "homepage": "https://superai.fan/plugins/db-backup-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/db-backup-skill",
+  "zero_trust_verified": true
+}

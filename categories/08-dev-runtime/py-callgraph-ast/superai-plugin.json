@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-callgraph-ast",
+  "slug": "py-callgraph-ast",
+  "name_en": "Python AST Call-Graph Builder",
+  "name_zh": "Python AST 调用图与递归分析器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "call-graph",
+    "recursion-check",
+    "dead-code",
+    "调用图",
+    "递归检测",
+    "扇入扇出",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST intra-module call-graph builder: maps caller-callee edges, detects direct and mutual recursion, flags uncalled helpers, computes fan-in/fan-out, and exports Mermaid diagrams.",
+  "summary_zh": "纯 Python AST 模块内调用图构建器：解析函数调用关系、检测直接与相互递归、识别未调用辅助函数、计算扇入扇出并导出 Mermaid 流程图。",
+  "homepage": "https://superai.fan/plugins/py-callgraph-ast",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-callgraph-ast",
+  "zero_trust_verified": true
+}

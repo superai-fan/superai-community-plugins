@@ -1,0 +1,31 @@
+{
+  "id": "superai-db-sharding-skill",
+  "slug": "db-sharding-skill",
+  "name_en": "Database Sharding & Partitioning Skill",
+  "name_zh": "数据库分库分表架构设计技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "db-sharding",
+    "partitioning",
+    "shard-key",
+    "hot-shard",
+    "cross-shard-join",
+    "resharding",
+    "分库分表",
+    "水平扩展"
+  ],
+  "summary_en": "Horizontal database sharding and partitioning design skill evaluating shard-key cardinality, hot-shard skew risk, cross-shard joins, resharding plans, and operational checklists.",
+  "summary_zh": "数据库水平分库分表与分区设计技能包：评估分片键基数、热点分片倾斜风险、跨分片连接查询、在线扩缩容方案与运维检查表。",
+  "homepage": "https://superai.fan/plugins/db-sharding-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/db-sharding-skill",
+  "zero_trust_verified": true
+}

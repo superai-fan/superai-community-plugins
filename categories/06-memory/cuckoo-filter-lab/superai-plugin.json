@@ -1,0 +1,30 @@
+{
+  "id": "superai-cuckoo-filter-lab",
+  "slug": "cuckoo-filter-lab",
+  "name_en": "Cuckoo Filter Simulator Lab",
+  "name_zh": "布谷鸟过滤器实验室",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cuckoo-filter",
+    "probabilistic-set",
+    "bloom-comparison",
+    "fingerprint-hash",
+    "delete-support",
+    "布谷鸟过滤器",
+    "概率集合",
+    "误判率"
+  ],
+  "summary_en": "Pure-Python Cuckoo-filter-lite probabilistic set simulator supporting fingerprint insert, lookup, and delete operations, kick-out relocation telemetry, load-factor stress tests, sizing math, and Bloom filter comparisons.",
+  "summary_zh": "纯 Python 布谷鸟过滤器概率集合模拟器，支持指纹插入、查询与删除、踢出重定位统计、负载因子压测、容量规划及与布隆过滤器的误判率对比。",
+  "homepage": "https://superai.fan/plugins/cuckoo-filter-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/cuckoo-filter-lab",
+  "zero_trust_verified": true
+}

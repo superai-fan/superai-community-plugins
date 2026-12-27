@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-custom-audit",
+  "slug": "css-custom-audit",
+  "name_en": "CSS Flex & Mobile Viewport Linter",
+  "name_zh": "CSS Flexbox 与移动端视口审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "flexbox",
+    "mobile-viewport",
+    "responsive-css",
+    "css-lint",
+    "overflow-audit",
+    "弹性布局",
+    "移动端适配",
+    "视口检查"
+  ],
+  "summary_en": "Lint CSS Flexbox layouts and mobile-viewport rules for missing min-width: 0 overflow traps, flex-shrink collapses, rigid px widths, 100vh mobile caveats, and missing wrap controls.",
+  "summary_zh": "离线审计 CSS Flexbox 反模式与移动端视口问题，检测缺失 min-width: 0、flex-shrink 塌缩、固定 px 宽度溢出及 100vh 兼容性风险。",
+  "homepage": "https://superai.fan/plugins/css-custom-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-custom-audit",
+  "zero_trust_verified": true
+}

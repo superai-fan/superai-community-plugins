@@ -1,0 +1,31 @@
+{
+  "id": "superai-dpo-loss-calc",
+  "slug": "dpo-loss-calc",
+  "name_en": "DPO Loss & Margin Calculator",
+  "name_zh": "DPO 偏好损失与边界计算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dpo",
+    "ipo",
+    "simpo",
+    "alignment",
+    "kl-beta",
+    "偏好优化",
+    "奖励边界",
+    "损失计算",
+    "对齐调参"
+  ],
+  "summary_en": "Offline analytical DPO, IPO, and SimPO-lite preference-optimization calculator modeling reward margins, KL-beta sensitivity, label smoothing, gradient weights, and batch preference-pair accuracy.",
+  "summary_zh": "离线 DPO/IPO/SimPO-lite 偏好优化解析计算器，支持计算隐式奖励边界、KL-beta 敏感度、标签平滑、梯度权重与批量偏好对准确率。",
+  "homepage": "https://superai.fan/plugins/dpo-loss-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/dpo-loss-calc",
+  "zero_trust_verified": true
+}

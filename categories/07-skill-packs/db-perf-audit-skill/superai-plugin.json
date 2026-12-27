@@ -1,0 +1,31 @@
+{
+  "id": "superai-db-perf-audit-skill",
+  "slug": "db-perf-audit-skill",
+  "name_en": "DB Performance Audit Skill",
+  "name_zh": "数据库性能评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "database",
+    "performance",
+    "indexing",
+    "n-plus-one",
+    "query-audit",
+    "数据库优化",
+    "索引评审",
+    "慢查询治理"
+  ],
+  "summary_en": "Database performance review skill: guide indexing, N+1, pagination, pooling, vacuum, and locking checklists; audit query hygiene; score compliance; prioritize bottlenecks; and output optimization action plans.",
+  "summary_zh": "数据库性能评审技能包：覆盖索引、N+1、分页、连接池、VACUUM 与锁等待检查清单，审计 SQL 卫生度、评估合规得分、排序瓶颈并生成优化行动计划。",
+  "homepage": "https://superai.fan/plugins/db-perf-audit-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/db-perf-audit-skill",
+  "zero_trust_verified": true
+}

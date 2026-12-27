@@ -1,0 +1,32 @@
+{
+  "id": "superai-dead-code-py-audit",
+  "slug": "dead-code-py-audit",
+  "name_en": "Python Dead Code Auditor",
+  "name_zh": "Python 死代码与未引用符号审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dead-code",
+    "ast",
+    "unused-symbols",
+    "unreachable",
+    "builtins",
+    "refactoring",
+    "死代码",
+    "未引用符号",
+    "不可达代码",
+    "静态审计"
+  ],
+  "summary_en": "Pure-Python AST dead-code auditor detecting unused private functions/classes/variables/args, unreachable statements after return/raise, shadowed builtins, and empty stubs across multi-file source maps.",
+  "summary_zh": "纯 Python AST 死代码审计插件，跨多文件检测未引用私有函数/类/变量/参数、return/raise 后的不可达语句、内置名称遮蔽与空存根实现。",
+  "homepage": "https://superai.fan/plugins/dead-code-py-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/dead-code-py-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-api-mock-sandbox",
+  "slug": "api-mock-sandbox",
+  "name_en": "API Mock Sandbox",
+  "name_zh": "离线 API Mock 沙箱引擎",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mock",
+    "api",
+    "http",
+    "routes",
+    "fixture",
+    "latency",
+    "接口模拟",
+    "测试沙箱"
+  ],
+  "summary_en": "Offline declarative HTTP API mock route matcher, path-parameter extractor, fixture response template engine, and latency/status rule simulator.",
+  "summary_zh": "离线声明式 HTTP API Mock 路由匹配器、路径参数提取器、响应模板渲染引擎及延迟/状态码规则模拟器（零网络套接字）。",
+  "homepage": "https://superai.fan/plugins/api-mock-sandbox",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/api-mock-sandbox",
+  "zero_trust_verified": true
+}

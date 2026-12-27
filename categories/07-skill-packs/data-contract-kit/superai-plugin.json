@@ -1,0 +1,31 @@
+{
+  "id": "superai-data-contract-kit",
+  "slug": "data-contract-kit",
+  "name_en": "Data Contract Skill Kit",
+  "name_zh": "数据契约技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-contract",
+    "schema-evolution",
+    "data-quality",
+    "slo",
+    "governance",
+    "数据契约",
+    "Schema演进",
+    "数据质量"
+  ],
+  "summary_en": "Data contract authoring and evolution skill: define producer/consumer schemas and freshness/completeness/uniqueness SLOs, detect breaking schema changes, score maturity, and render YAML/Markdown specs.",
+  "summary_zh": "数据契约编写与演进技能包：定义生产/消费方 Schema 及新鲜度/完整性/唯一性 SLO，检测破坏性变更，评估契约成熟度并生成 YAML/Markdown 规范。",
+  "homepage": "https://superai.fan/plugins/data-contract-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/data-contract-kit",
+  "zero_trust_verified": true
+}

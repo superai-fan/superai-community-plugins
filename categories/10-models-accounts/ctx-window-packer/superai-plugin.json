@@ -1,0 +1,30 @@
+{
+  "id": "superai-ctx-window-packer",
+  "slug": "ctx-window-packer",
+  "name_en": "Context Window Packer",
+  "name_zh": "上下文窗口装填器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "context-window",
+    "token-budget",
+    "knapsack",
+    "rag-packing",
+    "prompt-assembly",
+    "上下文管理",
+    "Token预算",
+    "片段装填"
+  ],
+  "summary_en": "Greedy and knapsack-style context window packer that allocates system, instructions, retrieved chunks, tools, and messages under strict token budgets with dependency checks.",
+  "summary_zh": "贪心与背包式上下文窗口装填引擎，在严格 Token 预算与输出预留空间下按优先级、依赖关系及分区上限装填系统指令、检索片段、工具定义与对话消息。",
+  "homepage": "https://superai.fan/plugins/ctx-window-packer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/ctx-window-packer",
+  "zero_trust_verified": true
+}

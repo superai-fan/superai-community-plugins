@@ -1,0 +1,30 @@
+{
+  "id": "superai-bookmark-smart-dedup",
+  "slug": "bookmark-smart-dedup",
+  "name_en": "Bookmark Smart Dedup",
+  "name_zh": "书签智能去重与分类",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bookmark-dedup",
+    "url-canonicalize",
+    "netscape-html",
+    "auto-categorize",
+    "书签去重",
+    "链接规范化",
+    "书签自动分类",
+    "书签导出"
+  ],
+  "summary_en": "Netscape HTML and JSON bookmark parser featuring URL canonicalization (stripping UTM/tracking params), duplicate merging, domain-based auto-categorization, and clean export.",
+  "summary_zh": "支持 Netscape HTML 与 JSON 格式的书签解析器，具备 URL 规范化（剥离追踪参数）、重复项合并、按域名自动分类及多格式导出能力。",
+  "homepage": "https://superai.fan/plugins/bookmark-smart-dedup",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/bookmark-smart-dedup",
+  "zero_trust_verified": true
+}

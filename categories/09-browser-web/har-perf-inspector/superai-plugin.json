@@ -1,0 +1,30 @@
+{
+  "id": "superai-har-perf-inspector",
+  "slug": "har-perf-inspector",
+  "name_en": "HAR Performance Inspector",
+  "name_zh": "HAR 性能分析器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "har",
+    "performance",
+    "waterfall",
+    "ttfb",
+    "web-perf",
+    "浏览器性能",
+    "HAR分析",
+    "请求瀑布图"
+  ],
+  "summary_en": "Offline HAR 1.2 analyzer for timing waterfalls, MIME resource breakdowns, slow TTFB, uncached or duplicate requests, large payloads, and capture regression diffs.",
+  "summary_zh": "离线 HAR 1.2 性能分析插件，支持请求瀑布图、MIME 资源占比、慢 TTFB 与未缓存检测、重复请求与大体积载荷识别及双抓包回归对比。",
+  "homepage": "https://superai.fan/plugins/har-perf-inspector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/har-perf-inspector",
+  "zero_trust_verified": true
+}

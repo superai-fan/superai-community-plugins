@@ -1,0 +1,30 @@
+{
+  "id": "superai-log-stream-analyzer",
+  "slug": "log-stream-analyzer",
+  "name_en": "Log Stream Analyzer",
+  "name_zh": "日志流分析与异常聚合器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "logs",
+    "syslog",
+    "jsonl",
+    "stack-trace",
+    "anomaly",
+    "日志分析",
+    "异常检测",
+    "堆栈聚合"
+  ],
+  "summary_en": "Structured JSON/syslog/plain log parser with level/error frequency stats, stack-trace grouper, spike anomaly detector, and highlighted summary renderer.",
+  "summary_zh": "支持 JSON/Syslog/纯文本的结构化日志解析器，提供级别与错误频次统计、堆栈异常聚合、峰值突变检测及高亮摘要渲染。",
+  "homepage": "https://superai.fan/plugins/log-stream-analyzer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/log-stream-analyzer",
+  "zero_trust_verified": true
+}

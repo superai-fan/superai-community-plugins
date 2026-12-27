@@ -1,0 +1,31 @@
+{
+  "id": "superai-data-lake-skill",
+  "slug": "data-lake-skill",
+  "name_en": "Lakehouse & Data-Lake Design Skill",
+  "name_zh": "数据湖仓表设计评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-lake",
+    "lakehouse",
+    "medallion-zones",
+    "file-compaction",
+    "time-travel",
+    "pii-governance",
+    "数据湖仓",
+    "表设计评审"
+  ],
+  "summary_en": "Lakehouse and data-lake table design skill auditing Bronze/Silver/Gold zones, file sizing, compaction and Z-ordering, time-travel retention, PII governance, and storage cost checks.",
+  "summary_zh": "数据湖仓（Lakehouse）表设计评审技能包：审计 Bronze/Silver/Gold 分层、文件大小与合并、Z-Order 聚簇、时间旅行保留期、PII 治理及存储成本估算。",
+  "homepage": "https://superai.fan/plugins/data-lake-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/data-lake-skill",
+  "zero_trust_verified": true
+}

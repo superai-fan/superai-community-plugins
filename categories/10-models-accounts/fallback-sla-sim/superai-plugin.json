@@ -1,0 +1,30 @@
+{
+  "id": "superai-fallback-sla-sim",
+  "slug": "fallback-sla-sim",
+  "name_en": "LLM Failover SLA Simulator",
+  "name_zh": "多模型容灾 SLA 计算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla",
+    "availability",
+    "failover",
+    "multi-provider",
+    "latency-bounds",
+    "可用性计算",
+    "容灾回退",
+    "限流溢出"
+  ],
+  "summary_en": "Analytical multi-provider LLM availability and failover calculator computing series/parallel nines, tail latency bounds, cost-under-failover, and optimal traffic splits.",
+  "summary_zh": "解析式多模型可用性与容灾计算器，无需蒙特卡洛即可计算串并联可用性“几个九”、尾延迟上界、故障切换成本、限流溢出比例及最优分流权重。",
+  "homepage": "https://superai.fan/plugins/fallback-sla-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/fallback-sla-sim",
+  "zero_trust_verified": true
+}

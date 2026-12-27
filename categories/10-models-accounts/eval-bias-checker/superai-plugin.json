@@ -1,0 +1,31 @@
+{
+  "id": "superai-eval-bias-checker",
+  "slug": "eval-bias-checker",
+  "name_en": "Eval Bias Checker",
+  "name_zh": "评测偏差审计器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eval-bias",
+    "position-bias",
+    "verbosity-bias",
+    "self-preference",
+    "calibration",
+    "评测偏差",
+    "位置偏置",
+    "长度偏好",
+    "自偏好检测"
+  ],
+  "summary_en": "Offline LLM evaluation suite bias auditor detecting position-swap flip rate, verbosity/length bias correlation, self-preference deltas, refusal skew, and confidence calibration gaps.",
+  "summary_zh": "离线 LLM 评测集偏差审计器，检测位置交换翻转率、长度/啰嗦偏好相关性、裁判自偏好差值、拒答倾斜与置信度校准误差。",
+  "homepage": "https://superai.fan/plugins/eval-bias-checker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/eval-bias-checker",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-docker-compose-board",
+  "slug": "docker-compose-board",
+  "name_en": "Docker Compose Board",
+  "name_zh": "容器编排拓扑看板",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docker",
+    "compose",
+    "container",
+    "topology",
+    "mermaid",
+    "security-lint",
+    "容器编排",
+    "拓扑看板"
+  ],
+  "summary_en": "Offline container compose manifest parser with dependency graph, port/volume collision detector, security linter, and ASCII/Mermaid topology board.",
+  "summary_zh": "离线容器编排清单解析器，支持依赖图拓扑排序、端口与卷冲突检测、安全规则检查及 ASCII/Mermaid 拓扑看板渲染。",
+  "homepage": "https://superai.fan/plugins/docker-compose-board",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/docker-compose-board",
+  "zero_trust_verified": true
+}

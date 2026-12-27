@@ -1,0 +1,31 @@
+{
+  "id": "superai-billing-arch-skill",
+  "slug": "billing-arch-skill",
+  "name_en": "SaaS Billing & Ledger Design Skill",
+  "name_zh": "SaaS 计量计费与账本架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "saas-billing",
+    "usage-metering",
+    "double-entry-ledger",
+    "proration",
+    "idempotent-billing",
+    "reconciliation",
+    "计费架构",
+    "复式账本"
+  ],
+  "summary_en": "SaaS metering and idempotent-ledger billing review skill auditing double-entry invariants, usage aggregation, integer-cent proration, tax hooks, and reconciliation checklists.",
+  "summary_zh": "SaaS 用量计量与幂等账本计费评审技能包：审计复式记账不变量、用量聚合、按天精确比例折算（Proration）、税务挂钩与对账检查表。",
+  "homepage": "https://superai.fan/plugins/billing-arch-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/billing-arch-skill",
+  "zero_trust_verified": true
+}

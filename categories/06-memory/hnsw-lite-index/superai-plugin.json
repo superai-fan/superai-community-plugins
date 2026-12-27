@@ -1,0 +1,30 @@
+{
+  "id": "superai-hnsw-lite-index",
+  "slug": "hnsw-lite-index",
+  "name_en": "HNSW Lite Index",
+  "name_zh": "轻量分层近似近邻索引器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "ann",
+    "hnsw",
+    "vectors",
+    "proximity-graph",
+    "近似近邻",
+    "向量索引",
+    "召回调优"
+  ],
+  "summary_en": "Pure-Python layered proximity-graph ANN index (HNSW/NSW-lite) supporting cosine and L2 float vector insertion/search, tunable neighbor degree M and ef_search, index stats, and Recall@K benchmarking against exact scan.",
+  "summary_zh": "纯 Python 轻量分层邻近图近似近邻索引器 (HNSW/NSW-lite)，支持余弦与 L2 向量建图检索、度数 M 与搜索宽度 ef_search 调优、图结构统计及相对精确扫描的 Recall@K 基准。",
+  "homepage": "https://superai.fan/plugins/hnsw-lite-index",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/hnsw-lite-index",
+  "zero_trust_verified": true
+}

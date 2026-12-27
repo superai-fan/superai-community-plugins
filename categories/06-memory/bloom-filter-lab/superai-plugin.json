@@ -1,0 +1,30 @@
+{
+  "id": "superai-bloom-filter-lab",
+  "slug": "bloom-filter-lab",
+  "name_en": "Bloom Filter Lab",
+  "name_zh": "布隆与计数布隆过滤器实验器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "bloom-filter",
+    "probabilistic",
+    "membership",
+    "dedup",
+    "布隆过滤器",
+    "成员检测",
+    "误判率"
+  ],
+  "summary_en": "Pure-Python Bloom and Counting-Bloom filter toolkit computing optimal bit-array size m and hash count k for a target false-positive rate, supporting insert/delete/query, empirical FP measurement, and capacity headroom estimation.",
+  "summary_zh": "纯 Python 布隆与计数布隆过滤器工具包，按目标误判率计算最优位数组长度 m 与哈希数 k，支持插入、删除、查询、实测误判率与容量余量评估。",
+  "homepage": "https://superai.fan/plugins/bloom-filter-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/bloom-filter-lab",
+  "zero_trust_verified": true
+}

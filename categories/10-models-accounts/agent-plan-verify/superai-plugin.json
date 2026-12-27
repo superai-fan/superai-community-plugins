@@ -1,0 +1,31 @@
+{
+  "id": "superai-agent-plan-verify",
+  "slug": "agent-plan-verify",
+  "name_en": "Agent Plan DAG Verifier",
+  "name_zh": "智能体计划 DAG 校验器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-plan",
+    "preconditions",
+    "dag-verify",
+    "rollback",
+    "goal-coverage",
+    "计划校验",
+    "前置条件",
+    "回滚覆盖",
+    "预算约束"
+  ],
+  "summary_en": "Offline pre-execution agent task-plan DAG verifier checking goal coverage, precondition/effect state chaining, dependency cycles, missing rollback handlers on side effects, and budget bounds.",
+  "summary_zh": "离线执行前智能体任务计划 DAG 校验器，检查目标覆盖率、前置条件与效果状态链、依赖环路、副作用步骤回滚缺失以及成本/时长预算上限。",
+  "homepage": "https://superai.fan/plugins/agent-plan-verify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-plan-verify",
+  "zero_trust_verified": true
+}

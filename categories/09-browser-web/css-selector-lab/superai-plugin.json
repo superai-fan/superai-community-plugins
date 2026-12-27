@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-selector-lab",
+  "slug": "css-selector-lab",
+  "name_en": "CSS Selector Lab",
+  "name_zh": "CSS 选择器实验室",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css",
+    "selector",
+    "specificity",
+    "dom-match",
+    "cascade",
+    "选择器解析",
+    "权重计算",
+    "样式审计"
+  ],
+  "summary_en": "Pure-Python CSS selector parser, specificity calculator, HTML-subset DOM matcher, stylesheet auditor for duplicates or unused rules, and cascade winner resolver.",
+  "summary_zh": "纯 Python CSS 选择器解析器，支持权重计算、HTML 子集节点匹配、重复/未使用/过度限定审计及层叠优先级冲突裁决。",
+  "homepage": "https://superai.fan/plugins/css-selector-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-selector-lab",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "superai-context-pin-vault",
+  "slug": "context-pin-vault",
+  "name_en": "Context Pin Vault",
+  "name_zh": "置顶上下文保险库",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "context-packing",
+    "pinned-facts",
+    "token-budget",
+    "scoped-memory",
+    "priority",
+    "置顶事实",
+    "上下文打包"
+  ],
+  "summary_en": "Scoped global/project pinned facts vault with priority ordering and token-budget context packer.",
+  "summary_zh": "支持全局与项目作用域的置顶事实保险库，提供优先级排序与 Token 预算上下文打包。",
+  "homepage": "https://superai.fan/plugins/context-pin-vault",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/context-pin-vault",
+  "zero_trust_verified": true
+}

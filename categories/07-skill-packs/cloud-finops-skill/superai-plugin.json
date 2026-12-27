@@ -1,0 +1,31 @@
+{
+  "id": "superai-cloud-finops-skill",
+  "slug": "cloud-finops-skill",
+  "name_en": "Cloud FinOps Review Skill",
+  "name_zh": "云成本 FinOps 评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "finops",
+    "cloud-cost",
+    "rightsizing",
+    "savings-plan",
+    "tagging",
+    "云成本治理",
+    "FinOps评审",
+    "资源降本"
+  ],
+  "summary_en": "Cloud FinOps cost-optimization review skill: audit rightsizing, idle assets, egress, storage tiering, commitment coverage, and tagging hygiene; calculate projected savings; and emit executive FinOps memos.",
+  "summary_zh": "云成本 FinOps 优化评审技能包：审计规格缩容、闲置资产、出口流量、存储分层、承诺覆盖率与标签治理，测算预期节省并输出管理层 FinOps 备忘录。",
+  "homepage": "https://superai.fan/plugins/cloud-finops-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/cloud-finops-skill",
+  "zero_trust_verified": true
+}

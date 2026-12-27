@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-grid-auditor",
+  "slug": "css-grid-auditor",
+  "name_en": "CSS Grid Layout Auditor",
+  "name_zh": "CSS 网格布局审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-grid",
+    "layout",
+    "grid-areas",
+    "responsive",
+    "minmax",
+    "网格布局",
+    "区域校验",
+    "重叠检测"
+  ],
+  "summary_en": "Offline CSS Grid layout parser and validator checking grid-template-areas rectangularity, track units, minmax/auto-fit traps, and explicit cell overlaps.",
+  "summary_zh": "离线 CSS Grid 网格布局解析与校验插件，检查 grid-template-areas 矩形性、轨道单位、minmax/auto-fit 陷阱与显式单元重叠。",
+  "homepage": "https://superai.fan/plugins/css-grid-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-grid-auditor",
+  "zero_trust_verified": true
+}

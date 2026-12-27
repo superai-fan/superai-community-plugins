@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-assert-quality",
+  "slug": "py-assert-quality",
+  "name_en": "Python Test Assertion Quality Linter",
+  "name_zh": "Python 测试断言质量审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-testing",
+    "pytest-lint",
+    "assertion-quality",
+    "ast-analysis",
+    "断言质量",
+    "单测审计",
+    "静态分析",
+    "测试规范"
+  ],
+  "summary_en": "Pure-Python AST test-assertion quality linter: detects assert True, tautologies, bare truthiness checks, missing pytest.raises(match=...), float equality traps, and zero-assert test functions.",
+  "summary_zh": "纯 Python AST 测试断言质量审计器：检测 assert True、恒真式、弱真值断言、缺少 match 的 pytest.raises、浮点相等陷阱以及无断言测试函数。",
+  "homepage": "https://superai.fan/plugins/py-assert-quality",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-assert-quality",
+  "zero_trust_verified": true
+}

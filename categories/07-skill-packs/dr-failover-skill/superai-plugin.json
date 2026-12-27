@@ -1,0 +1,31 @@
+{
+  "id": "superai-dr-failover-skill",
+  "slug": "dr-failover-skill",
+  "name_en": "DR Failover Runbook Skill",
+  "name_zh": "容灾切换演练技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "disaster-recovery",
+    "rto-rpo",
+    "failover",
+    "backup-audit",
+    "dr-drill",
+    "容灾切换",
+    "容灾目标",
+    "备份演练"
+  ],
+  "summary_en": "Disaster Recovery (DR) RTO/RPO runbook and failover-drill skill: validate backup integrity cadence, split-brain guards, DNS TTL readiness, RTO/RPO compliance, and post-drill gap scoring.",
+  "summary_zh": "灾难恢复（DR）RTO/RPO 手册与切换演练技能包：校验备份频率与完整性、防脑裂保护、DNS TTL 就绪度、RTO/RPO 达标情况及演练缺口评分。",
+  "homepage": "https://superai.fan/plugins/dr-failover-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/dr-failover-skill",
+  "zero_trust_verified": true
+}

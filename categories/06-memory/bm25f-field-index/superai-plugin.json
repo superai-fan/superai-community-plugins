@@ -1,0 +1,30 @@
+{
+  "id": "superai-bm25f-field-index",
+  "slug": "bm25f-field-index",
+  "name_en": "BM25F Multi-Field Search Index",
+  "name_zh": "BM25F多字段加权索引",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bm25f",
+    "multi-field-search",
+    "field-boosting",
+    "score-explain",
+    "memory-retrieval",
+    "多字段检索",
+    "权重调优",
+    "相关性排序"
+  ],
+  "summary_en": "Pure-Python multi-field BM25F weighted memory search engine with EN+CJK bigram tokenization, per-field saturation and length normalization, term-by-field score explanations, weight sweeps, and flat BM25 comparisons.",
+  "summary_zh": "纯 Python 多字段 BM25F 加权记忆搜索引擎，支持中英文双语与二元分词、分字段长度归一化与饱和控制、词项级得分拆解、字段权重调优及与扁平 BM25 的对比。",
+  "homepage": "https://superai.fan/plugins/bm25f-field-index",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/bm25f-field-index",
+  "zero_trust_verified": true
+}

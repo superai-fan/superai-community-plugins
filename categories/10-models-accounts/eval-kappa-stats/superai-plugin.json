@@ -1,0 +1,31 @@
+{
+  "id": "superai-eval-kappa-stats",
+  "slug": "eval-kappa-stats",
+  "name_en": "Eval Kappa Stats",
+  "name_zh": "多标注者一致性统计器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cohen-kappa",
+    "fleiss-kappa",
+    "krippendorff",
+    "spearman",
+    "llm-judge",
+    "一致性统计",
+    "标注信度",
+    "仲裁队列",
+    "评测校准"
+  ],
+  "summary_en": "Offline multi-annotator LLM-as-Judge agreement toolkit computing Cohen's kappa, Fleiss' kappa, Krippendorff's alpha-lite, Spearman rank correlation, and low-agreement adjudication queues.",
+  "summary_zh": "离线多标注者 LLM 裁判一致性统计工具，支持计算 Cohen's Kappa、Fleiss' Kappa、Krippendorff's Alpha-lite、Spearman 秩相关并生成低一致仲裁队列。",
+  "homepage": "https://superai.fan/plugins/eval-kappa-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/eval-kappa-stats",
+  "zero_trust_verified": true
+}

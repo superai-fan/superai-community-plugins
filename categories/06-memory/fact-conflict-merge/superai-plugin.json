@@ -1,0 +1,30 @@
+{
+  "id": "superai-fact-conflict-merge",
+  "slug": "fact-conflict-merge",
+  "name_en": "Fact Conflict Merge",
+  "name_zh": "记忆事实冲突消解器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "facts",
+    "conflict-resolution",
+    "knowledge-graph",
+    "dedup",
+    "记忆消解",
+    "事实冲突",
+    "知识合并"
+  ],
+  "summary_en": "Memory fact contradiction detector and reconciler that normalizes SPO triples, detects direct value conflicts, temporal supersession, duplicate aliases, and mutually exclusive predicates, then merges with full audit trails.",
+  "summary_zh": "记忆事实冲突检测与消解插件，支持 SPO 三元组归一化、别名去重、直接值冲突、时间覆盖与互斥谓词检测，提供多种合并策略并输出规范化事实与审计记录。",
+  "homepage": "https://superai.fan/plugins/fact-conflict-merge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/fact-conflict-merge",
+  "zero_trust_verified": true
+}

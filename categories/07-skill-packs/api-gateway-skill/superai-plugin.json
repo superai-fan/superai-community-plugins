@@ -1,0 +1,31 @@
+{
+  "id": "superai-api-gateway-skill",
+  "slug": "api-gateway-skill",
+  "name_en": "API Gateway & BFF Design-Review Skill",
+  "name_zh": "API 网关与 BFF 架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-gateway",
+    "bff-pattern",
+    "rate-limiting",
+    "cors-audit",
+    "circuit-breaker",
+    "auth-offloading",
+    "网关评审",
+    "限流熔断"
+  ],
+  "summary_en": "API gateway and BFF design-review skill auditing auth offloading, rate limits, API versioning, circuit breakers, CORS safety, and distributed tracing propagation checklists.",
+  "summary_zh": "API 网关与 BFF 设计评审技能包：审计鉴权卸载、限流配额、版本路由、熔断超时、CORS 安全配置以及分布式链路追踪透传检查表。",
+  "homepage": "https://superai.fan/plugins/api-gateway-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/api-gateway-skill",
+  "zero_trust_verified": true
+}

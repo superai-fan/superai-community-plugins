@@ -1,0 +1,31 @@
+{
+  "id": "superai-cache-inval-skill",
+  "slug": "cache-inval-skill",
+  "name_en": "Distributed Cache Invalidation Skill",
+  "name_zh": "分布式缓存架构与失效评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "distributed-cache",
+    "cache-invalidation",
+    "thundering-herd",
+    "negative-caching",
+    "ttl-jitter",
+    "key-versioning",
+    "缓存失效",
+    "防穿透击穿"
+  ],
+  "summary_en": "Distributed caching architecture review skill auditing cache-aside, write-through, and write-behind patterns, thundering-herd locks, negative caching, TTL jitter, and key versioning.",
+  "summary_zh": "分布式缓存与失效架构评审技能包：审计旁路缓存/通写/异步回写模式、惊群锁保护、负缓存防穿透、TTL 抖动、键版本治理与内存容量估算。",
+  "homepage": "https://superai.fan/plugins/cache-inval-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/cache-inval-skill",
+  "zero_trust_verified": true
+}

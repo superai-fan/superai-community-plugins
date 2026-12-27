@@ -1,0 +1,30 @@
+{
+  "id": "superai-cookie-samesite-lab",
+  "slug": "cookie-samesite-lab",
+  "name_en": "Cookie & SameSite Lab",
+  "name_zh": "Cookie 与 SameSite 安全实验室",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cookie",
+    "set-cookie",
+    "samesite",
+    "http-security",
+    "csrf",
+    "Cookie审计",
+    "SameSite模拟",
+    "响应头加固"
+  ],
+  "summary_en": "Offline HTTP Set-Cookie parser, security auditor, SameSite cross-site simulator, cookie-jar replay engine, and hardened header generator for web apps.",
+  "summary_zh": "离线 HTTP Set-Cookie 解析与安全审计插件，支持 __Host-/__Secure- 前缀校验、SameSite 跨站发送模拟、Cookie Jar 回放及加固响应头生成。",
+  "homepage": "https://superai.fan/plugins/cookie-samesite-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/cookie-samesite-lab",
+  "zero_trust_verified": true
+}

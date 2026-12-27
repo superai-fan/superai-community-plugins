@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-aria-grid",
+  "slug": "html-aria-grid",
+  "name_en": "HTML ARIA Widget Auditor",
+  "name_zh": "HTML ARIA 复合组件审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-widgets",
+    "accessibility",
+    "tablist",
+    "combobox",
+    "data-grid",
+    "无障碍审计",
+    "复合组件",
+    "焦点管理"
+  ],
+  "summary_en": "Audit HTML/ARIA complex widgets (grid, tablist, tree, combobox, listbox, menu) for required roles, ownership, state attributes, label references, and roving-tabindex focus contracts.",
+  "summary_zh": "离线审计 HTML/ARIA 复合组件（grid、tablist、tree、combobox、listbox、menu）的必需子角色、状态属性、标签引用与键盘焦点契约。",
+  "homepage": "https://superai.fan/plugins/html-aria-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-aria-grid",
+  "zero_trust_verified": true
+}

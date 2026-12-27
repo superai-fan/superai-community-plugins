@@ -1,0 +1,30 @@
+{
+  "id": "superai-graph-community-iq",
+  "slug": "graph-community-iq",
+  "name_en": "Graph Community IQ",
+  "name_zh": "知识图谱社区发现分析器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "knowledge-graph",
+    "community-detection",
+    "label-propagation",
+    "modularity",
+    "社区发现",
+    "图谱聚类",
+    "模块度"
+  ],
+  "summary_en": "Pure-Python graph community detection toolkit using deterministic Label Propagation and modularity scoring to partition entities into cohesive clusters, surface inter-community bridge edges, and summarize cluster structure.",
+  "summary_zh": "纯 Python 知识图谱社区发现工具包，采用确定性标签传播与模块度评分将实体划分为高内聚簇，识别跨社区桥接边并输出集群结构摘要。",
+  "homepage": "https://superai.fan/plugins/graph-community-iq",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/graph-community-iq",
+  "zero_trust_verified": true
+}

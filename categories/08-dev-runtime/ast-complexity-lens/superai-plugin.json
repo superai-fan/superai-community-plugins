@@ -1,0 +1,32 @@
+{
+  "id": "superai-ast-complexity-lens",
+  "slug": "ast-complexity-lens",
+  "name_en": "AST Complexity Lens",
+  "name_zh": "AST 代码复杂度透视仪",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ast",
+    "complexity",
+    "refactoring",
+    "code-quality",
+    "halstead",
+    "cohesion",
+    "复杂度分析",
+    "代码质量",
+    "静态检查",
+    "重构建议"
+  ],
+  "summary_en": "Pure-Python AST analyzer measuring cyclomatic complexity, cognitive nesting depth, Halstead-lite metrics, dead branches, unused imports, class cohesion, and refactor hotspots.",
+  "summary_zh": "纯 Python AST 代码质量分析插件，离线计算圈复杂度、认知嵌套深度、Halstead-lite 指标、死分支、未使用导入、类内聚度与重构热点排名。",
+  "homepage": "https://superai.fan/plugins/ast-complexity-lens",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/ast-complexity-lens",
+  "zero_trust_verified": true
+}

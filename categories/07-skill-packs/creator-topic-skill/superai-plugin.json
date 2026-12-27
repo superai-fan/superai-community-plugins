@@ -1,0 +1,32 @@
+{
+  "id": "superai-creator-topic-skill",
+  "slug": "creator-topic-skill",
+  "name_en": "Creator Topic & Calendar Skill",
+  "name_zh": "自媒体选题与排期技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "creator-topics",
+    "headline-scorer",
+    "content-calendar",
+    "platform-adapter",
+    "self-media",
+    "自媒体选题",
+    "标题评分",
+    "内容排期",
+    "跨平台改写"
+  ],
+  "summary_en": "Self-media creator skill for topic matrix generation, hook and headline scoring, weekly content calendar planning, and cross-platform format adaptation.",
+  "summary_zh": "自媒体内容创作技能包，支持选题矩阵生成、开头钩子与标题评分、周度发布排期与跨平台格式适配。",
+  "homepage": "https://superai.fan/plugins/creator-topic-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/creator-topic-skill",
+  "zero_trust_verified": true
+}

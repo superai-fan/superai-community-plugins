@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-tok-compiler",
+  "slug": "css-tok-compiler",
+  "name_en": "Design Token Compiler (DTCG-lite)",
+  "name_zh": "设计令牌编译器 (DTCG-lite)",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "dtcg",
+    "css-variables",
+    "sass",
+    "theme-diff",
+    "设计令牌",
+    "主题编译",
+    "样式变量"
+  ],
+  "summary_en": "Compile W3C DTCG-lite design-token JSON into CSS custom properties, Sass variables, and ES modules, resolving nested aliases, flagging circular refs, diffing themes, and checking contrast.",
+  "summary_zh": "离线将 W3C DTCG-lite 设计令牌 JSON 编译为 CSS 变量、Sass 变量与 JS 导出，支持别名解析、循环引用检测、主题对比与对比度审计。",
+  "homepage": "https://superai.fan/plugins/css-tok-compiler",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-tok-compiler",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-chaos-drill-skill",
+  "slug": "chaos-drill-skill",
+  "name_en": "Chaos Game-Day Skill",
+  "name_zh": "混沌演练技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chaos-engineering",
+    "game-day",
+    "resilience",
+    "fault-injection",
+    "sre",
+    "混沌演练",
+    "韧性测试",
+    "故障注入"
+  ],
+  "summary_en": "Resilience and chaos game-day planning skill: define steady-state hypotheses, blast-radius guards, abort triggers, and fault scenarios; validate safety gates; score drill results; and render Markdown game-day sheets.",
+  "summary_zh": "韧性与混沌演练规划技能包：定义稳态假设、爆炸半径防护、终止触发器与故障场景，校验安全门禁、评估演练得分并生成 Markdown 演练手册。",
+  "homepage": "https://superai.fan/plugins/chaos-drill-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/chaos-drill-skill",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-bm25-hybrid-recall",
+  "slug": "bm25-hybrid-recall",
+  "name_en": "BM25 Hybrid Recall",
+  "name_zh": "BM25 混合记忆检索器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "bm25",
+    "hybrid-search",
+    "rrf",
+    "cjk",
+    "recall",
+    "记忆检索",
+    "混合召回"
+  ],
+  "summary_en": "Pure-Python BM25, char n-gram, and tag-boosted hybrid memory retriever with EN+CJK bigram tokenization, Reciprocal Rank Fusion, recency decay, score explanations, and Recall@K/MRR evaluation.",
+  "summary_zh": "纯 Python 混合记忆检索插件，支持中英文双语分词、BM25 与字符 n-gram 及标签加权的 RRF 融合排序、时间衰减、分数解释和 Recall@K/MRR 离线评估。",
+  "homepage": "https://superai.fan/plugins/bm25-hybrid-recall",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/bm25-hybrid-recall",
+  "zero_trust_verified": true
+}

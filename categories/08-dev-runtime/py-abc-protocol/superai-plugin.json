@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-abc-protocol",
+  "slug": "py-abc-protocol",
+  "name_en": "Python ABC & Override Auditor",
+  "name_zh": "Python 抽象基类与重写审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "abc-check",
+    "liskov-lsp",
+    "override-lint",
+    "抽象基类",
+    "方法重写",
+    "里氏替换",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST ABC, @abstractmethod, and @override checker: validates subclass completeness, detects Liskov signature narrowing/extra required params, and flags invalid @override targets.",
+  "summary_zh": "纯 Python AST ABC/@abstractmethod/@override 契约检查器：验证子类抽象方法实现完整性、检测破坏里氏替换原则的签名变更及无效 @override 标记。",
+  "homepage": "https://superai.fan/plugins/py-abc-protocol",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-abc-protocol",
+  "zero_trust_verified": true
+}

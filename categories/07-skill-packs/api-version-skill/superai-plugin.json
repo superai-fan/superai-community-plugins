@@ -1,0 +1,31 @@
+{
+  "id": "superai-api-version-skill",
+  "slug": "api-version-skill",
+  "name_en": "API Deprecation & Sunset Skill",
+  "name_zh": "API 弃用与下线技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-versioning",
+    "deprecation",
+    "sunset",
+    "rfc-8594",
+    "migration",
+    "API弃用",
+    "版本下线",
+    "兼容迁移"
+  ],
+  "summary_en": "API deprecation and sunsetting lifecycle skill: generate RFC 8594 Sunset and Deprecation headers, plan compatibility windows, audit consumer impact, build migration checklists, and render bilingual announcements.",
+  "summary_zh": "API 弃用与下线全生命周期技能包：生成 RFC 8594 Sunset/Deprecation 响应头、规划兼容窗口、评估调用方影响、生成迁移清单并输出中英双语下线公告。",
+  "homepage": "https://superai.fan/plugins/api-version-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/api-version-skill",
+  "zero_trust_verified": true
+}

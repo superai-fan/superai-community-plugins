@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-layers-audit",
+  "slug": "css-layers-audit",
+  "name_en": "CSS @layer Cascade Auditor",
+  "name_zh": "CSS @layer 级联层审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-layers",
+    "cascade",
+    "specificity",
+    "important",
+    "css-audit",
+    "级联层",
+    "层叠顺序",
+    "样式架构"
+  ],
+  "summary_en": "Audit CSS @layer order declarations, cascade-layer blocks, unlayered-style leaks that beat layered rules, !important inversions, and duplicate layer names with refactor guidance.",
+  "summary_zh": "离线审计 CSS @layer 层序声明、级联层块、未分层样式覆盖泄漏与 !important 反转风险，并给出重构计划。",
+  "homepage": "https://superai.fan/plugins/css-layers-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-layers-audit",
+  "zero_trust_verified": true
+}

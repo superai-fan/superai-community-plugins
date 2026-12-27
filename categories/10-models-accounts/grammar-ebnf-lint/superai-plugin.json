@@ -1,0 +1,30 @@
+{
+  "id": "superai-grammar-ebnf-lint",
+  "slug": "grammar-ebnf-lint",
+  "name_en": "EBNF/GBNF Grammar Linter",
+  "name_zh": "受限解码文法检查器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ebnf",
+    "gbnf",
+    "constrained-decoding",
+    "grammar-lint",
+    "left-recursion",
+    "文法检查",
+    "受限解码",
+    "左递归检测"
+  ],
+  "summary_en": "Offline constrained-decoding EBNF/GBNF grammar validator detecting undefined nonterminals, unreachable rules, left recursion, unbounded repetitions, and emitting sample strings.",
+  "summary_zh": "离线受限解码 EBNF/GBNF 文法检查器，解析产生式并检测未定义非终结符、不可达规则、直接/间接左递归及无界重复陷阱，同时生成合法样例字符串。",
+  "homepage": "https://superai.fan/plugins/grammar-ebnf-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/grammar-ebnf-lint",
+  "zero_trust_verified": true
+}

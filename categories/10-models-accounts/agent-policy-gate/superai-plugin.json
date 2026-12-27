@@ -1,0 +1,30 @@
+{
+  "id": "superai-agent-policy-gate",
+  "slug": "agent-policy-gate",
+  "name_en": "Agent Tool Policy Firewall",
+  "name_zh": "智能体工具调用策略网关",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "policy-gate",
+    "tool-firewall",
+    "allowlist",
+    "rate-limit",
+    "agent-safety",
+    "策略网关",
+    "白名单管控",
+    "确认拦截"
+  ],
+  "summary_en": "Pre-execution agent tool-call policy firewall enforcing tool and argument allowlists, rate caps, destructive-op confirmations, dry-run verdicts, and structured audit logs.",
+  "summary_zh": "执行前智能体工具调用策略防火墙，强制校验工具与参数白名单、频率上限、破坏性操作二次确认，支持预演判定与结构化审计日志。",
+  "homepage": "https://superai.fan/plugins/agent-policy-gate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-policy-gate",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-form-a11y-checker",
+  "slug": "form-a11y-checker",
+  "name_en": "HTML Form Accessibility Checker",
+  "name_zh": "HTML 表单无障碍检查器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "accessibility",
+    "a11y",
+    "html-form",
+    "wcag",
+    "ux",
+    "表单无障碍",
+    "标签关联",
+    "输入体验"
+  ],
+  "summary_en": "Offline HTML form accessibility and UX auditor checking label linkage, duplicate IDs, autocomplete, aria-describedby, button types, inputmode, and fieldset grouping.",
+  "summary_zh": "离线 HTML 表单无障碍与 UX 审计插件，检查 label 关联、重复 ID、autocomplete、aria-describedby、按钮类型、inputmode 与分组结构。",
+  "homepage": "https://superai.fan/plugins/form-a11y-checker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/form-a11y-checker",
+  "zero_trust_verified": true
+}

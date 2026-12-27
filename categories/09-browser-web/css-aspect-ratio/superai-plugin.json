@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-aspect-ratio",
+  "slug": "css-aspect-ratio",
+  "name_en": "CSS Aspect-Ratio & CLS Auditor",
+  "name_zh": "CSS 宽高比与 CLS 风险审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aspect-ratio",
+    "cls",
+    "core-web-vitals",
+    "intrinsic-sizing",
+    "responsive-media",
+    "宽高比",
+    "布局偏移",
+    "响应式媒体"
+  ],
+  "summary_en": "Audit HTML media elements (img/video/iframe) and CSS aspect-ratio rules for missing intrinsic dimensions, Cumulative Layout Shift (CLS) risks, invalid ratios, and box-reservation fixes.",
+  "summary_zh": "离线审计 HTML 媒体元素与 CSS aspect-ratio 规则，识别缺失固有尺寸、CLS 布局偏移风险与异常比例并生成占位修复方案。",
+  "homepage": "https://superai.fan/plugins/css-aspect-ratio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-aspect-ratio",
+  "zero_trust_verified": true
+}

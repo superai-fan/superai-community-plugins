@@ -1,0 +1,31 @@
+{
+  "id": "superai-data-mesh-skill",
+  "slug": "data-mesh-skill",
+  "name_en": "Data Mesh Governance Skill",
+  "name_zh": "数据网格治理技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-mesh",
+    "data-product",
+    "governance",
+    "domain-ownership",
+    "data-sla",
+    "数据网格",
+    "数据产品",
+    "域治理"
+  ],
+  "summary_en": "Data-product governance and domain-ownership design skill: validate producer contracts, freshness and completeness SLAs, catalog metadata, PII tiers, and readiness scorecards.",
+  "summary_zh": "数据产品治理与域权属设计技能包：校验生产方契约、新鲜度与完整性 SLA、目录元数据、PII 分级与数据网格就绪度评分卡。",
+  "homepage": "https://superai.fan/plugins/data-mesh-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/data-mesh-skill",
+  "zero_trust_verified": true
+}

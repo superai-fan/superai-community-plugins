@@ -1,0 +1,31 @@
+{
+  "id": "superai-agent-memory-gc",
+  "slug": "agent-memory-gc",
+  "name_en": "Agent Memory GC Planner",
+  "name_zh": "智能体记忆垃圾回收器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory-gc",
+    "compaction",
+    "eviction",
+    "recency",
+    "agent-memory",
+    "记忆回收",
+    "上下文压缩",
+    "引用保留",
+    "预算治理"
+  ],
+  "summary_en": "Offline agent session-memory garbage collector and compaction planner that scores items by recency, citation count, goal link, and token size under strict context budgets.",
+  "summary_zh": "离线智能体会话记忆垃圾回收与压缩规划器，综合时效衰减、引用频次、目标关联度与 Token 体积在严格预算下决定保留、摘要或淘汰。",
+  "homepage": "https://superai.fan/plugins/agent-memory-gc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-memory-gc",
+  "zero_trust_verified": true
+}

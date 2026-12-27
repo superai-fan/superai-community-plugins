@@ -1,0 +1,31 @@
+{
+  "id": "superai-capacity-plan-kit",
+  "slug": "capacity-plan-kit",
+  "name_en": "Capacity Planning Skill Kit",
+  "name_zh": "容量规划技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "capacity-planning",
+    "forecasting",
+    "qps",
+    "headroom",
+    "n-plus-one",
+    "容量规划",
+    "冗余余量",
+    "增长预测"
+  ],
+  "summary_en": "Traffic and storage capacity planning skill: forecast QPS, storage, and bandwidth growth under linear or compound scenarios; compute N+1 redundancy headroom; flag exhaustion dates; and emit capacity memos.",
+  "summary_zh": "流量与存储容量规划技能包：按线性或复合增长模型预测 QPS、存储与带宽趋势，计算 N+1 冗余余量，预警耗尽日期并输出 Markdown 容量规划备忘录。",
+  "homepage": "https://superai.fan/plugins/capacity-plan-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/capacity-plan-kit",
+  "zero_trust_verified": true
+}

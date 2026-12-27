@@ -1,0 +1,31 @@
+{
+  "id": "superai-accessibility-skill",
+  "slug": "accessibility-skill",
+  "name_en": "WCAG Accessibility Review Skill",
+  "name_zh": "无障碍 WCAG 评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "accessibility",
+    "wcag",
+    "keyboard-nav",
+    "screen-reader",
+    "contrast",
+    "无障碍评审",
+    "键盘导航",
+    "对比度检查"
+  ],
+  "summary_en": "WCAG 2.2 AA/AAA product and engineering review skill: guide keyboard navigation, screen-reader semantics, color contrast, reduced motion, reflow, and focus-visible audits with remediation plans.",
+  "summary_zh": "WCAG 2.2 AA/AAA 产品与研发无障碍评审技能包：覆盖键盘导航、读屏语义、颜色对比度、减少动画、重排布局与焦点可见性审计及整改计划。",
+  "homepage": "https://superai.fan/plugins/accessibility-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/accessibility-skill",
+  "zero_trust_verified": true
+}

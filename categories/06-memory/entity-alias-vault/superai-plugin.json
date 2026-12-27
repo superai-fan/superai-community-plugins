@@ -1,0 +1,30 @@
+{
+  "id": "superai-entity-alias-vault",
+  "slug": "entity-alias-vault",
+  "name_en": "Entity Alias Vault",
+  "name_zh": "实体规范化与别名解析库",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "entity-resolution",
+    "aliases",
+    "fuzzy-match",
+    "dedup",
+    "实体消歧",
+    "别名合并",
+    "规范化索引"
+  ],
+  "summary_en": "Entity canonicalization and alias resolution engine featuring Jaro-Winkler, Levenshtein, and token-Jaccard fuzzy clustering, deterministic canonical ID assignment, collision detection, merge/split operations, and lookup index export.",
+  "summary_zh": "实体规范化与别名解析插件，支持 Jaro-Winkler、Levenshtein 与词元 Jaccard 模糊聚类、确定性规范 ID 分配、别名冲突检测、合并/拆分操作及查询索引导出。",
+  "homepage": "https://superai.fan/plugins/entity-alias-vault",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/entity-alias-vault",
+  "zero_trust_verified": true
+}

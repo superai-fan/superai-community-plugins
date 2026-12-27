@@ -1,0 +1,31 @@
+{
+  "id": "superai-data-privacy-kit",
+  "slug": "data-privacy-kit",
+  "name_en": "Privacy-by-Design Engineering Review Kit",
+  "name_zh": "默认隐私工程评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "privacy-by-design",
+    "data-minimization",
+    "purpose-limitation",
+    "consent-audit",
+    "encryption-defaults",
+    "deletion-pipeline",
+    "隐私设计",
+    "数据最小化"
+  ],
+  "summary_en": "Privacy-by-design engineering review skill auditing data minimization, purpose limitation, consent records, encryption defaults, and automated deletion verification checklists.",
+  "summary_zh": "默认隐私（Privacy-by-Design）工程评审技能包：审计数据最小化、目的限定、授权记录、默认加密配置与自动化删除验证清单。",
+  "homepage": "https://superai.fan/plugins/data-privacy-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/data-privacy-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-feed-atom-studio",
+  "slug": "feed-atom-studio",
+  "name_en": "Feed & Atom Studio",
+  "name_zh": "RSS/Atom 订阅源工作室",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rss",
+    "atom",
+    "json-feed",
+    "syndication",
+    "feed-validator",
+    "订阅解析",
+    "RSS转换",
+    "源去重"
+  ],
+  "summary_en": "Offline RSS 2.0, Atom 1.0, and JSON Feed 1.1 parser, validator, format converter, filter, and deduplicating merger with XSS-risk HTML snippet detection.",
+  "summary_zh": "离线 RSS 2.0、Atom 1.0 与 JSON Feed 1.1 解析、校验、互转、筛选与去重合并插件，支持缺失 GUID、异常日期与危险 HTML 片段检测。",
+  "homepage": "https://superai.fan/plugins/feed-atom-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/feed-atom-studio",
+  "zero_trust_verified": true
+}

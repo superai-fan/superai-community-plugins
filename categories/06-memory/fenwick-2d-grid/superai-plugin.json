@@ -1,0 +1,30 @@
+{
+  "id": "superai-fenwick-2d-grid",
+  "slug": "fenwick-2d-grid",
+  "name_en": "2D Fenwick Prefix Grid",
+  "name_zh": "二维树状数组前缀网格",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fenwick-2d",
+    "binary-indexed-tree",
+    "prefix-sum-matrix",
+    "submatrix-sum",
+    "coordinate-compress",
+    "二维树状数组",
+    "子矩阵求和",
+    "热点窗口"
+  ],
+  "summary_en": "Pure-Python 2D Binary Indexed Tree (Fenwick) and coordinate-compressed sparse prefix-sum matrix supporting point updates, O(log R * log C) sub-rectangle sum/density queries, hot-window mining, and benchmarks.",
+  "summary_zh": "纯 Python 二维树状数组（Fenwick/BIT）与坐标压缩稀疏前缀和矩阵，支持单点更新、对数级子矩形求和与密度查询、热点窗口挖掘及复杂度对比基准。",
+  "homepage": "https://superai.fan/plugins/fenwick-2d-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/fenwick-2d-grid",
+  "zero_trust_verified": true
+}

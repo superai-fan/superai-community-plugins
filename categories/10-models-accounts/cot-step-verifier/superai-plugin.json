@@ -1,0 +1,30 @@
+{
+  "id": "superai-cot-step-verifier",
+  "slug": "cot-step-verifier",
+  "name_en": "Reasoning Step Verifier",
+  "name_zh": "推理步骤一致性核验器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "reasoning-audit",
+    "step-verifier",
+    "arithmetic-check",
+    "calibration",
+    "premise-check",
+    "推理核验",
+    "算术校验",
+    "置信度校准"
+  ],
+  "summary_en": "Structured reasoning-trace step auditor checking safe arithmetic equations, unit consistency, circular duplicate steps, premise references, missing conclusions, and calibration.",
+  "summary_zh": "结构化推理步骤核验器，支持安全算术等式核对、单位一致性检查、循环重复步骤识别、前提引用校验、缺失结论检测与置信度校准分析。",
+  "homepage": "https://superai.fan/plugins/cot-step-verifier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/cot-step-verifier",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-b-tree-page-sim",
+  "slug": "b-tree-page-sim",
+  "name_en": "B+-Tree vs LSM Storage Simulator",
+  "name_zh": "B+树与LSM存储模拟器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "btree-simulator",
+    "lsm-compaction",
+    "write-amplification",
+    "read-amplification",
+    "storage-engine",
+    "B+树",
+    "LSM树",
+    "读写放大"
+  ],
+  "summary_en": "Pure-Python B+-tree versus LSM-tree storage engine simulator modeling real page splits, leveled and tiered compaction, write/read/space amplification, parameter sweeps, and workload-driven tuning recommendations.",
+  "summary_zh": "纯 Python B+ 树与 LSM 树存储引擎模拟器，支持页分裂模拟、分层与分级合并、写/读/空间放大分析、参数扫描与基于负载特征的选型调优建议。",
+  "homepage": "https://superai.fan/plugins/b-tree-page-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/b-tree-page-sim",
+  "zero_trust_verified": true
+}

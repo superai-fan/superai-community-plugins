@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-var-token-lab",
+  "slug": "css-var-token-lab",
+  "name_en": "CSS Design Token Graph Auditor",
+  "name_zh": "CSS 变量与设计令牌审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-variables",
+    "design-tokens",
+    "theming",
+    "dark-mode",
+    "cycle-detection",
+    "CSS变量",
+    "设计令牌",
+    "主题一致性"
+  ],
+  "summary_en": "Offline CSS custom-property (--*) design-token graph auditor detecting circular var() references, unused or undefined tokens, missing fallbacks, and theme parity.",
+  "summary_zh": "离线 CSS 自定义属性（--*）设计令牌图审计插件，检测循环 var() 引用、未定义或未用变量、缺失回退值及明暗主题对称性。",
+  "homepage": "https://superai.fan/plugins/css-var-token-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-var-token-lab",
+  "zero_trust_verified": true
+}

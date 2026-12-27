@@ -1,0 +1,31 @@
+{
+  "id": "superai-adr-arch-skill",
+  "slug": "adr-arch-skill",
+  "name_en": "Architecture Decision Record Skill",
+  "name_zh": "架构决策记录技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "adr",
+    "architecture",
+    "madr",
+    "nygard",
+    "design-review",
+    "架构决策",
+    "ADR管理",
+    "技术演进"
+  ],
+  "summary_en": "Architecture Decision Record (ADR) workflow toolkit: create MADR/Nygard ADRs with numbering and status lifecycle, validate sections and trade-off matrices, audit supersession graphs, and render indexes.",
+  "summary_zh": "架构决策记录（ADR）全流程技能包：创建带编号与生命周期状态的 MADR/Nygard ADR、校验必填章节与权衡矩阵、审计替代关系图并生成索引与变更日志。",
+  "homepage": "https://superai.fan/plugins/adr-arch-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/adr-arch-skill",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-cascade-audit",
+  "slug": "css-cascade-audit",
+  "name_en": "CSS Cascade Debt Auditor",
+  "name_zh": "CSS 层叠与权重债务审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-cascade",
+    "at-layer",
+    "important",
+    "specificity",
+    "tech-debt",
+    "层叠审计",
+    "样式债务",
+    "权重分布"
+  ],
+  "summary_en": "Offline CSS cascade and specificity debt auditor analyzing @layer order, !important abuse, ID-selector weight, inline HTML styles, and refactor priority scorecards.",
+  "summary_zh": "离线 CSS 层叠与权重债务审计插件，分析 @layer 声明顺序、!important 滥用、ID 选择器权重、HTML 内联样式并输出重构优先级评分。",
+  "homepage": "https://superai.fan/plugins/css-cascade-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-cascade-audit",
+  "zero_trust_verified": true
+}

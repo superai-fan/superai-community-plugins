@@ -1,0 +1,30 @@
+{
+  "id": "superai-eval-pair-t-test",
+  "slug": "eval-pair-t-test",
+  "name_en": "Paired Eval Significance Tester",
+  "name_zh": "成对评测显著性检验器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "significance-test",
+    "mcnemar",
+    "paired-t-test",
+    "cohens-d",
+    "bootstrap-ci",
+    "显著性检验",
+    "成对比较",
+    "效应量"
+  ],
+  "summary_en": "Paired LLM benchmark significance tester providing exact McNemar binary pass/fail tests, paired t-tests, Cohen's d effect sizes, bootstrap CIs, and win verdicts.",
+  "summary_zh": "成对大模型评测显著性检验器，提供二值通过/失败 McNemar 精确检验、配对 t 检验、Cohen's d 效应量、Bootstrap 置信区间与胜出判定。",
+  "homepage": "https://superai.fan/plugins/eval-pair-t-test",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/eval-pair-t-test",
+  "zero_trust_verified": true
+}

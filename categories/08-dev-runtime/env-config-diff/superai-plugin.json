@@ -1,0 +1,30 @@
+{
+  "id": "superai-env-config-diff",
+  "slug": "env-config-diff",
+  "name_en": "Env Config Diff",
+  "name_zh": "配置与环境变量差异审计",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "config",
+    "diff",
+    "toml",
+    "ini",
+    "json",
+    "masking",
+    "配置对比",
+    "密钥脱敏"
+  ],
+  "summary_en": "Offline configuration comparator for INI, JSON, TOML, and key=value files with missing/drift/type-mismatch detection and secret-masked diff reports.",
+  "summary_zh": "离线配置与环境变量模板对比工具，支持 INI/JSON/TOML/键值对格式解析、缺失/漂移/类型不匹配检测及敏感字段自动脱敏报告。",
+  "homepage": "https://superai.fan/plugins/env-config-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/env-config-diff",
+  "zero_trust_verified": true
+}

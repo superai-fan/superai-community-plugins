@@ -1,0 +1,29 @@
+{
+  "id": "superai-episodic-timeline",
+  "slug": "episodic-timeline",
+  "name_en": "Episodic Timeline Journal",
+  "name_zh": "情景记忆时间线",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "episodic-memory",
+    "timeline",
+    "journal",
+    "rollup",
+    "temporal-search",
+    "情景记忆",
+    "时间线总结"
+  ],
+  "summary_en": "Chronological episodic memory journal with daily/weekly rollup summaries and temporal range search.",
+  "summary_zh": "按时间顺序记录的情景记忆日志工具，支持时间范围检索与每日/每周摘要汇总。",
+  "homepage": "https://superai.fan/plugins/episodic-timeline",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/episodic-timeline",
+  "zero_trust_verified": true
+}

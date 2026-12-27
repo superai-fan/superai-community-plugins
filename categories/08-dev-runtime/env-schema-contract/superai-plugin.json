@@ -1,0 +1,32 @@
+{
+  "id": "superai-env-schema-contract",
+  "slug": "env-schema-contract",
+  "name_en": "Environment Schema Contract Validator",
+  "name_zh": "环境变量契约校验与文档生成器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "config",
+    "environment",
+    "schema",
+    "validation",
+    "dotenv-lint",
+    "devops",
+    "环境变量",
+    "配置校验",
+    "契约检查",
+    "文档生成"
+  ],
+  "summary_en": "Offline key-value environment config validator checking typed schema contracts (port, url, bool, int, enum, pattern, required sensitive keys), detecting missing/unknown/insecure defaults, and generating typed docs.",
+  "summary_zh": "离线环境变量配置契约校验插件，针对传入文本校验 port/url/bool/int/enum/正则/必填敏感项，识别缺失、未知与不安全默认值并生成类型化配置文档。",
+  "homepage": "https://superai.fan/plugins/env-schema-contract",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/env-schema-contract",
+  "zero_trust_verified": true
+}

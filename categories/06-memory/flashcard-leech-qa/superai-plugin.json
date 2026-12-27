@@ -1,0 +1,30 @@
+{
+  "id": "superai-flashcard-leech-qa",
+  "slug": "flashcard-leech-qa",
+  "name_en": "Flashcard Leech Detector",
+  "name_zh": "闪卡顽固词检测器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "flashcard-qa",
+    "leech-detection",
+    "spaced-repetition",
+    "interference-pairs",
+    "mnemonic-hints",
+    "顽固卡片",
+    "间隔重复",
+    "记忆干扰"
+  ],
+  "summary_en": "Spaced-repetition leech-card detector and deck QA auditor. Identifies repeatedly missed cards, clusters struggling topics, spots confusing prompt/answer interference pairs, and generates split or mnemonic remediation advice.",
+  "summary_zh": "间隔重复顽固卡片（Leech）检测与牌组质检工具，支持识别反复遗忘卡片、聚簇薄弱主题、发现易混淆干扰卡对，并生成拆分、对比提示与助记修复建议。",
+  "homepage": "https://superai.fan/plugins/flashcard-leech-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/flashcard-leech-qa",
+  "zero_trust_verified": true
+}

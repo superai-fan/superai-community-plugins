@@ -1,0 +1,31 @@
+{
+  "id": "superai-ai-eval-design-kit",
+  "slug": "ai-eval-design-kit",
+  "name_en": "AI Eval Plan Design Skill",
+  "name_zh": "AI 评测方案设计技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ai-eval",
+    "golden-dataset",
+    "guardrails",
+    "human-eval",
+    "launch-gate",
+    "AI评测",
+    "黄金数据集",
+    "上线门禁"
+  ],
+  "summary_en": "AI feature evaluation-plan design skill: check golden datasets, offline and online guardrails, human-eval rubrics, latency and cost ceilings, and go/no-go launch criteria.",
+  "summary_zh": "AI 功能评测方案设计技能包：核验黄金数据集、离线与在线护栏、人工评测标准、延迟与成本上限及上线 Go/No-Go 门禁。",
+  "homepage": "https://superai.fan/plugins/ai-eval-design-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/ai-eval-design-kit",
+  "zero_trust_verified": true
+}

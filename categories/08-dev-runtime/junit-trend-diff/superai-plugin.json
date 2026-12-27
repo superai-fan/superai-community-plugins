@@ -1,0 +1,32 @@
+{
+  "id": "superai-junit-trend-diff",
+  "slug": "junit-trend-diff",
+  "name_en": "JUnit & Pytest Trend Comparator",
+  "name_zh": "JUnit/Pytest 多轮趋势对比器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "junit",
+    "pytest",
+    "ci-trend",
+    "regression",
+    "duration",
+    "release-gate",
+    "测试趋势",
+    "回归分析",
+    "耗时回退",
+    "发布门禁"
+  ],
+  "summary_en": "Offline multi-run JUnit XML and pytest JSON trend comparator identifying newly broken, newly fixed, flapping, and duration-regressed tests with pass-rate trend and release-gate verdict.",
+  "summary_zh": "离线多轮 JUnit XML 与 pytest JSON 趋势对比插件，识别新增失败、已修复、抖动及耗时回退用例，计算通过率趋势并给出发布门禁判定。",
+  "homepage": "https://superai.fan/plugins/junit-trend-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/junit-trend-diff",
+  "zero_trust_verified": true
+}

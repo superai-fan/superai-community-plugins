@@ -1,0 +1,30 @@
+{
+  "id": "superai-context-anchor-idx",
+  "slug": "context-anchor-idx",
+  "name_en": "Context Anchor Idx",
+  "name_zh": "长文档锚点跳转索引器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "anchors",
+    "jump-table",
+    "selective-reading",
+    "long-context",
+    "锚点索引",
+    "选择性阅读",
+    "长文档导航"
+  ],
+  "summary_en": "Long-document landmark, section, and entity anchor index builder producing compact jump-table skeletons for selective reading, estimating token savings versus full read, and supporting targeted section retrieval.",
+  "summary_zh": "长文档地标、章节与实体锚点索引插件，构建紧凑跳转表骨架以支持选择性阅读，估算相对全文读取的 token 节省率并支持按锚点精准取段。",
+  "homepage": "https://superai.fan/plugins/context-anchor-idx",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/context-anchor-idx",
+  "zero_trust_verified": true
+}

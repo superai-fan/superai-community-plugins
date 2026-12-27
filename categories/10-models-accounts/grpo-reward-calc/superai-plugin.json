@@ -1,0 +1,31 @@
+{
+  "id": "superai-grpo-reward-calc",
+  "slug": "grpo-reward-calc",
+  "name_en": "GRPO Reward Calculator",
+  "name_zh": "GRPO 组相对奖励计算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "grpo",
+    "rlvr",
+    "advantage",
+    "kl-penalty",
+    "reward-hacking",
+    "组相对优势",
+    "奖励归一化",
+    "KL惩罚",
+    "奖励作弊检测"
+  ],
+  "summary_en": "Offline analytical RLVR/GRPO calculator computing group-relative advantages, zero-variance degenerate checks, clipped surrogate loss, Schulman KL penalty, and reward-hacking outlier flags.",
+  "summary_zh": "离线 RLVR/GRPO 解析计算器，支持组相对优势归一化、零方差退化检测、裁剪代理损失、KL 散度惩罚与奖励作弊异常值识别。",
+  "homepage": "https://superai.fan/plugins/grpo-reward-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/grpo-reward-calc",
+  "zero_trust_verified": true
+}

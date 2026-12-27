@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-async-lint-kit",
+  "slug": "py-async-lint-kit",
+  "name_en": "Python Async Pitfall Linter",
+  "name_zh": "Python Async/Await 陷阱审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "asyncio",
+    "async-await",
+    "ast",
+    "concurrency",
+    "lint",
+    "python",
+    "异步编程",
+    "协程检查",
+    "阻塞调用",
+    "并发安全"
+  ],
+  "summary_en": "Pure-Python AST async/await pitfall linter detecting blocking calls inside coroutines, unawaited async calls, fire-and-forget create_task drops, missing timeout wrappers, and sync-IO hazards.",
+  "summary_zh": "纯 Python AST async/await 陷阱审计插件，检测协程内阻塞调用（如 time.sleep/同步文件读写）、疑似漏写 await、create_task 丢失引用及缺失超时控制。",
+  "homepage": "https://superai.fan/plugins/py-async-lint-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-async-lint-kit",
+  "zero_trust_verified": true
+}

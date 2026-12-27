@@ -1,0 +1,31 @@
+{
+  "id": "superai-compliance-soc-kit",
+  "slug": "compliance-soc-kit",
+  "name_en": "SOC2 & ISO27001 Readiness Review Kit",
+  "name_zh": "SOC2/ISO27001 合规审计准备技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "soc2-readiness",
+    "iso27001",
+    "audit-evidence",
+    "control-owners",
+    "exception-waivers",
+    "walkthrough-prep",
+    "合规审计",
+    "内控证据"
+  ],
+  "summary_en": "Audit-evidence and SOC 2/ISO 27001 readiness review skill covering scoping, control owners, automated evidence collection, exception waivers, and walkthrough prep.",
+  "summary_zh": "SOC 2 与 ISO 27001 审计证据与合规就绪评审技能包：覆盖审计范围界定、控制负责人、自动化取证占比、豁免台账有效期与访谈演练清单。",
+  "homepage": "https://superai.fan/plugins/compliance-soc-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/compliance-soc-kit",
+  "zero_trust_verified": true
+}

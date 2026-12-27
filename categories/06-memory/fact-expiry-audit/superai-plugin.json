@@ -1,0 +1,30 @@
+{
+  "id": "superai-fact-expiry-audit",
+  "slug": "fact-expiry-audit",
+  "name_en": "Fact Expiry Audit",
+  "name_zh": "易变记忆事实保鲜度审计器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "freshness",
+    "ttl",
+    "staleness",
+    "expiry",
+    "事实过期",
+    "保鲜审计",
+    "更新队列"
+  ],
+  "summary_en": "Volatile memory fact freshness and TTL auditor classifying facts into ephemeral, versioned, policy, and stable tiers, flagging stale or expired records, building renewal queues, and computing freshness scores.",
+  "summary_zh": "易变记忆事实保鲜度与 TTL 审计插件，将事实分为临时、版本化、策略与稳定四类，识别过期与临期记录，生成续期复核队列并计算整体保鲜度得分。",
+  "homepage": "https://superai.fan/plugins/fact-expiry-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/fact-expiry-audit",
+  "zero_trust_verified": true
+}

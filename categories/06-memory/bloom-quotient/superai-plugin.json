@@ -1,0 +1,30 @@
+{
+  "id": "superai-bloom-quotient",
+  "slug": "bloom-quotient",
+  "name_en": "Quotient Filter Memory Set",
+  "name_zh": "商过滤器概率集合",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quotient-filter",
+    "probabilistic-set",
+    "zero-rehash-merge",
+    "cluster-stats",
+    "delete-support",
+    "商过滤器",
+    "免重哈希合并",
+    "簇统计"
+  ],
+  "summary_en": "Pure-Python Quotient-Filter-lite probabilistic set with quotient/remainder slots, occupied/continuation/shifted metadata bits, cluster telemetry, zero-rehash merge, false-positive benchmarks, and sizing math.",
+  "summary_zh": "纯 Python 轻量商过滤器（Quotient Filter）概率集合工具，支持商/余数分槽、三元数据位管理、簇碎片统计、免重哈希有序合并、误判率实测与容量规划。",
+  "homepage": "https://superai.fan/plugins/bloom-quotient",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/bloom-quotient",
+  "zero_trust_verified": true
+}

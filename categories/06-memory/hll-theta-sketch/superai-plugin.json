@@ -1,0 +1,30 @@
+{
+  "id": "superai-hll-theta-sketch",
+  "slug": "hll-theta-sketch",
+  "name_en": "Theta Sketch Cardinality Engine",
+  "name_zh": "Theta草图基数估计器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "theta-sketch",
+    "cardinality-est",
+    "set-intersection",
+    "a-not-b",
+    "jaccard-sketch",
+    "Theta草图",
+    "基数估计",
+    "集合交并差"
+  ],
+  "summary_en": "Pure-Python Theta Sketch cardinality engine supporting exact-to-sampling mode transitions, sketch-level union/intersection/A-not-B algebra, Jaccard estimation, confidence bounds, and RSE sweeps.",
+  "summary_zh": "纯 Python Theta Sketch 基数估计引擎，支持精确到采样模式自动切换、草图级并集/交集/差集运算、Jaccard 相似度估算、置信区间及误差衰减曲线分析。",
+  "homepage": "https://superai.fan/plugins/hll-theta-sketch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/hll-theta-sketch",
+  "zero_trust_verified": true
+}

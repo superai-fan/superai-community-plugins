@@ -1,0 +1,32 @@
+{
+  "id": "superai-log-format-normal",
+  "slug": "log-format-normal",
+  "name_en": "Structured Log Normalizer",
+  "name_zh": "多格式日志归一化与脱敏分析器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "logs",
+    "logfmt",
+    "syslog",
+    "json-logs",
+    "redaction",
+    "observability",
+    "日志解析",
+    "格式归一化",
+    "日志脱敏",
+    "延迟统计"
+  ],
+  "summary_en": "Offline multi-format log parser and normalizer converting JSON lines, logfmt, syslog, and Common Log Format into unified records with credential/email redaction and level/latency summaries.",
+  "summary_zh": "离线多格式日志解析与归一化插件，支持 JSON 行、logfmt、syslog 与 CLF 转统一记录，内置敏感字段与邮箱脱敏及级别/延迟分布统计。",
+  "homepage": "https://superai.fan/plugins/log-format-normal",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/log-format-normal",
+  "zero_trust_verified": true
+}

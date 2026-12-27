@@ -1,0 +1,30 @@
+{
+  "id": "superai-concept-prereq-dag",
+  "slug": "concept-prereq-dag",
+  "name_en": "Concept Prerequisite DAG Planner",
+  "name_zh": "知识前置依赖规划器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prerequisite-dag",
+    "study-path",
+    "blocked-concepts",
+    "knowledge-gap",
+    "curriculum-audit",
+    "前置依赖图",
+    "学习路径",
+    "知识缺口"
+  ],
+  "summary_en": "Learning and memory prerequisite DAG planner computing minimal topological study paths, ready vs blocked concepts, root-cause knowledge-gap diagnostics, budget-packed schedules, and curriculum cycle audits.",
+  "summary_zh": "学习与记忆知识前置依赖 DAG 规划工具，支持最小拓扑学习路径计算、可学与阻塞概念识别、根因知识缺口诊断、按工时排期与课程环路审计。",
+  "homepage": "https://superai.fan/plugins/concept-prereq-dag",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/concept-prereq-dag",
+  "zero_trust_verified": true
+}

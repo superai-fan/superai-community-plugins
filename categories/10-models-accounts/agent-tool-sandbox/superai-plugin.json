@@ -1,0 +1,30 @@
+{
+  "id": "superai-agent-tool-sandbox",
+  "slug": "agent-tool-sandbox",
+  "name_en": "Agent Tool Dispatch Sandbox",
+  "name_zh": "智能体工具调用沙盒回放器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-sandbox",
+    "dry-run",
+    "mock-fixtures",
+    "invariants",
+    "agent-qa",
+    "沙盒回放",
+    "模拟夹具",
+    "断言校验"
+  ],
+  "summary_en": "Offline agent tool-dispatch dry-run harness replaying multi-turn tool calls against mock fixtures while asserting call order, argument invariants, and step budgets.",
+  "summary_zh": "离线智能体工具调用沙盒回放测试器，基于 Mock 夹具重放多轮工具调用，断言调用顺序、参数不变量与步数/成本预算。",
+  "homepage": "https://superai.fan/plugins/agent-tool-sandbox",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-tool-sandbox",
+  "zero_trust_verified": true
+}

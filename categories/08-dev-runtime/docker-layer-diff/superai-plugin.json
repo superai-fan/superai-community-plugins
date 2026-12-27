@@ -1,0 +1,32 @@
+{
+  "id": "superai-docker-layer-diff",
+  "slug": "docker-layer-diff",
+  "name_en": "Container Layer Manifest Differ",
+  "name_zh": "容器镜像层差异与瘦身分析器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docker",
+    "container",
+    "image-layers",
+    "size-diff",
+    "optimization",
+    "cache-bust",
+    "镜像分层",
+    "体积对比",
+    "缓存失效",
+    "镜像瘦身"
+  ],
+  "summary_en": "Offline container image layer-manifest differ comparing v1 vs v2 layer hashes, sizes, and commands to pinpoint first cache-busting shift, largest growth delta, and emit slimming recommendations.",
+  "summary_zh": "离线容器镜像层清单对比插件，比对 v1/v2 层哈希、体积与指令，定位首个缓存失效层与最大体积膨胀来源并给出瘦身建议。",
+  "homepage": "https://superai.fan/plugins/docker-layer-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/docker-layer-diff",
+  "zero_trust_verified": true
+}

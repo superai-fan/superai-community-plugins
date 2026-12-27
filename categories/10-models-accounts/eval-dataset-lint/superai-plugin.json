@@ -1,0 +1,30 @@
+{
+  "id": "superai-eval-dataset-lint",
+  "slug": "eval-dataset-lint",
+  "name_en": "Eval Dataset Quality Auditor",
+  "name_zh": "评测数据集质检审计器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eval-dataset",
+    "data-leakage",
+    "deduplication",
+    "class-balance",
+    "golden-set",
+    "评测集质检",
+    "泄漏检测",
+    "样本均衡"
+  ],
+  "summary_en": "LLM golden eval-dataset QA auditor detecting duplicate prompts, class/tag imbalance, train-test n-gram leakage, empty rubrics, and length skew with readiness scoring.",
+  "summary_zh": "大模型黄金评测集质检审计器，检测重复提示词、类别/标签失衡、训练与测试集 n-gram 泄漏、空评分准则及长度偏态并输出可用性评分。",
+  "homepage": "https://superai.fan/plugins/eval-dataset-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/eval-dataset-lint",
+  "zero_trust_verified": true
+}

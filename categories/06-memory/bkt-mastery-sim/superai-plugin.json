@@ -1,0 +1,30 @@
+{
+  "id": "superai-bkt-mastery-sim",
+  "slug": "bkt-mastery-sim",
+  "name_en": "BKT Skill Mastery Estimator",
+  "name_zh": "贝叶斯知识追踪器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bkt-model",
+    "knowledge-tracing",
+    "mastery-estimate",
+    "learning-analytics",
+    "bayesian-update",
+    "知识追踪",
+    "掌握度评估",
+    "贝叶斯更新"
+  ],
+  "summary_en": "Bayesian Knowledge Tracing (BKT) skill-mastery estimator supporting posterior updates across attempt sequences, attempts-to-mastery forecasting, grid-search parameter fitting, fit evaluation, and multi-skill dashboards.",
+  "summary_zh": "贝叶斯知识追踪（BKT）技能掌握度评估工具，支持作答序列后验更新、达标练习次数预测、网格搜索参数拟合、拟合优度评估与多技能练习看板。",
+  "homepage": "https://superai.fan/plugins/bkt-mastery-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/bkt-mastery-sim",
+  "zero_trust_verified": true
+}

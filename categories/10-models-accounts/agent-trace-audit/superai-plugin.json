@@ -1,0 +1,30 @@
+{
+  "id": "superai-agent-trace-audit",
+  "slug": "agent-trace-audit",
+  "name_en": "Agent Trace Auditor",
+  "name_zh": "智能体执行轨迹审计器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-trace",
+    "observability",
+    "spans",
+    "latency-audit",
+    "retry-loop",
+    "轨迹审计",
+    "智能体诊断",
+    "热点分析"
+  ],
+  "summary_en": "Offline agent execution-trace JSONL and span analyzer computing per-step latency, token, and tool-error breakdowns while detecting retry loops, orphan spans, and hotspots.",
+  "summary_zh": "离线智能体执行轨迹与 Span 分析器，统计每步延迟、Token 与工具错误分布，检测重试死循环、冗余调用、孤立 Span 与上下文膨胀热点。",
+  "homepage": "https://superai.fan/plugins/agent-trace-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-trace-audit",
+  "zero_trust_verified": true
+}

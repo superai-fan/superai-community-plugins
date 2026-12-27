@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-anim-perf-qa",
+  "slug": "css-anim-perf-qa",
+  "name_en": "CSS Animation Perf Auditor",
+  "name_zh": "CSS 动画与合成性能审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-animation",
+    "keyframes",
+    "gpu-compositing",
+    "reduced-motion",
+    "web-perf",
+    "动画性能",
+    "合成层",
+    "减少动效"
+  ],
+  "summary_en": "Offline CSS @keyframes and transition GPU-compositing auditor flagging layout-thrashing properties, transition:all, excessive durations, and missing reduced-motion.",
+  "summary_zh": "离线 CSS 动画与过渡性能审计插件，识别触发布局重排的属性、transition:all、过长动画及缺失 prefers-reduced-motion 并给出优化建议。",
+  "homepage": "https://superai.fan/plugins/css-anim-perf-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-anim-perf-qa",
+  "zero_trust_verified": true
+}

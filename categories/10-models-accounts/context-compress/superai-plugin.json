@@ -1,0 +1,30 @@
+{
+  "id": "superai-context-compress",
+  "slug": "context-compress",
+  "name_en": "Extractive Context Compressor",
+  "name_zh": "结构化上下文压缩器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "context-compression",
+    "log-folding",
+    "token-savings",
+    "extractive",
+    "markdown",
+    "上下文压缩",
+    "日志折叠",
+    "关键信息保留"
+  ],
+  "summary_en": "Extractive structural context compressor for logs, Markdown, and docs that collapses repeated lines and stack boilerplate while preserving headers, errors, and metrics.",
+  "summary_zh": "面向日志、Markdown 与技术文档的抽取式结构化上下文压缩器，折叠重复行与堆栈样板，同时在 Token 预算内保留标题、报错与关键指标。",
+  "homepage": "https://superai.fan/plugins/context-compress",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/context-compress",
+  "zero_trust_verified": true
+}

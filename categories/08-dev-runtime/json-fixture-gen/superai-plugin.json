@@ -1,0 +1,32 @@
+{
+  "id": "superai-json-fixture-gen",
+  "slug": "json-fixture-gen",
+  "name_en": "JSON Schema Fixture Generator",
+  "name_zh": "JSON Schema 确定性测试夹具生成器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-schema",
+    "fixtures",
+    "test-data",
+    "boundary-testing",
+    "negative-tests",
+    "deterministic",
+    "测试夹具",
+    "边界用例",
+    "负向测试",
+    "模式校验"
+  ],
+  "summary_en": "Deterministic JSON Schema test-fixture generator synthesizing valid, minimal, boundary (min/max/length), and targeted negative payloads with reproducible seed control and built-in validation.",
+  "summary_zh": "离线确定性 JSON Schema 测试夹具生成插件，按可复现种子生成合法样本、最小必填样本、极值边界样本与定向非法负向用例并内置校验。",
+  "homepage": "https://superai.fan/plugins/json-fixture-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/json-fixture-gen",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-dockerfile-sec-lint",
+  "slug": "dockerfile-sec-lint",
+  "name_en": "Dockerfile Security Linter",
+  "name_zh": "Dockerfile 安全与规范审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dockerfile",
+    "container",
+    "security",
+    "lint",
+    "multi-stage",
+    "hardening",
+    "容器安全",
+    "镜像优化",
+    "多阶段构建",
+    "最佳实践"
+  ],
+  "summary_en": "Offline multi-stage Dockerfile linter checking unpinned base images, missing non-root USER, risky ADD/COPY wildcards, missing HEALTHCHECK, layer bloat, privileged ports, and generating hardened suggestions.",
+  "summary_zh": "离线多阶段 Dockerfile 安全审计插件，检查未锁定基础镜像、缺失非 root USER、风险 ADD/COPY 通配符、缺失 HEALTHCHECK、层膨胀及特权端口，并生成加固建议。",
+  "homepage": "https://superai.fan/plugins/dockerfile-sec-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/dockerfile-sec-lint",
+  "zero_trust_verified": true
+}

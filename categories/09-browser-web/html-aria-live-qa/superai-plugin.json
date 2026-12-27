@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-aria-live-qa",
+  "slug": "html-aria-live-qa",
+  "name_en": "HTML ARIA Live & Focus Auditor",
+  "name_zh": "HTML 动态区域与焦点审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-live",
+    "focus-management",
+    "tabindex",
+    "dialog",
+    "accessibility",
+    "动态区域",
+    "焦点管理",
+    "无障碍审计"
+  ],
+  "summary_en": "Offline HTML dynamic-region and focus-management auditor checking aria-live, status/alert/dialog roles, tabindex traps, accessible names, and ARIA ID references.",
+  "summary_zh": "离线 HTML 动态区域与焦点管理审计插件，检查 aria-live、status/alert/dialog 角色、正值 tabindex 陷阱、可访问名称与 ARIA 引用。",
+  "homepage": "https://superai.fan/plugins/html-aria-live-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-aria-live-qa",
+  "zero_trust_verified": true
+}

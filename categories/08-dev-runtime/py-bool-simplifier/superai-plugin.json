@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-bool-simplifier",
+  "slug": "py-bool-simplifier",
+  "name_en": "Python Boolean Simplifier",
+  "name_zh": "Python 布尔表达式简化器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "boolean-logic",
+    "refactoring",
+    "guard-clauses",
+    "Python语法树",
+    "布尔简化",
+    "守卫子句",
+    "代码重构"
+  ],
+  "summary_en": "Pure-Python AST conditional and boolean complexity analyzer: detects deeply nested if/else blocks, De Morgan simplification candidates, redundant comparisons, and suggests guard-clause flattenings.",
+  "summary_zh": "纯 Python AST 条件与布尔复杂度分析器：检测深层嵌套 if/else、德摩根简化候选、冗余比较，并给出守卫子句扁平化重构建议。",
+  "homepage": "https://superai.fan/plugins/py-bool-simplifier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-bool-simplifier",
+  "zero_trust_verified": true
+}

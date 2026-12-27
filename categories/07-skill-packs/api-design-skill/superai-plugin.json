@@ -1,0 +1,31 @@
+{
+  "id": "superai-api-design-skill",
+  "slug": "api-design-skill",
+  "name_en": "API Design Review Skill",
+  "name_zh": "API 设计评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-design",
+    "rest",
+    "openapi",
+    "rpc",
+    "api-review",
+    "接口设计",
+    "REST规范",
+    "OpenAPI生成"
+  ],
+  "summary_en": "REST and RPC API design reviewer and spec generator: lint paths for plural nouns, casing, depth, verb leaks, and versioning; validate status codes, pagination, and error envelopes; score maturity; generate OpenAPI 3.1 skeletons.",
+  "summary_zh": "REST/RPC API 设计评审与规范生成技能包：检查路径复数名词、命名风格、嵌套深度、动词泄漏与版本号；校验状态码、分页与错误信封；评估 REST 成熟度并生成 OpenAPI 3.1 骨架。",
+  "homepage": "https://superai.fan/plugins/api-design-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/api-design-skill",
+  "zero_trust_verified": true
+}

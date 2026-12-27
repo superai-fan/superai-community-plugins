@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-canonical-qa",
+  "slug": "html-canonical-qa",
+  "name_en": "Multi-Locale Canonical Matrix QA",
+  "name_zh": "多语言 Canonical 与 Robots 矩阵审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "canonical",
+    "hreflang",
+    "robots-meta",
+    "pagination-seo",
+    "seo-audit",
+    "规范链接",
+    "多语言SEO",
+    "索引策略"
+  ],
+  "summary_en": "Audit multi-locale page metadata matrices for canonical self-reference, reciprocal hreflang alternates, pagination prev/next consistency, and conflicting robots noindex directives.",
+  "summary_zh": "离线审计多语言页面元数据矩阵，检查 canonical 自引用、hreflang 双向互链、分页一致性及与 robots noindex 指令的冲突。",
+  "homepage": "https://superai.fan/plugins/html-canonical-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-canonical-qa",
+  "zero_trust_verified": true
+}

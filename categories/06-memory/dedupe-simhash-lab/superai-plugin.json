@@ -1,0 +1,30 @@
+{
+  "id": "superai-dedupe-simhash-lab",
+  "slug": "dedupe-simhash-lab",
+  "name_en": "Dedupe SimHash Lab",
+  "name_zh": "SimHash 与 MinHash 近重复去重器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "deduplication",
+    "simhash",
+    "minhash",
+    "lsh",
+    "近重复去重",
+    "指纹相似",
+    "记忆清洗"
+  ],
+  "summary_en": "Pure-Python SimHash and MinHash/LSH near-duplicate memory detector supporting EN+CJK n-gram tokenization, 64-bit SimHash Hamming distance, MinHash Jaccard estimation, LSH banding, and canonical-entry clustering.",
+  "summary_zh": "纯 Python SimHash 与 MinHash/LSH 近重复记忆检测器，支持中英文 n-gram 切分、64 位指纹与汉明距离、MinHash 相似度估算、LSH 分桶与规范条目保留去重。",
+  "homepage": "https://superai.fan/plugins/dedupe-simhash-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/dedupe-simhash-lab",
+  "zero_trust_verified": true
+}

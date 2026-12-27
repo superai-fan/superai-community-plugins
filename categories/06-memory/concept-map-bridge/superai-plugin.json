@@ -1,0 +1,30 @@
+{
+  "id": "superai-concept-map-bridge",
+  "slug": "concept-map-bridge",
+  "name_en": "Concept Map Bridge",
+  "name_zh": "跨文档概念桥接分析器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "concept-map",
+    "bipartite",
+    "bridge-terms",
+    "reading-path",
+    "概念桥接",
+    "跨文档关联",
+    "主题覆盖"
+  ],
+  "summary_en": "Cross-document shared-concept linker and bridge-term analyzer building doc-term bipartite matrices, surfacing bridge concepts that connect clusters, computing topic coverage, and suggesting shortest reading paths.",
+  "summary_zh": "跨文档共享概念连接与桥接词分析插件，构建文档-概念二部矩阵，识别连接不同主题簇的桥接概念，统计主题覆盖率并推荐最短阅读路径。",
+  "homepage": "https://superai.fan/plugins/concept-map-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/concept-map-bridge",
+  "zero_trust_verified": true
+}

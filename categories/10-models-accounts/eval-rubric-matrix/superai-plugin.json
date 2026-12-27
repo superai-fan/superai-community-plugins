@@ -1,0 +1,30 @@
+{
+  "id": "superai-eval-rubric-matrix",
+  "slug": "eval-rubric-matrix",
+  "name_en": "Eval Rubric Calibration Matrix",
+  "name_zh": "多维评分矩阵与校准器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eval-rubric",
+    "multi-judge",
+    "inter-rater",
+    "calibration",
+    "llm-eval",
+    "多维评分",
+    "评审一致性",
+    "偏差校准"
+  ],
+  "summary_en": "Multi-criteria LLM evaluation rubric scorer and calibration engine aggregating multi-judge ratings, computing inter-rater agreement, and detecting judge leniency bias.",
+  "summary_zh": "多维度大模型评测评分矩阵与校准引擎，支持加权准则打分、多评审聚合、评分者一致性（一致率、Cohen's kappa、MAE）与宽松/严厉偏差检测。",
+  "homepage": "https://superai.fan/plugins/eval-rubric-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/eval-rubric-matrix",
+  "zero_trust_verified": true
+}

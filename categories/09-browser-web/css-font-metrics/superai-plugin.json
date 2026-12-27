@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-font-metrics",
+  "slug": "css-font-metrics",
+  "name_en": "CSS Font Metrics & CLS Adjuster",
+  "name_zh": "CSS 字体度量与回退校准器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "font-metrics",
+    "size-adjust",
+    "fallback-font",
+    "typography",
+    "cls",
+    "字体度量",
+    "排版优化",
+    "回退字体"
+  ],
+  "summary_en": "Compute CSS fallback-font CLS metric overrides (size-adjust, ascent-override, descent-override, line-gap-override) and audit readable measure, line-height, and scale hygiene.",
+  "summary_zh": "离线计算 CSS 回退字体 CLS 度量覆盖参数（size-adjust、ascent-override、descent-override、line-gap-override）并审计排版行宽与行高。",
+  "homepage": "https://superai.fan/plugins/css-font-metrics",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-font-metrics",
+  "zero_trust_verified": true
+}

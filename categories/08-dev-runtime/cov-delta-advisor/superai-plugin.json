@@ -1,0 +1,32 @@
+{
+  "id": "superai-cov-delta-advisor",
+  "slug": "cov-delta-advisor",
+  "name_en": "Coverage Delta & Diff Gate Advisor",
+  "name_zh": "测试覆盖率差分与门禁顾问",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "coverage",
+    "lcov",
+    "diff-gate",
+    "testing",
+    "ci-gate",
+    "branch-coverage",
+    "测试覆盖率",
+    "增量门禁",
+    "热点排序",
+    "质量卡点"
+  ],
+  "summary_en": "Offline coverage.json and LCOV analyzer computing line/branch coverage, baseline vs PR deltas, patch-coverage gates, newly uncovered hotspots, and highest-impact test targets.",
+  "summary_zh": "离线 coverage.json 与 LCOV 覆盖率分析插件，计算行/分支覆盖率、基线与 PR 差分、增量覆盖率门禁、新增未覆盖热点与高优先级补测文件排名。",
+  "homepage": "https://superai.fan/plugins/cov-delta-advisor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/cov-delta-advisor",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-citation-halluc-qa",
+  "slug": "citation-halluc-qa",
+  "name_en": "Citation & Grounding Verifier",
+  "name_zh": "引用溯源与幻觉核验器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "groundedness",
+    "citation-check",
+    "hallucination",
+    "fact-verify",
+    "rag-qa",
+    "引用溯源",
+    "幻觉核验",
+    "忠实度评估"
+  ],
+  "summary_en": "Offline LLM response-vs-context grounding and claim verifier detecting fabricated numbers, dates, or entities, negation inversions, missing citations, and groundedness scores.",
+  "summary_zh": "离线大模型回答与参考上下文忠实度核验器，检测编造数字/日期/实体、否定极性反转及缺失引用，并输出可解释的忠实度评分。",
+  "homepage": "https://superai.fan/plugins/citation-halluc-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/citation-halluc-qa",
+  "zero_trust_verified": true
+}

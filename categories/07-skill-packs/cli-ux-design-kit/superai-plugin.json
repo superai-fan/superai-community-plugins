@@ -1,0 +1,31 @@
+{
+  "id": "superai-cli-ux-design-kit",
+  "slug": "cli-ux-design-kit",
+  "name_en": "Developer CLI Ergonomics Review Kit",
+  "name_zh": "开发者 CLI 体验设计评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cli-ux",
+    "posix-flags",
+    "exit-codes",
+    "json-output",
+    "tty-color",
+    "shell-completion",
+    "命令行设计",
+    "CLI体验"
+  ],
+  "summary_en": "Developer CLI ergonomics review skill auditing subcommand hierarchy, POSIX flags, JSON output and exit codes, TTY color safety, actionable errors, and shell completion checklists.",
+  "summary_zh": "开发者 CLI 体验设计评审技能包：审计子命令层级、POSIX 参数规范、JSON 输出与退出码、TTY 彩色安全、可执行报错提示及 Shell 自动补全检查表。",
+  "homepage": "https://superai.fan/plugins/cli-ux-design-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/cli-ux-design-kit",
+  "zero_trust_verified": true
+}

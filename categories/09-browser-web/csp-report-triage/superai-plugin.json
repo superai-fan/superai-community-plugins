@@ -1,0 +1,30 @@
+{
+  "id": "superai-csp-report-triage",
+  "slug": "csp-report-triage",
+  "name_en": "CSP Violation Report Triage",
+  "name_zh": "CSP 违规报告分诊器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "csp",
+    "content-security-policy",
+    "violation-report",
+    "xss-defense",
+    "security",
+    "CSP分诊",
+    "违规聚类",
+    "策略调优"
+  ],
+  "summary_en": "Offline CSP violation report aggregator and tuner parsing legacy and Reporting API payloads, clustering origins, filtering extension noise, and proposing tight diffs.",
+  "summary_zh": "离线 CSP 违规报告聚合与调优插件，兼容旧版与 Reporting API 格式，按指令与来源聚类、剔除扩展噪音并生成收紧策略差异。",
+  "homepage": "https://superai.fan/plugins/csp-report-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/csp-report-triage",
+  "zero_trust_verified": true
+}

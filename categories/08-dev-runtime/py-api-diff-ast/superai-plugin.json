@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-api-diff-ast",
+  "slug": "py-api-diff-ast",
+  "name_en": "Python AST API Diff Checker",
+  "name_zh": "Python AST 公共接口差异分析器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "api-diff",
+    "semver",
+    "breaking-changes",
+    "接口差异",
+    "破坏性变更",
+    "语义化版本",
+    "兼容性检查"
+  ],
+  "summary_en": "Pure-Python AST public-API surface differ: compares v1 vs v2 module sources for removed symbols, signature, default, and keyword-only shifts, and recommends a SemVer bump verdict.",
+  "summary_zh": "纯 Python AST 公共接口差异分析器：对比 v1 与 v2 模块源码中的符号增删、参数签名/默认值/仅限关键字变更，并给出 SemVer 版本升级判定。",
+  "homepage": "https://superai.fan/plugins/py-api-diff-ast",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-api-diff-ast",
+  "zero_trust_verified": true
+}

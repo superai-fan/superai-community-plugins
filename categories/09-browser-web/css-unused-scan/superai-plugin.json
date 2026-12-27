@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-unused-scan",
+  "slug": "css-unused-scan",
+  "name_en": "Unused CSS Scanner & Pruner",
+  "name_zh": "冗余 CSS 扫描与裁剪器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "unused-css",
+    "purge-css",
+    "dead-code",
+    "bundle-size",
+    "web-perf",
+    "冗余CSS",
+    "样式裁剪",
+    "体积优化"
+  ],
+  "summary_en": "Offline CSS-vs-HTML usage auditor via html.parser identifying dead class, ID, and element selectors, duplicate declarations, safelists, and estimated byte savings.",
+  "summary_zh": "离线 CSS 与 HTML 使用率审计插件，识别未使用的类/ID/元素选择器与重复声明，支持安全白名单与字节节省估算。",
+  "homepage": "https://superai.fan/plugins/css-unused-scan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-unused-scan",
+  "zero_trust_verified": true
+}

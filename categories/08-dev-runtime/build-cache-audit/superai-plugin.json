@@ -1,0 +1,32 @@
+{
+  "id": "superai-build-cache-audit",
+  "slug": "build-cache-audit",
+  "name_en": "Build Cache Hit-Rate Auditor",
+  "name_zh": "CI 与镜像构建缓存命中审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ci",
+    "build-cache",
+    "docker",
+    "performance",
+    "cache-keys",
+    "devops",
+    "构建缓存",
+    "命中率分析",
+    "CI优化",
+    "镜像层缓存"
+  ],
+  "summary_en": "Offline CI and container build-cache analyzer evaluating step/layer cache hit rates, time and byte savings, volatile cache keys, and ranking highest-ROI invalidation fixes.",
+  "summary_zh": "离线 CI 与容器构建缓存审计插件，分析构建步骤/镜像层缓存命中率、耗时与流量节省、易失性缓存键，并排序输出最高收益优化建议。",
+  "homepage": "https://superai.fan/plugins/build-cache-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/build-cache-audit",
+  "zero_trust_verified": true
+}

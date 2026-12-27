@@ -1,0 +1,30 @@
+{
+  "id": "superai-local-port-guard",
+  "slug": "local-port-guard",
+  "name_en": "Local Port Guard",
+  "name_zh": "本地端口卫士",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "port",
+    "conflict",
+    "inventory",
+    "proc-net",
+    "remediation",
+    "端口检测",
+    "端口冲突",
+    "运行时"
+  ],
+  "summary_en": "Pure-stdlib port inventory analyzer, listener conflict detector, service-port registry mapper, and safe non-destructive port remediation planner.",
+  "summary_zh": "纯标准库本地端口清单分析器、监听冲突检测器、服务端口注册表映射器及安全的非破坏性端口修复规划工具。",
+  "homepage": "https://superai.fan/plugins/local-port-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/local-port-guard",
+  "zero_trust_verified": true
+}

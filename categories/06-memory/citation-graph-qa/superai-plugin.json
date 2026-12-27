@@ -1,0 +1,30 @@
+{
+  "id": "superai-citation-graph-qa",
+  "slug": "citation-graph-qa",
+  "name_en": "Citation Graph QA",
+  "name_zh": "知识引用图谱分析器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "citations",
+    "pagerank",
+    "hits",
+    "co-citation",
+    "引用图谱",
+    "文献网络",
+    "源头排序"
+  ],
+  "summary_en": "Note and knowledge citation-graph analyzer computing PageRank, HITS-lite hub and authority scores, co-citation similarity pairs, circular citation cycle detection, and foundational-source rankings.",
+  "summary_zh": "笔记与知识引用图谱分析插件，支持计算 PageRank、HITS-lite 枢纽与权威得分、共引相似度配对、循环引用环路检测以及核心基石来源排序。",
+  "homepage": "https://superai.fan/plugins/citation-graph-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/citation-graph-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-agent-mem-budget",
+  "slug": "agent-mem-budget",
+  "name_en": "Agent Memory Budget Allocator",
+  "name_zh": "智能体记忆分区预算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-memory",
+    "context-budget",
+    "rebalance",
+    "token-allocation",
+    "scratchpad",
+    "记忆预算",
+    "上下文分配",
+    "动态重平衡"
+  ],
+  "summary_en": "Multi-turn agent context-partition allocator balancing system, tools, RAG, scratchpad, conversation history, and output-reserve budgets with dynamic spill and rebalance rules.",
+  "summary_zh": "多轮智能体上下文分区预算分配器，协调系统指令、工具定义、检索文档、草稿区、历史对话与输出预留空间，支持动态溢出借用与利用率告警。",
+  "homepage": "https://superai.fan/plugins/agent-mem-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-mem-budget",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-clean-markdown",
+  "slug": "html-clean-markdown",
+  "name_en": "HTML Clean Markdown",
+  "name_zh": "HTML 净洁转 Markdown",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-to-markdown",
+    "web-clipper",
+    "readability",
+    "metadata-extract",
+    "HTML转Markdown",
+    "网页正文提取",
+    "噪声清洗",
+    "元数据抽取"
+  ],
+  "summary_en": "Pure-stdlib HTML-to-clean-Markdown converter using html.parser that strips scripts, styles, navigation, and ad blocks while preserving headings, lists, links, code, tables, and page metadata.",
+  "summary_zh": "纯标准库 HTML 转 Markdown 工具，基于 html.parser 自动剔除脚本、样式、导航与广告区块，保留标题、列表、链接、代码块、表格及页面元数据。",
+  "homepage": "https://superai.fan/plugins/html-clean-markdown",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-clean-markdown",
+  "zero_trust_verified": true
+}

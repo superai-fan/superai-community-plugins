@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-clamp-scale",
+  "slug": "css-clamp-scale",
+  "name_en": "CSS Fluid Clamp Scale Generator",
+  "name_zh": "CSS 流体 Clamp 字号缩放生成器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css",
+    "clamp",
+    "fluid-typography",
+    "modular-scale",
+    "responsive",
+    "流体排版",
+    "字号缩放",
+    "设计令牌"
+  ],
+  "summary_en": "Offline CSS clamp() fluid typography and spacing generator computing linear viewport slopes, modular scales, WCAG zoom-safety checks, and CSS custom-property tokens.",
+  "summary_zh": "离线 CSS clamp() 流体排版与间距缩放生成插件，计算线性视口斜率、模块化比例尺、WCAG 缩放安全校验与自定义属性输出。",
+  "homepage": "https://superai.fan/plugins/css-clamp-scale",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-clamp-scale",
+  "zero_trust_verified": true
+}

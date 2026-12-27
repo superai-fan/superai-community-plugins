@@ -1,0 +1,31 @@
+{
+  "id": "superai-agent-handoff-spec",
+  "slug": "agent-handoff-spec",
+  "name_en": "Agent Handoff Spec Validator",
+  "name_zh": "多智能体交接契约校验器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multi-agent",
+    "handoff",
+    "delegation",
+    "loop-guard",
+    "escalation",
+    "多智能体",
+    "交接契约",
+    "委派校验",
+    "死循环防护"
+  ],
+  "summary_en": "Offline multi-agent delegation contract validator enforcing allowed handoff edges, input/output payload schemas, loop-depth caps, escalation rules, and dead-end state detection.",
+  "summary_zh": "离线多智能体委派交接契约校验器，支持允许边白名单、输入输出载荷校验、循环深度限制、升级规则审计与死胡同节点检测。",
+  "homepage": "https://superai.fan/plugins/agent-handoff-spec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-handoff-spec",
+  "zero_trust_verified": true
+}

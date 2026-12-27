@@ -1,0 +1,30 @@
+{
+  "id": "superai-agent-loop-guard",
+  "slug": "agent-loop-guard",
+  "name_en": "Agent Loop & Thrash Guard",
+  "name_zh": "智能体循环与震荡熔断器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-loop",
+    "thrash-detection",
+    "oscillation",
+    "circuit-breaker",
+    "stagnation",
+    "循环检测",
+    "震荡熔断",
+    "停滞告警"
+  ],
+  "summary_en": "Agent action-trace loop and thrash detector identifying exact repeats, A-B-A-B oscillations, error-retry storms, and zero-progress stagnation with stop or replan directives.",
+  "summary_zh": "智能体动作轨迹循环与震荡检测器，识别完全重复调用、ABAB 往复震荡、错误重试风暴及零进展状态停滞，并输出停止或重规划干预指令。",
+  "homepage": "https://superai.fan/plugins/agent-loop-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/agent-loop-guard",
+  "zero_trust_verified": true
+}

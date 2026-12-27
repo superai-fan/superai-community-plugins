@@ -1,0 +1,31 @@
+{
+  "id": "superai-auth-design-skill",
+  "slug": "auth-design-skill",
+  "name_en": "Authentication & Session Design Skill",
+  "name_zh": "认证与会话安全架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "auth-design",
+    "oidc-pkce",
+    "webauthn-passkeys",
+    "mfa-recovery",
+    "csrf-defense",
+    "session-rotation",
+    "认证架构",
+    "会话安全"
+  ],
+  "summary_en": "Authentication and session architecture review skill auditing OIDC and PKCE flows, passkeys and WebAuthn, MFA recovery, CSRF defenses, token rotation, and revocation checklists.",
+  "summary_zh": "认证与会话架构评审技能包：审计 OIDC/PKCE 流程、Passkeys/WebAuthn、MFA 恢复码、CSRF 防护、会话轮换以及即时吊销检查表。",
+  "homepage": "https://superai.fan/plugins/auth-design-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/auth-design-skill",
+  "zero_trust_verified": true
+}

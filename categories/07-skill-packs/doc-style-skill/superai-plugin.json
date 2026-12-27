@@ -1,0 +1,31 @@
+{
+  "id": "superai-doc-style-skill",
+  "slug": "doc-style-skill",
+  "name_en": "Tech Doc Style Skill",
+  "name_zh": "技术文档风格技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "documentation",
+    "style-guide",
+    "readability",
+    "markdown-lint",
+    "bilingual",
+    "文档规范",
+    "可读性评分",
+    "双语校验"
+  ],
+  "summary_en": "Technical documentation style and readability skill: audit active voice, sentence length, heading hierarchy, code-block language tags, jargon or undefined acronyms, and bilingual parity; score readability and suggest edits.",
+  "summary_zh": "技术文档风格与可读性技能包：检查主动语态、句长、标题层级、代码块语言标识、未定义缩写及中英双语一致性，输出可读性评分与改写建议。",
+  "homepage": "https://superai.fan/plugins/doc-style-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/doc-style-skill",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-zindex-audit",
+  "slug": "css-zindex-audit",
+  "name_en": "CSS Z-Index & Stacking Auditor",
+  "name_zh": "CSS 层叠上下文与 z-index 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "z-index",
+    "stacking-context",
+    "css-audit",
+    "layout-debug",
+    "css-layers",
+    "层叠上下文",
+    "层级冲突",
+    "样式规范"
+  ],
+  "summary_en": "Analyze CSS z-index declarations and stacking-context triggers to flag magic high values, transform/opacity/isolation traps, z-index without positioning, and emit a clean tier scale.",
+  "summary_zh": "离线分析 CSS z-index 与层叠上下文触发属性，识别超大魔法数值、transform/opacity/isolation 陷阱与无效定位，并生成分层规范。",
+  "homepage": "https://superai.fan/plugins/css-zindex-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-zindex-audit",
+  "zero_trust_verified": true
+}

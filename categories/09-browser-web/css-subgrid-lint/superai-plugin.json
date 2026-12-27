@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-subgrid-lint",
+  "slug": "css-subgrid-lint",
+  "name_en": "CSS Modern Feature & Fallback Linter",
+  "name_zh": "CSS 现代特性与回退审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-subgrid",
+    "css-has",
+    "container-queries",
+    "css-supports",
+    "progressive-enhancement",
+    "现代CSS",
+    "渐进增强",
+    "兼容性审计"
+  ],
+  "summary_en": "Detect modern CSS features (subgrid, :has(), container queries, @layer, dvh/svh, oklch, popover) and audit @supports guards and progressive fallback coverage.",
+  "summary_zh": "离线检测 subgrid、:has()、容器查询、@layer、dvh/svh 与 oklch 等现代 CSS 特性，并审计 @supports 条件与渐进增强回退覆盖率。",
+  "homepage": "https://superai.fan/plugins/css-subgrid-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-subgrid-lint",
+  "zero_trust_verified": true
+}

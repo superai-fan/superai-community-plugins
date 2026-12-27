@@ -1,0 +1,30 @@
+{
+  "id": "superai-chunk-overlap-lab",
+  "slug": "chunk-overlap-lab",
+  "name_en": "Chunk Overlap Lab",
+  "name_zh": "RAG 文档分块重叠实验器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "rag",
+    "chunking",
+    "overlap",
+    "markdown",
+    "文档分块",
+    "重叠优化",
+    "检索增强"
+  ],
+  "summary_en": "RAG document chunking and overlap optimizer providing fixed-token, sentence-boundary, Markdown-header-aware, and recursive-separator chunkers with distribution stats, heading preservation, boundary quality, and redundancy analysis.",
+  "summary_zh": "RAG 文档分块与重叠优化插件，提供定长词元、句子边界、Markdown 标题感知与递归分隔四种分块策略，并对比块大小分布、标题保留率、切分边界质量与重叠冗余度。",
+  "homepage": "https://superai.fan/plugins/chunk-overlap-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/chunk-overlap-lab",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-color-tokens",
+  "slug": "css-color-tokens",
+  "name_en": "CSS Color Tokens Consolidator",
+  "name_zh": "CSS 颜色令牌收敛器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-colors",
+    "design-tokens",
+    "color-clustering",
+    "wcag-contrast",
+    "css-variables",
+    "颜色令牌",
+    "设计系统",
+    "对比度检查"
+  ],
+  "summary_en": "Extract hardcoded hex, rgb/rgba, and hsl/hsla colors from CSS, cluster near-identical values, propose CSS custom-property tokens, and report WCAG contrast notes.",
+  "summary_zh": "离线提取 CSS 中的硬编码 hex/rgb/hsl 颜色值，聚类近似色值，生成 CSS 自定义属性令牌映射并附带 WCAG 对比度分析。",
+  "homepage": "https://superai.fan/plugins/css-color-tokens",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-color-tokens",
+  "zero_trust_verified": true
+}

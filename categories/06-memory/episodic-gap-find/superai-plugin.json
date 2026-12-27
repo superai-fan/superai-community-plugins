@@ -1,0 +1,30 @@
+{
+  "id": "superai-episodic-gap-find",
+  "slug": "episodic-gap-find",
+  "name_en": "Episodic Gap Find",
+  "name_zh": "情景记忆缺口与冗余分析器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "episodic",
+    "timeline",
+    "gap-detection",
+    "consolidation",
+    "情景记忆",
+    "时间缺口",
+    "整合窗口"
+  ],
+  "summary_en": "Episodic memory timeline coverage and redundancy analyzer detecting silent time gaps, bursty duplicate clusters, missing context fields (who/what/where/outcome), tag drift, and recommended memory consolidation windows.",
+  "summary_zh": "情景记忆时间线覆盖与冗余分析插件，检测静默时间缺口、突发重复簇、缺失上下文要素（谁/何事/何地/结果）及标签漂移，并推荐记忆整合窗口。",
+  "homepage": "https://superai.fan/plugins/episodic-gap-find",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/episodic-gap-find",
+  "zero_trust_verified": true
+}

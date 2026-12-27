@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-scroll-snap",
+  "slug": "css-scroll-snap",
+  "name_en": "CSS Scroll-Snap & Sticky Auditor",
+  "name_zh": "CSS 滚动吸附与 Sticky 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "scroll-snap",
+    "position-sticky",
+    "overscroll",
+    "css-audit",
+    "scroll-ux",
+    "滚动吸附",
+    "粘性定位",
+    "滚动体验"
+  ],
+  "summary_en": "Lint CSS Scroll-Snap, position: sticky, and overscroll-behavior rules for ancestor overflow: hidden traps, missing scroll-padding-top offsets, mandatory lock hazards, and nested scroll chains.",
+  "summary_zh": "离线审计 CSS Scroll-Snap、position: sticky 与 overscroll-behavior 规则，检测 overflow: hidden 陷阱、缺失 scroll-padding-top 与强制吸附锁定风险。",
+  "homepage": "https://superai.fan/plugins/css-scroll-snap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/css-scroll-snap",
+  "zero_trust_verified": true
+}

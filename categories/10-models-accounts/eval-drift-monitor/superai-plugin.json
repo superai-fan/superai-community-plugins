@@ -1,0 +1,30 @@
+{
+  "id": "superai-eval-drift-monitor",
+  "slug": "eval-drift-monitor",
+  "name_en": "Eval Drift Change Detector",
+  "name_zh": "评测指标漂移监测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eval-drift",
+    "cusum",
+    "page-hinkley",
+    "regression",
+    "llm-ops",
+    "漂移监测",
+    "变点检测",
+    "回归告警"
+  ],
+  "summary_en": "Benchmark score time-series drift detector applying CUSUM, rolling z-shift, and Page-Hinkley change-point tests across eval runs with tag-sliced rollback verdicts.",
+  "summary_zh": "评测基准时间序列漂移监测器，结合 CUSUM、滑动 z-score 与 Page-Hinkley 变点检测定位退化点，支持按标签切片分析与回滚结论。",
+  "homepage": "https://superai.fan/plugins/eval-drift-monitor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/eval-drift-monitor",
+  "zero_trust_verified": true
+}

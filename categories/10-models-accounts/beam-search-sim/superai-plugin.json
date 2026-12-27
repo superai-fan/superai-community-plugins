@@ -1,0 +1,31 @@
+{
+  "id": "superai-beam-search-sim",
+  "slug": "beam-search-sim",
+  "name_en": "Beam Search & Sampling Simulator",
+  "name_zh": "束搜索与采样解码仿真器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "beam-search",
+    "top-p",
+    "top-k",
+    "min-p",
+    "decoding",
+    "束搜索",
+    "采样解码",
+    "温度缩放",
+    "重复惩罚"
+  ],
+  "summary_en": "Offline pure-Python token-decoding simulator comparing greedy, beam search, top-k, nucleus top-p, min-p, temperature scaling, and repetition penalty over logit step matrices.",
+  "summary_zh": "离线纯 Python Token 解码仿真器，在 Logit 矩阵上对比贪心、束搜索、Top-K、核采样 Top-P、Min-P、温度缩放与重复惩罚策略。",
+  "homepage": "https://superai.fan/plugins/beam-search-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/beam-search-sim",
+  "zero_trust_verified": true
+}

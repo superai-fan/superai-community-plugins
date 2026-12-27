@@ -1,0 +1,30 @@
+{
+  "id": "superai-batch-api-packer",
+  "slug": "batch-api-packer",
+  "name_en": "Batch API JSONL Packer",
+  "name_zh": "批量 API 分片打包器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "batch-api",
+    "jsonl",
+    "sharding",
+    "deduplication",
+    "cost-savings",
+    "批量接口",
+    "分片打包",
+    "去重优化"
+  ],
+  "summary_en": "Offline LLM Batch API JSONL packer and shard planner validating request envelopes, enforcing line/byte/token caps, deduplicating prompts, and estimating discount savings.",
+  "summary_zh": "离线大模型 Batch API JSONL 打包与分片规划器，校验请求信封与唯一 custom_id，执行行数/字节/Token 分片上限，去重重复提示词并估算批处理折扣节省。",
+  "homepage": "https://superai.fan/plugins/batch-api-packer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/batch-api-packer",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-data-quality-kit",
+  "slug": "data-quality-kit",
+  "name_en": "Data Quality & Pipeline SLA Design Kit",
+  "name_zh": "数据质量与管道 SLA 设计技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-quality",
+    "pipeline-sla",
+    "freshness-monitor",
+    "schema-drift",
+    "backfill-contract",
+    "data-ownership",
+    "数据质量",
+    "数仓可靠性"
+  ],
+  "summary_en": "Data-pipeline reliability and data-quality SLA design skill validating freshness, volume, distribution, and schema monitors, backfill contracts, ownership, and alert routing.",
+  "summary_zh": "数据管道可靠性与数据质量 SLA 设计技能包：校验新鲜度、数据量、分布偏移与 Schema 监控覆盖率、回填契约、数据负责人及告警路由。",
+  "homepage": "https://superai.fan/plugins/data-quality-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/data-quality-kit",
+  "zero_trust_verified": true
+}

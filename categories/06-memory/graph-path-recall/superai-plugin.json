@@ -1,0 +1,30 @@
+{
+  "id": "superai-graph-path-recall",
+  "slug": "graph-path-recall",
+  "name_en": "Graph Path Recall",
+  "name_zh": "知识图谱路径联想召回器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "knowledge-graph",
+    "shortest-path",
+    "pagerank",
+    "spreading-activation",
+    "图谱召回",
+    "路径联想",
+    "子图提取"
+  ],
+  "summary_en": "Lightweight knowledge-graph traversal and associative recall engine featuring BFS/weighted shortest path finding, Personalized PageRank-lite spreading activation, k-hop neighborhood subgraph extraction, and hub/bridge node ranking.",
+  "summary_zh": "轻量级知识图谱遍历与联想召回引擎，支持无权/加权最短路径查询、个性化 PageRank 扩散激活召回、k 跳邻域子图提取以及枢纽与桥接节点排序。",
+  "homepage": "https://superai.fan/plugins/graph-path-recall",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/graph-path-recall",
+  "zero_trust_verified": true
+}

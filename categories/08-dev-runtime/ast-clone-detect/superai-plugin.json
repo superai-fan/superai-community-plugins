@@ -1,0 +1,30 @@
+{
+  "id": "superai-ast-clone-detect",
+  "slug": "ast-clone-detect",
+  "name_en": "AST Code Clone Detector",
+  "name_zh": "AST 结构化重复代码检测器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ast-analysis",
+    "clone-detection",
+    "refactoring",
+    "code-duplication",
+    "重复代码",
+    "语法树检测",
+    "代码重构",
+    "代码质量"
+  ],
+  "summary_en": "Pure-Python AST Type-1 and Type-2 structural code-clone detector: normalizes identifiers and literals, hashes function and block subtrees, clusters duplicates, and suggests extraction refactors.",
+  "summary_zh": "纯 Python AST Type-1/Type-2 结构化代码克隆检测器：归一化标识符与字面量、哈希函数与代码块子树、聚类重复逻辑并给出函数抽取重构建议。",
+  "homepage": "https://superai.fan/plugins/ast-clone-detect",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/ast-clone-detect",
+  "zero_trust_verified": true
+}

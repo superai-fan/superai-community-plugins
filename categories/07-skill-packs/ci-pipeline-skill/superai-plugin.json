@@ -1,0 +1,31 @@
+{
+  "id": "superai-ci-pipeline-skill",
+  "slug": "ci-pipeline-skill",
+  "name_en": "CI/CD Speed & Reliability Review Skill",
+  "name_zh": "CI/CD 效率与可靠性评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ci-pipeline",
+    "build-caching",
+    "test-sharding",
+    "hermetic-builds",
+    "artifact-signing",
+    "flake-quarantine",
+    "持续集成",
+    "流水线治理"
+  ],
+  "summary_en": "CI/CD speed and reliability review skill auditing dependency caching, test sharding, build hermeticity, artifact signing, flake quarantine, and deploy gates.",
+  "summary_zh": "CI/CD 速度与可靠性评审技能包：审计依赖缓存、测试分片、构建可重现性与隔离性、制品签名、偶现用例隔离（Flake Quarantine）及部署门禁。",
+  "homepage": "https://superai.fan/plugins/ci-pipeline-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/ci-pipeline-skill",
+  "zero_trust_verified": true
+}

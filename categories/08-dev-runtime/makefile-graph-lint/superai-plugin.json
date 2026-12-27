@@ -1,0 +1,32 @@
+{
+  "id": "superai-makefile-graph-lint",
+  "slug": "makefile-graph-lint",
+  "name_en": "Makefile Dependency Graph Linter",
+  "name_zh": "Makefile 依赖图与规范审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "makefile",
+    "build-system",
+    "dag",
+    "phony",
+    "lint",
+    "cycles",
+    "构建脚本",
+    "依赖图",
+    "循环依赖",
+    "任务编排"
+  ],
+  "summary_en": "Offline Makefile parser, dependency DAG builder, and linter extracting targets, prerequisites, .PHONY declarations, and variables to detect cycles, duplicate targets, missing .PHONY, and unused vars.",
+  "summary_zh": "离线 Makefile 解析与依赖 DAG 审计插件，提取目标、前置依赖、.PHONY 与变量，检测循环依赖、重复目标、缺失 .PHONY 与未使用变量并生成执行顺序。",
+  "homepage": "https://superai.fan/plugins/makefile-graph-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/makefile-graph-lint",
+  "zero_trust_verified": true
+}

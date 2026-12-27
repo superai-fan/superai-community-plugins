@@ -1,0 +1,31 @@
+{
+  "id": "superai-context-needle-qa",
+  "slug": "context-needle-qa",
+  "name_en": "Context Needle Benchmark QA",
+  "name_zh": "大海捞针上下文评测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "niah",
+    "long-context",
+    "needle-haystack",
+    "distractor",
+    "multi-needle",
+    "大海捞针",
+    "长上下文",
+    "深度覆盖",
+    "干扰项检测"
+  ],
+  "summary_en": "Offline synthetic Needle-in-a-Haystack (NIAH) benchmark generator and auditor supporting deterministic depth placement, keyword-collision checks, multi-needle coverage, and recall scoring.",
+  "summary_zh": "离线合成大海捞针（NIAH）长上下文基准生成与审计工具，支持确定性深度植入、关键词冲突检测、多针覆盖规划与召回率评分。",
+  "homepage": "https://superai.fan/plugins/context-needle-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/context-needle-qa",
+  "zero_trust_verified": true
+}

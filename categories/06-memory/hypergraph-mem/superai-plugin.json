@@ -1,0 +1,30 @@
+{
+  "id": "superai-hypergraph-mem",
+  "slug": "hypergraph-mem",
+  "name_en": "Hypergraph N-Ary Memory Store",
+  "name_zh": "超图多元关系记忆库",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hypergraph",
+    "n-ary-events",
+    "clique-expansion",
+    "star-expansion",
+    "cooccurrence-search",
+    "超图记忆",
+    "多元关系",
+    "共现检索"
+  ],
+  "summary_en": "Pure-Python hypergraph n-ary memory store modeling multi-entity event hyperedges with star and clique graph expansions, co-occurrence entity ranking, degree distributions, and shortest hyperpath search.",
+  "summary_zh": "纯 Python 超图多元关系记忆库，支持多实体事件超边建模、星形与团展开图转换、共现关联检索、度分布与基数统计以及最短超路径查询。",
+  "homepage": "https://superai.fan/plugins/hypergraph-mem",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/hypergraph-mem",
+  "zero_trust_verified": true
+}

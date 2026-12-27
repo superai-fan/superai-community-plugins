@@ -1,0 +1,30 @@
+{
+  "id": "superai-ast-naming-lint",
+  "slug": "ast-naming-lint",
+  "name_en": "AST PEP 8 Naming Linter",
+  "name_zh": "AST PEP 8 命名与导出检查器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "pep8-naming",
+    "builtin-shadow",
+    "exports-lint",
+    "命名规范",
+    "内置遮蔽",
+    "导出检查",
+    "代码风格"
+  ],
+  "summary_en": "Pure-Python AST PEP 8 naming, builtin shadowing, and export consistency linter: checks snake_case, CamelCase, UPPER_CASE, shadowed builtins, __all__ gaps, and ambiguous single-letter names.",
+  "summary_zh": "纯 Python AST PEP 8 命名、内置名遮蔽与导出一致性检查器：校验 snake_case/CamelCase/UPPER_CASE、内置函数遮蔽、__all__ 缺失及易混淆单字母变量。",
+  "homepage": "https://superai.fan/plugins/ast-naming-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/ast-naming-lint",
+  "zero_trust_verified": true
+}

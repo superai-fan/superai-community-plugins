@@ -1,0 +1,32 @@
+{
+  "id": "superai-openapi-diff-guard",
+  "slug": "openapi-diff-guard",
+  "name_en": "OpenAPI Diff & Contract Guard",
+  "name_zh": "OpenAPI 契约校验与破坏性变更卫士",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openapi",
+    "api-diff",
+    "semver",
+    "breaking-changes",
+    "changelog",
+    "contract",
+    "接口契约",
+    "破坏性变更",
+    "版本兼容性",
+    "API审计"
+  ],
+  "summary_en": "Offline OpenAPI 3.x specification validator and breaking-change detector comparing v1 vs v2 endpoints, required fields, type narrowing, enum shrinkage, and status codes with SemVer bump and changelog output.",
+  "summary_zh": "离线 OpenAPI 3.x 规范校验与破坏性变更检测插件，对比 v1/v2 接口删除、必填新增、类型收窄、枚举缩减与状态码变化，自动判定 SemVer 升级建议并生成变更日志。",
+  "homepage": "https://superai.fan/plugins/openapi-diff-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/openapi-diff-guard",
+  "zero_trust_verified": true
+}

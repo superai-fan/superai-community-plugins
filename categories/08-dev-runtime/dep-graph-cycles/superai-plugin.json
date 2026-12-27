@@ -1,0 +1,32 @@
+{
+  "id": "superai-dep-graph-cycles",
+  "slug": "dep-graph-cycles",
+  "name_en": "Dependency Graph Cycle Detector",
+  "name_zh": "模块依赖环与架构分层检测器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "imports",
+    "cycles",
+    "tarjan-scc",
+    "architecture",
+    "layering",
+    "ast",
+    "循环依赖",
+    "依赖图",
+    "架构分层",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST module import graph builder using Tarjan SCC to detect circular dependencies, compute fan-in/fan-out/instability metrics, verify layering rules, and suggest cycle-break edges.",
+  "summary_zh": "纯 Python AST 模块依赖图分析插件，使用 Tarjan 强连通分量检测循环依赖，计算扇入/扇出/不稳定性指标、分层越界违规，并给出最小断环建议与 Mermaid 依赖图。",
+  "homepage": "https://superai.fan/plugins/dep-graph-cycles",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/dep-graph-cycles",
+  "zero_trust_verified": true
+}

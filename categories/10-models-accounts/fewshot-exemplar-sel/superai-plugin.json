@@ -1,0 +1,30 @@
+{
+  "id": "superai-fewshot-exemplar-sel",
+  "slug": "fewshot-exemplar-sel",
+  "name_en": "Few-Shot Exemplar Selector",
+  "name_zh": "少样本示例选择器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "few-shot",
+    "bm25",
+    "mmr",
+    "diversity",
+    "prompt-assembly",
+    "少样本选择",
+    "示例检索",
+    "标签均衡"
+  ],
+  "summary_en": "Dynamic few-shot exemplar selector ranking candidate input/output pairs via BM25 relevance, MMR diversity, and label balance under strict token budgets.",
+  "summary_zh": "动态少样本示例选择器，结合 BM25 相关性、MMR 多样性与标签均衡策略，在严格 Token 预算内挑选示例并输出可解释评分与提示词块。",
+  "homepage": "https://superai.fan/plugins/fewshot-exemplar-sel",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/fewshot-exemplar-sel",
+  "zero_trust_verified": true
+}
