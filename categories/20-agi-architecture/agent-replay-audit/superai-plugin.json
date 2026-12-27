@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-replay-audit",
+  "slug": "agent-replay-audit",
+  "name_en": "Agent Trajectory Trace & Loop Auditor",
+  "name_zh": "智能体轨迹回放与死循环审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-trace",
+    "loop-detection",
+    "trajectory-audit",
+    "latency-profiler",
+    "token-waste",
+    "轨迹回放",
+    "死循环检测",
+    "重试审计",
+    "性能剖析",
+    "成本诊断"
+  ],
+  "summary_en": "Audits multi-step agent JSONL trajectory traces for infinite tool loops, redundant retries, latency bottlenecks, error cascades, and wasted tokens, with replay timeline summaries.",
+  "summary_zh": "审计多步智能体 JSONL 运行轨迹，检测工具调用死循环、冗余重试、时延瓶颈、错误级联与浪费 Token，并生成回放时间线摘要。",
+  "homepage": "https://superai.fan/plugins/agent-replay-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-replay-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-card-layout-sim",
+  "slug": "card-layout-sim",
+  "name_en": "Masonry vs Equal-Height Card Grid Solver",
+  "name_zh": "瀑布流与等高卡片网格布局求解器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "masonry",
+    "card-grid",
+    "css-grid",
+    "layout-solver",
+    "svg-preview",
+    "ui-simulation",
+    "瀑布流布局",
+    "等高卡片",
+    "留白率分析",
+    "网格对比"
+  ],
+  "summary_en": "Simulate shortest-column masonry packing versus equal-height CSS Grid rows for variable-height cards, measuring dead-space %, fold counts, balance, and side-by-side SVG previews.",
+  "summary_zh": "针对不等高卡片集合仿真对比瀑布流（最短列）与等高网格行布局，量化留白占比、首屏可见数与列平衡度，并输出零 CDN 并排 SVG 预览。",
+  "homepage": "https://superai.fan/plugins/card-layout-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/card-layout-sim",
+  "zero_trust_verified": true
+}

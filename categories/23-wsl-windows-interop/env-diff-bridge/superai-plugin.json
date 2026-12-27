@@ -1,0 +1,32 @@
+{
+  "id": "superai-env-diff-bridge",
+  "slug": "env-diff-bridge",
+  "name_en": "Host vs WSL Environment Variable Diff Tool",
+  "name_zh": "宿主机与 WSL 环境变量差异比对器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "env-diff",
+    "environment",
+    "redaction",
+    "parity",
+    "环境变量",
+    "差异比对",
+    "脱敏输出",
+    "跨系统对齐"
+  ],
+  "summary_en": "Diffs declarative host and WSL environment variable snapshots offline, classifies missing, drifted, and case-colliding keys, and redacts sensitive values safely.",
+  "summary_zh": "离线比对宿主机与 WSL 的声明式环境变量快照，分类缺失、漂移与大小写冲突键，并对敏感值自动执行安全脱敏。",
+  "homepage": "https://superai.fan/plugins/env-diff-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/env-diff-bridge",
+  "zero_trust_verified": true
+}

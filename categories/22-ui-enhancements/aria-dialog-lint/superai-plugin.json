@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-dialog-lint",
+  "slug": "aria-dialog-lint",
+  "name_en": "Modal, Drawer & Combobox ARIA Pattern Auditor",
+  "name_zh": "弹窗抽屉与下拉框 ARIA 模式审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wai-aria",
+    "accessibility",
+    "modal-dialog",
+    "combobox",
+    "tabs-pattern",
+    "html-audit",
+    "弹窗无障碍",
+    "ARIA审计",
+    "下拉框规范",
+    "标签页校验"
+  ],
+  "summary_en": "Statically audit HTML markup with stdlib html.parser against WAI-ARIA APG patterns for dialogs, drawers, tabs, accordions, and comboboxes with bilingual EN/ZH remediation.",
+  "summary_zh": "基于标准库 html.parser 静态审计 HTML 片段，依据 WAI-ARIA APG 规范校验弹窗、抽屉、标签页、手风琴与组合下拉框的可访问性并输出中英双语修复建议。",
+  "homepage": "https://superai.fan/plugins/aria-dialog-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-dialog-lint",
+  "zero_trust_verified": true
+}

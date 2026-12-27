@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-tabs-linter",
+  "slug": "aria-tabs-linter",
+  "name_en": "Tabs, Accordion & Disclosure ARIA Auditor",
+  "name_zh": "选项卡手风琴与折叠面板 ARIA 审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-tabs",
+    "accordion-a11y",
+    "disclosure-widget",
+    "html-parser",
+    "wcag-4.1.2",
+    "tablist-audit",
+    "选项卡审计",
+    "手风琴无障碍",
+    "折叠面板",
+    "ARIA关联检查"
+  ],
+  "summary_en": "Audits HTML tabs, accordions, and disclosure widgets using stdlib html.parser to verify tablist/tab/tabpanel roles, aria-selected, aria-controls, aria-expanded, and panel linkage with WCAG fixes.",
+  "summary_zh": "基于标准库 html.parser 审计 HTML 选项卡、手风琴与折叠面板组件，检查 tablist/tab/tabpanel 角色、aria-selected、aria-controls、aria-expanded 与面板 ID 关联并提供修复建议。",
+  "homepage": "https://superai.fan/plugins/aria-tabs-linter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-tabs-linter",
+  "zero_trust_verified": true
+}

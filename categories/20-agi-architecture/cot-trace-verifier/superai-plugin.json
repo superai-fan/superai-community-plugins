@@ -1,0 +1,29 @@
+{
+  "id": "superai-cot-trace-verifier",
+  "slug": "cot-trace-verifier",
+  "name_en": "CoT Trace Verifier",
+  "name_zh": "思维链推理审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cot",
+    "reasoning",
+    "verifier",
+    "contradiction",
+    "arithmetic",
+    "思维链审计",
+    "推理校验"
+  ],
+  "summary_en": "Structured reasoning-trace auditor that checks step numbering, premise-to-conclusion citation links, contradiction and unsupported-claim heuristics, and arithmetic step consistency using safe AST math.",
+  "summary_zh": "结构化思维链推理审计工具，检查步骤编号、前提-结论引用链、矛盾与无依据断言启发式检测，并基于安全 AST 算术解析核验数值等式一致性。",
+  "homepage": "https://superai.fan/plugins/cot-trace-verifier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/cot-trace-verifier",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-fs-bench-lint",
+  "slug": "cross-fs-bench-lint",
+  "name_en": "Cross-FS I/O & Symlink Compatibility Linter",
+  "name_zh": "跨文件系统性能与符号链接体检器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "cross-fs",
+    "mnt-io",
+    "symlink",
+    "max-path",
+    "case-collision",
+    "跨文件系统",
+    "性能体检",
+    "符号链接",
+    "命名兼容"
+  ],
+  "summary_en": "Audits file trees for /mnt cross-FS I/O hotspots, case-insensitive name collisions, Windows reserved device names, MAX_PATH violations, and unsafe symlink layouts.",
+  "summary_zh": "扫描目录结构中的 /mnt 跨文件系统 I/O 热点、大小写冲突、Windows 保留设备名、MAX_PATH 超长路径与符号链接兼容性问题。",
+  "homepage": "https://superai.fan/plugins/cross-fs-bench-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-fs-bench-lint",
+  "zero_trust_verified": true
+}

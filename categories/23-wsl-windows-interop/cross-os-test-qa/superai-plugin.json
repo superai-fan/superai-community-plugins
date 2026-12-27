@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-test-qa",
+  "slug": "cross-os-test-qa",
+  "name_en": "Cross-Platform Path/OS Assumption AST QA",
+  "name_zh": "跨平台源码路径分隔符与系统假设 AST 审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ast-audit",
+    "cross-platform",
+    "encoding-utf8",
+    "path-separators",
+    "wsl-interop",
+    "跨平台AST审计",
+    "路径分隔符检查",
+    "UTF8编码检查",
+    "可移植性门禁",
+    "WSL互操作"
+  ],
+  "summary_en": "Uses Python AST inspection to detect cross-platform portability hazards including hardcoded slash splits, missing encoding=\"utf-8\" on open/read_text/write_text calls, literal /tmp paths, and case assumptions.",
+  "summary_zh": "基于 Python AST 静态扫描跨平台可移植性隐患，检测硬编码斜杠分割、open/read_text/write_text 缺失 encoding=\"utf-8\"、硬编码 /tmp 路径与路径大小写假设。",
+  "homepage": "https://superai.fan/plugins/cross-os-test-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-test-qa",
+  "zero_trust_verified": true
+}

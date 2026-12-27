@@ -1,0 +1,30 @@
+{
+  "id": "superai-cmd-palette-engine",
+  "slug": "cmd-palette-engine",
+  "name_en": "Command Palette Engine",
+  "name_zh": "命令面板与快捷键引擎",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "command-palette",
+    "keybinding",
+    "fuzzy-search",
+    "shortcut",
+    "mru",
+    "命令面板",
+    "快捷键",
+    "模糊搜索"
+  ],
+  "summary_en": "Keyboard shortcut and command-palette registry with fuzzy subsequence scoring, keybinding conflict detection, category grouping, MRU boost, and JSON/HTML export.",
+  "summary_zh": "快捷键与命令面板注册引擎，支持模糊子序列评分、键位冲突检测、分类分组、MRU 权重加成以及 JSON/HTML 面板导出。",
+  "homepage": "https://superai.fan/plugins/cmd-palette-engine",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/cmd-palette-engine",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-chart-color-audit",
+  "slug": "chart-color-audit",
+  "name_en": "Multi-Series Chart Palette & Legend Auditor",
+  "name_zh": "多序列图表配色区分度与图例审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chart-palette",
+    "colorblind-safe",
+    "legend-audit",
+    "data-visualization",
+    "contrast",
+    "accessibility",
+    "图表配色",
+    "色盲友好",
+    "图例审计",
+    "多序列区分度"
+  ],
+  "summary_en": "Audit categorical, sequential, and diverging chart palettes for adjacent contrast, CVD separability, luminance monotonicity, and legend clarity with marker fallbacks and SVG previews.",
+  "summary_zh": "审计分类、顺序及发散型图表配色的相邻区分度、色觉障碍模拟可分性、亮度单调性与图例清晰度，提供冗余形状标记与零 CDN SVG 预览。",
+  "homepage": "https://superai.fan/plugins/chart-color-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/chart-color-audit",
+  "zero_trust_verified": true
+}

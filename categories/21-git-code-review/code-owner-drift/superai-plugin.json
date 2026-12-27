@@ -1,0 +1,30 @@
+{
+  "id": "superai-code-owner-drift",
+  "slug": "code-owner-drift",
+  "name_en": "CODEOWNERS Stale Team & Deleted-Path QA",
+  "name_zh": "CODEOWNERS 过期团队与失效路径审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "codeowners",
+    "ownership-drift",
+    "stale-team",
+    "dead-path",
+    "归属审计",
+    "失效路径",
+    "过期团队",
+    "规则遮蔽"
+  ],
+  "summary_en": "Validates CODEOWNERS rules against current repository file trees and active team rosters to flag deleted paths, unknown or inactive owners, shadowed rules, and unowned files.",
+  "summary_zh": "将 CODEOWNERS 规则与当前仓库文件树及活跃团队花名册交叉审计，识别失效路径、过期或未知团队、被遮蔽规则及无主文件。",
+  "homepage": "https://superai.fan/plugins/code-owner-drift",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-owner-drift",
+  "zero_trust_verified": true
+}

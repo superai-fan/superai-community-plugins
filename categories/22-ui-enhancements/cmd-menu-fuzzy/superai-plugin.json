@@ -1,0 +1,32 @@
+{
+  "id": "superai-cmd-menu-fuzzy",
+  "slug": "cmd-menu-fuzzy",
+  "name_en": "Weighted Fuzzy Search & Command Ranker",
+  "name_zh": "加权模糊搜索与命令面板排序引擎",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "command-palette",
+    "fuzzy-search",
+    "ranking",
+    "frecency",
+    "ui-search",
+    "highlights",
+    "命令面板",
+    "模糊搜索",
+    "高亮排序",
+    "频率衰减"
+  ],
+  "summary_en": "Rank command-palette items using weighted subsequence fuzzy matching with camelCase/boundary/prefix bonuses, frecency decay, XSS-safe match highlights, and grouped buckets.",
+  "summary_zh": "实现加权子序列模糊搜索与命令面板排序引擎，支持驼峰/词边界/前缀加分、使用频率衰减、安全高亮片段输出与按分类分组。",
+  "homepage": "https://superai.fan/plugins/cmd-menu-fuzzy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/cmd-menu-fuzzy",
+  "zero_trust_verified": true
+}

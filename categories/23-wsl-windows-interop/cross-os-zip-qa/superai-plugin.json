@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-zip-qa",
+  "slug": "cross-os-zip-qa",
+  "name_en": "Release Archive Layout & Permission Audit",
+  "name_zh": "跨系统发布压缩包结构与权限位审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "archive-audit",
+    "zip-tar-layout",
+    "file-permissions",
+    "cross-os-release",
+    "wsl-interop",
+    "压缩包审计",
+    "权限位检查",
+    "发布包结构",
+    "跨系统兼容",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits zip and tar release archive entry lists for single root-folder wrapping, executable mode bits, hidden OS junk files, path traversal, Windows reserved names, and case collisions.",
+  "summary_zh": "审计 zip 与 tar 发布压缩包条目清单的单一根目录包裹、可执行权限位、隐藏垃圾文件、路径穿越、Windows 保留名及大小写冲突。",
+  "homepage": "https://superai.fan/plugins/cross-os-zip-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-zip-qa",
+  "zero_trust_verified": true
+}

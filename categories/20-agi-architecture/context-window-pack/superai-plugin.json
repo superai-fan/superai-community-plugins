@@ -1,0 +1,32 @@
+{
+  "id": "superai-context-window-pack",
+  "slug": "context-window-pack",
+  "name_en": "Priority-Weighted Context Window Packer",
+  "name_zh": "优先级加权上下文窗口装包器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "context-packing",
+    "token-budget",
+    "knapsack",
+    "truncation-receipt",
+    "prompt-assembly",
+    "上下文装包",
+    "Token预算",
+    "截断回执",
+    "优先级调度",
+    "窗口优化"
+  ],
+  "summary_en": "Packs system instructions, pinned facts, retrieved chunks, and chat turns into strict token budgets via priority-weighted knapsack optimization with full truncation receipts.",
+  "summary_zh": "在严格 Token 预算下通过优先级加权背包策略装填系统指令、置顶事实、检索片段与对话历史，并生成完整的保留/裁剪与截断回执。",
+  "homepage": "https://superai.fan/plugins/context-window-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/context-window-pack",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-css-layout-lint",
+  "slug": "css-layout-lint",
+  "name_en": "CSS Specificity, Z-Index & Overflow Linter",
+  "name_zh": "CSS 权重层级 Z-Index 与溢出审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-linter",
+    "specificity",
+    "z-index",
+    "overflow",
+    "layout-audit",
+    "frontend-qa",
+    "CSS审计",
+    "选择器权重",
+    "层级管理",
+    "溢出检查"
+  ],
+  "summary_en": "Inspect CSS stylesheets for selector specificity spikes, z-index outliers, !important abuse, duplicate rules, 100vw overflow traps, and emit normalized layer scales.",
+  "summary_zh": "静态审计 CSS 样式表中的选择器权重过高、z-index 异常魔数、!important 滥用、重复规则与 100vw 横向溢出风险，并生成规范层级建议。",
+  "homepage": "https://superai.fan/plugins/css-layout-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/css-layout-lint",
+  "zero_trust_verified": true
+}

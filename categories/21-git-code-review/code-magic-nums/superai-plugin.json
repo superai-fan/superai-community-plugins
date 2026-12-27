@@ -1,0 +1,30 @@
+{
+  "id": "superai-code-magic-nums",
+  "slug": "code-magic-nums",
+  "name_en": "Magic Numbers & Hardcoded Literal Auditor",
+  "name_zh": "魔法数字与硬编码常量 AST 审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "magic-numbers",
+    "hardcoded-literals",
+    "python-ast",
+    "code-smell",
+    "魔法数字",
+    "硬编码常量",
+    "静态审计",
+    "命名重构"
+  ],
+  "summary_en": "AST-scans Python modules for unnamed magic numbers, repeated hardcoded literals, and suspicious timeouts or thresholds, skipping module constants, enums, and tests.",
+  "summary_zh": "基于纯 AST 扫描 Python 模块中的魔法数字、重复硬编码常量与可疑超时阈值，自动跳过顶层大写常量、枚举与测试断言并给出命名建议。",
+  "homepage": "https://superai.fan/plugins/code-magic-nums",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-magic-nums",
+  "zero_trust_verified": true
+}

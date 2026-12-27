@@ -1,0 +1,32 @@
+{
+  "id": "superai-distro-backup-plan",
+  "slug": "distro-backup-plan",
+  "name_en": "WSL Distro Snapshot & Backup Rotation Planner",
+  "name_zh": "WSL 发行版快照与备份轮转规划器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "backup",
+    "snapshot",
+    "gfs-retention",
+    "disk-quota",
+    "sha256",
+    "发行版备份",
+    "快照轮转",
+    "配额估算",
+    "恢复校验"
+  ],
+  "summary_en": "Plans Grandfather-Father-Son WSL snapshot retention, estimates compression ratios and disk quotas, builds SHA-256 restore checklists, and verifies backup manifests offline.",
+  "summary_zh": "规划 WSL 发行版快照的祖父-父-子（GFS）轮转策略，估算压缩比与磁盘配额，生成 SHA-256 恢复校验清单并离线核验备份清单。",
+  "homepage": "https://superai.fan/plugins/distro-backup-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/distro-backup-plan",
+  "zero_trust_verified": true
+}

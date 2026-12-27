@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-btn-link-qa",
+  "slug": "aria-btn-link-qa",
+  "name_en": "Button vs Link Semantics & Clickable QA",
+  "name_zh": "按钮与链接语义误用静态无障碍审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "button-vs-link",
+    "html-semantics",
+    "clickable-div",
+    "nested-interactive",
+    "wcag-4.1.2",
+    "html-parser",
+    "按钮链接语义",
+    "可点击div审计",
+    "交互嵌套检查",
+    "图标按钮无障碍"
+  ],
+  "summary_en": "Audits HTML buttons, links, and clickable containers with stdlib html.parser to flag href='#' button misuse, clickable divs/spans, nested interactive elements, and unlabeled icon buttons.",
+  "summary_zh": "使用标准库 html.parser 审计 HTML 按钮与链接语义，识别 href='#' 伪按钮、可点击 div/span、嵌套交互控件及缺少名称的图标按钮。",
+  "homepage": "https://superai.fan/plugins/aria-btn-link-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-btn-link-qa",
+  "zero_trust_verified": true
+}

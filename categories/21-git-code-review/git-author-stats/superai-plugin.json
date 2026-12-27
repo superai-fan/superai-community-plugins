@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-author-stats",
+  "slug": "git-author-stats",
+  "name_en": "Bus-Factor, Timezone & Review-Pair Graph",
+  "name_zh": "仓库贡献者时区协作图与评审配对统计",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bus-factor",
+    "timezone-overlap",
+    "review-graph",
+    "contributors",
+    "贡献者统计",
+    "时区协作",
+    "评审配对",
+    "巴士因子"
+  ],
+  "summary_en": "Analyzes commit and review metadata to compute module bus factor, contributor UTC timezone overlap windows, reviewer pairing graphs, and mentoring opportunities.",
+  "summary_zh": "分析提交与评审元数据计算模块巴士因子、贡献者 UTC 时区重叠窗口、评审配对图谱及导师带教/轮换建议。",
+  "homepage": "https://superai.fan/plugins/git-author-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-author-stats",
+  "zero_trust_verified": true
+}

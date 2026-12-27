@@ -1,0 +1,30 @@
+{
+  "id": "superai-ci-cache-key-qa",
+  "slug": "ci-cache-key-qa",
+  "name_en": "CI Dependency Cache Key & Hit-Rate Audit",
+  "name_zh": "CI 依赖缓存键设计与命中率审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ci-cache",
+    "cache-key",
+    "hit-rate",
+    "build-speed",
+    "缓存键审计",
+    "CI加速",
+    "命中率分析",
+    "锁文件哈希"
+  ],
+  "summary_en": "Audits CI cache step definitions for missing lockfile hashes, overly volatile SHA/timestamp keys, missing restore-key prefixes, cross-OS collisions, and low hit rates.",
+  "summary_zh": "审计 CI 依赖缓存键配置中的缺失锁文件哈希、易失效 SHA/时间戳键、缺少回退前缀、跨系统冲突及低命中率问题并输出优化建议。",
+  "homepage": "https://superai.fan/plugins/ci-cache-key-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/ci-cache-key-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-img-svg-qa",
+  "slug": "aria-img-svg-qa",
+  "name_en": "Decorative vs Informative Img/SVG A11y",
+  "name_zh": "装饰与信息性图片 SVG 无障碍属性审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "img-alt-a11y",
+    "svg-accessibility",
+    "decorative-media",
+    "wcag-1.1.1",
+    "aria-hidden",
+    "html-parser",
+    "图片替代文本",
+    "SVG无障碍审计",
+    "装饰图标校验",
+    "非文本内容合规"
+  ],
+  "summary_en": "Audits HTML img and inline SVG elements with stdlib html.parser to verify decorative versus informative labeling including alt text, aria-hidden, role='img', and SVG title elements.",
+  "summary_zh": "使用标准库 html.parser 审计 HTML img 与内联 SVG 元素，校验装饰性与信息性标注规范（alt 文本、aria-hidden、role='img' 与 SVG title）。",
+  "homepage": "https://superai.fan/plugins/aria-img-svg-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-img-svg-qa",
+  "zero_trust_verified": true
+}

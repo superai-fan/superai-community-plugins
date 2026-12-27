@@ -1,0 +1,32 @@
+{
+  "id": "superai-design-grid-calc",
+  "slug": "design-grid-calc",
+  "name_en": "Responsive Grid & Spacing Rhythm Calculator",
+  "name_zh": "响应式栅格与间距节奏计算器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-grid",
+    "responsive-design",
+    "spacing-scale",
+    "fluid-clamp",
+    "design-tokens",
+    "breakpoints",
+    "响应式栅格",
+    "间距节奏",
+    "流体布局",
+    "设计令牌"
+  ],
+  "summary_en": "Compute 4/8/12/16-column responsive grid matrices, exact CSS fluid clamp() tokens, 4px/8px spacing rhythm scales with snapping, and CSS Grid/Tailwind utility maps.",
+  "summary_zh": "计算 4/8/12/16 列响应式栅格矩阵、精确 CSS 流体 clamp() 令牌、4px/8px 间距节奏阶梯与吸附检查，并输出 CSS Grid 及 Tailwind 工具类映射。",
+  "homepage": "https://superai.fan/plugins/design-grid-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/design-grid-calc",
+  "zero_trust_verified": true
+}

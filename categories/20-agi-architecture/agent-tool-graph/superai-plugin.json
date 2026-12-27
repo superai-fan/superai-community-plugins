@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-tool-graph",
+  "slug": "agent-tool-graph",
+  "name_en": "Tool Input/Output Dataflow Type Matcher",
+  "name_zh": "工具输入输出数据流类型衔接匹配器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-dataflow",
+    "schema-matching",
+    "chain-planner",
+    "adapter-gaps",
+    "type-compat",
+    "工具衔接",
+    "数据流图",
+    "类型匹配",
+    "链路规划",
+    "适配缺口"
+  ],
+  "summary_en": "Matches MCP tool output schemas against downstream input schemas to discover valid multi-tool dataflow chains, identify missing adapters, and render Mermaid graphs.",
+  "summary_zh": "匹配 MCP 工具的输出与下游输入 JSON Schema 兼容性，自动发现合法的多工具数据流链、识别适配转换缺口并渲染 Mermaid 图。",
+  "homepage": "https://superai.fan/plugins/agent-tool-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-tool-graph",
+  "zero_trust_verified": true
+}

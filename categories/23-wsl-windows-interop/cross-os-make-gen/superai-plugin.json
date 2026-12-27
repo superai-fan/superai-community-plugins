@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-make-gen",
+  "slug": "cross-os-make-gen",
+  "name_en": "Declarative Taskfile to Makefile/SH Gen",
+  "name_zh": "声明式任务清单转跨平台 Makefile 生成器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "makefile-gen",
+    "taskfile-compiler",
+    "posix-sh",
+    "wsl-interop",
+    "build-automation",
+    "Makefile生成",
+    "任务清单编译",
+    "构建自动化",
+    "跨平台任务",
+    "WSL互操作"
+  ],
+  "summary_en": "Compiles declarative JSON build, test, and lint task graphs into clean portable POSIX Makefiles with .PHONY declarations, topological execution plans, cycle checks, and auto-generated help targets.",
+  "summary_zh": "将声明式 JSON 构建/测试/检查任务依赖图编译为整洁可移植的 POSIX Makefile（含 .PHONY 声明、拓扑执行序、循环依赖检测与自动 help 目标）及便携脚本。",
+  "homepage": "https://superai.fan/plugins/cross-os-make-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-make-gen",
+  "zero_trust_verified": true
+}

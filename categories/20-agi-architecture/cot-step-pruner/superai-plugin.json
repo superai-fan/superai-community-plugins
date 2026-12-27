@@ -1,0 +1,32 @@
+{
+  "id": "superai-cot-step-pruner",
+  "slug": "cot-step-pruner",
+  "name_en": "Reasoning Trace Redundancy & Step Pruner",
+  "name_zh": "推理链冗余步骤剪枝与精简分析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cot-pruner",
+    "reasoning-trace",
+    "step-dedup",
+    "skeleton-extract",
+    "token-savings",
+    "推理链剪枝",
+    "步骤去重",
+    "冗余检测",
+    "骨架提取",
+    "精简分析"
+  ],
+  "summary_en": "Identifies repeated premises, circular checks, and filler steps in chain-of-thought reasoning traces, computing compressibility and extracting minimal faithful trace skeletons.",
+  "summary_zh": "识别思维链推理轨迹中的重复前提、循环自检与填充步骤，计算可压缩率并提取保留核心结论的最小忠实推理骨架。",
+  "homepage": "https://superai.fan/plugins/cot-step-pruner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/cot-step-pruner",
+  "zero_trust_verified": true
+}

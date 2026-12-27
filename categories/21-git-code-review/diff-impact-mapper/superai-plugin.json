@@ -1,0 +1,32 @@
+{
+  "id": "superai-diff-impact-mapper",
+  "slug": "diff-impact-mapper",
+  "name_en": "Diff Symbol & Test Impact Mapper",
+  "name_zh": "变更符号与受影响测试映射器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "test-impact",
+    "diff-analysis",
+    "import-graph",
+    "python-ast",
+    "pytest-selection",
+    "影响分析",
+    "测试选择",
+    "依赖图",
+    "符号变更",
+    "AST分析"
+  ],
+  "summary_en": "Map unified diff line changes to affected Python AST symbols, traverse reverse import graphs, and select the minimal pytest test targets impacted by a change.",
+  "summary_zh": "将统一 diff 变更行映射到受影响的 Python AST 符号，沿反向导入依赖图传播并筛选最小受影响 pytest 测试集合。",
+  "homepage": "https://superai.fan/plugins/diff-impact-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/diff-impact-mapper",
+  "zero_trust_verified": true
+}

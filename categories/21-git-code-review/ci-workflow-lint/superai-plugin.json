@@ -1,0 +1,32 @@
+{
+  "id": "superai-ci-workflow-lint",
+  "slug": "ci-workflow-lint",
+  "name_en": "CI Pipeline YAML Pinning & Cache Auditor",
+  "name_zh": "CI 流水线动作锁定与缓存效率审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ci-workflow",
+    "action-pinning",
+    "ci-cache",
+    "least-privilege",
+    "concurrency",
+    "流水线审计",
+    "动作锁定",
+    "缓存效率",
+    "最小权限",
+    "并发控制"
+  ],
+  "summary_en": "Audit CI workflow YAML configurations for unpinned third-party actions, missing job timeouts, overbroad permissions, cache-key hygiene, and missing concurrency cancel guards.",
+  "summary_zh": "审计 CI 流水线 YAML 配置中的未锁定第三方动作、缺少任务超时、过宽权限声明、缓存键规范与并发取消保护。",
+  "homepage": "https://superai.fan/plugins/ci-workflow-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/ci-workflow-lint",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-dev-container-qa",
+  "slug": "dev-container-qa",
+  "name_en": "DevContainer JSON & Cross-OS Mount Auditor",
+  "name_zh": "DevContainer 配置与跨系统挂载审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "devcontainer",
+    "docker",
+    "mounts",
+    "forward-ports",
+    "features",
+    "开发容器",
+    "挂载审计",
+    "端口冲突",
+    "跨系统开发"
+  ],
+  "summary_en": "Audits devcontainer.json specs offline for unpinned images, slow /mnt host bind mounts, forwardPorts collisions, privileged flags, remoteUser hygiene, and feature conflicts.",
+  "summary_zh": "离线审计 devcontainer.json 配置中的未锁定镜像标签、低效 /mnt 绑定挂载、forwardPorts 端口冲突、特权标志、remoteUser 规范与 Feature 冲突。",
+  "homepage": "https://superai.fan/plugins/dev-container-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/dev-container-qa",
+  "zero_trust_verified": true
+}

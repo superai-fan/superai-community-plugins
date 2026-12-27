@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-cost-trace",
+  "slug": "agent-cost-trace",
+  "name_en": "Hierarchical Agent Span Cost & Token Profiler",
+  "name_zh": "多智能体调用树耗时与 Token 剖析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "span-profiler",
+    "cost-trace",
+    "token-rollup",
+    "critical-path",
+    "multi-agent",
+    "调用树剖析",
+    "成本追踪",
+    "Token归因",
+    "耗时瓶颈",
+    "关键路径"
+  ],
+  "summary_en": "Analyzes nested multi-agent execution span trees to compute inclusive and exclusive latency, token and cost rollups, agent/tool breakdowns, and bottleneck critical paths.",
+  "summary_zh": "分析多智能体嵌套执行 Span 调用树，计算含/不含子节点的耗时、Token 与成本汇总、智能体/工具分布以及关键路径瓶颈。",
+  "homepage": "https://superai.fan/plugins/agent-cost-trace",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-cost-trace",
+  "zero_trust_verified": true
+}

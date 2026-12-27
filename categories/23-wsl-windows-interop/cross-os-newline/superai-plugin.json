@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-newline",
+  "slug": "cross-os-newline",
+  "name_en": "Repo Binary vs Text & EOL Policy Auditor",
+  "name_zh": "仓库二进制与文本换行策略一致性审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "eol",
+    "lf-crlf",
+    "bom",
+    "binary-policy",
+    "换行策略",
+    "混合换行",
+    "BOM检测",
+    "跨系统一致性"
+  ],
+  "summary_en": "Audits repository file samples offline for mixed LF/CRLF endings, missing final newlines, UTF-8 BOM traps, binary-vs-text mismatches, and generates EOL remediation plans.",
+  "summary_zh": "离线审计仓库文件样本中的 LF/CRLF 混合换行、缺失末尾换行、UTF-8 BOM 陷阱及二进制与文本策略错配，并生成修复计划。",
+  "homepage": "https://superai.fan/plugins/cross-os-newline",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-newline",
+  "zero_trust_verified": true
+}

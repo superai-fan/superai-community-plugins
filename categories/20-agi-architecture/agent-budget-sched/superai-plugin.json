@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-budget-sched",
+  "slug": "agent-budget-sched",
+  "name_en": "Multi-Agent Token & Time Budget Scheduler",
+  "name_zh": "多智能体预算与时延调度器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "budget-scheduler",
+    "critical-path",
+    "token-allocation",
+    "priority-preemption",
+    "early-stop",
+    "预算调度",
+    "关键路径",
+    "时延优化",
+    "抢占模拟",
+    "熔断规划"
+  ],
+  "summary_en": "Schedules multi-agent DAG workflows using critical-path analysis, token and latency budget allocation, priority preemption simulation, and early-stop checkpoint planning.",
+  "summary_zh": "基于 DAG 关键路径的多智能体预算调度器，支持 Token 与时延预算分配、优先级抢占并发模拟以及早停检查点与降级方案规划。",
+  "homepage": "https://superai.fan/plugins/agent-budget-sched",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-budget-sched",
+  "zero_trust_verified": true
+}

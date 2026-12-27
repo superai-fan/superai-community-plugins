@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-bootstrap-ci",
+  "slug": "eval-bootstrap-ci",
+  "name_en": "Paired Bootstrap & Permutation Eval Lab",
+  "name_zh": "成对自助法与置换检验评测显著性实验室",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "paired-bootstrap",
+    "permutation-test",
+    "confidence-interval",
+    "significance-lab",
+    "cohens-d",
+    "自助法检验",
+    "置换检验",
+    "置信区间",
+    "显著性测试",
+    "模型对比"
+  ],
+  "summary_en": "Run deterministic seeded paired bootstrap confidence intervals, sign-flip permutation tests, effect sizes (Cohen's d), and win-tie-loss summaries over two score vectors.",
+  "summary_zh": "在两组模型成对评测分数向量上执行确定性自助法置信区间、符号置换显著性检验、Cohen's d 效应量与胜平负统计。",
+  "homepage": "https://superai.fan/plugins/eval-bootstrap-ci",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-bootstrap-ci",
+  "zero_trust_verified": true
+}

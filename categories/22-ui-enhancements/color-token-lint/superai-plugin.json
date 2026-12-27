@@ -1,0 +1,32 @@
+{
+  "id": "superai-color-token-lint",
+  "slug": "color-token-lint",
+  "name_en": "Hardcoded Color & Theme-Leak HTML/CSS Linter",
+  "name_zh": "硬编码颜色与主题泄漏静态审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "color-lint",
+    "dark-mode",
+    "theme-migration",
+    "css-audit",
+    "token-mapping",
+    "硬编码颜色",
+    "主题泄漏",
+    "设计令牌迁移",
+    "样式审计"
+  ],
+  "summary_en": "Detect hardcoded hex, rgb(), hsl(), and named colors in CSS/HTML outside token definitions, map each to its nearest design token, score theme readiness, and rewrite safely.",
+  "summary_zh": "静态扫描 CSS/HTML 中非令牌定义区的硬编码 hex、rgb()、hsl() 及命名色值，匹配最近似设计令牌，评估主题迁移就绪度并支持安全替换。",
+  "homepage": "https://superai.fan/plugins/color-token-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/color-token-lint",
+  "zero_trust_verified": true
+}

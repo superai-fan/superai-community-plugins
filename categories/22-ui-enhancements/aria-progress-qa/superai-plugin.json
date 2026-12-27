@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-progress-qa",
+  "slug": "aria-progress-qa",
+  "name_en": "Progressbar, Meter & Slider ARIA Auditor",
+  "name_zh": "进度条仪表与滑块无障碍 ARIA 审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-progressbar",
+    "aria-meter",
+    "aria-slider",
+    "range-widgets",
+    "wcag-4.1.2",
+    "html-parser",
+    "进度条无障碍",
+    "仪表盘ARIA",
+    "滑块范围校验",
+    "控件值域审计"
+  ],
+  "summary_en": "Audits HTML progressbar, meter, and slider widgets using stdlib html.parser to verify aria-valuenow, aria-valuemin, aria-valuemax bounds, aria-valuetext, and accessible labels.",
+  "summary_zh": "使用标准库 html.parser 审计 HTML 进度条、仪表与滑块控件，校验 aria-valuenow/min/max 数值边界、aria-valuetext 语义文本及无障碍名称完整性。",
+  "homepage": "https://superai.fan/plugins/aria-progress-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-progress-qa",
+  "zero_trust_verified": true
+}

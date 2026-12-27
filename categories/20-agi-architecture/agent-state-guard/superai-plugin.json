@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-state-guard",
+  "slug": "agent-state-guard",
+  "name_en": "Finite-State-Machine Agent Workflow Guard",
+  "name_zh": "有限状态机智能体流转守卫与合法性校验",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-fsm",
+    "state-machine",
+    "transition-guard",
+    "workflow-safety",
+    "trace-verify",
+    "有限状态机",
+    "流转守卫",
+    "死锁检测",
+    "轨迹校验",
+    "智能体编排"
+  ],
+  "summary_en": "Validate agent finite-state-machine workflows for unreachable states, dead-end traps, and duplicate transitions, and simulate event traces against guards.",
+  "summary_zh": "校验智能体有限状态机工作流中的不可达状态、死胡同陷阱与冲突转移，并基于守卫条件模拟事件流转轨迹。",
+  "homepage": "https://superai.fan/plugins/agent-state-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-state-guard",
+  "zero_trust_verified": true
+}

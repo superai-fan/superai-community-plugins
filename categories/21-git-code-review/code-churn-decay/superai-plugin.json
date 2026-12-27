@@ -1,0 +1,30 @@
+{
+  "id": "superai-code-churn-decay",
+  "slug": "code-churn-decay",
+  "name_en": "Code Survival, Rewrite Rate & Stability",
+  "name_zh": "代码存活率返工率与模块稳定性分析器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "code-churn",
+    "code-survival",
+    "rewrite-rate",
+    "refactor-hotspot",
+    "代码返工率",
+    "代码存活率",
+    "模块稳定性",
+    "重构热点"
+  ],
+  "summary_en": "Computes 14/30-day self-churn and survival rates from commit history metadata, ranks unstable rewrite hotspots by module, tracks trend decay, and renders Markdown stability reports.",
+  "summary_zh": "基于提交历史元数据计算模块 14/30 天自返工率与代码存活率，识别高频重写热点模块、稳定性趋势并生成 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/code-churn-decay",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-churn-decay",
+  "zero_trust_verified": true
+}

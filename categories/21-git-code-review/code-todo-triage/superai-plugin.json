@@ -1,0 +1,30 @@
+{
+  "id": "superai-code-todo-triage",
+  "slug": "code-todo-triage",
+  "name_en": "Prioritized Tech-Debt & TODO Backlog Gen",
+  "name_zh": "代码 TODO 技术债分级与排期清单生成器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "todo-triage",
+    "tech-debt",
+    "comment-audit",
+    "backlog-gen",
+    "技术债分级",
+    "待办注释",
+    "排期清单",
+    "代码治理"
+  ],
+  "summary_en": "Extracts TODO, FIXME, HACK, XXX, and NOTE comments from source text, ranks tech-debt items by severity, ticket link, age, and critical path, and exports Markdown backlogs.",
+  "summary_zh": "从源码注释中提取 TODO/FIXME/HACK/XXX/NOTE 条目，结合严重度、工单关联、滞留天数与关键路径评分分级，并导出 Markdown 技术债清单。",
+  "homepage": "https://superai.fan/plugins/code-todo-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-todo-triage",
+  "zero_trust_verified": true
+}

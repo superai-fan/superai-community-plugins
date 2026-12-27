@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-table-audit",
+  "slug": "aria-table-audit",
+  "name_en": "HTML Data Grid & Sortable Table ARIA QA",
+  "name_zh": "HTML 数据表格排序与无障碍 ARIA 审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-table",
+    "data-grid",
+    "aria-sort",
+    "wcag",
+    "html-audit",
+    "accessibility",
+    "表格ARIA",
+    "排序无障碍",
+    "单元格关联",
+    "嵌套表格检测"
+  ],
+  "summary_en": "Statically audit HTML data tables and grids via html.parser for captions, scopes, aria-sort buttons, cell-header ID associations, nested-table smells, and scroll wrappers.",
+  "summary_zh": "基于标准库 html.parser 静态审计 HTML 数据表与排序表格的标题、作用域、aria-sort 按钮、单元格 headers 关联、嵌套表格风险与滚动容器。",
+  "homepage": "https://superai.fan/plugins/aria-table-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-table-audit",
+  "zero_trust_verified": true
+}

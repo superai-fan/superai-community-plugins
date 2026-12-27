@@ -1,0 +1,32 @@
+{
+  "id": "superai-ci-shard-balancer",
+  "slug": "ci-shard-balancer",
+  "name_en": "Historical Test-Timing CI Shard Balancer",
+  "name_zh": "基于历史耗时的 CI 测试分片均衡器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ci-sharding",
+    "lpt-packing",
+    "test-timing",
+    "makespan",
+    "parallel-ci",
+    "测试分片",
+    "耗时均衡",
+    "并行加速",
+    "装箱调度",
+    "CI优化"
+  ],
+  "summary_en": "Partition test files across N CI runners using LPT bin-packing from historical timing logs, compare against naive round-robin, and estimate speedup and balance efficiency.",
+  "summary_zh": "基于历史测试耗时日志采用 LPT 装箱算法将用例均衡分配到 N 个 CI 运行器，对比轮询基线并估算并行加速比与均衡率。",
+  "homepage": "https://superai.fan/plugins/ci-shard-balancer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/ci-shard-balancer",
+  "zero_trust_verified": true
+}

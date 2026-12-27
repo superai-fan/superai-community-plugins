@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-graph-router",
+  "slug": "agent-graph-router",
+  "name_en": "Stateful Multi-Agent Graph Compiler",
+  "name_zh": "有状态多智能体图编排编译器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-graph",
+    "state-machine",
+    "workflow-compiler",
+    "cycle-detection",
+    "mermaid",
+    "多智能体编排",
+    "有状态图",
+    "路由校验",
+    "断点续跑",
+    "拓扑分析"
+  ],
+  "summary_en": "Validates stateful multi-agent workflow graphs for cycles, dead ends, orphans, and conditional routing; simulates checkpointed execution deterministically and renders Mermaid flowcharts.",
+  "summary_zh": "校验有状态多智能体工作流图的环路、死端、孤立节点与条件边，支持确定性断点续跑仿真与 Mermaid 流程图渲染。",
+  "homepage": "https://superai.fan/plugins/agent-graph-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-graph-router",
+  "zero_trust_verified": true
+}

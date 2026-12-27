@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-tool-trace",
+  "slug": "agent-tool-trace",
+  "name_en": "Tool-Call Latency, Retry & Error Tree",
+  "name_zh": "工具调用树耗时重试与失败链路剖析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-trace",
+    "span-tree",
+    "latency-p95",
+    "retry-amp",
+    "error-hotspot",
+    "调用树",
+    "耗时剖析",
+    "重试放大",
+    "失败链路",
+    "智能体诊断"
+  ],
+  "summary_en": "Parse nested agent tool-call span trees computing per-tool error rates, p50/p95 latency, retry amplification factors, and critical-path hotspot chains.",
+  "summary_zh": "解析嵌套智能体工具调用树，统计单工具错误率、p50/p95 延迟、重试放大系数并定位关键路径耗时瓶颈。",
+  "homepage": "https://superai.fan/plugins/agent-tool-trace",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-tool-trace",
+  "zero_trust_verified": true
+}

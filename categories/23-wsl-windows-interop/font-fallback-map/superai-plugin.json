@@ -1,0 +1,32 @@
+{
+  "id": "superai-font-fallback-map",
+  "slug": "font-fallback-map",
+  "name_en": "Cross-OS Terminal & Editor Font Fallback Map",
+  "name_zh": "跨系统终端与编辑器字体回退映射器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "fonts",
+    "cjk",
+    "nerd-font",
+    "terminal",
+    "字体回退",
+    "终端字体",
+    "中文字体",
+    "跨系统渲染"
+  ],
+  "summary_en": "Generates harmonized CJK, Latin monospace, and Nerd-symbol font fallback stacks and emits Windows Terminal, editor JSON, and CSS font-family configs across OSes.",
+  "summary_zh": "生成跨 Windows/WSL/macOS/Linux 协同一致的中英文等宽与 Nerd 符号字体回退栈，并导出终端、编辑器 JSON 与 CSS 配置。",
+  "homepage": "https://superai.fan/plugins/font-fallback-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/font-fallback-map",
+  "zero_trust_verified": true
+}

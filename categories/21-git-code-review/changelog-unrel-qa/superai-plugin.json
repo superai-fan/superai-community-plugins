@@ -1,0 +1,32 @@
+{
+  "id": "superai-changelog-unrel-qa",
+  "slug": "changelog-unrel-qa",
+  "name_en": "Unreleased Changelog vs Merged PR Drift QA",
+  "name_zh": "未发布变更日志与合入提交对齐质检器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "unreleased",
+    "pr-drift",
+    "keep-a-changelog",
+    "release-qa",
+    "变更日志",
+    "未发布区",
+    "提交对齐",
+    "发版质检",
+    "条目补全"
+  ],
+  "summary_en": "Compare merged PR and commit records against the Unreleased changelog section, flagging missing user-facing notes, stray entries, and suggesting draft bullets.",
+  "summary_zh": "比对已合入 PR/提交记录与 Unreleased 变更日志章节，标记遗漏的用户可见变更与孤立条目，并生成待补全草稿。",
+  "homepage": "https://superai.fan/plugins/changelog-unrel-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/changelog-unrel-qa",
+  "zero_trust_verified": true
+}

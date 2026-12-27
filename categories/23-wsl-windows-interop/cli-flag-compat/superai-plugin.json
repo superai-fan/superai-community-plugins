@@ -1,0 +1,32 @@
+{
+  "id": "superai-cli-flag-compat",
+  "slug": "cli-flag-compat",
+  "name_en": "GNU vs BSD/Windows CLI Flag Portability Linter",
+  "name_zh": "跨平台脚本命令参数兼容性审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "posix",
+    "gnu",
+    "bsd",
+    "portability",
+    "shell-lint",
+    "跨平台脚本",
+    "参数兼容",
+    "可移植性",
+    "命令行审计"
+  ],
+  "summary_en": "Audits shell scripts for non-portable GNU-only flags (sed -i, date -d, grep -P, readlink -f, xargs -r, stat -c) and suggests POSIX-portable rewrites.",
+  "summary_zh": "审计 Shell 脚本中的非可移植 GNU 专属参数（如 sed -i、date -d、grep -P、readlink -f、xargs -r、stat -c），并提供 POSIX 可移植改写建议。",
+  "homepage": "https://superai.fan/plugins/cli-flag-compat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cli-flag-compat",
+  "zero_trust_verified": true
+}

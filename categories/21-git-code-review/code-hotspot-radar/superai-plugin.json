@@ -1,0 +1,30 @@
+{
+  "id": "superai-code-hotspot-radar",
+  "slug": "code-hotspot-radar",
+  "name_en": "Code Hotspot Radar",
+  "name_zh": "代码热点雷达",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hotspot",
+    "churn",
+    "complexity",
+    "ast",
+    "refactoring",
+    "代码热点",
+    "圈复杂度",
+    "重构优先级"
+  ],
+  "summary_en": "Code churn and complexity hotspot analyzer combining commit file-change logs with Python AST cyclomatic complexity and function length metrics to rank refactoring priority and risk score.",
+  "summary_zh": "代码变更频率与复杂度热点分析器，结合提交文件变更日志与 Python AST 圈复杂度、函数长度指标，排序重构优先级与风险分值。",
+  "homepage": "https://superai.fan/plugins/code-hotspot-radar",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-hotspot-radar",
+  "zero_trust_verified": true
+}

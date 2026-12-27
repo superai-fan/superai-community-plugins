@@ -1,0 +1,32 @@
+{
+  "id": "superai-branch-merge-sim",
+  "slug": "branch-merge-sim",
+  "name_en": "Release Train & Branch Merge Topology Planner",
+  "name_zh": "发版列车与多分支合入拓扑规划器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-train",
+    "merge-topology",
+    "branch-drift",
+    "cherry-pick",
+    "conflict-risk",
+    "发版列车",
+    "分支合并",
+    "合入顺序",
+    "陈旧漂移",
+    "冲突评估"
+  ],
+  "summary_en": "Simulate merge ordering for multiple feature branches into release trains, minimizing conflict risk, stale drift, and cherry-pick lag across integration waves.",
+  "summary_zh": "模拟多特性分支合入发版列车的最优拓扑顺序，量化冲突风险、陈旧漂移与 cherry-pick 滞后并规划集成波次。",
+  "homepage": "https://superai.fan/plugins/branch-merge-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/branch-merge-sim",
+  "zero_trust_verified": true
+}

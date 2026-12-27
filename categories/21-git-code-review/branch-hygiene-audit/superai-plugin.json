@@ -1,0 +1,30 @@
+{
+  "id": "superai-branch-hygiene-audit",
+  "slug": "branch-hygiene-audit",
+  "name_en": "Branch Hygiene Audit",
+  "name_zh": "分支与提交卫生审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git",
+    "branches",
+    "hygiene",
+    "commits",
+    "audit",
+    "分支管理",
+    "仓库治理",
+    "提交规范"
+  ],
+  "summary_en": "Offline branch and commit hygiene auditor that detects stale, merged, or orphan branches, naming-convention violations, and oversized commits, outputting cleanup commands as text suggestions only.",
+  "summary_zh": "离线分支与提交卫生审计工具，识别过期/已合并/孤立分支、命名规范违例与超大提交，并仅以文本建议形式输出清理命令。",
+  "homepage": "https://superai.fan/plugins/branch-hygiene-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/branch-hygiene-audit",
+  "zero_trust_verified": true
+}

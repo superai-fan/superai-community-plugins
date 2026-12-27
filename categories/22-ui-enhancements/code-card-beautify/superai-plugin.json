@@ -1,0 +1,30 @@
+{
+  "id": "superai-code-card-beautify",
+  "slug": "code-card-beautify",
+  "name_en": "Code Card Beautifier",
+  "name_zh": "代码分享卡片美化器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "code-card",
+    "svg",
+    "syntax-highlight",
+    "share-card",
+    "screenshot",
+    "代码卡片",
+    "语法高亮",
+    "分享图"
+  ],
+  "summary_en": "Code-snippet share-card generator rendering crisp standalone SVG and self-contained HTML cards with macOS/minimal chrome, line numbers, and syntax themes.",
+  "summary_zh": "代码片段分享卡片生成器，输出独立 SVG 与自包含 HTML 卡片，支持 macOS/极简窗口边框、行号、轻量关键字着色与多套主题。",
+  "homepage": "https://superai.fan/plugins/code-card-beautify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/code-card-beautify",
+  "zero_trust_verified": true
+}

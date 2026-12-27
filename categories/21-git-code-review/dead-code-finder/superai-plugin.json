@@ -1,0 +1,32 @@
+{
+  "id": "superai-dead-code-finder",
+  "slug": "dead-code-finder",
+  "name_en": "Python AST Dead-Symbol & Unused-Import Auditor",
+  "name_zh": "Python 死代码与冗余导入静态审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dead-code",
+    "unused-imports",
+    "unreachable-code",
+    "python-ast",
+    "static-audit",
+    "死代码检测",
+    "冗余导入",
+    "不可达代码",
+    "变量遮蔽",
+    "静态审计"
+  ],
+  "summary_en": "AST-scan Python source modules for unused imports, unreachable statements after return or raise, shadowed local variables, and unreferenced private helpers.",
+  "summary_zh": "基于 AST 扫描 Python 模块中的未使用导入、return/raise 后的不可达代码、遮蔽局部变量的赋值以及未引用的私有辅助函数。",
+  "homepage": "https://superai.fan/plugins/dead-code-finder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/dead-code-finder",
+  "zero_trust_verified": true
+}

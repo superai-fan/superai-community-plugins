@@ -1,0 +1,32 @@
+{
+  "id": "superai-diff-risk-scorer",
+  "slug": "diff-risk-scorer",
+  "name_en": "Change-Risk & Blast-Radius PR Scorer",
+  "name_zh": "变更风险与爆炸半径 PR 评分器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "change-risk",
+    "blast-radius",
+    "pr-scoring",
+    "scatter-entropy",
+    "hotspot-overlap",
+    "变更风险",
+    "爆炸半径",
+    "PR评分",
+    "散落熵",
+    "热点重叠"
+  ],
+  "summary_en": "Score pull request change risk (0-100) using file-criticality weights, Shannon scatter entropy, delete/add churn, missing paired tests, and historical hotspot overlap.",
+  "summary_zh": "综合关键路径权重、目录散落熵、增删震荡、测试配套缺失与热点重叠，量化 PR 变更风险分（0–100）与爆炸半径等级。",
+  "homepage": "https://superai.fan/plugins/diff-risk-scorer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/diff-risk-scorer",
+  "zero_trust_verified": true
+}

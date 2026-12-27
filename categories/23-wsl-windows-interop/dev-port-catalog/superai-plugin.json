@@ -1,0 +1,32 @@
+{
+  "id": "superai-dev-port-catalog",
+  "slug": "dev-port-catalog",
+  "name_en": "Local Dev Service Registry & Port Map",
+  "name_zh": "本地开发服务清单与端口目录器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "port-registry",
+    "local-loopback",
+    "dev-services",
+    "port-map",
+    "conflict-free",
+    "端口目录",
+    "服务清单",
+    "本地开发",
+    "冲突预防"
+  ],
+  "summary_en": "Manages multi-project local dev service port allocations across host and WSL distros on local loopback, prevents port clashes, and exports Markdown and JSON registries.",
+  "summary_zh": "管理多项目在宿主机与 WSL 发行版上的 本地回环 开发端口清单，防止端口冲突并导出 Markdown 与 JSON 服务目录。",
+  "homepage": "https://superai.fan/plugins/dev-port-catalog",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/dev-port-catalog",
+  "zero_trust_verified": true
+}

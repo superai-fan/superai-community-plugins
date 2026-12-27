@@ -1,0 +1,32 @@
+{
+  "id": "superai-copy-trunc-linter",
+  "slug": "copy-trunc-linter",
+  "name_en": "UI Label Truncation, Ellipsis & Wrapping QA",
+  "name_zh": "界面文案截断省略与换行溢出质检器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "text-truncation",
+    "ellipsis",
+    "ux-copy",
+    "cjk-width",
+    "line-clamp",
+    "ui-qa",
+    "文案截断",
+    "省略号检测",
+    "换行溢出",
+    "视觉宽度估算"
+  ],
+  "summary_en": "Estimate rendered pixel widths across EN and CJK scripts against UI container budgets, detect button/nav truncation and wrapping overflow, suggest concise rewrites, and emit clamp CSS.",
+  "summary_zh": "综合中英文与全角字符视觉宽度估算渲染像素，检测按钮/导航栏截断省略与多行溢出风险，提供精简改写建议与防溢出 CSS 规则。",
+  "homepage": "https://superai.fan/plugins/copy-trunc-linter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/copy-trunc-linter",
+  "zero_trust_verified": true
+}

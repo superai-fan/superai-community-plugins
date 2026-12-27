@@ -1,0 +1,32 @@
+{
+  "id": "superai-consensus-vote-eng",
+  "slug": "consensus-vote-eng",
+  "name_en": "Multi-Model Ensemble Voting & Calibration",
+  "name_zh": "多模型集成投票与置信度校准引擎",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ensemble-voting",
+    "borda-count",
+    "condorcet",
+    "self-consistency",
+    "ece-calibration",
+    "集成投票",
+    "置信度校准",
+    "自一致性",
+    "共识聚合",
+    "Borda计票"
+  ],
+  "summary_en": "Aggregates multi-model outputs using weighted majority, Borda count, Condorcet winner, and self-consistency clustering, with Expected Calibration Error (ECE) and Brier diagnostics.",
+  "summary_zh": "聚合多模型输出支持加权多数票、Borda 计票、Condorcet 胜出与自一致性聚类，并提供期望校准误差（ECE）与 Brier 分数诊断。",
+  "homepage": "https://superai.fan/plugins/consensus-vote-eng",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/consensus-vote-eng",
+  "zero_trust_verified": true
+}

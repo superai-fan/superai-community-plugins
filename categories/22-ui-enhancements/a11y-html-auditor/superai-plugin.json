@@ -1,0 +1,30 @@
+{
+  "id": "superai-a11y-html-auditor",
+  "slug": "a11y-html-auditor",
+  "name_en": "HTML Accessibility Auditor",
+  "name_zh": "HTML 无障碍静态审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "aria",
+    "html-audit",
+    "contrast",
+    "无障碍",
+    "对比度检查"
+  ],
+  "summary_en": "Static HTML accessibility auditor using stdlib html.parser to check heading order, alt/label/lang, ARIA sanity, duplicate IDs, link clarity, and contrast hints.",
+  "summary_zh": "基于标准库 html.parser 的静态 HTML 无障碍审计器，检查标题层级、alt/label/lang、ARIA 属性、重复 ID、链接文案与对比度提示并给出评分。",
+  "homepage": "https://superai.fan/plugins/a11y-html-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/a11y-html-auditor",
+  "zero_trust_verified": true
+}

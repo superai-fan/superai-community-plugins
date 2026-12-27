@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-path-glob",
+  "slug": "cross-path-glob",
+  "name_en": "Cross-OS .gitignore & Glob Pattern Auditor",
+  "name_zh": "跨系统忽略规则与 Glob 模式审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "gitignore",
+    "glob",
+    "case-sensitivity",
+    "negation",
+    "忽略规则",
+    "Glob审计",
+    "跨系统兼容",
+    "大小写冲突"
+  ],
+  "summary_en": "Audits .gitignore and glob rule sets for cross-OS case mismatches, shadowed negations, trailing-space traps, Windows reserved names, CRLF endings, and redundant patterns.",
+  "summary_zh": "审计 .gitignore 与 glob 规则中的跨系统大小写冲突、被遮蔽的反选规则、末尾空格陷阱、Windows 保留名、CRLF 换行与冗余模式。",
+  "homepage": "https://superai.fan/plugins/cross-path-glob",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-path-glob",
+  "zero_trust_verified": true
+}

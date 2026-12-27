@@ -1,0 +1,32 @@
+{
+  "id": "superai-code-review-rubric",
+  "slug": "code-review-rubric",
+  "name_en": "Structured PR Review Rubric & Score Builder",
+  "name_zh": "结构化代码评审量表与反馈生成器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "code-review",
+    "review-rubric",
+    "scoring",
+    "constructive-feedback",
+    "pr-quality",
+    "评审量表",
+    "质量评分",
+    "反馈生成",
+    "代码评审",
+    "审查结论"
+  ],
+  "summary_en": "Score pull requests across weighted rubric dimensions (correctness, tests, readability, security, performance, docs) and format constructive tagged review feedback.",
+  "summary_zh": "按正确性、测试、可读性、安全性、性能与文档六大加权维度评估 PR，生成分级标签与建设性评审反馈。",
+  "homepage": "https://superai.fan/plugins/code-review-rubric",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-review-rubric",
+  "zero_trust_verified": true
+}

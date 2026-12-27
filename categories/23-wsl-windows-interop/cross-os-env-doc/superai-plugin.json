@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-env-doc",
+  "slug": "cross-os-env-doc",
+  "name_en": "Cross-Platform Setup Checklist & Env Guide",
+  "name_zh": "跨系统开发环境初始化清单生成器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "onboarding",
+    "checklist",
+    "setup-guide",
+    "toolchain",
+    "环境初始化",
+    "入职清单",
+    "跨平台指南",
+    "验证矩阵"
+  ],
+  "summary_en": "Compiles declarative repo toolchain specs into synchronized Windows, WSL, and Linux onboarding checklists, verification matrices, and readiness audits offline.",
+  "summary_zh": "离线将声明式仓库工具链规范编译为同步的 Windows、WSL 与 Linux 开发环境初始化清单、校验矩阵与就绪审计报告。",
+  "homepage": "https://superai.fan/plugins/cross-os-env-doc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-env-doc",
+  "zero_trust_verified": true
+}

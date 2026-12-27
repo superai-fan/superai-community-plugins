@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-path-map",
+  "slug": "cross-os-path-map",
+  "name_en": "Multi-Root Host/WSL/Container Path Mapper",
+  "name_zh": "多根目录宿主机/WSL/容器路径映射器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "path-mapping",
+    "bind-mounts",
+    "container-paths",
+    "wsl-interop",
+    "multi-root",
+    "路径映射器",
+    "挂载映射",
+    "容器路径转换",
+    "多根目录",
+    "WSL互操作"
+  ],
+  "summary_en": "Translates and audits declarative multi-root bind-mount mappings across Windows drive paths, WSL /mnt mounts, native ext4 roots, and container targets catching collisions and unmapped paths.",
+  "summary_zh": "在 Windows 盘符路径、WSL /mnt 挂载、原生 ext4 根目录与容器挂载目标之间转换并审计声明式多根目录映射，检测重叠冲突与未映射路径。",
+  "homepage": "https://superai.fan/plugins/cross-os-path-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-path-map",
+  "zero_trust_verified": true
+}

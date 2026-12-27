@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-tool-budget",
+  "slug": "agent-tool-budget",
+  "name_en": "Per-Tool Call Quota & Cost Ceiling Guard",
+  "name_zh": "智能体单工具频次与花费上限守卫",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-quota",
+    "cost-ceiling",
+    "rate-guard",
+    "runaway-loop",
+    "budget-projection",
+    "工具配额",
+    "花费上限",
+    "失控调用",
+    "预算守卫",
+    "智能体安全"
+  ],
+  "summary_en": "Audit agent execution traces against per-tool call count, cost, and depth ceilings, flagging runaway retries and projecting remaining step budgets.",
+  "summary_zh": "对照单工具调用次数、花费上限与深度配额审计智能体执行轨迹，识别失控调用并预测剩余步骤预算。",
+  "homepage": "https://superai.fan/plugins/agent-tool-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-tool-budget",
+  "zero_trust_verified": true
+}

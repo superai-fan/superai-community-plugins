@@ -1,0 +1,32 @@
+{
+  "id": "superai-code-comment-qa",
+  "slug": "code-comment-qa",
+  "name_en": "Stale TODO, FIXME & Comment-Ratio Auditor",
+  "name_zh": "陈旧 TODO 标记与注释密度静态审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "todo-audit",
+    "comment-ratio",
+    "commented-code",
+    "python-tokenize",
+    "code-hygiene",
+    "TODO审计",
+    "注释密度",
+    "注释死代码",
+    "单号追踪",
+    "代码卫生"
+  ],
+  "summary_en": "Scan Python source via tokenize to flag orphan TODO/FIXME notes missing ticket IDs, detect probable commented-out code blocks, and measure comment-to-code balance.",
+  "summary_zh": "基于 Python tokenize 扫描源码中的无单号 TODO/FIXME 遗留标记、疑似被注释掉的死代码块，并统计注释与代码密度比。",
+  "homepage": "https://superai.fan/plugins/code-comment-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-comment-qa",
+  "zero_trust_verified": true
+}

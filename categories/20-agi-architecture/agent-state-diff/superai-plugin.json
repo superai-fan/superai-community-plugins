@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-state-diff",
+  "slug": "agent-state-diff",
+  "name_en": "Agent Checkpoint State Diff & Time-Travel Lab",
+  "name_zh": "智能体检查点状态差异与回溯器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "state-diff",
+    "checkpoint-debug",
+    "time-travel",
+    "invariant-check",
+    "divergence-finder",
+    "状态差异",
+    "检查点回溯",
+    "不变量校验",
+    "分叉定位",
+    "轨迹调试"
+  ],
+  "summary_en": "Diffs serialized multi-step agent checkpoint snapshots, detects nested key and memory drift, validates state invariants, and pinpoints the exact divergence step between two runs.",
+  "summary_zh": "对比多步智能体检查点状态快照，检测嵌套键与记忆漂移、校验状态不变量，并精确定位两条运行轨迹首次发生分叉的步骤。",
+  "homepage": "https://superai.fan/plugins/agent-state-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-state-diff",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-cost-guard",
+  "slug": "agent-cost-guard",
+  "name_en": "Per-Session Token & Dollar Budget Ledger",
+  "name_zh": "单会话 Token 与费用预算实时台账器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cost-ledger",
+    "token-accounting",
+    "budget-gate",
+    "session-spend",
+    "cache-savings",
+    "会话台账",
+    "费用守卫",
+    "Token记账",
+    "硬熔断",
+    "成本控制"
+  ],
+  "summary_en": "Track cumulative per-session input, output, and cached tokens with dollar pricing, warning thresholds, hard stop gates, and burn-rate projections.",
+  "summary_zh": "实时记录单会话输入、输出与缓存命中 Token 消耗，按模型单价核算费用并执行预警与硬熔断门控。",
+  "homepage": "https://superai.fan/plugins/agent-cost-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-cost-guard",
+  "zero_trust_verified": true
+}

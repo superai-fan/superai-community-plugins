@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-list-grid-qa",
+  "slug": "aria-list-grid-qa",
+  "name_en": "List, Tree, Feed & Grid ARIA Auditor",
+  "name_zh": "列表树形流与网格角色无障碍审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-list",
+    "aria-tree",
+    "aria-grid",
+    "aria-feed",
+    "wcag-1.3.1",
+    "html-parser",
+    "树形控件审计",
+    "列表语义校验",
+    "网格角色检查",
+    "动态流无障碍"
+  ],
+  "summary_en": "Audits HTML list, tree, feed, and grid widgets using stdlib html.parser to verify parent/child ARIA role ownership, aria-level/posinset/setsize consistency, and tree branch expansion.",
+  "summary_zh": "使用标准库 html.parser 审计 HTML 列表、树形、信息流与网格组件，校验父子 ARIA 角色归属、aria-level/posinset/setsize 一致性及树节点展开状态。",
+  "homepage": "https://superai.fan/plugins/aria-list-grid-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-list-grid-qa",
+  "zero_trust_verified": true
+}

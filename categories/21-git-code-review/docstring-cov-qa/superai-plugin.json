@@ -1,0 +1,32 @@
+{
+  "id": "superai-docstring-cov-qa",
+  "slug": "docstring-cov-qa",
+  "name_en": "Python Public API Docstring Coverage Auditor",
+  "name_zh": "Python 公共接口文档字符串覆盖审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docstring",
+    "doc-coverage",
+    "python-ast",
+    "api-docs",
+    "signature-parity",
+    "文档覆盖率",
+    "接口文档",
+    "参数对齐",
+    "AST审计",
+    "代码评审"
+  ],
+  "summary_en": "Audit Python module, class, and function docstrings via AST, verify Args and Returns documentation parity against signatures, and compute coverage scores with skeletons.",
+  "summary_zh": "通过 AST 审计 Python 模块、类与函数的文档字符串，核验 Args/Returns 与签名参数一致性，并计算覆盖率与补全模板。",
+  "homepage": "https://superai.fan/plugins/docstring-cov-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/docstring-cov-qa",
+  "zero_trust_verified": true
+}

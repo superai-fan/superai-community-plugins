@@ -1,0 +1,32 @@
+{
+  "id": "superai-file-assoc-auditor",
+  "slug": "file-assoc-auditor",
+  "name_en": "Cross-OS File Extension & MIME Handler Auditor",
+  "name_zh": "跨系统文件关联与 MIME 冲突审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "file-assoc",
+    "mime",
+    "handler",
+    "extension",
+    "文件关联",
+    "MIME审计",
+    "冲突检测",
+    "跨系统打开"
+  ],
+  "summary_en": "Audits extension-to-MIME-to-handler mappings across Windows and WSL, catches ambiguous or risky script associations, and emits a clean declarative mapping matrix JSON.",
+  "summary_zh": "审计 Windows 与 WSL 间的文件扩展名、MIME 类型与打开程序关联，识别歧义或高风险脚本关联并输出规范化映射矩阵 JSON。",
+  "homepage": "https://superai.fan/plugins/file-assoc-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/file-assoc-auditor",
+  "zero_trust_verified": true
+}

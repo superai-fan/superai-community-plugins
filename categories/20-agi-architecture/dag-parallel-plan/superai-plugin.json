@@ -1,0 +1,32 @@
+{
+  "id": "superai-dag-parallel-plan",
+  "slug": "dag-parallel-plan",
+  "name_en": "Parallel Tool-Call Wave & Dependency Planner",
+  "name_zh": "并行工具调用波次与依赖调度器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "parallel-waves",
+    "dag-planner",
+    "resource-locks",
+    "critical-path",
+    "tool-scheduling",
+    "并行波次",
+    "依赖调度",
+    "读写锁",
+    "关键路径",
+    "并发加速"
+  ],
+  "summary_en": "Partitions multi-step agent tool-call graphs into maximum-parallelism execution waves respecting explicit dependencies and read/write resource locks, with speedup and critical-path metrics.",
+  "summary_zh": "在尊重显式依赖与读写资源锁的前提下，将智能体工具调用图划分为最大并行度执行波次，并计算加速比、关键路径与冲突明细。",
+  "homepage": "https://superai.fan/plugins/dag-parallel-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/dag-parallel-plan",
+  "zero_trust_verified": true
+}

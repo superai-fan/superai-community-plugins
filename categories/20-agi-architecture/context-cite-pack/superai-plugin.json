@@ -1,0 +1,32 @@
+{
+  "id": "superai-context-cite-pack",
+  "slug": "context-cite-pack",
+  "name_en": "Chunk Provenance ID & Citation Packer",
+  "name_zh": "检索片段溯源编号与引用上下文装包器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "citation-packing",
+    "provenance-id",
+    "span-dedup",
+    "boilerplate-strip",
+    "grounding-context",
+    "溯源编号",
+    "引用装包",
+    "片段去重",
+    "样板清理",
+    "证据上下文"
+  ],
+  "summary_en": "Wraps retrieved passages with stable short citation IDs, deduplicates overlapping spans, strips boilerplate lines, and packs compact grounding context blocks within token caps.",
+  "summary_zh": "为检索片段分配稳定短引用编号、去重重叠文本跨度、清理导航/版权样板行，并在 Token 上限内打包紧凑的证据引用上下文。",
+  "homepage": "https://superai.fan/plugins/context-cite-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/context-cite-pack",
+  "zero_trust_verified": true
+}

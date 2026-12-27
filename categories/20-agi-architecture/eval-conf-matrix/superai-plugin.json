@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-conf-matrix",
+  "slug": "eval-conf-matrix",
+  "name_en": "Multi-Class Classification & Calibration QA",
+  "name_zh": "多分类混淆矩阵宏微 F1 与校准分析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "confusion-matrix",
+    "macro-f1",
+    "mcc-metric",
+    "brier-calibration",
+    "threshold-sweep",
+    "混淆矩阵",
+    "宏微F1",
+    "概率校准",
+    "阈值扫描",
+    "分类评测"
+  ],
+  "summary_en": "Compute multi-class confusion matrices, macro/micro/weighted F1, Matthews correlation coefficient, Brier score/ECE calibration, and binary threshold sweeps.",
+  "summary_zh": "计算多分类混淆矩阵、宏/微/加权 F1、MCC 相关系数、Brier 分数与 ECE 概率校准度，以及二分类阈值扫描曲线。",
+  "homepage": "https://superai.fan/plugins/eval-conf-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-conf-matrix",
+  "zero_trust_verified": true
+}

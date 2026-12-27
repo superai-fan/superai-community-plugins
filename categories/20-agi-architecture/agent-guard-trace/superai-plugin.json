@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-guard-trace",
+  "slug": "agent-guard-trace",
+  "name_en": "Policy Audit Trail & Approval Log Engine",
+  "name_zh": "智能体策略拦截与人工审批审计日志器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audit-trail",
+    "hash-chain",
+    "hitl-approval",
+    "policy-compliance",
+    "agent-governance",
+    "审计日志",
+    "哈希链校验",
+    "人工审批",
+    "策略拦截",
+    "合规治理"
+  ],
+  "summary_en": "Seal and verify SHA-256 hash-chained agent policy audit trails, enforce human-approval receipts on high-risk actions, and summarize compliance rates.",
+  "summary_zh": "构建并校验基于 SHA-256 哈希链的智能体策略审计日志，核验高危操作人工审批回执并生成合规率摘要。",
+  "homepage": "https://superai.fan/plugins/agent-guard-trace",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-guard-trace",
+  "zero_trust_verified": true
+}

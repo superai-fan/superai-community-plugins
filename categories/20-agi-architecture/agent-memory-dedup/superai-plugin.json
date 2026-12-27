@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-memory-dedup",
+  "slug": "agent-memory-dedup",
+  "name_en": "Episodic Memory Semantic Dedup & Merge Engine",
+  "name_zh": "情景记忆去重合并与冲突消解引擎",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory-dedup",
+    "simhash",
+    "jaccard-similarity",
+    "conflict-resolution",
+    "provenance",
+    "记忆去重",
+    "冲突消解",
+    "合并溯源",
+    "相似聚类",
+    "长期记忆"
+  ],
+  "summary_en": "Clusters near-duplicate episodic agent memories using SimHash and Jaccard similarity, resolves recency and value conflicts, and emits provenance-preserving merged records.",
+  "summary_zh": "使用 SimHash 与 Jaccard 相似度聚类近重复情景记忆，基于时效性与置信度消解内容冲突，并输出保留完整溯源 ID 的合并记录。",
+  "homepage": "https://superai.fan/plugins/agent-memory-dedup",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-memory-dedup",
+  "zero_trust_verified": true
+}

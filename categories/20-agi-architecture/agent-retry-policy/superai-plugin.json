@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-retry-policy",
+  "slug": "agent-retry-policy",
+  "name_en": "Agent Tool Failure Taxonomy & Retry Planner",
+  "name_zh": "智能体工具失败分类与重试策略规划器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retry-policy",
+    "failure-taxonomy",
+    "circuit-breaker",
+    "backoff-jitter",
+    "fallback-plan",
+    "重试策略",
+    "故障分类",
+    "熔断器",
+    "退避抖动",
+    "降级方案"
+  ],
+  "summary_en": "Classifies agent tool errors (rate-limit, timeout, schema, auth, transient), maps them to deterministic retry, fallback, or circuit-break policies, and simulates backoff budgets.",
+  "summary_zh": "对智能体工具错误进行分类（限流、超时、Schema 错误、鉴权与瞬态故障），匹配确定性重试/降级/熔断策略并仿真退避耗时预算。",
+  "homepage": "https://superai.fan/plugins/agent-retry-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-retry-policy",
+  "zero_trust_verified": true
+}

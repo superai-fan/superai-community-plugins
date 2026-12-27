@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-ci-mat",
+  "slug": "cross-os-ci-mat",
+  "name_en": "Windows/Linux/macOS CI Matrix Optimizer",
+  "name_zh": "跨操作系统 CI 矩阵精简与覆盖优化器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ci-matrix",
+    "cross-os-testing",
+    "runner-cost",
+    "wsl-interop",
+    "coverage-optimizer",
+    "CI矩阵优化",
+    "跨系统测试",
+    "运行器成本",
+    "覆盖边界保留",
+    "WSL互操作"
+  ],
+  "summary_en": "Analyzes OS by runtime-version CI test matrices across Windows, Linux, and macOS runners to prune redundant slow jobs while preserving platform and version boundary coverage.",
+  "summary_zh": "分析跨 Windows、Linux 与 macOS 运行器的操作系统 × 运行时版本 CI 测试矩阵，在保留平台与版本边界覆盖的前提下精简冗余耗时任务。",
+  "homepage": "https://superai.fan/plugins/cross-os-ci-mat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-ci-mat",
+  "zero_trust_verified": true
+}

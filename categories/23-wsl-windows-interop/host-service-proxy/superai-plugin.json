@@ -1,0 +1,32 @@
+{
+  "id": "superai-host-service-proxy",
+  "slug": "host-service-proxy",
+  "name_en": "Cross-Boundary Local API & CORS Config Linter",
+  "name_zh": "跨边界本地服务 CORS 与代理配置审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "cors",
+    "reverse-proxy",
+    "local-loopback",
+    "api-gateway",
+    "route-audit",
+    "跨域审计",
+    "本地代理",
+    "跨边界服务",
+    "路由校验"
+  ],
+  "summary_en": "Audits declarative local reverse-proxy routes and CORS policies across WSL-host boundaries using local loopback and example.test, catching wildcard credential leaks and path overlaps.",
+  "summary_zh": "审计 WSL 与宿主机边界上的本地反向代理路由与 CORS 策略（仅用 本地回环 与 example.test），识别通配符凭据泄漏与路径冲突。",
+  "homepage": "https://superai.fan/plugins/host-service-proxy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/host-service-proxy",
+  "zero_trust_verified": true
+}

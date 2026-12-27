@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-menu-linter",
+  "slug": "aria-menu-linter",
+  "name_en": "Dropdown Menu, Menubar & Combobox QA",
+  "name_zh": "下拉菜单与组合框键盘无障碍审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-menu",
+    "menubar-a11y",
+    "combobox-qa",
+    "dropdown-audit",
+    "wcag-4.1.2",
+    "keyboard-a11y",
+    "下拉菜单审计",
+    "组合框无障碍",
+    "菜单栏ARIA",
+    "键盘导航检查"
+  ],
+  "summary_en": "Audits HTML dropdown menus, menubars, and combobox widgets using stdlib html.parser to verify menu/menuitem roles, aria-haspopup, aria-expanded, aria-activedescendant, and keyboard wiring.",
+  "summary_zh": "使用标准库 html.parser 审计 HTML 下拉菜单、菜单栏与组合框组件，检查 menu/menuitem 角色层级、aria-haspopup、aria-expanded、aria-activedescendant 与键盘关联。",
+  "homepage": "https://superai.fan/plugins/aria-menu-linter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-menu-linter",
+  "zero_trust_verified": true
+}

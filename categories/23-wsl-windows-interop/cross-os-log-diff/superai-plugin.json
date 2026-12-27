@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-log-diff",
+  "slug": "cross-os-log-diff",
+  "name_en": "Cross-OS Build/Test Log Normalizer & Diff",
+  "name_zh": "跨平台构建测试日志归一化与差异对比器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "log-normalizer",
+    "cross-os-diff",
+    "ansi-strip",
+    "wsl-interop",
+    "build-logs",
+    "日志归一化",
+    "跨平台对比",
+    "ANSI转义清理",
+    "构建测试日志",
+    "WSL互操作"
+  ],
+  "summary_en": "Normalizes build and test logs captured across Windows and Linux/WSL by stripping ANSI escapes, timestamps, CRLF endings, durations, and path-separator noise for accurate semantic diffing.",
+  "summary_zh": "对 Windows 与 Linux/WSL 双端构建与测试日志进行归一化处理，去除 ANSI 转义、时间戳、CRLF、耗时抖动与路径分隔符差异，实现精确语义对比。",
+  "homepage": "https://superai.fan/plugins/cross-os-log-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-log-diff",
+  "zero_trust_verified": true
+}

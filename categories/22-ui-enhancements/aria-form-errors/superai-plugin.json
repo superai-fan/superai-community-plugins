@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-form-errors",
+  "slug": "aria-form-errors",
+  "name_en": "Accessible Form Error-Summary & Field QA",
+  "name_zh": "表单错误汇总区与字段无障碍关联审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "form-errors",
+    "aria-invalid",
+    "aria-describedby",
+    "error-summary",
+    "accessibility",
+    "wcag",
+    "表单错误",
+    "错误汇总区",
+    "字段关联",
+    "无障碍审计"
+  ],
+  "summary_en": "Statically audit HTML form error wiring via html.parser for aria-invalid, aria-describedby target integrity, live alerts, and error-summary anchor links, plus render WCAG error summaries.",
+  "summary_zh": "基于标准库 html.parser 静态审计 HTML 表单的 aria-invalid、aria-describedby 关联完整性、错误汇总区锚点跳转与读屏播报属性，并生成无障碍错误汇总组件。",
+  "homepage": "https://superai.fan/plugins/aria-form-errors",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-form-errors",
+  "zero_trust_verified": true
+}

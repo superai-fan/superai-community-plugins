@@ -1,0 +1,32 @@
+{
+  "id": "superai-commit-bisect-guide",
+  "slug": "commit-bisect-guide",
+  "name_en": "Regression Triage & Bisect Strategy Guide",
+  "name_zh": "回归定位与二分排查导航器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-bisect",
+    "regression-triage",
+    "commit-dag",
+    "root-cause",
+    "stack-trace",
+    "二分排查",
+    "回归定位",
+    "提交图分析",
+    "根因分析",
+    "故障排查"
+  ],
+  "summary_en": "Rank suspect commits from a DAG and stack-trace signals, build skip-aware binary-search bisect plans, and manage interactive bisect triage sessions.",
+  "summary_zh": "结合提交 DAG 与堆栈线索排序可疑提交，生成支持跳过不可测提交的二分排查计划，并跟踪交互式 bisect 会话状态。",
+  "homepage": "https://superai.fan/plugins/commit-bisect-guide",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/commit-bisect-guide",
+  "zero_trust_verified": true
+}

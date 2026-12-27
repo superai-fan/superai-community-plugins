@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-pkg-map",
+  "slug": "cross-os-pkg-map",
+  "name_en": "APT / Winget / Brew Package Parity Mapper",
+  "name_zh": "跨平台系统包管理器映射与依赖对齐器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "apt",
+    "winget",
+    "homebrew",
+    "package-parity",
+    "包管理器",
+    "依赖对齐",
+    "跨平台安装",
+    "映射表"
+  ],
+  "summary_en": "Maps declarative dev-dependency tool lists across APT, Winget, and Homebrew package IDs offline, flags missing mappings and version caveats, and emits install checklists.",
+  "summary_zh": "离线将声明式开发工具依赖列表映射到 APT、Winget 与 Homebrew 包名，标记缺失映射与版本注意事项并生成对齐安装清单。",
+  "homepage": "https://superai.fan/plugins/cross-os-pkg-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-pkg-map",
+  "zero_trust_verified": true
+}

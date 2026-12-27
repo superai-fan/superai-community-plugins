@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-bisect-score",
+  "slug": "git-bisect-score",
+  "name_en": "Multi-Signal Failure Commit Suspect Rank",
+  "name_zh": "多信号故障提交嫌疑排序与排查助手",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-bisect",
+    "regression-triage",
+    "suspect-ranking",
+    "root-cause",
+    "回归定位",
+    "二分排查",
+    "嫌疑排序",
+    "故障分析"
+  ],
+  "summary_en": "Ranks candidate regression commits using stack-trace file hits, failing-test overlap, diff churn, test-gap penalties, and risky domain signals, plus suggests optimal bisect pivots.",
+  "summary_zh": "融合堆栈命中、失败测试关联、改动体量、缺测试信号与高危模块权重对候选回归提交打分排序，并推荐最优二分排查枢轴提交。",
+  "homepage": "https://superai.fan/plugins/git-bisect-score",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-bisect-score",
+  "zero_trust_verified": true
+}

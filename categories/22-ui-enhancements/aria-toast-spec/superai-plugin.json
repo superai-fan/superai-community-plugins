@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-toast-spec",
+  "slug": "aria-toast-spec",
+  "name_en": "Toast, Snackbar & Banner A11y Spec Lab",
+  "name_zh": "轻提示与横幅无障碍定时与聚焦规范审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-toast",
+    "snackbar-a11y",
+    "live-region",
+    "wcag-2.2.1",
+    "banner-audit",
+    "auto-dismiss",
+    "轻提示无障碍",
+    "通知定时审计",
+    "实时播报区",
+    "横幅规范检查"
+  ],
+  "summary_en": "Audits toast, snackbar, and banner notification specs for WCAG 2.2.1 timing (>=5s auto-dismiss), pause-on-hover/focus, polite vs assertive live-region roles, and keyboard dismiss paths.",
+  "summary_zh": "审计轻提示（Toast/Snackbar）与横幅通知规格，校验 WCAG 2.2.1 自动关闭时长（>=5s）、悬停/聚焦暂停、polite/assertive 实时播报区域及键盘关闭路径。",
+  "homepage": "https://superai.fan/plugins/aria-toast-spec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-toast-spec",
+  "zero_trust_verified": true
+}

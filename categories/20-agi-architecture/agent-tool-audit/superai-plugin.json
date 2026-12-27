@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-tool-audit",
+  "slug": "agent-tool-audit",
+  "name_en": "MCP Tool Description Ambiguity Linter",
+  "name_zh": "MCP 工具描述歧义与参数清晰度审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp-linter",
+    "tool-schema",
+    "ambiguity-audit",
+    "param-clarity",
+    "agent-dx",
+    "工具审计",
+    "歧义检测",
+    "参数清晰度",
+    "Schema规范",
+    "智能体工具"
+  ],
+  "summary_en": "Score MCP tool schemas for vague descriptions, missing type/enum/description constraints, overlapping tool names or verbs, and excessive nesting depth.",
+  "summary_zh": "审计 MCP 工具 Schema 中的模糊描述、缺失类型/枚举/说明约束、工具命名/动词重叠以及过深嵌套风险。",
+  "homepage": "https://superai.fan/plugins/agent-tool-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-tool-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-diff-noise-filter",
+  "slug": "diff-noise-filter",
+  "name_en": "Generated-File & Lockfile Diff Noise Filter",
+  "name_zh": "生成文件与锁文件 Diff 噪音过滤器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "diff-filter",
+    "noise-reduction",
+    "lockfiles",
+    "generated-files",
+    "review-effort",
+    "差异过滤",
+    "噪音消除",
+    "锁文件",
+    "生成代码",
+    "评审工时"
+  ],
+  "summary_en": "Separate human-authored logic hunks from lockfiles, generated bundles, snapshots, and whitespace-only churn in unified diffs to report true review effort.",
+  "summary_zh": "在统一 diff 中剥离锁文件、生成产物、快照与纯空白格式噪音，精准量化人工逻辑变更行与真实评审工作量。",
+  "homepage": "https://superai.fan/plugins/diff-noise-filter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/diff-noise-filter",
+  "zero_trust_verified": true
+}

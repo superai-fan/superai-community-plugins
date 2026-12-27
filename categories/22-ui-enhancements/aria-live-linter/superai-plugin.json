@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-live-linter",
+  "slug": "aria-live-linter",
+  "name_en": "Dynamic Status, Alert & Live-Region QA",
+  "name_zh": "动态状态区与 ARIA Live-Region 审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-live",
+    "live-region",
+    "screen-reader",
+    "accessibility",
+    "html-audit",
+    "wcag",
+    "动态状态区",
+    "读屏播报",
+    "无障碍审计",
+    "告警区域"
+  ],
+  "summary_en": "Statically audit HTML live regions (status, alert, log, timer) via html.parser for aria-live, aria-atomic, and aria-relevant misuse, assertive overload, and conflicting roles.",
+  "summary_zh": "基于标准库 html.parser 静态审计 HTML 中的动态状态区、告警与日志区域，检查 aria-live、aria-atomic、aria-relevant 误用及过多 assertive 打断风险。",
+  "homepage": "https://superai.fan/plugins/aria-live-linter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-live-linter",
+  "zero_trust_verified": true
+}

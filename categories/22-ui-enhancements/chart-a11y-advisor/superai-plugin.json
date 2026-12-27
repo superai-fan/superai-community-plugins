@@ -1,0 +1,32 @@
+{
+  "id": "superai-chart-a11y-advisor",
+  "slug": "chart-a11y-advisor",
+  "name_en": "Accessible Data Visualization Advisor",
+  "name_zh": "数据可视化无障碍与替代文本顾问",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-visualization",
+    "chart-accessibility",
+    "wcag",
+    "alt-text",
+    "color-contrast",
+    "fallback-table",
+    "图表无障碍",
+    "替代文本",
+    "对比度检查",
+    "数据表回退"
+  ],
+  "summary_en": "Audit chart specs for color-only encoding, contrast, and dense labels; generate bilingual EN/ZH screen-reader alt-text summaries and semantic zero-CDN HTML fallback tables.",
+  "summary_zh": "审计图表配置中的纯颜色编码、对比度不足与标签拥挤问题，自动生成中英双语读屏替代文本（alt-text）与零 CDN 的语义化 HTML 数据回退表。",
+  "homepage": "https://superai.fan/plugins/chart-a11y-advisor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/chart-a11y-advisor",
+  "zero_trust_verified": true
+}

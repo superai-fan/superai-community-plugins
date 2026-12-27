@@ -1,0 +1,30 @@
+{
+  "id": "superai-code-dep-license",
+  "slug": "code-dep-license",
+  "name_en": "SPDX License Compatibility Matrix Guard",
+  "name_zh": "开源依赖 SPDX 协议兼容性矩阵守卫",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spdx",
+    "license-compat",
+    "copyleft",
+    "supply-chain",
+    "开源协议",
+    "合规矩阵",
+    "依赖审查",
+    "传染性检测"
+  ],
+  "summary_en": "Evaluates dependency SPDX license expressions against a project target license (MIT, Apache-2.0, BSD, GPL) flagging copyleft conflicts, unknown tags, and notice duties.",
+  "summary_zh": "对照项目目标开源协议（MIT/Apache-2.0/BSD/GPL）评估依赖 SPDX 表达式兼容性，识别强传染协议冲突、未知协议与声明义务。",
+  "homepage": "https://superai.fan/plugins/code-dep-license",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/code-dep-license",
+  "zero_trust_verified": true
+}

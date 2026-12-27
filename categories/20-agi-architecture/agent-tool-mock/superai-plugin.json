@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-tool-mock",
+  "slug": "agent-tool-mock",
+  "name_en": "Deterministic Offline MCP Tool Mock Server",
+  "name_zh": "确定性离线 MCP 工具仿真桩引擎",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-mock",
+    "offline-fixtures",
+    "fault-injection",
+    "replay-testing",
+    "stateful-stub",
+    "仿真桩",
+    "离线测试",
+    "故障注入",
+    "回放验证",
+    "有状态Mock"
+  ],
+  "summary_en": "Compiles declarative MCP tool fixtures with argument match rules, latency and error injection, and stateful call counters into reproducible offline agent simulation traces.",
+  "summary_zh": "将声明式工具夹具（参数匹配规则、时延/故障注入与有状态计数器）编排为可复现的离线 MCP 仿真桩与回放轨迹。",
+  "homepage": "https://superai.fan/plugins/agent-tool-mock",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-tool-mock",
+  "zero_trust_verified": true
+}

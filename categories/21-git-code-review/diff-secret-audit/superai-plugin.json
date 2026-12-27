@@ -1,0 +1,32 @@
+{
+  "id": "superai-diff-secret-audit",
+  "slug": "diff-secret-audit",
+  "name_en": "Pre-Push Diff Hygiene & Credential Pattern Gate",
+  "name_zh": "推送前 Diff 卫生与敏感模式门禁",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "diff-hygiene",
+    "secret-scanning",
+    "pre-push-gate",
+    "conflict-markers",
+    "debug-prints",
+    "凭证检测",
+    "推送门禁",
+    "差异卫生",
+    "冲突标记",
+    "调试残留"
+  ],
+  "summary_en": "Scan unified diffs before push for accidental credential-like patterns, high-entropy strings, large binary or blob additions, leftover debug prints, and conflict markers.",
+  "summary_zh": "在推送前扫描统一 diff，拦截疑似凭证模式、高熵字符串、大体积文本块、遗留调试打印与合并冲突标记。",
+  "homepage": "https://superai.fan/plugins/diff-secret-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/diff-secret-audit",
+  "zero_trust_verified": true
+}

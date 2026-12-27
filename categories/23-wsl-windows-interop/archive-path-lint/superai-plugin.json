@@ -1,0 +1,32 @@
+{
+  "id": "superai-archive-path-lint",
+  "slug": "archive-path-lint",
+  "name_en": "Cross-OS Zip/Tar Archive Path Safety Auditor",
+  "name_zh": "跨系统压缩包路径安全与编码审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "zip-slip",
+    "archive-audit",
+    "tar",
+    "encoding",
+    "压缩包审计",
+    "路径穿越",
+    "编码安全",
+    "跨系统解压"
+  ],
+  "summary_en": "Audits Zip and Tar entry manifests offline for path traversal, absolute paths, Windows reserved names, illegal chars, case collisions, non-UTF8 names, and zip-bomb ratios.",
+  "summary_zh": "离线审计 Zip/Tar 压缩包条目清单中的路径穿越、绝对路径、Windows 保留名、非法字符、大小写冲突、非 UTF-8 编码与解压膨胀率风险。",
+  "homepage": "https://superai.fan/plugins/archive-path-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/archive-path-lint",
+  "zero_trust_verified": true
+}

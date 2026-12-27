@@ -1,0 +1,29 @@
+{
+  "id": "superai-agent-tool-planner",
+  "slug": "agent-tool-planner",
+  "name_en": "Agent Tool Planner",
+  "name_zh": "智能体工具规划器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-planner",
+    "react",
+    "json-schema",
+    "rollback",
+    "risk-estimate",
+    "工具规划",
+    "预检回滚"
+  ],
+  "summary_en": "Agent tool-call planner and preflight validator that matches goals to tool schemas, checks required JSON-Schema arguments, estimates cost and risk, builds rollback plans, and emits ReAct traces.",
+  "summary_zh": "智能体工具调用规划与预检验证器，将目标匹配到工具 Schema、校验必填参数与类型、估算成本与风险等级、生成回滚方案并输出 ReAct 规划轨迹。",
+  "homepage": "https://superai.fan/plugins/agent-tool-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-tool-planner",
+  "zero_trust_verified": true
+}

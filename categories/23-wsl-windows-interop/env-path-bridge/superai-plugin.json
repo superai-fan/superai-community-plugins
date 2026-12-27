@@ -1,0 +1,32 @@
+{
+  "id": "superai-env-path-bridge",
+  "slug": "env-path-bridge",
+  "name_en": "Cross-OS Env & PATH Hygiene Doctor",
+  "name_zh": "跨系统环境变量与 PATH 体检器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "path",
+    "wslenv",
+    "env-hygiene",
+    "interop",
+    "环境变量",
+    "路径体检",
+    "跨系统",
+    "去重修复"
+  ],
+  "summary_en": "Parses Windows/POSIX PATH and WSLENV (/p, /l, /u, /w) specs, detects duplicates, shadowed binaries, and risky cross-OS entries, and generates clean normalized export scripts.",
+  "summary_zh": "解析 Windows/POSIX PATH 与 WSLENV（/p、/l、/u、/w）配置，检测重复项、被遮蔽的可执行文件与跨系统风险项，并生成规范化导出脚本。",
+  "homepage": "https://superai.fan/plugins/env-path-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/env-path-bridge",
+  "zero_trust_verified": true
+}

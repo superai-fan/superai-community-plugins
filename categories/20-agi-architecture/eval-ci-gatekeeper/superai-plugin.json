@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-ci-gatekeeper",
+  "slug": "eval-ci-gatekeeper",
+  "name_en": "LLM Eval Regression & Release Gatekeeper",
+  "name_zh": "大模型评测回归拦截与发版门禁",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eval-gatekeeper",
+    "regression-gate",
+    "ci-release",
+    "slice-metrics",
+    "block-verdict",
+    "评测门禁",
+    "回归拦截",
+    "发版把关",
+    "切片指标",
+    "质量报告"
+  ],
+  "summary_en": "Compares baseline and candidate LLM evaluation runs across metrics and data slices with tolerance thresholds, blocking regressions and generating CI Markdown/JSON release gate reports.",
+  "summary_zh": "按指标与数据切片对比基线与候选大模型评测结果，依据容忍阈值拦截回归退化并生成 CI Markdown/JSON 发版门禁报告。",
+  "homepage": "https://superai.fan/plugins/eval-ci-gatekeeper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-ci-gatekeeper",
+  "zero_trust_verified": true
+}

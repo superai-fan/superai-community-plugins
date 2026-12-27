@@ -1,0 +1,32 @@
+{
+  "id": "superai-commit-graph-stats",
+  "slug": "commit-graph-stats",
+  "name_en": "Git History Bus-Factor & Churn Analyzer",
+  "name_zh": "仓库贡献度巴士系数与震荡分析器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bus-factor",
+    "code-churn",
+    "temporal-coupling",
+    "knowledge-silo",
+    "git-analytics",
+    "巴士系数",
+    "代码震荡",
+    "知识孤岛",
+    "文件耦合",
+    "贡献度分析"
+  ],
+  "summary_en": "Analyze commit history logs for bus-factor concentration, knowledge silos, code churn hotspots, temporal file coupling pairs, and onboarding risk scores.",
+  "summary_zh": "分析提交历史日志中的巴士系数、知识孤岛、高频震荡热点、时间耦合文件对与新成员上手风险评分。",
+  "homepage": "https://superai.fan/plugins/commit-graph-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/commit-graph-stats",
+  "zero_trust_verified": true
+}

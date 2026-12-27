@@ -1,0 +1,32 @@
+{
+  "id": "superai-env-example-sync",
+  "slug": "env-example-sync",
+  "name_en": "Code Config Keys vs Env-Template Sync QA",
+  "name_zh": "代码配置键与环境变量模板对齐质检器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "env-template",
+    "config-sync",
+    "env-example",
+    "missing-vars",
+    "code-audit",
+    "配置对齐",
+    "环境变量",
+    "模板质检",
+    "缺失变量",
+    "代码审计"
+  ],
+  "summary_en": "Scan Python and JS/TS source code for environment variable lookups and reconcile them against env.example templates to catch missing, stale, or undocumented config keys.",
+  "summary_zh": "扫描 Python 与 JS/TS 源码中的环境变量读取键，与 env.example 模板对齐比对，检出缺失、冗余或缺少说明的配置项。",
+  "homepage": "https://superai.fan/plugins/env-example-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/env-example-sync",
+  "zero_trust_verified": true
+}

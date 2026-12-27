@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-env-lint",
+  "slug": "cross-os-env-lint",
+  "name_en": "Cross-OS Config Placeholder & Type Linter",
+  "name_zh": "跨平台配置模板占位符与类型规范审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "config-template",
+    "placeholder-lint",
+    "type-validation",
+    "wsl-interop",
+    "env-schema",
+    "配置模板审计",
+    "占位符检查",
+    "类型校验",
+    "跨平台默认值",
+    "WSL互操作"
+  ],
+  "summary_en": "Validates cross-OS environment configuration template schemas for UPPER_SNAKE naming, safe placeholder markers, duplicate keys, declared type conformance (int/bool/url/port/path), and OS-neutral defaults.",
+  "summary_zh": "校验跨平台环境变量配置模板规范的大写下划线命名、安全占位符标记、重复键、声明类型（int/bool/url/port/path）一致性与跨系统默认路径。",
+  "homepage": "https://superai.fan/plugins/cross-os-env-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-env-lint",
+  "zero_trust_verified": true
+}

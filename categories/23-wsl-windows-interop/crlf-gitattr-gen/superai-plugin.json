@@ -1,0 +1,32 @@
+{
+  "id": "superai-crlf-gitattr-gen",
+  "slug": "crlf-gitattr-gen",
+  "name_en": "Cross-OS .gitattributes & EditorConfig Builder",
+  "name_zh": "跨系统 .gitattributes 与 EditorConfig 生成器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "gitattributes",
+    "editorconfig",
+    "crlf",
+    "line-endings",
+    "换行规范",
+    "跨系统协作",
+    "配置生成",
+    "代码格式"
+  ],
+  "summary_en": "Generates clean .gitattributes and .editorconfig rulesets from repo extension profiles, enforcing LF for shell/code and CRLF for Windows scripts, and audits existing configs.",
+  "summary_zh": "根据仓库文件扩展名画像生成规范化的 .gitattributes 与 .editorconfig 配置，统一代码与脚本为 LF、Windows 脚本为 CRLF，并支持审计现有配置。",
+  "homepage": "https://superai.fan/plugins/crlf-gitattr-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/crlf-gitattr-gen",
+  "zero_trust_verified": true
+}

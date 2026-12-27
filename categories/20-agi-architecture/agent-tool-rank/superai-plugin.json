@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-tool-rank",
+  "slug": "agent-tool-rank",
+  "name_en": "Dynamic Tool-Subset Shortlist Selector",
+  "name_zh": "动态工具子集召回与上下文瘦身器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-routing",
+    "bm25-retrieval",
+    "schema-pruning",
+    "context-savings",
+    "mcp-catalog",
+    "工具召回",
+    "动态路由",
+    "上下文瘦身",
+    "Schema精简",
+    "智能体工具"
+  ],
+  "summary_en": "Rank MCP tool catalogs with pure-stdlib BM25 and intent-tag matching to shortlist top-K relevant tools per query and shrink tool-schema token bloat.",
+  "summary_zh": "基于纯标准库 BM25 与意图标签匹配为查询动态筛选 Top-K 相关 MCP 工具子集，大幅降低工具 Schema 上下文开销。",
+  "homepage": "https://superai.fan/plugins/agent-tool-rank",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-tool-rank",
+  "zero_trust_verified": true
+}

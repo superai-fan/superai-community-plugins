@@ -1,0 +1,32 @@
+{
+  "id": "superai-commit-lint-rules",
+  "slug": "commit-lint-rules",
+  "name_en": "Custom Commit Message Policy & Autofixer",
+  "name_zh": "提交信息规范检查与自动修复器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "commit-lint",
+    "commit-policy",
+    "autofix",
+    "conventional-commits",
+    "git-hygiene",
+    "提交规范",
+    "自动修复",
+    "消息检查",
+    "祈使语气",
+    "单号关联"
+  ],
+  "summary_en": "Lint commit messages against customizable policies (type and scope allowlists, imperative mood, subject length, body wrapping, ticket refs) and propose deterministic autofixes.",
+  "summary_zh": "按自定义策略校验提交信息（类型/作用域白名单、祈使语气、主题长度、正文换行与关联单号），并生成确定性的自动修复建议。",
+  "homepage": "https://superai.fan/plugins/commit-lint-rules",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/commit-lint-rules",
+  "zero_trust_verified": true
+}

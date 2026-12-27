@@ -1,0 +1,30 @@
+{
+  "id": "superai-clip-sync-formatter",
+  "slug": "clip-sync-formatter",
+  "name_en": "Clip Sync Formatter",
+  "name_zh": "剪贴板跨系统格式化器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "clipboard",
+    "formatter",
+    "crlf",
+    "markdown",
+    "secret-mask",
+    "wsl",
+    "剪贴板",
+    "文本格式化"
+  ],
+  "summary_en": "Cross-OS clipboard text normalizer with CRLF/LF conversion, BOM removal, smart-quote folding, Markdown/HTML/TSV transforms, secret masking, and size caps.",
+  "summary_zh": "跨系统剪贴板文本规范化工具，支持 CRLF/LF 转换、去 BOM、智能引号折叠、Markdown/HTML/TSV 格式转换、敏感信息脱敏与大小上限。",
+  "homepage": "https://superai.fan/plugins/clip-sync-formatter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/clip-sync-formatter",
+  "zero_trust_verified": true
+}

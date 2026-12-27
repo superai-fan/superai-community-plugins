@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-break-detector",
+  "slug": "api-break-detector",
+  "name_en": "Python Public API Breaking-Change Detector",
+  "name_zh": "Python 公共 API 破坏性变更检测器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-diff",
+    "breaking-changes",
+    "semver",
+    "python-ast",
+    "compatibility",
+    "API变更检测",
+    "破坏性变更",
+    "兼容性检查",
+    "AST对比",
+    "语义化版本"
+  ],
+  "summary_en": "AST-compare two Python module snapshots to detect removed public symbols, renamed or reordered parameters, changed defaults or type annotations, and recommend SemVer bumps.",
+  "summary_zh": "通过 AST 对比前后两份 Python 模块快照，检测公共符号删除、参数改名/重排、默认值收紧与类型注解变更，并推荐 SemVer 版本升级策略。",
+  "homepage": "https://superai.fan/plugins/api-break-detector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/api-break-detector",
+  "zero_trust_verified": true
+}

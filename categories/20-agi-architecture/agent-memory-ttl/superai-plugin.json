@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-memory-ttl",
+  "slug": "agent-memory-ttl",
+  "name_en": "Tiered Working/Short/Long Memory Planner",
+  "name_zh": "分层工作短期长期记忆生命周期规划器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory-tiering",
+    "token-budget",
+    "ttl-eviction",
+    "salience-scoring",
+    "agent-memory",
+    "分层记忆",
+    "记忆生命周期",
+    "Token预算",
+    "遗忘淘汰",
+    "智能体架构"
+  ],
+  "summary_en": "Plan promotion, demotion, TTL expiration, and token-budget eviction across working, episodic, and semantic agent memory tiers.",
+  "summary_zh": "在工作记忆、情景记忆与语义记忆分层之间规划晋升、降级、TTL 过期与 Token 预算淘汰策略。",
+  "homepage": "https://superai.fan/plugins/agent-memory-ttl",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-memory-ttl",
+  "zero_trust_verified": true
+}

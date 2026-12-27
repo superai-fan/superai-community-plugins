@@ -1,0 +1,32 @@
+{
+  "id": "superai-breadcrumb-jsonld",
+  "slug": "breadcrumb-jsonld",
+  "name_en": "SEO BreadcrumbList JSON-LD & HTML Builder",
+  "name_zh": "面包屑导航 JSON-LD 与无障碍 HTML 构建器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "breadcrumb",
+    "json-ld",
+    "structured-data",
+    "seo",
+    "aria-nav",
+    "html-builder",
+    "面包屑导航",
+    "结构化数据",
+    "SEO优化",
+    "无障碍HTML"
+  ],
+  "summary_en": "Compile route hierarchies into synchronized accessible ARIA breadcrumb HTML and valid BreadcrumbList JSON-LD structured data, with path derivation and schema validation.",
+  "summary_zh": "将路由层级编译为同步的无障碍 ARIA 面包屑 HTML 与合法的 BreadcrumbList JSON-LD 结构化数据，支持从路径自动推导并校验规范性。",
+  "homepage": "https://superai.fan/plugins/breadcrumb-jsonld",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/breadcrumb-jsonld",
+  "zero_trust_verified": true
+}

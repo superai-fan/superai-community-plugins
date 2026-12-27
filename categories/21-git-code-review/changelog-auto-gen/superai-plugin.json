@@ -1,0 +1,29 @@
+{
+  "id": "superai-changelog-auto-gen",
+  "slug": "changelog-auto-gen",
+  "name_en": "Changelog Auto Generator",
+  "name_zh": "变更日志自动生成器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "semver",
+    "conventional-commits",
+    "release-notes",
+    "变更日志",
+    "版本发布",
+    "语义化版本"
+  ],
+  "summary_en": "Conventional Commits parser, SemVer bump calculator (major/minor/patch), Keep-a-Changelog Markdown generator, and release-notes summary grouped by commit type and breaking changes.",
+  "summary_zh": "Conventional Commits 解析器、SemVer 版本号递增计算器（major/minor/patch）、Keep-a-Changelog Markdown 生成器及按类型分组的发布说明摘要工具。",
+  "homepage": "https://superai.fan/plugins/changelog-auto-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/changelog-auto-gen",
+  "zero_trust_verified": true
+}

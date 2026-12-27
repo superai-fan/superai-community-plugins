@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-bench-harness",
+  "slug": "eval-bench-harness",
+  "name_en": "LLM Agent Benchmark & Rubric Harness",
+  "name_zh": "智能体评测基准与量表引擎",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "llm-eval",
+    "benchmark",
+    "pass-at-k",
+    "elo-ranking",
+    "cohens-kappa",
+    "智能体评测",
+    "量表打分",
+    "回归测试",
+    "一致性分析",
+    "模型排序"
+  ],
+  "summary_en": "Offline evaluation harness supporting rubric, regex, and JSON-schema scoring, unbiased pass@k estimation, Elo and Bradley-Terry pairwise ranking, Cohen's kappa agreement, and regression diffing.",
+  "summary_zh": "离线智能体评测引擎，支持量表/正则/JSON Schema 打分、无偏 pass@k 估计、Elo 与 Bradley-Terry 两两排序、Cohen's kappa 一致性分析及回归对比报告。",
+  "homepage": "https://superai.fan/plugins/eval-bench-harness",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-bench-harness",
+  "zero_trust_verified": true
+}

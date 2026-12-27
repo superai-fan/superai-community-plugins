@@ -1,0 +1,32 @@
+{
+  "id": "superai-cross-os-script-qa",
+  "slug": "cross-os-script-qa",
+  "name_en": "Cross-OS Makefile/Package Script Linter",
+  "name_zh": "跨平台构建脚本命令可移植性审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "build-scripts",
+    "script-linter",
+    "cross-platform",
+    "wsl-interop",
+    "portability-audit",
+    "构建脚本审计",
+    "命令可移植性",
+    "跨平台脚本",
+    "引号陷阱检测",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits declarative build and package scripts maps for POSIX-only VAR=1 inline env assignments, rm -rf, export, cp/mv/mkdir -p, single-quote traps, and drive backslashes while suggesting portable alternatives.",
+  "summary_zh": "审计声明式构建与包脚本映射表中的 POSIX 专属内联环境变量写法、rm -rf、export、单引号陷阱与盘符反斜杠，并给出跨平台可移植替代建议。",
+  "homepage": "https://superai.fan/plugins/cross-os-script-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/cross-os-script-qa",
+  "zero_trust_verified": true
+}

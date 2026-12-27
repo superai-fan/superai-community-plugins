@@ -1,0 +1,32 @@
+{
+  "id": "superai-codeowners-router",
+  "slug": "codeowners-router",
+  "name_en": "CODEOWNERS & Review Load Router",
+  "name_zh": "代码归属与评审负载均衡器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "codeowners",
+    "code-review",
+    "reviewer-routing",
+    "load-balancing",
+    "ownership-audit",
+    "代码归属",
+    "评审路由",
+    "负载均衡",
+    "代码评审",
+    "孤儿路径"
+  ],
+  "summary_en": "Match file paths against CODEOWNERS rules with Git precedence, assign reviewers balancing OOO, load, and expertise, and audit unowned orphan paths.",
+  "summary_zh": "按 Git 优先级匹配 CODEOWNERS 规则，结合休假、负载与专长智能分配评审人，并审计无主孤儿路径与评审负载失衡。",
+  "homepage": "https://superai.fan/plugins/codeowners-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/codeowners-router",
+  "zero_trust_verified": true
+}

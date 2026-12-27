@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-prompt-diff",
+  "slug": "agent-prompt-diff",
+  "name_en": "Multi-Section System Prompt Policy Differ",
+  "name_zh": "系统提示词分节策略差异与回归审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-diff",
+    "policy-regression",
+    "system-prompt",
+    "rule-audit",
+    "section-diff",
+    "提示词差异",
+    "策略回归",
+    "系统提示",
+    "规则审计",
+    "分节对比"
+  ],
+  "summary_en": "Parse structured Markdown system prompts into sections to diff added/removed policy rules, dropped safety constraints, tone shifts, and token deltas.",
+  "summary_zh": "将结构化 Markdown 系统提示词按章节解析，对比新增/删除策略规则、安全约束缺失、语气变化与 Token 增量。",
+  "homepage": "https://superai.fan/plugins/agent-prompt-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-prompt-diff",
+  "zero_trust_verified": true
+}

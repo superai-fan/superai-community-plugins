@@ -1,0 +1,32 @@
+{
+  "id": "superai-agent-perm-matrix",
+  "slug": "agent-perm-matrix",
+  "name_en": "Multi-Agent RBAC & Tool Permission Matrix",
+  "name_zh": "多智能体角色权限与工具矩阵审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rbac-matrix",
+    "multi-agent-auth",
+    "least-privilege",
+    "toxic-combo",
+    "role-inheritance",
+    "权限矩阵",
+    "角色继承",
+    "最小权限",
+    "高危组合",
+    "审批门禁"
+  ],
+  "summary_en": "Validates multi-agent RBAC role-to-tool permission matrices for inheritance cycles, least-privilege violations, toxic scope combinations, and missing HITL approval gates.",
+  "summary_zh": "校验多智能体 RBAC 角色到工具的权限矩阵，检测角色继承环路、最小权限违背、高危能力组合以及缺失的人工审批门禁。",
+  "homepage": "https://superai.fan/plugins/agent-perm-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/agent-perm-matrix",
+  "zero_trust_verified": true
+}

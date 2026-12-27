@@ -1,0 +1,32 @@
+{
+  "id": "superai-breadcrumb-nav-qa",
+  "slug": "breadcrumb-nav-qa",
+  "name_en": "Site Navigation Tree & Breadcrumb Auditor",
+  "name_zh": "站点导航树与面包屑层级审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "navigation-tree",
+    "breadcrumb",
+    "aria-nav",
+    "information-architecture",
+    "route-audit",
+    "accessibility",
+    "导航树审计",
+    "面包屑组件",
+    "路由层级",
+    "无障碍导航"
+  ],
+  "summary_en": "Audit hierarchical site navigation trees for depth limits, orphan routes, duplicate slugs, and circular parent links; resolve trails and render accessible ARIA breadcrumb HTML.",
+  "summary_zh": "审计站点层级导航树的深度上限、孤儿路由、重复路径与循环父子引用，自动解析面包屑轨迹并生成符合无障碍规范的零 CDN HTML 面包屑组件。",
+  "homepage": "https://superai.fan/plugins/breadcrumb-nav-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/breadcrumb-nav-qa",
+  "zero_trust_verified": true
+}

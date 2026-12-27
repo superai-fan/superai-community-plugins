@@ -1,0 +1,32 @@
+{
+  "id": "superai-aria-nav-landmark",
+  "slug": "aria-nav-landmark",
+  "name_en": "Header/Nav/Main/Aside/Footer Landmark QA",
+  "name_zh": "页面主导航与语义地标唯一性审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-landmarks",
+    "html-semantics",
+    "skip-link",
+    "wcag-2.4.1",
+    "main-uniqueness",
+    "html-parser",
+    "语义地标审计",
+    "导航唯一性",
+    "跳过导航链接",
+    "屏幕阅读器结构"
+  ],
+  "summary_en": "Audits HTML5 landmark regions (header, nav, main, aside, footer) with stdlib html.parser to verify main uniqueness, distinct nav labels, skip-to-content targets, and proper banner/contentinfo nesting.",
+  "summary_zh": "使用标准库 html.parser 审计 HTML5 语义地标（header/nav/main/aside/footer），校验 main 唯一性、多 nav 区分标签、跳过导航链接目标及 banner/contentinfo 嵌套规范。",
+  "homepage": "https://superai.fan/plugins/aria-nav-landmark",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/aria-nav-landmark",
+  "zero_trust_verified": true
+}

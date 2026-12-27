@@ -1,0 +1,30 @@
+{
+  "id": "superai-diff-api-surface",
+  "slug": "diff-api-surface",
+  "name_en": "Public Export & __all__ Drift AST Auditor",
+  "name_zh": "模块导出符号与 __all__ 一致性审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-surface",
+    "dunder-all",
+    "python-ast",
+    "export-drift",
+    "导出符号",
+    "接口漂移",
+    "静态审计",
+    "兼容性检查"
+  ],
+  "summary_en": "AST-checks Python modules to verify __all__ exports exist, detect duplicate or private-symbol leaks, and diff public API surfaces between baseline and candidate revisions.",
+  "summary_zh": "通过纯 AST 静态审计 Python 模块的 __all__ 导出列表有效性、重复项与私有符号泄漏，并对比新旧版本的公共导出面差异。",
+  "homepage": "https://superai.fan/plugins/diff-api-surface",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/diff-api-surface",
+  "zero_trust_verified": true
+}
