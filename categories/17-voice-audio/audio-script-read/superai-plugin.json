@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-script-read",
+  "slug": "audio-script-read",
+  "name_en": "Multilingual Narration Timing & Budgeter",
+  "name_zh": "多语种配音脚本时长预算与精简助手",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "narration",
+    "voiceover",
+    "script-timing",
+    "multilingual",
+    "runtime-budget",
+    "podcast",
+    "配音脚本",
+    "时长预算",
+    "多语种",
+    "口播精简"
+  ],
+  "summary_en": "Pure-Python narration script timer estimating spoken duration across EN, ZH, JA, and ES speaking rates, flagging overrun sections against target runtimes, and computing exact trim budgets.",
+  "summary_zh": "纯 Python 多语种配音脚本时长估算与预算工具，支持英/中/日/西语速模型、分段超时预警、目标时长对比与精确精简字数建议。",
+  "homepage": "https://superai.fan/plugins/audio-script-read",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-script-read",
+  "zero_trust_verified": true
+}

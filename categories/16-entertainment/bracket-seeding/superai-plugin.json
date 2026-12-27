@@ -1,0 +1,32 @@
+{
+  "id": "superai-bracket-seeding",
+  "slug": "bracket-seeding",
+  "name_en": "Esports & League Seeding & Tiebreak Lab",
+  "name_zh": "电竞联赛分组抽签与平分加赛工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "esports",
+    "bracket",
+    "seeding",
+    "group-draw",
+    "tiebreaker",
+    "playoffs",
+    "分组抽签",
+    "赛程种子",
+    "淘汰赛树",
+    "平分加赛"
+  ],
+  "summary_en": "Pure-Python esports and league seeding lab: draws snake/pot groups with regional separation constraints, resolves head-to-head and map-diff tiebreakers, projects seeded single-elimination playoff brackets with byes, and checks group fairness.",
+  "summary_zh": "纯 Python 电竞联赛分组抽签与平分加赛工坊，支持蛇形与分档抽签及赛区回避约束、胜负关系与小分破平排名、标准 1-vs-N 淘汰赛对阵树生成（含轮空）与分组公平度校验。",
+  "homepage": "https://superai.fan/plugins/bracket-seeding",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/bracket-seeding",
+  "zero_trust_verified": true
+}

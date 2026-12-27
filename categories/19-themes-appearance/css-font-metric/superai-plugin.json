@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-font-metric",
+  "slug": "css-font-metric",
+  "name_en": "Fallback Font Metric-Override Calculator",
+  "name_zh": "回退字体度量对齐与零布局偏移计算器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "font-metrics",
+    "size-adjust",
+    "cls-prevention",
+    "font-face",
+    "typography",
+    "回退字体",
+    "度量对齐",
+    "零布局偏移",
+    "字体加载"
+  ],
+  "summary_en": "Computes CSS size-adjust, ascent-override, descent-override, and line-gap-override @font-face rules from webfont and fallback metrics to minimize layout shifts during font swaps.",
+  "summary_zh": "根据目标 Web 字体与本地回退字体的度量参数，精确计算 size-adjust、ascent-override、descent-override 与 line-gap-override 规则，消除字体切换时的布局偏移。",
+  "homepage": "https://superai.fan/plugins/css-font-metric",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-font-metric",
+  "zero_trust_verified": true
+}

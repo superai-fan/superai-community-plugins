@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-token-export",
+  "slug": "css-token-export",
+  "name_en": "Multi-Platform Theme Exporter CSS/Swift/XML",
+  "name_zh": "跨平台主题令牌多端编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "swiftui",
+    "android-xml",
+    "jetpack-compose",
+    "css-variables",
+    "多端令牌",
+    "主题编译",
+    "跨平台样式"
+  ],
+  "summary_en": "Compile semantic JSON color, typography, and spacing theme tokens into CSS custom properties, SwiftUI Color extensions, Android colors.xml resources, and Jetpack Compose theme objects.",
+  "summary_zh": "将语义化 JSON 颜色、排版与间距主题令牌一键编译为 CSS 自定义属性、SwiftUI Color 扩展、Android colors.xml 资源文件与 Jetpack Compose 主题代码。",
+  "homepage": "https://superai.fan/plugins/css-token-export",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-token-export",
+  "zero_trust_verified": true
+}

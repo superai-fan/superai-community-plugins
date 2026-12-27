@@ -1,0 +1,32 @@
+{
+  "id": "superai-edge-cors-matrix",
+  "slug": "edge-cors-matrix",
+  "name_en": "Multi-Origin CORS Preflight & Header QA",
+  "name_zh": "多源站 CORS 预检与响应头合规审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cors",
+    "preflight",
+    "edge-security",
+    "http-headers",
+    "multi-origin",
+    "audit",
+    "跨域预检",
+    "响应头审计",
+    "多源站",
+    "边缘安全"
+  ],
+  "summary_en": "Audits multi-origin CORS policies for wildcard-with-credentials traps, null/HTTP origins, and unsafe methods, simulating browser OPTIONS preflight matrices and emitted Access-Control headers.",
+  "summary_zh": "审计多源站 CORS 策略中的通配符加凭证漏洞、null 与 HTTP 非加密源及高危方法，仿真浏览器 OPTIONS 预检矩阵与响应头输出。",
+  "homepage": "https://superai.fan/plugins/edge-cors-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/edge-cors-matrix",
+  "zero_trust_verified": true
+}

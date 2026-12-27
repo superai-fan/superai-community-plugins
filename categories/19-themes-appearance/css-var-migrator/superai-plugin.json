@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-var-migrator",
+  "slug": "css-var-migrator",
+  "name_en": "CSS Design Token & Variable Refactorer",
+  "name_zh": "CSS 设计变量迁移与精简器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-variables",
+    "design-tokens",
+    "refactor",
+    "dead-code",
+    "theme-audit",
+    "变量迁移",
+    "设计令牌",
+    "CSS精简"
+  ],
+  "summary_en": "Extract hardcoded hex, rgb, and px literals from CSS, map them to semantic var(--...) tokens, detect unused or shadowed custom properties, and score design-token adoption.",
+  "summary_zh": "扫描 CSS 中的硬编码 hex/rgb/px 字面量并映射到语义化 var(--...) 设计令牌，识别未使用与重复覆盖的自定义属性，并输出令牌化覆盖率评分。",
+  "homepage": "https://superai.fan/plugins/css-var-migrator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-var-migrator",
+  "zero_trust_verified": true
+}

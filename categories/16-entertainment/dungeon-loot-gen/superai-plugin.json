@@ -1,0 +1,32 @@
+{
+  "id": "superai-dungeon-loot-gen",
+  "slug": "dungeon-loot-gen",
+  "name_en": "Seeded Tabletop Encounter & Treasure Kit",
+  "name_zh": "确定性跑团遭遇表与宝藏生成套件",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tabletop-rpg",
+    "encounter-builder",
+    "loot-generator",
+    "traps",
+    "gm-tools",
+    "seeded-rng",
+    "跑团",
+    "遭遇生成",
+    "宝藏表",
+    "主持人工具"
+  ],
+  "summary_en": "Deterministic seeded tabletop RPG encounter, treasure hoard, and trap generator balanced by party level and XP/CR budget, exporting zero-CDN GM reference cards.",
+  "summary_zh": "纯标准库确定性桌面跑团遭遇、宝藏堆与陷阱生成器，按队伍等级与经验/挑战等级预算自动平衡，并导出零 CDN 主持人参考卡片（HTML/Markdown）。",
+  "homepage": "https://superai.fan/plugins/dungeon-loot-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/dungeon-loot-gen",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-episode-seo-titles",
+  "slug": "episode-seo-titles",
+  "name_en": "Podcast Episode Title, Hook & Chapter Lab",
+  "name_zh": "播客标题钩子与章节命名优化工坊",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast-title",
+    "episode-seo",
+    "chapter-names",
+    "social-promo",
+    "hook-scorer",
+    "播客标题",
+    "章节命名",
+    "SEO优化",
+    "宣发文案",
+    "点击率评估"
+  ],
+  "summary_en": "Score podcast episode titles for app truncation limits, keyword placement, and click-clarity; audit chapter naming pacing and length; and build bilingual social promo snippets.",
+  "summary_zh": "评估播客单集标题在各客户端的截断风险、关键词前置度与清晰度，审计章节命名节奏与长度，并生成双语社交媒体宣发文案包。",
+  "homepage": "https://superai.fan/plugins/episode-seo-titles",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/episode-seo-titles",
+  "zero_trust_verified": true
+}

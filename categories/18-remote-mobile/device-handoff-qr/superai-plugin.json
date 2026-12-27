@@ -1,0 +1,30 @@
+{
+  "id": "superai-device-handoff-qr",
+  "slug": "device-handoff-qr",
+  "name_en": "Device Handoff QR",
+  "name_zh": "跨设备二维码接力封包器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "handoff",
+    "qr",
+    "cross-device",
+    "compression",
+    "checksum",
+    "chunking",
+    "跨设备接力",
+    "分片校验"
+  ],
+  "summary_en": "Cross-device context, URL, and snippet handoff packet codec that compresses payloads, splits them into QR-sized frames, signs integrity checksums, and safely reconstructs them.",
+  "summary_zh": "跨设备上下文、URL 与代码片段接力封包器，支持压缩 payload、QR 友好分片编码、SHA-256/HMAC 完整性签名校验及接收端安全重组（防解压炸弹）。",
+  "homepage": "https://superai.fan/plugins/device-handoff-qr",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/device-handoff-qr",
+  "zero_trust_verified": true
+}

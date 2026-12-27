@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-type-contrast",
+  "slug": "css-type-contrast",
+  "name_en": "Typography Weight & Size Contrast QA",
+  "name_zh": "字重字号与排版对比度阶梯审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "typography",
+    "font-weight",
+    "wcag-contrast",
+    "readability",
+    "css-audit",
+    "排版审计",
+    "字重可读性",
+    "对比度检查",
+    "字号阶梯"
+  ],
+  "summary_en": "Audits typography roles and CSS font rules for WCAG AA/AAA contrast, minimum body font sizes, thin-weight legibility risks at small sizes, and comfortable line-height ratios.",
+  "summary_zh": "审计排版角色与 CSS 字体规则的 WCAG AA/AAA 对比度、正文最小字号、小字号细字重可读性风险以及行高舒适度，并生成排版可读性评分与优化建议。",
+  "homepage": "https://superai.fan/plugins/css-type-contrast",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-type-contrast",
+  "zero_trust_verified": true
+}

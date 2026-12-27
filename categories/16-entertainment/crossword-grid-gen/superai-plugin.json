@@ -1,0 +1,32 @@
+{
+  "id": "superai-crossword-grid-gen",
+  "slug": "crossword-grid-gen",
+  "name_en": "Crossword & Word-Search Grid Studio",
+  "name_zh": "纵横字谜与寻词网格工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "crossword",
+    "word-search",
+    "puzzle-generator",
+    "grid-game",
+    "clues",
+    "html-export",
+    "纵横字谜",
+    "寻词网格",
+    "填字游戏",
+    "题目导出"
+  ],
+  "summary_en": "Pure-Python crossword and word-search studio: builds intersection-scored crossword layouts with numbered Across/Down clues, generates directional word-search grids with answer keys, audits symmetry/connectivity, and exports zero-CDN HTML and ASCII puzzles.",
+  "summary_zh": "纯 Python 纵横字谜与寻词网格工坊，支持高交叉得分的填字布局与横纵提示编号、多方向寻词网格与答案定位、对称性与连通性校验，以及无外链零 CDN 的 HTML 与 ASCII 题面导出。",
+  "homepage": "https://superai.fan/plugins/crossword-grid-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/crossword-grid-gen",
+  "zero_trust_verified": true
+}

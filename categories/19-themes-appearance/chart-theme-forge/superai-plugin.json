@@ -1,0 +1,30 @@
+{
+  "id": "superai-chart-theme-forge",
+  "slug": "chart-theme-forge",
+  "name_en": "Light/Dark Data-Viz Theme & Axis Style Lab",
+  "name_zh": "浅深双模数据图表主题样式工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chart-theme",
+    "data-viz",
+    "dark-mode",
+    "wcag-contrast",
+    "svg-preview",
+    "图表主题",
+    "可视化配色",
+    "双模样式"
+  ],
+  "summary_en": "Generate cohesive light and dark data-visualization themes with axes, gridlines, tooltips, categorical and sequential color ramps, WCAG contrast verification, and zero-CDN SVG previews.",
+  "summary_zh": "生成浅深双模协调的数据可视化图表主题（坐标轴、网格线、提示框、分类与连续色阶），附带 WCAG 对比度审计、CSS/JSON 导出与零外链 SVG 预览图。",
+  "homepage": "https://superai.fan/plugins/chart-theme-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/chart-theme-forge",
+  "zero_trust_verified": true
+}

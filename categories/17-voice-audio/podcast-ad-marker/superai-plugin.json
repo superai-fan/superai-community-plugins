@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-ad-marker",
+  "slug": "podcast-ad-marker",
+  "name_en": "Podcast Mid-Roll & Natural Pause Marker",
+  "name_zh": "播客中插点与自然停顿定位器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast-ads",
+    "midroll-marker",
+    "pause-detector",
+    "topic-boundary",
+    "ad-insertion",
+    "播客中插",
+    "广告位标记",
+    "自然停顿",
+    "话题切换",
+    "音频编排"
+  ],
+  "summary_en": "Analyze timestamped podcast transcripts and silence intervals to locate optimal pre-roll, mid-roll, and post-roll ad insertion cues using pause duration, sentence finality, and lexical topic-shift scoring.",
+  "summary_zh": "结合带时间戳的播客转写文本与静音间隔，综合停顿长度、句末完整性与话题切换得分，定位最佳片头、中插与片尾广告插入点并避免打断语句。",
+  "homepage": "https://superai.fan/plugins/podcast-ad-marker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-ad-marker",
+  "zero_trust_verified": true
+}

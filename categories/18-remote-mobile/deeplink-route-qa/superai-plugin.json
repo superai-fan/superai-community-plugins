@@ -1,0 +1,32 @@
+{
+  "id": "superai-deeplink-route-qa",
+  "slug": "deeplink-route-qa",
+  "name_en": "Universal Link, App Link & Scheme Auditor",
+  "name_zh": "移动端深链与路由映射审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "deeplink",
+    "universal-links",
+    "app-links",
+    "aasa",
+    "assetlinks",
+    "open-redirect",
+    "移动端深链",
+    "路由审计",
+    "通配冲突",
+    "重定向检查"
+  ],
+  "summary_en": "Audit Apple AASA universal links, Android assetlinks.json, and custom URI scheme route tables for wildcard collisions, fallback gaps, and open-redirect risks.",
+  "summary_zh": "审计 Apple AASA 通用链接、Android assetlinks.json 与自定义 Scheme 路由表，检测通配冲突、兜底缺失及开放重定向安全风险。",
+  "homepage": "https://superai.fan/plugins/deeplink-route-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/deeplink-route-qa",
+  "zero_trust_verified": true
+}

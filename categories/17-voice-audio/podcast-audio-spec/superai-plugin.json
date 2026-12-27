@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-audio-spec",
+  "slug": "podcast-audio-spec",
+  "name_en": "Broadcast Delivery Audio Spec Validator",
+  "name_zh": "播客与广播音频交付规格校验器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast",
+    "wav",
+    "broadcast-qa",
+    "apple-podcasts",
+    "spotify",
+    "ebu-r128",
+    "播客质检",
+    "交付规格",
+    "音频验收",
+    "静音检测"
+  ],
+  "summary_en": "Pure-Python WAV broadcast delivery validator checking sample rate, bit depth, channels, duration, peak/RMS dBFS, clipping, DC offset, and leading/trailing silence against Apple, Spotify, and EBU profiles.",
+  "summary_zh": "纯 Python 播客与广播音频交付规格校验器，检测 WAV 采样率、位深、声道、时长、峰值/有效值、削波、直流偏置与首尾静音，对齐 Apple/Spotify/EBU 规范。",
+  "homepage": "https://superai.fan/plugins/podcast-audio-spec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-audio-spec",
+  "zero_trust_verified": true
+}

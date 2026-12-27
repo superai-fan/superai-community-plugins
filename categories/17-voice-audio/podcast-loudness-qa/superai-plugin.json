@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-loudness-qa",
+  "slug": "podcast-loudness-qa",
+  "name_en": "Audio LUFS & Dynamic Range QA Estimator",
+  "name_zh": "音频响度与动态范围质检估算器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lufs-meter",
+    "loudness-qa",
+    "dynamic-range",
+    "true-peak",
+    "silence-detect",
+    "响度检测",
+    "动态范围",
+    "播客质检",
+    "立体声相位",
+    "静音检测"
+  ],
+  "summary_en": "Pure-Python WAV/PCM K-weighted loudness proxy (LUFS), crest factor, true-peak headroom, stereo balance/correlation, and silence-gap QA checker against podcast (-16 LUFS), streaming (-14), and broadcast (-23) targets.",
+  "summary_zh": "纯 Python 标准库 WAV 音频响度质检工具，支持 K 加权 LUFS 响度估算、波峰因数、真峰值余量、立体声平衡与相位相关性、静音段检测以及 -16/-14/-23 LUFS 目标合规评估。",
+  "homepage": "https://superai.fan/plugins/podcast-loudness-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-loudness-qa",
+  "zero_trust_verified": true
+}

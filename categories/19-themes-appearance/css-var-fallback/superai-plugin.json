@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-var-fallback",
+  "slug": "css-var-fallback",
+  "name_en": "CSS Custom Property Cycle & Fallback QA",
+  "name_zh": "CSS 变量循环引用与兜底值静态审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-variables",
+    "custom-properties",
+    "cycle-detection",
+    "fallback",
+    "design-tokens",
+    "CSS变量",
+    "循环引用",
+    "兜底值",
+    "静态审计"
+  ],
+  "summary_en": "Builds CSS var(--token, fallback) dependency graphs to detect circular references, undefined custom properties, and missing safe fallbacks, and injects fallback defaults.",
+  "summary_zh": "构建 CSS var(--token, fallback) 依赖图，静态检测循环引用、未定义变量与缺失的安全兜底值，支持链路解析及自动补齐兜底值补丁生成。",
+  "homepage": "https://superai.fan/plugins/css-var-fallback",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-var-fallback",
+  "zero_trust_verified": true
+}

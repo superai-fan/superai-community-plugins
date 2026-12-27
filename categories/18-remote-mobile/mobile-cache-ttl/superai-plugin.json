@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-cache-ttl",
+  "slug": "mobile-cache-ttl",
+  "name_en": "Mobile API Cache-Freshness & Stale QA",
+  "name_zh": "移动端接口缓存保鲜与弱网兜底规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-cache",
+    "ttl",
+    "stale-while-revalidate",
+    "offline-fallback",
+    "data-savings",
+    "cache-control",
+    "接口缓存",
+    "弱网兜底",
+    "保鲜策略",
+    "流量节省"
+  ],
+  "summary_en": "Audits mobile API cache freshness policies, PII safety, stale-while-revalidate windows, and offline read-cache coverage while estimating cellular data savings and Cache-Control headers.",
+  "summary_zh": "审计移动端接口缓存的 TTL 保鲜度、隐私安全、SWR 宽限窗与弱网离线兜底覆盖，估算蜂窝流量节省比例并生成标准 Cache-Control 响应头方案。",
+  "homepage": "https://superai.fan/plugins/mobile-cache-ttl",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-cache-ttl",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-edge-cache-policy",
+  "slug": "edge-cache-policy",
+  "name_en": "HTTP Cache-Control & CDN Header Planner",
+  "name_zh": "HTTP 缓存控制与边缘节点策略规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cache-control",
+    "cdn-edge",
+    "http-headers",
+    "etag-vary",
+    "stale-revalidate",
+    "cache-leak",
+    "边缘缓存",
+    "响应头审计",
+    "命中率估算",
+    "防串缓存"
+  ],
+  "summary_en": "Validate HTTP Cache-Control, ETag, Vary, and stale-while-revalidate headers across routes, detect private-data cache leaks, generate presets, and estimate edge hit ratios.",
+  "summary_zh": "校验多路由 HTTP Cache-Control、ETag、Vary 与 stale-while-revalidate 策略，识别敏感响应串缓存泄漏，生成推荐头配置并估算边缘命中率。",
+  "homepage": "https://superai.fan/plugins/edge-cache-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/edge-cache-policy",
+  "zero_trust_verified": true
+}

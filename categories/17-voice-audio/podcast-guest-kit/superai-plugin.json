@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-guest-kit",
+  "slug": "podcast-guest-kit",
+  "name_en": "Podcast Guest Prep Brief & Question Builder",
+  "name_zh": "播客嘉宾访谈提纲与准备包生成器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast-guest",
+    "interview-prep",
+    "question-arc",
+    "recording-checklist",
+    "thank-you-kit",
+    "播客嘉宾",
+    "访谈提纲",
+    "录制清单",
+    "致谢文案",
+    "时间规划"
+  ],
+  "summary_en": "Compile podcast guest prep briefs, time-boxed interview question arcs, remote recording technical checklists, and bilingual post-recording thank-you promo kits using pure Python stdlib.",
+  "summary_zh": "纯 Python 播客嘉宾准备包生成器，支持编排嘉宾简介与访谈简报、分时段问题弧线校验、远程录制技术清单以及双语录后致谢与宣发文案包。",
+  "homepage": "https://superai.fan/plugins/podcast-guest-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-guest-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-anagram-word-lab",
+  "slug": "anagram-word-lab",
+  "name_en": "Bilingual Wordplay, Palindrome & Rhymes",
+  "name_zh": "双语回文变位词与文字谜题工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "anagram",
+    "palindrome",
+    "pangram",
+    "wordplay",
+    "puzzle-generator",
+    "bilingual",
+    "变位词",
+    "回文",
+    "文字谜题",
+    "双语文字游戏"
+  ],
+  "summary_en": "Bilingual EN/ZH palindrome checker with near-miss repair, anagram and letter-bank solver, pangram/lipogram/isogram verifier, and seeded word-puzzle generator.",
+  "summary_zh": "双语（中英文）回文校验与单字修正建议器、变位词与字母池重组求解器、全字母句/禁字母句/无重复字母句核验器及可复现文字谜题生成器。",
+  "homepage": "https://superai.fan/plugins/anagram-word-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/anagram-word-lab",
+  "zero_trust_verified": true
+}

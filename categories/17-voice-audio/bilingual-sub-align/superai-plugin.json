@@ -1,0 +1,32 @@
+{
+  "id": "superai-bilingual-sub-align",
+  "slug": "bilingual-sub-align",
+  "name_en": "Bilingual Subtitle Aligner & Timing Sync",
+  "name_zh": "双语字幕时间轴对齐与校时器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle-align",
+    "bilingual-srt",
+    "vtt-sync",
+    "ass-export",
+    "timing-drift",
+    "双语字幕",
+    "时间轴对齐",
+    "字幕校时",
+    "重叠检测",
+    "字幕合并"
+  ],
+  "summary_en": "Pure-Python bilingual subtitle toolkit featuring dynamic-programming SRT/VTT cue alignment, linear drift rescaling (a*t+b) with anchor fitting, dual-track SRT/VTT/ASS merging, and overlap/gap/CPS auditing.",
+  "summary_zh": "纯 Python 双语字幕处理工具，支持基于动态规划的 SRT/VTT 字幕对齐、线性漂移校时（a*t+b，支持锚点最小二乘拟合）、双轨 SRT/VTT/ASS 合并以及重叠/间隙/语速审计。",
+  "homepage": "https://superai.fan/plugins/bilingual-sub-align",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/bilingual-sub-align",
+  "zero_trust_verified": true
+}

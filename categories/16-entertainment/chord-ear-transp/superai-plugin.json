@@ -1,0 +1,32 @@
+{
+  "id": "superai-chord-ear-transp",
+  "slug": "chord-ear-transp",
+  "name_en": "Capo, Guitar Tab & Fretboard Voicing Lab",
+  "name_zh": "吉他变调夹指板和弦与六线谱工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "guitar",
+    "capo",
+    "fretboard",
+    "chord-diagram",
+    "tuning",
+    "svg-tab",
+    "吉他和弦",
+    "变调夹",
+    "指板映射",
+    "六线谱"
+  ],
+  "summary_en": "Pure-Python guitar fretboard and capo lab: computes capo equivalent shapes for easy open chords, maps notes across standard/Drop-D/DADGAD/Open-G tunings, renders ASCII chord boxes, and exports zero-CDN SVG fretboard diagrams.",
+  "summary_zh": "纯 Python 吉他变调夹指板和弦与六线谱工坊，支持变调夹开放和弦最优推荐、标准/Drop-D/DADGAD/Open-G 调弦指板音位映射、ASCII 和弦框与零 CDN SVG 和弦图导出。",
+  "homepage": "https://superai.fan/plugins/chord-ear-transp",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/chord-ear-transp",
+  "zero_trust_verified": true
+}

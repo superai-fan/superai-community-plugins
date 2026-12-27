@@ -1,0 +1,32 @@
+{
+  "id": "superai-edge-rate-limiter",
+  "slug": "edge-rate-limiter",
+  "name_en": "Multi-Region Rate-Limit Sync & Quota Lab",
+  "name_zh": "多区域边缘限流同步与超发误差模拟器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rate-limit",
+    "edge-pop",
+    "eventual-consistency",
+    "quota-sync",
+    "simulation",
+    "slo",
+    "边缘限流",
+    "多区域同步",
+    "超发误差",
+    "配额模拟"
+  ],
+  "summary_en": "Simulates multi-PoP eventual-consistency drift across central, gossip, local-burst, and hybrid rate limiters, computes overshoot upper bounds, and plans weighted global quota allocations.",
+  "summary_zh": "模拟多区域边缘节点在集中式、Gossip、本地突发及混合限流策略下的一致性漂移与超发误差，计算理论超发上界并规划全局配额分配。",
+  "homepage": "https://superai.fan/plugins/edge-rate-limiter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/edge-rate-limiter",
+  "zero_trust_verified": true
+}

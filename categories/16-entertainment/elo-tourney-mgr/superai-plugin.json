@@ -1,0 +1,32 @@
+{
+  "id": "superai-elo-tourney-mgr",
+  "slug": "elo-tourney-mgr",
+  "name_en": "Swiss & Round-Robin Tournament Engine",
+  "name_zh": "瑞士轮与循环赛对阵积分引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tournament",
+    "swiss-system",
+    "round-robin",
+    "elo-rating",
+    "standings",
+    "tiebreaker",
+    "瑞士轮",
+    "循环赛",
+    "积分排名",
+    "赛程编排"
+  ],
+  "summary_en": "Pure-Python tournament pairing and rating engine: generates Berger Round-Robin schedules, Swiss-system pairings avoiding rematches, computes standings with Buchholz and Sonneborn-Berger tiebreakers, and updates Elo ratings.",
+  "summary_zh": "纯 Python 瑞士轮与循环赛对阵积分引擎，支持伯格循环赛排期、避免重逢的瑞士轮配对、布赫霍尔兹与索伯恩-伯格破平积分榜计算，以及 Elo 等级分批量更新与冷门检测。",
+  "homepage": "https://superai.fan/plugins/elo-tourney-mgr",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/elo-tourney-mgr",
+  "zero_trust_verified": true
+}

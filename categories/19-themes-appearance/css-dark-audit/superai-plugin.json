@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-dark-audit",
+  "slug": "css-dark-audit",
+  "name_en": "Dark-Mode Hardcoded-White & Contrast QA",
+  "name_zh": "深色模式硬编码白底与对比度审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dark-mode",
+    "css-audit",
+    "contrast",
+    "color-scheme",
+    "accessibility",
+    "深色模式",
+    "对比度",
+    "硬编码白底",
+    "主题质检"
+  ],
+  "summary_en": "Scans CSS dark-mode blocks for leftover pure-white and pure-black traps, missing color-scheme declarations, and low-contrast text or border pairs, then emits actionable remediation suggestions.",
+  "summary_zh": "扫描 CSS 深色模式代码块中残留的纯白背景、纯黑文字或边框陷阱、缺失的 color-scheme 声明以及低对比度配色对，并生成可直接落地的深色主题修复建议。",
+  "homepage": "https://superai.fan/plugins/css-dark-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-dark-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-brand-logo-grid",
+  "slug": "brand-logo-grid",
+  "name_en": "Logo Clearspace, Aspect & Monochrome QA",
+  "name_zh": "品牌 Logo 安全边距与单色规范审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "brand-logo",
+    "clearspace",
+    "svg-qa",
+    "monochrome",
+    "aspect-ratio",
+    "安全边距",
+    "品牌标识",
+    "单色规范"
+  ],
+  "summary_en": "Inspect SVG brand logos for viewBox aspect-ratio integrity, clearspace geometry, minimum legible sizes, and monochrome light/dark readiness, plus emit monochrome SVG variants and clearspace diagrams.",
+  "summary_zh": "检测 SVG 品牌 Logo 的 viewBox 宽高比、安全边距（clearspace）几何规范、最小清晰显示尺寸与单色适配性，并生成单色 SVG 变体与安全区图示。",
+  "homepage": "https://superai.fan/plugins/brand-logo-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/brand-logo-grid",
+  "zero_trust_verified": true
+}

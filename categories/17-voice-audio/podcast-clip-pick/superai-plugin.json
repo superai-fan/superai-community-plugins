@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-clip-pick",
+  "slug": "podcast-clip-pick",
+  "name_en": "Transcript Viral-Clip & Quote Extractor",
+  "name_zh": "播客金句高光片段与短视频切片提取器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "viral-clip",
+    "highlight-picker",
+    "podcast-shorts",
+    "clip-edl",
+    "quote-window",
+    "高光切片",
+    "短视频剪辑",
+    "金句窗口",
+    "播客切片",
+    "字幕导出"
+  ],
+  "summary_en": "Score timestamped podcast transcript windows (30-90s) for self-contained hooks, punchy sentences, and insight density; export clip EDL JSON and rebased bilingual SRT/VTT captions.",
+  "summary_zh": "在带时间戳的播客转写稿中按 30–90 秒窗口筛选高传播力金句高光片段，综合钩子强度与信息密度打分并导出切片 EDL 与归零 SRT/VTT 字幕。",
+  "homepage": "https://superai.fan/plugins/podcast-clip-pick",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-clip-pick",
+  "zero_trust_verified": true
+}

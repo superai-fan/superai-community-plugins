@@ -1,0 +1,32 @@
+{
+  "id": "superai-ble-gatt-profile",
+  "slug": "ble-gatt-profile",
+  "name_en": "BLE GATT Service & Characteristic Modeler",
+  "name_zh": "低功耗蓝牙 GATT 服务描述建模器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bluetooth-le",
+    "ble-gatt",
+    "uuid-validator",
+    "mtu-chunking",
+    "iot-profile",
+    "spec-generator",
+    "低功耗蓝牙",
+    "GATT建模",
+    "特征位掩码",
+    "MTU分片"
+  ],
+  "summary_en": "Validate declarative Bluetooth LE GATT service UUIDs, characteristic property/permission bitmasks, ATT MTU payload chunking, and generate Markdown/JSON profile specs.",
+  "summary_zh": "校验声明式低功耗蓝牙 GATT 服务与特征 UUID、属性与权限位掩码、ATT MTU 载荷分片计算，并生成结构化 Markdown/JSON 规范文档。",
+  "homepage": "https://superai.fan/plugins/ble-gatt-profile",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/ble-gatt-profile",
+  "zero_trust_verified": true
+}

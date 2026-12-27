@@ -1,0 +1,32 @@
+{
+  "id": "superai-cellular-life-sim",
+  "slug": "cellular-life-sim",
+  "name_en": "Cellular Automata & Reaction-Grid Studio",
+  "name_zh": "元胞自动机与生命游戏仿真工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cellular-automata",
+    "game-of-life",
+    "simulation",
+    "highlife",
+    "brians-brain",
+    "svg-frames",
+    "元胞自动机",
+    "生命游戏",
+    "周期检测",
+    "仿真工坊"
+  ],
+  "summary_en": "Pure-Python cellular automata simulator: runs Conway's Life, HighLife, Seeds, Day & Night, Brian's Brain, and custom B/S rules with still-life/oscillator period detection and ASCII/zero-CDN SVG export.",
+  "summary_zh": "纯 Python 元胞自动机与生命游戏仿真工坊，支持康威生命游戏、HighLife、Seeds、Brian's Brain 及自定义 B/S 规则演化、静物/振荡器周期检测与 ASCII/零 CDN SVG 导出。",
+  "homepage": "https://superai.fan/plugins/cellular-life-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/cellular-life-sim",
+  "zero_trust_verified": true
+}

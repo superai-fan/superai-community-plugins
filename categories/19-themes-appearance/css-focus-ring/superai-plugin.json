@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-focus-ring",
+  "slug": "css-focus-ring",
+  "name_en": "Accessible Focus-Visible Ring Token Forge",
+  "name_zh": "无障碍键盘焦点环样式与对比度工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "focus-visible",
+    "focus-ring",
+    "accessibility",
+    "wcag",
+    "css-tokens",
+    "键盘焦点环",
+    "无障碍",
+    "对比度校验",
+    "双层光环"
+  ],
+  "summary_en": "Generates dual-layer outline and halo :focus-visible ring CSS verified >= 3:1 against both light and dark surfaces, with automatic contrast derivation and forced-colors support.",
+  "summary_zh": "生成经浅色与深色背景双重 3:1 对比度校验的双层 outline + 光环 :focus-visible 焦点环 CSS 系统，支持自动调优配色、强制高对比模式与多尺寸令牌导出。",
+  "homepage": "https://superai.fan/plugins/css-focus-ring",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-focus-ring",
+  "zero_trust_verified": true
+}

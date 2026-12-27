@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-biometric-qa",
+  "slug": "mobile-biometric-qa",
+  "name_en": "Mobile Session Timeout & Lock-Flow Auditor",
+  "name_zh": "移动端会话超时与锁屏回退流审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "biometric-lock",
+    "session-timeout",
+    "mobile-auth",
+    "lock-flow",
+    "token-refresh",
+    "app-privacy",
+    "生物识别锁",
+    "会话超时",
+    "锁屏回退",
+    "并发刷新"
+  ],
+  "summary_en": "Audit declarative mobile session and biometric lock-flow policies for idle timeout, background blur, PIN fallback, lockout caps, and token-refresh race safety.",
+  "summary_zh": "审计移动端会话超时与生物识别锁屏策略，检查后台模糊、PIN 回退、失败锁定上限、离线宽限期及令牌刷新竞态风险。",
+  "homepage": "https://superai.fan/plugins/mobile-biometric-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-biometric-qa",
+  "zero_trust_verified": true
+}

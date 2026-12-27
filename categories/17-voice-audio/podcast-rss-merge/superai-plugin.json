@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-rss-merge",
+  "slug": "podcast-rss-merge",
+  "name_en": "Multi-Show Podcast Feed Aggregator & QA",
+  "name_zh": "多档播客订阅源聚合与去重质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast",
+    "rss",
+    "feed-merge",
+    "deduplication",
+    "enclosure-qa",
+    "xml",
+    "播客",
+    "订阅源聚合",
+    "去重质检",
+    "音频元数据"
+  ],
+  "summary_en": "Offline pure-Python aggregator that merges multiple podcast RSS XML feeds chronologically with show-prefix tagging, GUID and enclosure deduplication, show stats, and RFC 2606-safe enclosure QA.",
+  "summary_zh": "纯 Python 离线多档播客 RSS XML 聚合与质检工具，支持按时间倒序合并、节目前缀标记、GUID 与音频链接去重、统计摘要及 enclosure 合规检查。",
+  "homepage": "https://superai.fan/plugins/podcast-rss-merge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-rss-merge",
+  "zero_trust_verified": true
+}

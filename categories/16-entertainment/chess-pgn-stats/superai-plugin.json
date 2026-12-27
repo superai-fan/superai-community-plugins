@@ -1,0 +1,32 @@
+{
+  "id": "superai-chess-pgn-stats",
+  "slug": "chess-pgn-stats",
+  "name_en": "Chess PGN Opening, Accuracy & Phase Stats",
+  "name_zh": "国际象棋 PGN 开局阶段与战绩统计器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chess",
+    "pgn",
+    "eco-openings",
+    "repertoire",
+    "statistics",
+    "analytics",
+    "国际象棋",
+    "开局统计",
+    "战绩分析",
+    "棋谱解析"
+  ],
+  "summary_en": "Pure-Python chess PGN analytics engine: parses multi-game PGN archives, aggregates ECO opening win/draw/loss splits, computes game-length histograms and phase counts, and highlights player repertoire gaps in Markdown/JSON.",
+  "summary_zh": "纯 Python 国际象棋 PGN 开局阶段与战绩统计器，支持多盘棋谱解析、ECO 开局胜平负分布、回合长度直方图、先后手偏好统计与个人开局短板识别。",
+  "homepage": "https://superai.fan/plugins/chess-pgn-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/chess-pgn-stats",
+  "zero_trust_verified": true
+}

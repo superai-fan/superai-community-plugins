@@ -1,0 +1,32 @@
+{
+  "id": "superai-cipher-puzzle-lab",
+  "slug": "cipher-puzzle-lab",
+  "name_en": "Classical Cipher & Educational Puzzle Studio",
+  "name_zh": "经典密码学谜题与教学工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cipher",
+    "cryptography-puzzle",
+    "caesar",
+    "vigenere",
+    "playfair",
+    "frequency-analysis",
+    "经典密码",
+    "字谜推理",
+    "频率分析",
+    "教学谜题"
+  ],
+  "summary_en": "Pure-Python classical cipher puzzle studio: encodes/decodes Caesar, Vigenere, Atbash, Rail Fence, and Playfair ciphers, performs frequency analysis and chi-squared Caesar breaking, and generates graded educational clue ladders.",
+  "summary_zh": "纯 Python 经典密码学谜题与教学工坊，支持凯撒、维吉尼亚、埃特巴什、栅栏与波莱费尔加解密、字母频率分析与重合指数、凯撒卡方破译及分级教学线索生成。",
+  "homepage": "https://superai.fan/plugins/cipher-puzzle-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/cipher-puzzle-lab",
+  "zero_trust_verified": true
+}

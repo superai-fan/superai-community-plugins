@@ -1,0 +1,30 @@
+{
+  "id": "superai-dice-rpg-toolkit",
+  "slug": "dice-rpg-toolkit",
+  "name_en": "Dice & RPG Toolkit",
+  "name_zh": "跑团骰子与概率工具箱",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dice-roller",
+    "tabletop-rpg",
+    "probability",
+    "initiative-tracker",
+    "跑团骰子",
+    "概率分布",
+    "先攻追踪",
+    "战利品表"
+  ],
+  "summary_en": "Safe tabletop RPG dice expression parser supporting keep/drop and advantage/disadvantage without dynamic code execution, exact probability distributions, initiative tracking, and loot-table rolling.",
+  "summary_zh": "安全的桌面跑团骰子解析器，支持留高弃低、优势劣势与精确概率分布计算，并内置先攻顺序追踪器与加权战利品表抽取。",
+  "homepage": "https://superai.fan/plugins/dice-rpg-toolkit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/dice-rpg-toolkit",
+  "zero_trust_verified": true
+}

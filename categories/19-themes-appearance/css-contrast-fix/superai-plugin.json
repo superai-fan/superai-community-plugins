@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-contrast-fix",
+  "slug": "css-contrast-fix",
+  "name_en": "Automatic WCAG Color Contrast Auto-Tuner",
+  "name_zh": "WCAG 颜色对比度自动微调修复器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wcag-contrast",
+    "oklch",
+    "auto-fix",
+    "accessibility",
+    "css-tuner",
+    "对比度修复",
+    "无障碍配色",
+    "色相保留"
+  ],
+  "summary_en": "Binary-search OKLCH lightness to minimally adjust foreground colors until they meet WCAG AA (4.5:1) or AAA (7:1) contrast while preserving brand hue, plus batch CSS rule autofixing.",
+  "summary_zh": "基于 OKLCH 亮度二分搜索，在保留品牌色相的前提下以最小感知色差微调前景色以满足 WCAG AA（4.5:1）或 AAA（7:1）对比度，并支持 CSS 批量自动修复。",
+  "homepage": "https://superai.fan/plugins/css-contrast-fix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-contrast-fix",
+  "zero_trust_verified": true
+}

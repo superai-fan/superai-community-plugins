@@ -1,0 +1,30 @@
+{
+  "id": "superai-brand-kit-export",
+  "slug": "brand-kit-export",
+  "name_en": "Multi-Format Brand Styleguide & Token Pack",
+  "name_zh": "多格式品牌视觉规范与令牌打包器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "brand-kit",
+    "styleguide",
+    "design-tokens",
+    "scss-vars",
+    "html-guide",
+    "品牌规范",
+    "令牌打包",
+    "样式手册"
+  ],
+  "summary_en": "Compile a unified brand spec covering palette, typography, radii, elevation, and spacing into CSS variables, SCSS variables, DTCG JSON tokens, and zero-CDN HTML styleguide sheets.",
+  "summary_zh": "将包含配色、排版、圆角、阴影与间距的统一品牌规范一键编译为 CSS 变量、SCSS 变量、DTCG JSON 令牌以及零外链 HTML 品牌视觉手册。",
+  "homepage": "https://superai.fan/plugins/brand-kit-export",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/brand-kit-export",
+  "zero_trust_verified": true
+}

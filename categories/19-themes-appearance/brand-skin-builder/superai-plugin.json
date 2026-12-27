@@ -1,0 +1,32 @@
+{
+  "id": "superai-brand-skin-builder",
+  "slug": "brand-skin-builder",
+  "name_en": "Brand Skin Builder",
+  "name_zh": "品牌配色皮肤编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "brand-theme",
+    "palette-generator",
+    "tailwind-config",
+    "svg-preview",
+    "semantic-tokens",
+    "品牌皮肤",
+    "配色编译",
+    "明暗双色",
+    "Tailwind配置",
+    "SVG预览"
+  ],
+  "summary_en": "Brand palette-to-UI-skin compiler deriving light and dark semantic palettes from 1-3 seed hex colors and exporting CSS variables, Tailwind-compatible JSON config, and self-contained SVG previews.",
+  "summary_zh": "品牌色到 UI 皮肤编译器，仅需 1–3 个种子色即可推导完整明暗语义色板，导出 CSS 变量、Tailwind JSON 配置与自包含 SVG 色卡预览。",
+  "homepage": "https://superai.fan/plugins/brand-skin-builder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/brand-skin-builder",
+  "zero_trust_verified": true
+}

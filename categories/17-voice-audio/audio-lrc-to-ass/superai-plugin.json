@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-lrc-to-ass",
+  "slug": "audio-lrc-to-ass",
+  "name_en": "Timed Lyrics to Styled ASS Subtitle Forge",
+  "name_zh": "歌词时间轴转 ASS 特效字幕工坊",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lrc-to-ass",
+    "ass-subtitle",
+    "karaoke-k-tags",
+    "styled-captions",
+    "dual-language",
+    "歌词转ASS",
+    "特效字幕",
+    "卡拉OK标签",
+    "双语字幕",
+    "字幕安全区"
+  ],
+  "summary_en": "Convert LRC, Enhanced-LRC (karaoke \\k syllable tags), and SRT cues into styled ASS subtitle scripts with resolution presets (1080p, 720p, vertical 9:16), dual-language styles, safe margins, and fade effects.",
+  "summary_zh": "将 LRC、增强型逐字 LRC（自动生成 \\k 卡拉 OK 标签）与 SRT 字幕转换为带样式的 ASS 特效字幕，内置横竖屏分辨率预设、双语样式、安全边距与淡入淡出效果。",
+  "homepage": "https://superai.fan/plugins/audio-lrc-to-ass",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-lrc-to-ass",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-bit-budget",
+  "slug": "audio-bit-budget",
+  "name_en": "Audio File-Size, Bitrate & Hosting Budget",
+  "name_zh": "音频码率体积与播客托管带宽预算器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio",
+    "bitrate",
+    "file-size",
+    "bandwidth",
+    "podcast-hosting",
+    "storage-budget",
+    "码率预算",
+    "音频体积",
+    "托管带宽",
+    "存储估算"
+  ],
+  "summary_en": "Pure-Python audio bitrate and hosting budget calculator estimating exact PCM WAV and compressed MP3/AAC/Opus/FLAC sizes, podcast egress bandwidth, max runtime ceilings, and codec trade-off tables.",
+  "summary_zh": "纯 Python 音频码率与托管带宽预算工具，精准估算 WAV 无损及 MP3/AAC/Opus/FLAC 体积、播客存储与流量成本、时长上限及编码权衡对比表。",
+  "homepage": "https://superai.fan/plugins/audio-bit-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-bit-budget",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-rss-diff",
+  "slug": "podcast-rss-diff",
+  "name_en": "Podcast Feed Snapshot Diff & Regression",
+  "name_zh": "播客 RSS 订阅源版本差异与回归检测器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast",
+    "rss",
+    "feed-diff",
+    "regression",
+    "guid-audit",
+    "enclosure",
+    "播客对比",
+    "订阅源差异",
+    "回归检测",
+    "元数据质检"
+  ],
+  "summary_en": "Offline pure-Python podcast RSS XML snapshot differ detecting added or removed episodes, mutated GUIDs, broken enclosure URLs or durations, and channel metadata regressions.",
+  "summary_zh": "纯 Python 离线播客 RSS 订阅源版本差异与回归检测器，识别新增/删除单集、GUID 变更、音频地址/时长异常及频道元数据回退。",
+  "homepage": "https://superai.fan/plugins/podcast-rss-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-rss-diff",
+  "zero_trust_verified": true
+}

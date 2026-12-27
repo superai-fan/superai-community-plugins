@@ -1,0 +1,32 @@
+{
+  "id": "superai-conway-art-banner",
+  "slug": "conway-art-banner",
+  "name_en": "ASCII Banner, Box-Drawing & Figlet Studio",
+  "name_zh": "终端字符横幅与框线排版艺术工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ascii-banner",
+    "figlet",
+    "box-drawing",
+    "terminal-art",
+    "typography",
+    "cjk-width",
+    "字符横幅",
+    "框线排版",
+    "终端装饰",
+    "ASCII艺术"
+  ],
+  "summary_en": "Pure-Python ASCII banner and box-drawing studio: renders crisp 5x5 bitmap-font terminal banners, wraps CJK-width-aware Unicode borders (single/double/rounded/heavy/ascii), builds aligned callout cards, and exports zero-CDN HTML previews.",
+  "summary_zh": "纯 Python 终端字符横幅与框线排版工坊，支持 5x5 点阵字符横幅渲染、兼容中日宽字符的 Unicode 框线封装、多栏排版卡片生成与零 CDN HTML 预览导出。",
+  "homepage": "https://superai.fan/plugins/conway-art-banner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/conway-art-banner",
+  "zero_trust_verified": true
+}

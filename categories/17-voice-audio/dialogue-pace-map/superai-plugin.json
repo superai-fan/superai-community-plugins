@@ -1,0 +1,32 @@
+{
+  "id": "superai-dialogue-pace-map",
+  "slug": "dialogue-pace-map",
+  "name_en": "Conversation Turn-Taking & Pacing Visualizer",
+  "name_zh": "对话轮次交替与节奏热力可视化器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "turn-taking",
+    "dialogue-pacing",
+    "transition-matrix",
+    "monologue-detect",
+    "svg-timeline",
+    "对话节奏",
+    "轮次交替",
+    "转移矩阵",
+    "独白检测",
+    "时间轴SVG"
+  ],
+  "summary_en": "Analyze multi-speaker conversation turn transitions, response-gap latencies, overlaps, monologue duration spikes, alternation index, and export zero-CDN SVG conversation timeline charts.",
+  "summary_zh": "分析多人对话的轮次转移矩阵、接话间隙、重叠与打断、长独白峰值以及交替活跃度指数，并导出零 CDN 离线 SVG 对话时间轴热力图。",
+  "homepage": "https://superai.fan/plugins/dialogue-pace-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/dialogue-pace-map",
+  "zero_trust_verified": true
+}

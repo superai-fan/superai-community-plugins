@@ -1,0 +1,30 @@
+{
+  "id": "superai-lan-qr-remote-ui",
+  "slug": "lan-qr-remote-ui",
+  "name_en": "LAN QR Remote UI",
+  "name_zh": "离线局域网二维码远程面板",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "qr",
+    "remote-ui",
+    "pairing",
+    "mobile",
+    "dashboard",
+    "svg",
+    "二维码",
+    "远程面板"
+  ],
+  "summary_en": "Offline mobile-friendly remote-control dashboard HTML generator with pure-Python inline SVG pairing QR codes and HMAC-signed pairing token TTL validation.",
+  "summary_zh": "离线移动端远程控制状态面板 HTML 生成器，内置纯 Python 内联 SVG 配对二维码与 HMAC 签名配对令牌 TTL 校验（零网络套接字与硬编码 IP）。",
+  "homepage": "https://superai.fan/plugins/lan-qr-remote-ui",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/lan-qr-remote-ui",
+  "zero_trust_verified": true
+}

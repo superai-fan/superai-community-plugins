@@ -1,0 +1,30 @@
+{
+  "id": "superai-desk-mascot-widget",
+  "slug": "desk-mascot-widget",
+  "name_en": "Desk Mascot Widget",
+  "name_zh": "桌面萌宠状态挂件",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "desk-mascot",
+    "pomodoro",
+    "svg-avatar",
+    "mood-tracker",
+    "桌面宠物",
+    "番茄钟",
+    "像素头像",
+    "状态机"
+  ],
+  "summary_en": "Lightweight pixel/anime desk mascot state machine with Pomodoro tie-in, idle/focus/happy/sleep/stretch moods, bilingual quips, and standalone inline SVG avatar rendering.",
+  "summary_zh": "轻量级桌面萌宠状态机与内联 SVG 像素头像渲染器，联动番茄钟节奏，支持待机/专注/开心/打盹/伸懒腰情绪与双语台词。",
+  "homepage": "https://superai.fan/plugins/desk-mascot-widget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/desk-mascot-widget",
+  "zero_trust_verified": true
+}

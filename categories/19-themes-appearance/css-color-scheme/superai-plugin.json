@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-color-scheme",
+  "slug": "css-color-scheme",
+  "name_en": "CSS light-dark() & Dual-Theme Compiler",
+  "name_zh": "CSS light-dark() 双模主题变量编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "light-dark",
+    "color-scheme",
+    "dual-theme",
+    "css-variables",
+    "dark-mode",
+    "双模主题",
+    "CSS编译",
+    "浅深配色",
+    "回退兼容"
+  ],
+  "summary_en": "Compiles paired light and dark token maps into modern CSS light-dark() declarations with color-scheme: light dark and legacy @media (prefers-color-scheme) fallback rules.",
+  "summary_zh": "将成对的浅色与深色设计令牌编译为现代 CSS light-dark() 双模变量声明，并自动生成 color-scheme 与传统媒体查询/属性选择器兼容回退规则。",
+  "homepage": "https://superai.fan/plugins/css-color-scheme",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-color-scheme",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-cue-sheet-gen",
+  "slug": "audio-cue-sheet-gen",
+  "name_en": "CUE Sheet & Multi-Track Chapter Compiler",
+  "name_zh": "音轨 CUE 表与播客章节编译器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cue-sheet",
+    "audio-chapters",
+    "ffmetadata",
+    "podlove-chapters",
+    "tracklist-sync",
+    "CUE表",
+    "音轨分章",
+    "播客章节",
+    "时间戳转换",
+    "章节校验"
+  ],
+  "summary_en": "Pure-Python audio CUE sheet and chapter compiler: parses/validates .cue files (MM:SS:FF at 75fps), converts between CUE, FFmetadata, timestamp lists, and Podlove Simple Chapters JSON, and audits chapter overlaps/gaps.",
+  "summary_zh": "纯 Python 音轨 CUE 表与播客章节编译器，支持解析校验 .cue 文件（75fps 帧精度）、在 CUE/FFmetadata/时间戳列表/Podlove JSON 之间互转并检查章节重叠与异常。",
+  "homepage": "https://superai.fan/plugins/audio-cue-sheet-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-cue-sheet-gen",
+  "zero_trust_verified": true
+}

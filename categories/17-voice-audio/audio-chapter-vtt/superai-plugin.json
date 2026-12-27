@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-chapter-vtt",
+  "slug": "audio-chapter-vtt",
+  "name_en": "WebVTT Chapter Track & Cue-Overlap Linter",
+  "name_zh": "WebVTT 章节轨生成与时间轴重叠质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webvtt",
+    "chapters",
+    "podcast",
+    "timeline-qa",
+    "overlap-lint",
+    "subtitles",
+    "章节轨",
+    "时间轴质检",
+    "音频目录",
+    "播客章节"
+  ],
+  "summary_en": "Pure-Python WebVTT chapter compiler and timeline linter that turns JSON chapter lists into valid WEBVTT tracks, parses existing files, validates monotonic bounds, and detects overlaps or gaps.",
+  "summary_zh": "纯 Python WebVTT 章节轨编译器与时间轴质检器，支持 JSON 章节转标准 WEBVTT、既有轨道解析、单调递增与总时长边界校验，以及重叠/空洞检测。",
+  "homepage": "https://superai.fan/plugins/audio-chapter-vtt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-chapter-vtt",
+  "zero_trust_verified": true
+}

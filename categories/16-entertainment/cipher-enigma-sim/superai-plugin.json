@@ -1,0 +1,32 @@
+{
+  "id": "superai-cipher-enigma-sim",
+  "slug": "cipher-enigma-sim",
+  "name_en": "Historical Rotor-Machine Educational Lab",
+  "name_zh": "历史转子机原理教学与仿真实验室",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "enigma",
+    "rotor-machine",
+    "cryptography-history",
+    "cipher-sim",
+    "education",
+    "puzzle",
+    "转子机",
+    "恩尼格玛",
+    "密码学教学",
+    "历史仿真"
+  ],
+  "summary_en": "Pure-educational 3-rotor Enigma M3 simulator with plugboard, ring settings, double-stepping anomaly, step-by-step signal traces, and reciprocity proofs.",
+  "summary_zh": "纯教学用途的三转子恩尼格玛（Enigma M3）原理仿真器，支持接线板、环位设置、双步进机制、逐字符信号路径追踪及自反性验证。",
+  "homepage": "https://superai.fan/plugins/cipher-enigma-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/cipher-enigma-sim",
+  "zero_trust_verified": true
+}

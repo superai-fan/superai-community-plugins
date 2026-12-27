@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-deep-qr",
+  "slug": "mobile-deep-qr",
+  "name_en": "App-Link Universal QR & Fallback Sheet",
+  "name_zh": "多端下载与深链二维码落地卡片生成器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "deep-link",
+    "universal-links",
+    "qr-card",
+    "app-links",
+    "landing-page",
+    "fallback",
+    "深链卡片",
+    "多端下载",
+    "二维码预览",
+    "通用链接"
+  ],
+  "summary_en": "Builds zero-CDN HTML smart app-link landing cards with inline SVG QR matrices, iOS/Android/Web fallback buttons, link hygiene audits, and association manifest skeletons.",
+  "summary_zh": "生成零 CDN 内联 SVG 矩阵二维码的多端下载与深链落地卡片 HTML，校验通用链接回退完整性并导出 iOS/Android 域名关联清单骨架。",
+  "homepage": "https://superai.fan/plugins/mobile-deep-qr",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-deep-qr",
+  "zero_trust_verified": true
+}

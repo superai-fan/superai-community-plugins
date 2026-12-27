@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-retry-matrix",
+  "slug": "api-retry-matrix",
+  "name_en": "Mobile Flaky-Network Retry & Circuit Planner",
+  "name_zh": "弱网重试退避与熔断策略规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retry-policy",
+    "circuit-breaker",
+    "flaky-network",
+    "backoff-jitter",
+    "idempotency",
+    "mobile-resilience",
+    "弱网重试",
+    "熔断策略",
+    "指数退避",
+    "幂等校验"
+  ],
+  "summary_en": "Plan mobile retry policies across HTTP methods and status codes, generate backoff schedules, simulate circuit-breaker state transitions, and model retry amplification.",
+  "summary_zh": "规划移动端弱网下不同 HTTP 方法与状态码的重试矩阵，生成指数退避计划，模拟熔断器三态切换并评估重试风暴放大倍数。",
+  "homepage": "https://superai.fan/plugins/api-retry-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/api-retry-matrix",
+  "zero_trust_verified": true
+}

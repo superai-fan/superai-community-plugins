@@ -1,0 +1,32 @@
+{
+  "id": "superai-connect4-minimax",
+  "slug": "connect4-minimax",
+  "name_en": "Connect-Four Board Referee & AI Solver",
+  "name_zh": "四子棋规则裁判与极小极大搜索工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "connect4",
+    "minimax",
+    "alpha-beta",
+    "board-game",
+    "game-ai",
+    "svg-board",
+    "四子棋",
+    "极小极大",
+    "规则裁判",
+    "棋类AI"
+  ],
+  "summary_en": "6x7 Connect-Four board validator, win and fork threat detector, depth-bounded alpha-beta minimax solver with PV, and zero-CDN ASCII/SVG board renderer.",
+  "summary_zh": "纯标准库 6x7 四子棋规则校验器、连四与双重威胁分析器、带 Alpha-Beta 剪枝与主变例的深度受限搜索求解器及零 CDN ASCII/SVG 棋盘渲染器。",
+  "homepage": "https://superai.fan/plugins/connect4-minimax",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/connect4-minimax",
+  "zero_trust_verified": true
+}

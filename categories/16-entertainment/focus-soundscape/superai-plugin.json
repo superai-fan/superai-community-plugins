@@ -1,0 +1,30 @@
+{
+  "id": "superai-focus-soundscape",
+  "slug": "focus-soundscape",
+  "name_en": "Focus Soundscape Synth",
+  "name_zh": "专注环境音合成器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "focus-audio",
+    "ambient-noise",
+    "soundscape",
+    "wav-synth",
+    "专注音效",
+    "白噪音",
+    "粉红噪音",
+    "环境音合成"
+  ],
+  "summary_en": "Procedural ambient noise and focus soundscape synthesizer supporting white, pink, and brown noise layers, soft chord drones, and in-memory or file PCM WAV rendering.",
+  "summary_zh": "程序化专注环境音与噪音合成器，支持白/粉/棕噪音层叠、柔和和弦铺底，并基于纯 Python 标准库生成 16 位 PCM WAV 音频。",
+  "homepage": "https://superai.fan/plugins/focus-soundscape",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/focus-soundscape",
+  "zero_trust_verified": true
+}

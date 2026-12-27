@@ -1,0 +1,32 @@
+{
+  "id": "superai-ascii-table-art",
+  "slug": "ascii-table-art",
+  "name_en": "Unicode Box, Banner & Flowchart Renderer",
+  "name_zh": "Unicode 框线流程图与字符表格工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "unicode-box",
+    "ascii-table",
+    "flowchart",
+    "tree-diagram",
+    "cjk-alignment",
+    "terminal-art",
+    "字符表格",
+    "框线流程图",
+    "树形图",
+    "终端排版"
+  ],
+  "summary_en": "Pure-Python Unicode layout studio: draws CJK-width-aligned multi-column bordered tables, vertical/horizontal box flowcharts with arrows, nested tree diagrams, and exports standalone zero-CDN HTML previews.",
+  "summary_zh": "纯 Python Unicode 框线流程图与字符表格工坊，支持兼容中日文宽字符的多列对齐框线表、横向/纵向带箭头流程图、树形目录结构图渲染以及零 CDN HTML 预览导出。",
+  "homepage": "https://superai.fan/plugins/ascii-table-art",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/ascii-table-art",
+  "zero_trust_verified": true
+}

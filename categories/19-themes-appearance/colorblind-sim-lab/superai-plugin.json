@@ -1,0 +1,30 @@
+{
+  "id": "superai-colorblind-sim-lab",
+  "slug": "colorblind-sim-lab",
+  "name_en": "CVD Colorblindness & Palette Simulator",
+  "name_zh": "色觉障碍模拟与配色无障碍工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "colorblind",
+    "cvd-simulation",
+    "accessibility",
+    "delta-e",
+    "palette-audit",
+    "色觉障碍模拟",
+    "无障碍配色",
+    "色差检测"
+  ],
+  "summary_en": "Simulate Protanopia, Deuteranopia, Tritanopia, and Achromatopsia with Vienot linear-RGB matrices, check pairwise CIE Lab Delta-E separability across palettes, and suggest accessible fixes.",
+  "summary_zh": "使用 Vienot 线性 RGB 矩阵模拟红绿色盲、蓝黄色盲与全色盲，评估调色板两两 CIE Lab Delta-E 色差可区分度并给出无障碍修复建议。",
+  "homepage": "https://superai.fan/plugins/colorblind-sim-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/colorblind-sim-lab",
+  "zero_trust_verified": true
+}

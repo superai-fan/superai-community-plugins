@@ -1,0 +1,32 @@
+{
+  "id": "superai-ascii-cinema-craft",
+  "slug": "ascii-cinema-craft",
+  "name_en": "ASCII Animation & Storyboard Craft",
+  "name_zh": "ASCII 动画与终端分镜工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ascii-art",
+    "animation",
+    "storyboard",
+    "terminal-ui",
+    "keyframes",
+    "asciicast",
+    "字符画",
+    "终端动画",
+    "分镜脚本",
+    "转场特效"
+  ],
+  "summary_en": "Pure-Python ASCII animation compiler: builds keyframe timelines, applies wipe/fade/scroll/typewriter/dissolve transitions, lints canvas dimensions and control characters, and exports timing JSON, text storyboard, and asciicast v2 streams.",
+  "summary_zh": "纯 Python ASCII 动画与终端分镜工坊，支持关键帧时间轴编排、擦除/淡入淡出/滚动/打字机/溶解转场生成、画布尺寸与安全字符检查，以及时间轴 JSON、分镜文本与 asciicast v2 导出。",
+  "homepage": "https://superai.fan/plugins/ascii-cinema-craft",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/ascii-cinema-craft",
+  "zero_trust_verified": true
+}

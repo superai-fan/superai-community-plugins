@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-unit-auditor",
+  "slug": "css-unit-auditor",
+  "name_en": "px vs rem/em/dvh CSS Unit Consistency QA",
+  "name_zh": "CSS 像素与相对单位一致性静态审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-units",
+    "rem-conversion",
+    "dvh-viewport",
+    "typography-audit",
+    "responsive-css",
+    "CSS单位审计",
+    "相对单位",
+    "视口单位",
+    "像素转换"
+  ],
+  "summary_en": "Audits CSS stylesheets for raw px font sizes, 100vh mobile viewport traps, fixed line-heights, and mixed spacing units, with safe px-to-rem and 100dvh conversion helpers.",
+  "summary_zh": "审计 CSS 样式表中的硬编码 px 字号、100vh 移动端视口陷阱、固定单位行高以及混用间距单位问题，并提供安全的 px 转 rem 与 100dvh 渐进增强补丁。",
+  "homepage": "https://superai.fan/plugins/css-unit-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-unit-auditor",
+  "zero_trust_verified": true
+}

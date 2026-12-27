@@ -1,0 +1,32 @@
+{
+  "id": "superai-api-version-sunset",
+  "slug": "api-version-sunset",
+  "name_en": "Mobile Client Version & Deprecation Matrix",
+  "name_zh": "移动端老版本兼容与下线矩阵管理器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-sunset",
+    "deprecation",
+    "mobile-version",
+    "force-upgrade",
+    "semver-matrix",
+    "blast-radius",
+    "版本兼容",
+    "接口下线",
+    "强更评估",
+    "淘汰计划"
+  ],
+  "summary_en": "Map active mobile client versions to backend API deprecation and sunset dates, evaluate upgrade gates, quantify forced-upgrade blast radius, and emit sunset notices.",
+  "summary_zh": "建立移动端活跃版本与后端 API 废弃/下线日期映射矩阵，判定强更与软提醒策略，量化强更影响面并生成分阶段下线通告。",
+  "homepage": "https://superai.fan/plugins/api-version-sunset",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/api-version-sunset",
+  "zero_trust_verified": true
+}

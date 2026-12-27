@@ -1,0 +1,32 @@
+{
+  "id": "superai-chime-synth-kit",
+  "slug": "chime-synth-kit",
+  "name_en": "UI Notification Chime & Earcon WAV Forge",
+  "name_zh": "UI 提示音与交互音效 WAV 合成套件",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "earcon-synth",
+    "ui-chime",
+    "adsr-envelope",
+    "notification-sound",
+    "wav-forge",
+    "提示音合成",
+    "交互音效",
+    "包络塑形",
+    "谐波叠加",
+    "离线音频"
+  ],
+  "summary_en": "Synthesize crisp UI earcons and notification chimes (success, warning, error, ping, boot, complete, click) as 16-bit PCM WAV files using pure Python stdlib with ADSR envelopes, harmonic layering, and peak normalization.",
+  "summary_zh": "纯 Python 标准库 UI 提示音与交互音效合成套件，内置 success/warning/error/ping/boot/complete/click 等预设，支持 ADSR 包络、谐波叠加与峰值归一化并输出 16-bit PCM WAV。",
+  "homepage": "https://superai.fan/plugins/chime-synth-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/chime-synth-kit",
+  "zero_trust_verified": true
+}

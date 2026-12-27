@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-container-qa",
+  "slug": "css-container-qa",
+  "name_en": "CSS Container-Query & Breakpoint Auditor",
+  "name_zh": "CSS 容器查询与断点覆盖审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "container-query",
+    "media-query",
+    "breakpoints",
+    "responsive-css",
+    "css-audit",
+    "容器查询",
+    "断点覆盖",
+    "响应式审计"
+  ],
+  "summary_en": "Parse CSS @container and @media rules to detect missing container-type declarations, overlapping or gapped breakpoints, contradictory width ranges, and compute responsive viewport coverage maps.",
+  "summary_zh": "解析 CSS @container 与 @media 规则，检测缺失的 container-type 声明、断点重叠与空隙、矛盾的宽度范围，并生成响应式视口覆盖映射表。",
+  "homepage": "https://superai.fan/plugins/css-container-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-container-qa",
+  "zero_trust_verified": true
+}

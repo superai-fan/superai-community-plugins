@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-bw-budget",
+  "slug": "mobile-bw-budget",
+  "name_en": "Mobile Network Payload & Latency Budgeter",
+  "name_zh": "移动端弱网载荷与时延预算器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-perf",
+    "latency-budget",
+    "bandwidth",
+    "compression",
+    "rtt-model",
+    "chunking",
+    "弱网预算",
+    "载荷审计",
+    "首屏时延",
+    "压缩建议"
+  ],
+  "summary_en": "Model 3G, slow-4G, 4G, and 5G handshake/RTT/transfer latency budgets, flag over-budget assets, and recommend Brotli/gzip compression and chunking targets.",
+  "summary_zh": "模拟 3G、慢速 4G、4G 与 5G 网络下的握手、RTT 与载荷传输时延预算，标记超额资源并给出压缩及分片优化建议。",
+  "homepage": "https://superai.fan/plugins/mobile-bw-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-bw-budget",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-dark-elev-tokens",
+  "slug": "dark-elev-tokens",
+  "name_en": "Material/Apple Surface Elevation Token Lab",
+  "name_zh": "深浅表面层级与毛玻璃令牌工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "surface-elevation",
+    "glassmorphism",
+    "backdrop-blur",
+    "dark-mode",
+    "design-tokens",
+    "表面层级",
+    "毛玻璃令牌",
+    "深浅模式"
+  ],
+  "summary_en": "Generate tonal surface elevation tokens (levels 0-5), hairline borders, and backdrop-blur glass layers with graceful fallbacks across light, dark, and high-contrast modes.",
+  "summary_zh": "生成浅色、深色与高对比度模式下的 0–5 级色调表面层级令牌、发丝边框以及带优雅降级的毛玻璃 backdrop-blur 样式。",
+  "homepage": "https://superai.fan/plugins/dark-elev-tokens",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/dark-elev-tokens",
+  "zero_trust_verified": true
+}

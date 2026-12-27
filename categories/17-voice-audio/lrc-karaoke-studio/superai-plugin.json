@@ -1,0 +1,32 @@
+{
+  "id": "superai-lrc-karaoke-studio",
+  "slug": "lrc-karaoke-studio",
+  "name_en": "LRC Lyrics Sync & Karaoke Studio",
+  "name_zh": "LRC 歌词时间轴与卡拉 OK 工坊",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lrc-lyrics",
+    "karaoke-sync",
+    "enhanced-lrc",
+    "syllable-timing",
+    "subtitle-export",
+    "歌词时间轴",
+    "卡拉OK",
+    "双语歌词",
+    "歌词校时",
+    "字幕转换"
+  ],
+  "summary_en": "Pure-Python LRC and Enhanced-LRC lyrics toolkit for parsing word-level syllable tags, time-shift/speed rescaling, timing linting, dual-language LRC merging, and SRT/VTT export.",
+  "summary_zh": "纯 Python LRC 与增强型 LRC 歌词工具，支持逐字时间标签解析、时间平移与变速校时、音节标签质检、双语歌词合并以及导出为 SRT/VTT 字幕。",
+  "homepage": "https://superai.fan/plugins/lrc-karaoke-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/lrc-karaoke-studio",
+  "zero_trust_verified": true
+}

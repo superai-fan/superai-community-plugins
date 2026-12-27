@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-file-manifest",
+  "slug": "audio-file-manifest",
+  "name_en": "Podcast Season & Asset Release Manifest QA",
+  "name_zh": "播客季播音频资产与发布清单质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast-manifest",
+    "season-qa",
+    "audio-assets",
+    "filename-lint",
+    "cover-art-spec",
+    "季播质检",
+    "音频资产清单",
+    "文件名规范",
+    "封面规格",
+    "发布排期"
+  ],
+  "summary_en": "Validate podcast season release manifests for episode numbering continuity, cross-OS filename hygiene, audio format/bitrate consistency, cover-art specifications, and publishing schedule gaps.",
+  "summary_zh": "校验播客季播音频发布清单，检查剧集编号连续性、跨平台文件名规范、码率/采样率/声道一致性、封面尺寸规格以及排期断档风险。",
+  "homepage": "https://superai.fan/plugins/audio-file-manifest",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-file-manifest",
+  "zero_trust_verified": true
+}

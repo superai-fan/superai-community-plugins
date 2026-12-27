@@ -1,0 +1,30 @@
+{
+  "id": "superai-podcast-chapter-cut",
+  "slug": "podcast-chapter-cut",
+  "name_en": "Podcast Chapter Cut",
+  "name_zh": "播客章节切分与亮点提取",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast",
+    "chapters",
+    "transcript",
+    "show-notes",
+    "highlights",
+    "youtube",
+    "播客章节",
+    "字幕切分"
+  ],
+  "summary_en": "Timestamped transcript segmenter that generates podcast chapter markers via topic-shift scoring, Markdown show notes, YouTube chapter blocks, and highlight clip picks.",
+  "summary_zh": "基于主题漂移评分的时间戳逐字稿切分工具，可自动生成播客章节标记、Markdown 节目单、YouTube 章节列表及高光切片推荐。",
+  "homepage": "https://superai.fan/plugins/podcast-chapter-cut",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-chapter-cut",
+  "zero_trust_verified": true
+}

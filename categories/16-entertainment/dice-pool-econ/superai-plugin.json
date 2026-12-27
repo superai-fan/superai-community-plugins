@@ -1,0 +1,32 @@
+{
+  "id": "superai-dice-pool-econ",
+  "slug": "dice-pool-econ",
+  "name_en": "Boardgame Card-Deck & Probability Lab",
+  "name_zh": "桌游牌库抽样与超几何概率实验室",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "board-game",
+    "hypergeometric",
+    "card-deck",
+    "dice-pool",
+    "probability",
+    "mulligan",
+    "超几何分布",
+    "牌库概率",
+    "骰池计算",
+    "桌游平衡"
+  ],
+  "summary_en": "Pure-Python boardgame probability lab: computes exact hypergeometric card-draw odds, multivariate combo probabilities, seeded mulligan strategy simulations, and exact NdS dice-pool keep-highest distributions.",
+  "summary_zh": "纯 Python 桌游牌库抽样与超几何概率实验室，支持精确超几何摸牌概率、多卡 Combo 组合概率、可复现起手调度（Mulligan）模拟及 NdS 骰池取高/取低分布表。",
+  "homepage": "https://superai.fan/plugins/dice-pool-econ",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/dice-pool-econ",
+  "zero_trust_verified": true
+}

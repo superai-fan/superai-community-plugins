@@ -1,0 +1,32 @@
+{
+  "id": "superai-battleship-grid",
+  "slug": "battleship-grid",
+  "name_en": "Battleship Fleet Placement & Heat-Map Lab",
+  "name_zh": "海战棋布阵校验与概率热力推理工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "battleship",
+    "probability-heatmap",
+    "board-game",
+    "fleet-validation",
+    "strategy",
+    "svg-grid",
+    "海战棋",
+    "概率热力图",
+    "布阵校验",
+    "策略推理"
+  ],
+  "summary_en": "10x10 Battleship fleet placement validator with overlap/adjacency checks, hit/miss shot log adjudication, probabilistic target heatmap solver, and zero-CDN SVG renderer.",
+  "summary_zh": "纯标准库 10x10 海战棋布阵校验器（防重叠/防贴边）、命中未中与沉船判定引擎、最优开火概率热力图推理器及零 CDN SVG 渲染器。",
+  "homepage": "https://superai.fan/plugins/battleship-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/battleship-grid",
+  "zero_trust_verified": true
+}

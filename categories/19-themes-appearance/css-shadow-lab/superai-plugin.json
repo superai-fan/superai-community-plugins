@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-shadow-lab",
+  "slug": "css-shadow-lab",
+  "name_en": "Layered Elevation & Smooth Shadow Generator",
+  "name_zh": "多层自然投影与阴影体系工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "box-shadow",
+    "drop-shadow",
+    "elevation",
+    "layered-shadow",
+    "css-tokens",
+    "自然投影",
+    "阴影体系",
+    "层级质感"
+  ],
+  "summary_en": "Generate physically smooth multi-layered CSS box-shadow and drop-shadow elevation scales (e1-e6) tailored for light and dark UI surfaces with customizable key-light direction and tint.",
+  "summary_zh": "生成平滑自然的多层 CSS box-shadow 与 drop-shadow 层级阴影体系（e1–e6），适配浅色与深色表面，支持光源方向、色相着色与令牌导出。",
+  "homepage": "https://superai.fan/plugins/css-shadow-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-shadow-lab",
+  "zero_trust_verified": true
+}

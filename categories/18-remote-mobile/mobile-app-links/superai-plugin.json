@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-app-links",
+  "slug": "mobile-app-links",
+  "name_en": "iOS/Android Route Conflict & Fallback QA",
+  "name_zh": "双端深链路由覆盖与降级网页审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "app-links",
+    "universal-links",
+    "route-parity",
+    "intent-filter",
+    "fallback-qa",
+    "deep-linking",
+    "双端路由",
+    "深链冲突",
+    "降级网页",
+    "覆盖审计"
+  ],
+  "summary_en": "Cross-checks iOS universal-link paths, Android intent-filter patterns, and web fallback routes to detect platform mismatches, shadowing conflicts, missing wildcards, and dead-end links.",
+  "summary_zh": "交叉校验 iOS 通用链接路径、Android Intent 过滤模式与 Web 降级路由，识别双端不一致、通配遮蔽冲突与死链缺口。",
+  "homepage": "https://superai.fan/plugins/mobile-app-links",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-app-links",
+  "zero_trust_verified": true
+}

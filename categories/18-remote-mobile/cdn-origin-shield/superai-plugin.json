@@ -1,0 +1,32 @@
+{
+  "id": "superai-cdn-origin-shield",
+  "slug": "cdn-origin-shield",
+  "name_en": "Origin Shield, Cache-Key & Purge Planner",
+  "name_zh": "边缘回源保护与缓存键清理规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "origin-shield",
+    "cache-key",
+    "surrogate-key",
+    "cdn-purge",
+    "fan-in",
+    "cache-bloat",
+    "回源保护",
+    "缓存键审计",
+    "标签刷新",
+    "边缘减压"
+  ],
+  "summary_en": "Analyze CDN cache-key query-param bloat, evaluate surrogate-key purge blast radius, and model origin-shield fan-in reduction across regional edge PoPs.",
+  "summary_zh": "分析 CDN 缓存键查询参数碎片化膨胀，评估 Surrogate-Key 刷新爆炸半径，并建模边缘回源保护层的回源收敛比。",
+  "homepage": "https://superai.fan/plugins/cdn-origin-shield",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/cdn-origin-shield",
+  "zero_trust_verified": true
+}

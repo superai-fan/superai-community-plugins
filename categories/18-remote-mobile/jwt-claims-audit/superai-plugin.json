@@ -1,0 +1,32 @@
+{
+  "id": "superai-jwt-claims-audit",
+  "slug": "jwt-claims-audit",
+  "name_en": "Offline JWT Header & Claims Policy Auditor",
+  "name_zh": "离线 JWT 头部与声明合规审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "jwt-audit",
+    "oauth-claims",
+    "token-policy",
+    "alg-none",
+    "offline-decoder",
+    "auth-hygiene",
+    "JWT审计",
+    "声明校验",
+    "令牌合规",
+    "过期检查"
+  ],
+  "summary_en": "Decode and audit JWT headers and payload claims offline using a pure-Python base64url codec, catching alg:none, expiry/TTL drift, header injection risks, and PII leaks.",
+  "summary_zh": "基于纯 Python base64url 实现离线解码与审计 JWT 头部及声明，识别 alg:none、过期与超长有效期、远程头部注入及敏感字段泄漏。",
+  "homepage": "https://superai.fan/plugins/jwt-claims-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/jwt-claims-audit",
+  "zero_trust_verified": true
+}

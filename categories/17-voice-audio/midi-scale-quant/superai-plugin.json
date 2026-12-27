@@ -1,0 +1,32 @@
+{
+  "id": "superai-midi-scale-quant",
+  "slug": "midi-scale-quant",
+  "name_en": "Note Event Quantizer & Groove Swing Lab",
+  "name_zh": "音符事件量化与律动摇摆工坊",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "midi-quantize",
+    "groove-swing",
+    "scale-snap",
+    "humanize-notes",
+    "polyphony-clean",
+    "音符量化",
+    "律动摇摆",
+    "音阶吸附",
+    "人性化抖动",
+    "复音清理"
+  ],
+  "summary_en": "Quantize JSON MIDI-style note tracks to 1/4, 1/8, 1/16, 1/32, and triplet grids with swing %, deterministic humanize jitter, musical scale-snapping, and polyphony overlap cleanup.",
+  "summary_zh": "纯 Python 音符事件量化与律动处理工具，支持 1/4、1/8、1/16、1/32 及三连音网格量化、摇摆比例（Swing）、确定性人性化抖动、调式音阶吸附与同音重叠清理。",
+  "homepage": "https://superai.fan/plugins/midi-scale-quant",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/midi-scale-quant",
+  "zero_trust_verified": true
+}

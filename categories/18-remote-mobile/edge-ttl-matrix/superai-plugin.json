@@ -1,0 +1,32 @@
+{
+  "id": "superai-edge-ttl-matrix",
+  "slug": "edge-ttl-matrix",
+  "name_en": "Multi-Tier Browser/CDN/Origin TTL Matrix",
+  "name_zh": "浏览器边缘源站三级缓存 TTL 矩阵规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cache-ttl",
+    "multi-tier",
+    "browser-edge",
+    "s-maxage",
+    "thundering-herd",
+    "origin-shield",
+    "三级缓存",
+    "TTL矩阵",
+    "边缘缓存",
+    "惊群防护"
+  ],
+  "summary_en": "Evaluates multi-layer browser, edge, and origin cache TTL hierarchies to prevent stale-client pinning, auth leaks, and synchronized expiry storms while emitting standard cache headers.",
+  "summary_zh": "评估浏览器、边缘节点与源站三级缓存 TTL 层级关系，预防客户端陈旧钉死、鉴权泄露与同步过期惊群并生成标准缓存响应头。",
+  "homepage": "https://superai.fan/plugins/edge-ttl-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/edge-ttl-matrix",
+  "zero_trust_verified": true
+}

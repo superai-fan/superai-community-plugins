@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-trim-plan",
+  "slug": "audio-trim-plan",
+  "name_en": "Podcast Edit Decision List & Cut Planner",
+  "name_zh": "播客粗剪决策表与切片规划器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "edl-planner",
+    "podcast-edit",
+    "ripple-shift",
+    "cut-list",
+    "subtitle-sync",
+    "播客粗剪",
+    "编辑决策表",
+    "时间轴波纹偏移",
+    "章节同步",
+    "字幕裁切"
+  ],
+  "summary_en": "Build frame-accurate podcast Edit Decision Lists (EDL) from keep or remove ranges, ripple-shift chapter markers and SRT subtitles automatically, and audit timelines for gaps or overlaps using pure Python stdlib.",
+  "summary_zh": "基于保留/剪除区间生成帧级精确的播客编辑决策表（EDL），自动波纹偏移章节标记与 SRT 字幕时间轴，并校验无缝时间轴一致性。",
+  "homepage": "https://superai.fan/plugins/audio-trim-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-trim-plan",
+  "zero_trust_verified": true
+}

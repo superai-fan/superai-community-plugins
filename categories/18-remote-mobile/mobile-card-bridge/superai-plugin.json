@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-card-bridge",
+  "slug": "mobile-card-bridge",
+  "name_en": "Mobile-First Command & Approval Bridge",
+  "name_zh": "移动端轻指令与审批卡片桥",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-ui",
+    "approval-card",
+    "hmac-token",
+    "log-compression",
+    "zero-cdn",
+    "touch-friendly",
+    "移动审批",
+    "卡片渲染",
+    "令牌校验",
+    "日志折叠"
+  ],
+  "summary_en": "Build zero-CDN mobile-viewport approval cards (HTML/JSON), sign and verify caller-keyed HMAC-SHA256 TTL approval tokens, and compress long logs into collapsible mobile groups.",
+  "summary_zh": "构建零 CDN 移动端视口审批卡片（HTML/JSON），支持调用方临时密钥 HMAC-SHA256 TTL 令牌签名与常量时间验签，并将冗长日志折叠压缩为移动端视图。",
+  "homepage": "https://superai.fan/plugins/mobile-card-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-card-bridge",
+  "zero_trust_verified": true
+}

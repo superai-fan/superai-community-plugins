@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-a11y-tap",
+  "slug": "mobile-a11y-tap",
+  "name_en": "Touch-Target Spacing & Thumb-Zone Auditor",
+  "name_zh": "移动端触控热区间距与拇指区审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "touch-target",
+    "thumb-zone",
+    "mobile-a11y",
+    "tap-spacing",
+    "svg-heatmap",
+    "ergonomics",
+    "触控热区",
+    "拇指区审计",
+    "移动端无障碍",
+    "间距检查"
+  ],
+  "summary_en": "Audit mobile UI bounding rects against 44/48pt minimum touch targets, detect overlapping or crowded controls, classify one-handed thumb-zone reach, and export SVG heatmaps.",
+  "summary_zh": "检查移动端 UI 控件矩形是否符合 44/48pt 最小触控尺寸，检测重叠与过密间距，评估单手拇指可达区并输出零依赖 SVG 热力预览。",
+  "homepage": "https://superai.fan/plugins/mobile-a11y-tap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-a11y-tap",
+  "zero_trust_verified": true
+}

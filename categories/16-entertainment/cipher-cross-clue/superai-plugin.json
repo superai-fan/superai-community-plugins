@@ -1,0 +1,32 @@
+{
+  "id": "superai-cipher-cross-clue",
+  "slug": "cipher-cross-clue",
+  "name_en": "Cryptogram & Quote Puzzle Generator Lab",
+  "name_zh": "名言密码替换谜题与渐进提示工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cryptogram",
+    "quote-puzzle",
+    "substitution-cipher",
+    "word-pattern",
+    "hint-ladder",
+    "printable-puzzle",
+    "替换密码",
+    "名言谜题",
+    "词形分析",
+    "渐进提示"
+  ],
+  "summary_en": "Pure-Python cryptogram quote-puzzle studio: generates seeded derangement substitution puzzles with zero fixed-point letters, ranks letter-frequency and word-pattern hints, tracks progressive solver guesses, and exports zero-CDN printable HTML worksheets.",
+  "summary_zh": "纯 Python 名言密码替换谜题工坊，支持无不动点（Derangement）单表替换生成、字母频率与词形模式提示、渐进猜测进度校验及零 CDN 可打印谜题页导出。",
+  "homepage": "https://superai.fan/plugins/cipher-cross-clue",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/cipher-cross-clue",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-rss-lint",
+  "slug": "podcast-rss-lint",
+  "name_en": "Podcast RSS & Episode Feed Auditor",
+  "name_zh": "播客 RSS 订阅源与剧集质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast-rss",
+    "feed-auditor",
+    "itunes-tags",
+    "show-notes",
+    "chapter-lint",
+    "播客质检",
+    "订阅源审计",
+    "剧集检查",
+    "章节校验",
+    "音频元数据"
+  ],
+  "summary_en": "Offline podcast RSS XML auditor using stdlib ElementTree to validate channel/iTunes metadata, episode GUID uniqueness, enclosure headers, durations, chapter links, and show-notes quality, plus clean RSS feed generation.",
+  "summary_zh": "基于标准库 ElementTree 的离线播客 RSS XML 质检器，校验频道与 iTunes 元数据、剧集 GUID 唯一性、enclosure 头部、时长、章节链接与 Shownotes 质量，并支持生成规范 RSS。",
+  "homepage": "https://superai.fan/plugins/podcast-rss-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-rss-lint",
+  "zero_trust_verified": true
+}

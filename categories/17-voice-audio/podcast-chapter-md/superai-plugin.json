@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-chapter-md",
+  "slug": "podcast-chapter-md",
+  "name_en": "Podcast Chapters to YouTube/JSON/VTT",
+  "name_zh": "播客章节多平台时间轴格式一键互转器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast",
+    "chapters",
+    "podcast-2.0",
+    "webvtt",
+    "youtube-chapters",
+    "markdown",
+    "播客章节",
+    "格式互转",
+    "时间轴",
+    "目录校验"
+  ],
+  "summary_en": "Pure-Python converter transforming podcast chapter lists across Markdown lists, video-description timestamps, Podcasting 2.0 JSON, and WebVTT chapter tracks with monotonic validation.",
+  "summary_zh": "纯 Python 播客章节多格式互转器，在 Markdown 列表、视频简介时间戳、Podcasting 2.0 JSON 与 WebVTT 章节轨间无缝转换并校验单调递增规则。",
+  "homepage": "https://superai.fan/plugins/podcast-chapter-md",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-chapter-md",
+  "zero_trust_verified": true
+}

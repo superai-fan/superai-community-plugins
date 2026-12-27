@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-intro-mix",
+  "slug": "podcast-intro-mix",
+  "name_en": "Pure-Python WAV Intro/Outro Ducking Mixer",
+  "name_zh": "纯 Python 音频片头片尾闪避混音器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio-mixer",
+    "auto-ducking",
+    "crossfade",
+    "intro-outro",
+    "soft-limiter",
+    "闪避混音",
+    "片头片尾",
+    "交叉淡化",
+    "人声背景音",
+    "软限幅器"
+  ],
+  "summary_en": "Pure-Python WAV mixer supporting sidechain auto-ducking for background music beds, equal-power crossfades, intro/outro podcast stitching, and peak-safe soft-knee limiting.",
+  "summary_zh": "纯 Python 标准库 WAV 混音器，支持人声驱动的背景音乐自动闪避（Sidechain Ducking）、等功率交叉淡化、播客片头片尾拼接以及防削波软拐点限幅器。",
+  "homepage": "https://superai.fan/plugins/podcast-intro-mix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-intro-mix",
+  "zero_trust_verified": true
+}

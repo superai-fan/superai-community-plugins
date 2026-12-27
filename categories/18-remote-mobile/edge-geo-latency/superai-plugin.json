@@ -1,0 +1,32 @@
+{
+  "id": "superai-edge-geo-latency",
+  "slug": "edge-geo-latency",
+  "name_en": "Multi-Region Edge PoP Latency Estimator",
+  "name_zh": "多区域边缘节点地理时延估算器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "edge-latency",
+    "haversine",
+    "cdn-pop",
+    "geo-placement",
+    "p95-budget",
+    "failover-rtt",
+    "边缘时延",
+    "节点选址",
+    "地理距离",
+    "容灾估算"
+  ],
+  "summary_en": "Model fiber-route RTT latency between user regions and candidate edge PoPs via Haversine distance, compute failover penalties, and optimize greedy k-PoP placement.",
+  "summary_zh": "基于 Haversine 球面距离与光纤传输模型估算多区域用户到候选边缘节点的 RTT 时延、容灾回退增量及最优 k-PoP 贪心选址方案。",
+  "homepage": "https://superai.fan/plugins/edge-geo-latency",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/edge-geo-latency",
+  "zero_trust_verified": true
+}

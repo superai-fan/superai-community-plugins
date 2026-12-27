@@ -1,0 +1,30 @@
+{
+  "id": "superai-border-radius-sys",
+  "slug": "border-radius-sys",
+  "name_en": "Nested Border-Radius & Surface Geometry Kit",
+  "name_zh": "嵌套圆角曲率与卡片几何系统套件",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "border-radius",
+    "concentric",
+    "card-geometry",
+    "design-tokens",
+    "svg-preview",
+    "嵌套圆角",
+    "同心曲率",
+    "卡片几何"
+  ],
+  "summary_en": "Compute concentric nested border-radius geometry (r_inner = max(0, r_outer - padding)), build cohesive radius scales across sharp to pill styles, audit nesting mismatches, and emit CSS tokens plus SVG previews.",
+  "summary_zh": "计算同心嵌套圆角几何公式（r_inner = max(0, r_outer - padding)），生成从直角到胶囊风格的圆角比例尺，审计嵌套偏差并导出 CSS 令牌与 SVG 预览图。",
+  "homepage": "https://superai.fan/plugins/border-radius-sys",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/border-radius-sys",
+  "zero_trust_verified": true
+}

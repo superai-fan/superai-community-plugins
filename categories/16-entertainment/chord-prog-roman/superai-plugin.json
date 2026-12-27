@@ -1,0 +1,32 @@
+{
+  "id": "superai-chord-prog-roman",
+  "slug": "chord-prog-roman",
+  "name_en": "Melody-to-Chord & Roman-Numeral Analyzer",
+  "name_zh": "旋律配和弦与罗马数字和声分析器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "music-theory",
+    "roman-numerals",
+    "chord-progression",
+    "harmonization",
+    "cadence",
+    "songwriting",
+    "乐理",
+    "和弦分析",
+    "罗马数字",
+    "旋律配和弦"
+  ],
+  "summary_en": "Analyzes chord progressions into Roman numerals, harmonic functions, cadences, and modulations, harmonizes melodies via DP, and suggests tasteful reharmonizations.",
+  "summary_zh": "将和弦进行解析为罗马数字、和声功能、终止式与转调分析，采用动态规划为旋律自动配和弦，并提供副属和弦、三全音替代与借用和弦重配建议。",
+  "homepage": "https://superai.fan/plugins/chord-prog-roman",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/chord-prog-roman",
+  "zero_trust_verified": true
+}

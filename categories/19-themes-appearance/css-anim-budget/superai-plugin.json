@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-anim-budget",
+  "slug": "css-anim-budget",
+  "name_en": "CSS Animation GPU-Compositor Perf Auditor",
+  "name_zh": "CSS 动画合成层性能与掉帧审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-animation",
+    "compositor",
+    "frame-budget",
+    "reduced-motion",
+    "performance",
+    "动画性能",
+    "合成层审计",
+    "掉帧检测"
+  ],
+  "summary_en": "Audit CSS @keyframes and transition declarations for layout-thrashing properties (top, left, width, height), paint-heavy shadows/blurs, transition: all, and missing prefers-reduced-motion overrides.",
+  "summary_zh": "审计 CSS @keyframes 与 transition 规则，检测引发布局重排的属性（top/left/width/height）、重绘开销高的阴影/模糊、transition: all 以及缺失的 prefers-reduced-motion 降级。",
+  "homepage": "https://superai.fan/plugins/css-anim-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-anim-budget",
+  "zero_trust_verified": true
+}

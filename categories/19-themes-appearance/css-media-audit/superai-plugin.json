@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-media-audit",
+  "slug": "css-media-audit",
+  "name_en": "Reduced-Motion, Contrast & Dark Media QA",
+  "name_zh": "CSS 偏好媒体查询完整性静态审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "media-queries",
+    "reduced-motion",
+    "prefers-contrast",
+    "forced-colors",
+    "accessibility",
+    "偏好媒体查询",
+    "减动效",
+    "高对比度",
+    "CSS审计"
+  ],
+  "summary_en": "Audits CSS stylesheets for prefers-color-scheme, prefers-reduced-motion, prefers-contrast, and forced-colors media query coverage, flagging unguarded animations and emitting boilerplate fixes.",
+  "summary_zh": "静态审计 CSS 样式表对 prefers-color-scheme、prefers-reduced-motion、prefers-contrast 与 forced-colors 偏好媒体查询的覆盖情况，识别未受保护的动效并生成补全片段。",
+  "homepage": "https://superai.fan/plugins/css-media-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-media-audit",
+  "zero_trust_verified": true
+}

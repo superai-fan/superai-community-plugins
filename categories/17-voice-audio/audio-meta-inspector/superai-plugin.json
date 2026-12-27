@@ -1,0 +1,32 @@
+{
+  "id": "superai-audio-meta-inspector",
+  "slug": "audio-meta-inspector",
+  "name_en": "Audio Meta Inspector",
+  "name_zh": "音频容器元数据质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio",
+    "metadata",
+    "wav",
+    "flac",
+    "mp3",
+    "id3",
+    "ogg",
+    "qc",
+    "元数据",
+    "音频质检"
+  ],
+  "summary_en": "Pure-Python audio container header parser for WAV RIFF, FLAC STREAMINFO, MP3/ID3v2, and Ogg headers, reporting sample rate, channels, duration, tags, and QC warnings.",
+  "summary_zh": "纯 Python 音频容器头部解析与质检工具，支持 WAV RIFF、FLAC STREAMINFO、MP3/ID3v2 与 Ogg 文件头分析，输出采样率、声道、时长及质检告警。",
+  "homepage": "https://superai.fan/plugins/audio-meta-inspector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/audio-meta-inspector",
+  "zero_trust_verified": true
+}

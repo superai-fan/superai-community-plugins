@@ -1,0 +1,31 @@
+{
+  "id": "superai-css-color-blind",
+  "slug": "css-color-blind",
+  "name_en": "Stylesheet CVD-Safe Color Pair Auditor",
+  "name_zh": "样式表色觉友好配色组合静态审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "colorblind-safe",
+    "cvd-audit",
+    "protanopia",
+    "deuteranopia",
+    "accessibility",
+    "色觉友好",
+    "色盲模拟",
+    "语义配色",
+    "CSS审计"
+  ],
+  "summary_en": "Extracts semantic color tokens from CSS and evaluates Protanopia, Deuteranopia, and Tritanopia perceptual separation with icon-fallback hints and CVD-safe palette recommendations.",
+  "summary_zh": "从 CSS 提取语义状态色（成功/警告/错误/提示），通过红/绿/蓝色盲矩阵模拟校验各色在色觉缺陷下的感知区分度，并给出图标辅助提示与色盲友好推荐配色。",
+  "homepage": "https://superai.fan/plugins/css-color-blind",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-color-blind",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-chord-ear-quiz",
+  "slug": "chord-ear-quiz",
+  "name_en": "Scale Degree, Cadence & Chord Quiz Lab",
+  "name_zh": "和弦进行终止式与音阶调式测验工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "music-quiz",
+    "cadence",
+    "inversions",
+    "ear-training",
+    "chord-quality",
+    "scale-degree",
+    "乐理测验",
+    "终止式",
+    "和弦转位",
+    "练耳工坊"
+  ],
+  "summary_en": "Deterministic music-theory quiz generator covering cadences, chord qualities, figured-bass inversions, and scale degrees, plus automatic grading and topic diagnostics.",
+  "summary_zh": "纯标准库确定性乐理与和声测验工坊，涵盖终止式识别、和弦性质、数字低音转位与音阶音级选择题生成、自动阅卷及薄弱知识点诊断。",
+  "homepage": "https://superai.fan/plugins/chord-ear-quiz",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/chord-ear-quiz",
+  "zero_trust_verified": true
+}

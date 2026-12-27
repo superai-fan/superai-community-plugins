@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-crash-group",
+  "slug": "mobile-crash-group",
+  "name_en": "Mobile Stacktrace Normalizer & Crash Grouper",
+  "name_zh": "移动端崩溃堆栈归一化与聚类器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "crash-grouping",
+    "stacktrace",
+    "mobile-triage",
+    "ios-android",
+    "fingerprint",
+    "deduplication",
+    "崩溃聚类",
+    "堆栈归一化",
+    "故障分诊",
+    "指纹去重"
+  ],
+  "summary_en": "Normalize iOS, Android, and JS crash stacktraces by stripping memory offsets and line jitter, cluster duplicate signatures, and generate ranked triage digests.",
+  "summary_zh": "对 iOS、Android 与 JS 崩溃堆栈进行地址偏移与行号归一化处理，生成稳定指纹聚类并输出按影响面排序的分诊摘要。",
+  "homepage": "https://superai.fan/plugins/mobile-crash-group",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-crash-group",
+  "zero_trust_verified": true
+}

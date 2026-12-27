@@ -1,0 +1,32 @@
+{
+  "id": "superai-chord-scale-map",
+  "slug": "chord-scale-map",
+  "name_en": "Scale-to-Chord Compatibility & Mode Finder",
+  "name_zh": "音阶和弦匹配与调式即兴查找工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "music-theory",
+    "chord-scale",
+    "modes",
+    "improvisation",
+    "jazz-theory",
+    "avoid-notes",
+    "音阶匹配",
+    "调式即兴",
+    "爵士乐理",
+    "避用音"
+  ],
+  "summary_en": "Maps chord symbols to compatible parent scales and modes (Dorian, Lydian, Mixolydian, Altered, Pentatonic), identifies avoid notes and tensions, and finds shared soloing scales.",
+  "summary_zh": "将任意和弦符号匹配至兼容调式音阶（Dorian、Lydian、Mixolydian、Altered、五声音阶等），标注避用音与延伸张力音，并查找多和弦共享即兴音阶。",
+  "homepage": "https://superai.fan/plugins/chord-scale-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/chord-scale-map",
+  "zero_trust_verified": true
+}

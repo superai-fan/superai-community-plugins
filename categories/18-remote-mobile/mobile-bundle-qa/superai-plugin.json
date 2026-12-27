@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-bundle-qa",
+  "slug": "mobile-bundle-qa",
+  "name_en": "App Asset Weight, Format & Dup Auditor",
+  "name_zh": "移动端静态资源体积格式与重复审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-assets",
+    "bundle-budget",
+    "deduplication",
+    "image-format",
+    "app-size",
+    "audit",
+    "资源体积",
+    "去重审计",
+    "格式优化",
+    "包体预算"
+  ],
+  "summary_en": "Audits mobile app asset inventories for oversized files, legacy raster formats, duplicate SHA-256 blobs, and per-feature bundle budget overruns while estimating modern format savings.",
+  "summary_zh": "审计移动端静态资源清单中的超大文件、过时位图格式、重复哈希资源与模块包体预算超限，并估算 WebP/AVIF/SVG 转换可节省字节数。",
+  "homepage": "https://superai.fan/plugins/mobile-bundle-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-bundle-qa",
+  "zero_trust_verified": true
+}

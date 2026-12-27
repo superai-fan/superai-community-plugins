@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-grid-areas",
+  "slug": "css-grid-areas",
+  "name_en": "ASCII Template-Areas to CSS Grid Compiler",
+  "name_zh": "ASCII 布局草图转 CSS Grid 编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-grid",
+    "grid-template-areas",
+    "layout-compiler",
+    "responsive",
+    "html-preview",
+    "网格布局",
+    "布局草图",
+    "响应式CSS"
+  ],
+  "summary_en": "Parse visual ASCII layout sketches into validated CSS grid-template-areas rules, enforce rectangular contiguous area geometry, emit responsive breakpoints, and render zero-CDN HTML previews.",
+  "summary_zh": "将可视化 ASCII 布局草图解析为合规的 CSS grid-template-areas 规则，校验矩形连通性、生成响应式断点样式并渲染零外链 HTML 预览。",
+  "homepage": "https://superai.fan/plugins/css-grid-areas",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-grid-areas",
+  "zero_trust_verified": true
+}

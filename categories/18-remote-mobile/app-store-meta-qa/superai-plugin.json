@@ -1,0 +1,32 @@
+{
+  "id": "superai-app-store-meta-qa",
+  "slug": "app-store-meta-qa",
+  "name_en": "iOS/Android Store Listing Metadata Auditor",
+  "name_zh": "应用商店上架文案与素材规范审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "app-store",
+    "google-play",
+    "aso-audit",
+    "release-notes",
+    "screenshots",
+    "metadata-lint",
+    "上架审计",
+    "商店文案",
+    "关键词优化",
+    "截图规范"
+  ],
+  "summary_en": "Audit iOS App Store and Google Play listing titles, subtitles, keyword byte limits, bilingual release notes, screenshot specs, and placeholder hygiene.",
+  "summary_zh": "审计 iOS App Store 与 Google Play 上架标题、副标题、关键词字节上限、双语更新日志、截图尺寸规范与占位符风险。",
+  "homepage": "https://superai.fan/plugins/app-store-meta-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/app-store-meta-qa",
+  "zero_trust_verified": true
+}

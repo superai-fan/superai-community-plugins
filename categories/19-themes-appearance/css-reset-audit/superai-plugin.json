@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-reset-audit",
+  "slug": "css-reset-audit",
+  "name_en": "Modern CSS Reset & Cascade Layer Auditor",
+  "name_zh": "现代 CSS 重置与级联层规范审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-reset",
+    "cascade-layers",
+    "at-layer",
+    "box-sizing",
+    "reduced-motion",
+    "CSS重置",
+    "级联层审计",
+    "基础样式"
+  ],
+  "summary_en": "Audit CSS stylesheets for @layer ordering, box-sizing and prefers-reduced-motion resets, unlayered overrides, and element-default leaks, plus emit a clean modern baseline CSS reset.",
+  "summary_zh": "审计 CSS 样式表中的 @layer 级联层顺序、box-sizing 与 reduced-motion 重置、未分层覆盖与默认样式泄漏，并生成现代标准 CSS 重置模板。",
+  "homepage": "https://superai.fan/plugins/css-reset-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-reset-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-board-go-scoring",
+  "slug": "board-go-scoring",
+  "name_en": "Go / Weiqi 9×9 Territory & Liberty Engine",
+  "name_zh": "围棋九路盘气数提子与目数计算引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "go",
+    "weiqi",
+    "baduk",
+    "territory-scoring",
+    "liberties",
+    "svg-board",
+    "围棋",
+    "九路盘",
+    "数子法",
+    "气数提子"
+  ],
+  "summary_en": "Pure-stdlib 9x9 Go/Weiqi state machine handling group liberties, atari detection, capture and suicide legality, simple-ko rules, Chinese/Japanese scoring, and zero-CDN SVG.",
+  "summary_zh": "纯标准库 9×9 围棋（Weiqi）规则引擎，支持棋块气数与打吃检测、提子与禁入点校验、简单打劫判定、中国数子法与日本数目法计分及零 CDN SVG 渲染。",
+  "homepage": "https://superai.fan/plugins/board-go-scoring",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/board-go-scoring",
+  "zero_trust_verified": true
+}

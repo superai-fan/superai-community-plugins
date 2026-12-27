@@ -1,0 +1,30 @@
+{
+  "id": "superai-css-color-mix-gen",
+  "slug": "css-color-mix-gen",
+  "name_en": "CSS color-mix() & OKLCH Tint/Shade Forge",
+  "name_zh": "CSS color-mix() 与明暗色阶生成器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "color-mix",
+    "oklch",
+    "tint-shade",
+    "interactive-states",
+    "css-tokens",
+    "颜色混合",
+    "明暗色阶",
+    "交互状态色"
+  ],
+  "summary_en": "Generate modern CSS color-mix(in oklch, ...) hover, active, tint, and shade token scales with precomputed static hex fallbacks and WCAG contrast checks.",
+  "summary_zh": "基于现代 CSS color-mix(in oklch, ...) 生成悬停、按压、浅化与深化色阶令牌，自动附带静态 hex 回退值与 WCAG 对比度检测。",
+  "homepage": "https://superai.fan/plugins/css-color-mix-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/css-color-mix-gen",
+  "zero_trust_verified": true
+}

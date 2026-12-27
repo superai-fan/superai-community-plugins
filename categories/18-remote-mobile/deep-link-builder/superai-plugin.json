@@ -1,0 +1,32 @@
+{
+  "id": "superai-deep-link-builder",
+  "slug": "deep-link-builder",
+  "name_en": "UTM, Campaign & App Deep-Link Studio",
+  "name_zh": "渠道参数 UTM 与应用深链合规生成器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "utm-builder",
+    "campaign-url",
+    "deep-link",
+    "canonical-url",
+    "collision-audit",
+    "query-hygiene",
+    "渠道参数",
+    "UTM生成",
+    "深链构造",
+    "链接查重"
+  ],
+  "summary_en": "Build normalized campaign and app deep-link URLs with UTM tags, canonical query ordering, charset/length/PII checks, and batch collision detection.",
+  "summary_zh": "生成规范化 UTM 渠道参数与应用深链 URL，支持参数字典序归一化、长度字符集与敏感信息检查及批量链接冲突检测。",
+  "homepage": "https://superai.fan/plugins/deep-link-builder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/deep-link-builder",
+  "zero_trust_verified": true
+}
