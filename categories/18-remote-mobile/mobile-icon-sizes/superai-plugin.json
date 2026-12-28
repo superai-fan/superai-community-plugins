@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-icon-sizes",
+  "slug": "mobile-icon-sizes",
+  "name_en": "iOS/Android/PWA App-Icon Asset Matrix",
+  "name_zh": "多端应用图标分辨率与安全区清单器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "app-icon",
+    "ios-android",
+    "pwa-maskable",
+    "adaptive-icon",
+    "safe-zone",
+    "asset-matrix",
+    "应用图标",
+    "多端分辨率",
+    "安全区",
+    "图标清单"
+  ],
+  "summary_en": "Validates app icon asset inventories against iOS AppIcon, Android adaptive foreground/background, and PWA maskable specs, flagging missing sizes, alpha issues, and safe-zone violations.",
+  "summary_zh": "对照 iOS AppIcon、Android 自适应前背景与 PWA maskable 规范审计应用图标资源清单，检测缺漏尺寸、透明通道风险与安全区越界。",
+  "homepage": "https://superai.fan/plugins/mobile-icon-sizes",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-icon-sizes",
+  "zero_trust_verified": true
+}

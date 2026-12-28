@@ -1,0 +1,31 @@
+{
+  "id": "superai-subtitle-qa-checker",
+  "slug": "subtitle-qa-checker",
+  "name_en": "Subtitle QA Checker",
+  "name_zh": "字幕质量审计与自动修复器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "qa",
+    "cps",
+    "srt",
+    "vtt",
+    "autofix",
+    "lint",
+    "字幕质检",
+    "阅读速度"
+  ],
+  "summary_en": "Subtitle QA auditor detecting CPS reading-speed violations, overlapping/negative timestamps, line-length/lines-per-cue overflows, orphan words, punctuation issues, and scoring with safe autofix.",
+  "summary_zh": "字幕质量审计与修复工具，自动检测阅读速度 CPS 超标、时间轴重叠或负数、行宽与行数溢出、孤立短词及标点规范问题，提供综合评分与安全自动修复。",
+  "homepage": "https://superai.fan/plugins/subtitle-qa-checker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/subtitle-qa-checker",
+  "zero_trust_verified": true
+}

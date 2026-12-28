@@ -1,0 +1,32 @@
+{
+  "id": "superai-music-chord-voic",
+  "slug": "music-chord-voic",
+  "name_en": "Piano & Guitar Chord Voicing SVG Lab",
+  "name_zh": "钢琴吉他和弦排列与指法图工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chord-voicing",
+    "drop-2",
+    "rootless-voicing",
+    "guitar-chords",
+    "piano-svg",
+    "music-theory",
+    "和弦排列",
+    "无根音爵士",
+    "吉他指法图",
+    "钢琴键位"
+  ],
+  "summary_en": "Generates piano chord voicings (close, spread, drop-2, shell, rootless A/B) and playable guitar shapes with hand-span scoring and zero-CDN SVG keyboard/fretboard diagrams.",
+  "summary_zh": "生成钢琴多种和弦排列（密集、开放、Drop-2、贝壳、无根音爵士 A/B）与吉他标准调弦指法，评估跨度手感并渲染零 CDN SVG 键位/指板图。",
+  "homepage": "https://superai.fan/plugins/music-chord-voic",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/music-chord-voic",
+  "zero_trust_verified": true
+}

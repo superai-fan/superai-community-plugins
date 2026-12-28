@@ -1,0 +1,31 @@
+{
+  "id": "superai-design-scale-lint",
+  "slug": "design-scale-lint",
+  "name_en": "Typography, Radius & Elevation Scale QA",
+  "name_zh": "字阶圆角与层级体系一致性审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "scale-lint",
+    "typography",
+    "border-radius",
+    "elevation",
+    "设计令牌",
+    "字阶审计",
+    "圆角规范",
+    "层级一致性"
+  ],
+  "summary_en": "Audits design-system token JSON for non-monotonic typography, spacing, radius, and elevation scales, near-duplicate values, naming-convention drift, and missing semantic aliases.",
+  "summary_zh": "审计设计系统令牌 JSON 中的字阶、间距、圆角与海拔层级单调性，识别近重复冗余值、命名风格漂移、混用单位与缺失语义别名，并生成标准化建议。",
+  "homepage": "https://superai.fan/plugins/design-scale-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/design-scale-lint",
+  "zero_trust_verified": true
+}

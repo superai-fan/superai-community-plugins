@@ -1,0 +1,32 @@
+{
+  "id": "superai-music-arpeggio",
+  "slug": "music-arpeggio",
+  "name_en": "Chord Arpeggio Pattern & Voicing Lab",
+  "name_zh": "和弦琶音织体与声部排列编曲工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "arpeggio",
+    "voicing",
+    "voice-leading",
+    "abc-notation",
+    "music-composition",
+    "chord-progression",
+    "琶音织体",
+    "声部排列",
+    "编曲工坊",
+    "乐谱导出"
+  ],
+  "summary_en": "Expands chord progressions into up/down/Alberti/broken arpeggio event sequences with smooth voice-led inversions, MIDI timing, and ABC music notation export.",
+  "summary_zh": "将和弦进行展开为上行、下行、阿尔贝蒂与分解和弦等多种琶音织体事件序列，支持平滑转位声部连接、MIDI 音高毫秒时序及 ABC 简谱导出。",
+  "homepage": "https://superai.fan/plugins/music-arpeggio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/music-arpeggio",
+  "zero_trust_verified": true
+}

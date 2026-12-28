@@ -1,0 +1,32 @@
+{
+  "id": "superai-speech-filler-stat",
+  "slug": "speech-filler-stat",
+  "name_en": "Speech Disfluency, Pace & Clarity Scorer",
+  "name_zh": "口播赘词语速与表达清晰度评分器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "speech-clarity",
+    "filler-words",
+    "speaking-pace",
+    "disfluency-stats",
+    "coaching-report",
+    "口播评分",
+    "赘词统计",
+    "语速波动",
+    "表达清晰度",
+    "演讲复盘"
+  ],
+  "summary_en": "Analyze bilingual EN/ZH speech transcripts for filler-word density, repeated-phrase stutters, WPM/CPM burst variance, sentence complexity, clarity grades, and rehearsal-to-rehearsal improvement.",
+  "summary_zh": "分析中英文口播转写文本的口头禅密度、重复短语与结巴、WPM/CPM 语速波动、句式复杂度与清晰度评分，并支持多次排练对比追踪。",
+  "homepage": "https://superai.fan/plugins/speech-filler-stat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/speech-filler-stat",
+  "zero_trust_verified": true
+}

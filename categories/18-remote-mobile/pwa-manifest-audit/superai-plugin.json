@@ -1,0 +1,32 @@
+{
+  "id": "superai-pwa-manifest-audit",
+  "slug": "pwa-manifest-audit",
+  "name_en": "PWA Web Manifest & Offline Readiness Auditor",
+  "name_zh": "PWA 清单与离线就绪审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pwa",
+    "web-manifest",
+    "service-worker",
+    "offline-first",
+    "mobile-install",
+    "icon-matrix",
+    "PWA清单",
+    "离线就绪",
+    "图标校验",
+    "缓存策略"
+  ],
+  "summary_en": "Validate web app manifest fields, icon size/purpose matrices, start_url/scope consistency, installability scores, and emit minimal Service Worker cache plan JSON.",
+  "summary_zh": "校验 PWA manifest.webmanifest 字段、图标尺寸与用途矩阵、start_url/scope 一致性及可安装评分，并生成精简 Service Worker 缓存规划 JSON。",
+  "homepage": "https://superai.fan/plugins/pwa-manifest-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/pwa-manifest-audit",
+  "zero_trust_verified": true
+}

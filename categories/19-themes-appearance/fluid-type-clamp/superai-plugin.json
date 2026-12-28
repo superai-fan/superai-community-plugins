@@ -1,0 +1,30 @@
+{
+  "id": "superai-fluid-type-clamp",
+  "slug": "fluid-type-clamp",
+  "name_en": "Fluid CSS clamp() Typography Scale Builder",
+  "name_zh": "流式响应 clamp() 字阶与行高编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fluid-typography",
+    "css-clamp",
+    "responsive",
+    "wcag-zoom",
+    "type-scale",
+    "流式字阶",
+    "响应式排版",
+    "缩放无障碍"
+  ],
+  "summary_en": "Compute exact linear CSS clamp(min, intercept + slope*vw, max) expressions across custom viewport bounds with WCAG 200% zoom compliance verification and full typography token export.",
+  "summary_zh": "根据最小与最大视口精确计算线性 CSS clamp(min, intercept + slope*vw, max) 流式字号表达式，校验 WCAG 200% 缩放无障碍合规并导出完整字阶令牌。",
+  "homepage": "https://superai.fan/plugins/fluid-type-clamp",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/fluid-type-clamp",
+  "zero_trust_verified": true
+}

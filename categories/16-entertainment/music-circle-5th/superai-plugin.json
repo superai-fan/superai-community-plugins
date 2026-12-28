@@ -1,0 +1,32 @@
+{
+  "id": "superai-music-circle-5th",
+  "slug": "music-circle-5th",
+  "name_en": "Circle of Fifths, Modulation & Key Lab",
+  "name_zh": "五度圈调号关系与转调桥梁工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "circle-of-fifths",
+    "music-theory",
+    "key-signature",
+    "modulation",
+    "pivot-chords",
+    "svg-wheel",
+    "五度圈",
+    "调号关系",
+    "转调桥梁",
+    "乐理工具"
+  ],
+  "summary_en": "Computes key signatures, relative and parallel minors, shared pivot-chord modulation paths between any two keys, and standalone zero-CDN SVG Circle-of-Fifths wheels.",
+  "summary_zh": "计算大小调升降调号、关系大小调与同名大小调，分析任意两调五度圈距离与共同中介和弦转调路径，并渲染零 CDN SVG 五度圈轮盘。",
+  "homepage": "https://superai.fan/plugins/music-circle-5th",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/music-circle-5th",
+  "zero_trust_verified": true
+}

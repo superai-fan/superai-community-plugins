@@ -1,0 +1,32 @@
+{
+  "id": "superai-music-tempo-tap",
+  "slug": "music-tempo-tap",
+  "name_en": "BPM, Delay-Time & Polyrhythm Calculator",
+  "name_zh": "节拍 BPM 延迟毫秒与复节奏计算工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bpm",
+    "delay-time",
+    "polyrhythm",
+    "tap-tempo",
+    "music-production",
+    "lfo-rate",
+    "节拍计算",
+    "延迟毫秒",
+    "复节奏",
+    "编曲工具"
+  ],
+  "summary_en": "Computes note, dotted, and triplet durations in ms and Hz LFO rates from BPM, analyzes tap-tempo jitter, builds polyrhythm step grids, and calculates metric-modulation ratios.",
+  "summary_zh": "根据 BPM 精确计算全音符至 64 分音符（标准/附点/三连音）毫秒时长与 LFO 赫兹频率，支持打拍测速抖动分析、复节奏网格生成及速度调制换算。",
+  "homepage": "https://superai.fan/plugins/music-tempo-tap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/music-tempo-tap",
+  "zero_trust_verified": true
+}

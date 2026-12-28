@@ -1,0 +1,30 @@
+{
+  "id": "superai-print-css-studio",
+  "slug": "print-css-studio",
+  "name_en": "Print & PDF Stylesheet Compiler",
+  "name_zh": "打印与 PDF 导出样式编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "print-css",
+    "paged-media",
+    "pdf-export",
+    "stylesheet",
+    "ink-saver",
+    "打印样式",
+    "PDF导出",
+    "分页排版"
+  ],
+  "summary_en": "Compile clean @media print and @page CSS presets for A4, Letter, and Slide decks with running headers/footers, orphan/widow control, table break rules, dark-mode ink-saver resets, and print CSS auditing.",
+  "summary_zh": "生成干净的 @media print 与 @page 打印导出样式表（支持 A4/Letter/演示稿、页眉页脚、孤行寡行控制、表格分页表头重复、深色模式省墨重置与打印样式审计）。",
+  "homepage": "https://superai.fan/plugins/print-css-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/print-css-studio",
+  "zero_trust_verified": true
+}

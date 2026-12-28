@@ -1,0 +1,32 @@
+{
+  "id": "superai-mastermind-solver",
+  "slug": "mastermind-solver",
+  "name_en": "Mastermind Codebreaker & Knuth Minimax",
+  "name_zh": "珠玑妙算规则裁判与最少步求解工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mastermind",
+    "knuth-minimax",
+    "entropy-solver",
+    "codebreaker",
+    "logic-puzzle",
+    "game-ai",
+    "珠玑妙算",
+    "猜码求解",
+    "极小极大",
+    "信息熵"
+  ],
+  "summary_en": "Mastermind/Bulls-and-Cows peg feedback referee, consistent candidate filter, Knuth minimax and Shannon-entropy next-guess solver, and full automated game trace simulator.",
+  "summary_zh": "纯标准库珠玑妙算（Mastermind）黑白针反馈裁判、候选空间过滤引擎、Knuth 极小极大与香农信息熵最优猜码求解器及自动对局追踪模拟器。",
+  "homepage": "https://superai.fan/plugins/mastermind-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/mastermind-solver",
+  "zero_trust_verified": true
+}

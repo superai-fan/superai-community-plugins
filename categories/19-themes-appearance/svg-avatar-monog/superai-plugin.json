@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-avatar-monog",
+  "slug": "svg-avatar-monog",
+  "name_en": "Accessible Initials & Monogram SVG Forge",
+  "name_zh": "无障碍姓名首字母与双语徽标头像工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-avatar",
+    "monogram",
+    "initials",
+    "wcag-contrast",
+    "cjk-support",
+    "首字母头像",
+    "双语徽标",
+    "无障碍配色",
+    "矢量头像"
+  ],
+  "summary_en": "Generates deterministic color-hashed circular, squircle, and rounded monogram SVG avatars supporting Latin and CJK initials with guaranteed WCAG AA foreground contrast.",
+  "summary_zh": "按姓名确定性哈希配色生成圆形、超椭圆与圆角方形 SVG 首字母头像，原生支持拉丁文与中文姓名缩写提取，并自动确保 WCAG AA 前景文字对比度。",
+  "homepage": "https://superai.fan/plugins/svg-avatar-monog",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-avatar-monog",
+  "zero_trust_verified": true
+}

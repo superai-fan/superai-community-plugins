@@ -1,0 +1,31 @@
+{
+  "id": "superai-speech-script-pace",
+  "slug": "speech-script-pace",
+  "name_en": "Speech Script Pace",
+  "name_zh": "口播脚本语速与提词分析器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "speech",
+    "voiceover",
+    "script",
+    "wpm",
+    "cpm",
+    "teleprompter",
+    "pacing",
+    "口播脚本",
+    "提词器"
+  ],
+  "summary_en": "Voice-over and podcast script pacing analyzer with bilingual WPM/CPM duration estimation, breath/pause marker injection, number-expansion & tongue-twister linting, and teleprompter chunking.",
+  "summary_zh": "中英文口播与播客脚本节奏分析工具，支持 WPM/CPM 时长估算、气口停顿标记注入、数字读法与绕口令检查以及提词器分屏卡片切分。",
+  "homepage": "https://superai.fan/plugins/speech-script-pace",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/speech-script-pace",
+  "zero_trust_verified": true
+}

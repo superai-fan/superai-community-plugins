@@ -1,0 +1,30 @@
+{
+  "id": "superai-icon-svg-cleanup",
+  "slug": "icon-svg-cleanup",
+  "name_en": "Zero-Dep SVG Path & Attribute Sanitizer",
+  "name_zh": "零依赖 SVG 冗余属性清理与瘦身器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-optimize",
+    "svg-sanitizer",
+    "path-rounding",
+    "viewbox",
+    "icon-cleanup",
+    "SVG瘦身",
+    "属性清理",
+    "路径精简"
+  ],
+  "summary_en": "Clean and minify SVG icons using pure-stdlib XML parsing by stripping editor metadata, empty <g> wrappers, and redundant defaults, rounding path decimals, verifying viewBox, and removing unsafe tags.",
+  "summary_zh": "基于纯标准库 XML 解析清洗并瘦身 SVG 图标，移除编辑器元数据、空 <g> 分组、冗余默认属性与不安全标签，压缩路径小数位并校验 viewBox 完整性。",
+  "homepage": "https://superai.fan/plugins/icon-svg-cleanup",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/icon-svg-cleanup",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-voice-tts",
+  "slug": "superai-voice-tts",
+  "name_en": "SuperAI Voice TTS",
+  "name_zh": "SuperAI 语音朗读合成引擎",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tts",
+    "speech",
+    "audio",
+    "narration",
+    "wav",
+    "语音朗读",
+    "语音合成",
+    "文本转语音"
+  ],
+  "summary_en": "Clean-room bilingual sentence chunker, multi-voice preset router, OpenAI-compatible TTS payload builder, and offline WAV chime synthesizer.",
+  "summary_zh": "净室双语长文本断句切分器、多音色预设路由、兼容标准接口的 TTS 合成请求构建及离线 WAV 提示音生成引擎。",
+  "homepage": "https://superai.fan/plugins/superai-voice-tts",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/superai-voice-tts",
+  "zero_trust_verified": true
+}

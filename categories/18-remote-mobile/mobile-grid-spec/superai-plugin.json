@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-grid-spec",
+  "slug": "mobile-grid-spec",
+  "name_en": "iOS/Android Adaptive Layout & Safe-Inset",
+  "name_zh": "移动端自适应栅格与刘海安全区规格器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile",
+    "responsive-grid",
+    "safe-area",
+    "foldable",
+    "ios-android",
+    "design-tokens",
+    "移动端",
+    "自适应栅格",
+    "刘海屏",
+    "安全区"
+  ],
+  "summary_en": "Computes responsive phone, tablet, and foldable layout grids with hinge-aware panes, safe-area inset budgets, breakpoint matrices, and CSS env() or iOS/Android constraint token exports.",
+  "summary_zh": "计算手机、平板与折叠屏的响应式栅格列宽、折痕分栏与安全区预算，导出 CSS env() 变量及 iOS/Android 约束规格令牌与断点矩阵。",
+  "homepage": "https://superai.fan/plugins/mobile-grid-spec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-grid-spec",
+  "zero_trust_verified": true
+}

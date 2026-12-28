@@ -1,0 +1,32 @@
+{
+  "id": "superai-puzzle-sudoku-lab",
+  "slug": "puzzle-sudoku-lab",
+  "name_en": "Sudoku Generator, Solver & Hint Lab",
+  "name_zh": "数独出题求解与分级提示工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sudoku",
+    "puzzle",
+    "solver",
+    "hint-generator",
+    "logic-game",
+    "constraint-solving",
+    "数独",
+    "益智解谜",
+    "分级提示",
+    "出题求解"
+  ],
+  "summary_en": "Pure-Python 9x9 Sudoku lab: solves puzzles with constraint propagation and backtracking, verifies solution uniqueness, grades difficulty using human techniques, generates seeded puzzles, and emits step-by-step hints.",
+  "summary_zh": "纯 Python 9x9 数独出题求解与分级提示工坊，支持约束传播与回溯求解、唯一解校验、基于人工技巧的难度分级、可复现随机出题及分步推理提示。",
+  "homepage": "https://superai.fan/plugins/puzzle-sudoku-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/puzzle-sudoku-lab",
+  "zero_trust_verified": true
+}

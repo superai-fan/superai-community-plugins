@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-sched-op",
+  "slug": "podcast-sched-op",
+  "name_en": "Podcast Publishing Cadence & Buffer Planner",
+  "name_zh": "播客排期节奏与存稿缓冲规划器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast-schedule",
+    "buffer-runway",
+    "cadence-planner",
+    "production-pipeline",
+    "holiday-slip",
+    "播客排期",
+    "存稿缓冲",
+    "更新节奏",
+    "制作瓶颈",
+    "节假日顺延"
+  ],
+  "summary_en": "Plan podcast recording/editing/QA/publish pipelines across weekly, biweekly, or monthly cadences; compute runway buffer weeks, holiday slips, and production stage bottlenecks.",
+  "summary_zh": "规划播客录制/剪辑/质检/发布全流程排期，支持周更/双周更/月更节奏计算存稿缓冲周数、节假日顺延影响以及制作管线瓶颈预警。",
+  "homepage": "https://superai.fan/plugins/podcast-sched-op",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-sched-op",
+  "zero_trust_verified": true
+}

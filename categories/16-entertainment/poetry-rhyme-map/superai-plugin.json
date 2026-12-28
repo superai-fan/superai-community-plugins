@@ -1,0 +1,32 @@
+{
+  "id": "superai-poetry-rhyme-map",
+  "slug": "poetry-rhyme-map",
+  "name_en": "End-Rhyme Scheme & Stanza Pattern Analyzer",
+  "name_zh": "诗歌韵脚模式与节拍结构分析工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "poetry",
+    "rhyme-scheme",
+    "sonnet",
+    "syllables",
+    "meter",
+    "creative-writing",
+    "诗歌分析",
+    "韵脚模式",
+    "音节统计",
+    "节拍结构"
+  ],
+  "summary_en": "Detects ABAB/AABB/ABBA/limerick/sonnet end-rhyme schemes via phonetic-tail heuristics, counts line syllables, scores meter symmetry, and checks slant/internal rhymes.",
+  "summary_zh": "基于音尾启发式规则自动识别 ABAB、AABB、ABBA、打油诗与十四行诗等诗歌韵脚模式，统计每行音节与节拍对称性，并检测近似韵与行内韵。",
+  "homepage": "https://superai.fan/plugins/poetry-rhyme-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/poetry-rhyme-map",
+  "zero_trust_verified": true
+}

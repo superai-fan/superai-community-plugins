@@ -1,0 +1,32 @@
+{
+  "id": "superai-mines-hex-grid",
+  "slug": "mines-hex-grid",
+  "name_en": "Hexagonal Grid Coordinates & Pathfinding Lab",
+  "name_zh": "六边形战棋网格坐标与寻路工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hex-grid",
+    "pathfinding",
+    "a-star",
+    "line-of-sight",
+    "tactical-game",
+    "svg-map",
+    "六边形网格",
+    "战棋寻路",
+    "视线判定",
+    "SVG地图"
+  ],
+  "summary_en": "Pure-Python hexagonal grid toolkit for strategy games: converts axial/cube/offset coordinates, computes distances, rings, spirals, line-of-sight, and terrain-weighted A* paths, and renders standalone zero-CDN SVG hex maps.",
+  "summary_zh": "纯 Python 六边形战棋网格坐标与寻路工坊，支持轴坐标/立方坐标/偏移坐标转换、距离/环形/螺旋与视线判定、地形加权 A* 寻路，以及零 CDN SVG 六边形地图渲染。",
+  "homepage": "https://superai.fan/plugins/mines-hex-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/mines-hex-grid",
+  "zero_trust_verified": true
+}

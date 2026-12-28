@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-rss-tags",
+  "slug": "podcast-rss-tags",
+  "name_en": "Apple/Spotify Podcast Namespace Tag QA",
+  "name_zh": "播客标准命名空间与节目分类标签审计器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast",
+    "rss",
+    "itunes",
+    "podcast-2.0",
+    "namespace-qa",
+    "metadata",
+    "播客标签",
+    "分类审计",
+    "命名空间",
+    "订阅源质检"
+  ],
+  "summary_en": "Offline pure-Python podcast RSS XML auditor validating iTunes and Podcasting 2.0 namespace tags including categories, explicit flags, episodeType, transcript links, and locked/guid rules.",
+  "summary_zh": "纯 Python 离线播客 RSS 命名空间质检器，校验 Apple iTunes 与 Podcasting 2.0 规范标签（分类、分级、episodeType、字幕链接与锁定标记）。",
+  "homepage": "https://superai.fan/plugins/podcast-rss-tags",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-rss-tags",
+  "zero_trust_verified": true
+}

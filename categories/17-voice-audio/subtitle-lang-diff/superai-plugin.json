@@ -1,0 +1,32 @@
+{
+  "id": "superai-subtitle-lang-diff",
+  "slug": "subtitle-lang-diff",
+  "name_en": "Bilingual Subtitle Line-Count & Ratio QA",
+  "name_zh": "双语字幕行数长度比与漏译质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "bilingual",
+    "srt",
+    "webvtt",
+    "translation-qa",
+    "expansion-ratio",
+    "双语字幕",
+    "漏译质检",
+    "长度比",
+    "本地化"
+  ],
+  "summary_en": "Pure-Python bilingual SRT/WebVTT QA auditor comparing source and translated subtitle tracks for cue-count parity, timing drift, EN/ZH length expansion ratios, untranslated cues, and punctuation parity.",
+  "summary_zh": "纯 Python 双语 SRT/WebVTT 字幕质检器，检测源语言与译文轨道的条数一致性、时间轴偏差、中英文长度比异常、漏译与标点对齐问题。",
+  "homepage": "https://superai.fan/plugins/subtitle-lang-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/subtitle-lang-diff",
+  "zero_trust_verified": true
+}

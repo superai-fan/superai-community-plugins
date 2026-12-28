@@ -1,0 +1,32 @@
+{
+  "id": "superai-srt-prof-format",
+  "slug": "srt-prof-format",
+  "name_en": "Broadcast Caption Line-Break & Styling QA",
+  "name_zh": "广播级字幕断行标点与双行平衡精修器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "broadcast",
+    "line-break",
+    "caption-qa",
+    "srt",
+    "webvtt",
+    "字幕断行",
+    "双行平衡",
+    "广播规范",
+    "标点精修"
+  ],
+  "summary_en": "Pure-Python broadcast caption formatter and QA auditor enforcing max 42 Latin or 16 CJK chars per line, bottom-heavy pyramid line breaks, and orphan-preposition avoidance.",
+  "summary_zh": "纯 Python 广播级字幕断行与样式质检器，支持拉丁文 42 字符/中文 16 字上限校验、下宽上窄金字塔双行平衡与悬空介词避让。",
+  "homepage": "https://superai.fan/plugins/srt-prof-format",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-prof-format",
+  "zero_trust_verified": true
+}

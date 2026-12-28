@@ -1,0 +1,32 @@
+{
+  "id": "superai-sub-color-style",
+  "slug": "sub-color-style",
+  "name_en": "Accessible Subtitle Styling & Contrast QA",
+  "name_zh": "字幕配色描边与背景盒无障碍审计器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle-contrast",
+    "wcag-captions",
+    "vtt-css",
+    "ass-style",
+    "outline-box",
+    "字幕配色",
+    "对比度审计",
+    "无障碍字幕",
+    "描边样式",
+    "背景盒透明度"
+  ],
+  "summary_en": "Evaluate subtitle text, outline, and translucent box colors composited over light and dark video frames using WCAG 2.1 contrast ratios; recommend fixes and export WebVTT ::cue CSS or ASS Style lines.",
+  "summary_zh": "基于 WCAG 2.1 相对亮度对比度评估字幕文字、描边与半透明背景盒在明暗视频画面上的可读性，提供修复建议并导出 WebVTT ::cue CSS 与 ASS 样式行。",
+  "homepage": "https://superai.fan/plugins/sub-color-style",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/sub-color-style",
+  "zero_trust_verified": true
+}

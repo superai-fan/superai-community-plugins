@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-push-dedup",
+  "slug": "mobile-push-dedup",
+  "name_en": "Cross-Device Push Collapse & Dedup Sim",
+  "name_zh": "多设备推送折叠键与重复提醒抑制模拟器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "push-notifications",
+    "collapse-key",
+    "deduplication",
+    "multi-device",
+    "dnd-suppression",
+    "fanout",
+    "推送折叠",
+    "重复抑制",
+    "多端分发",
+    "通知降噪"
+  ],
+  "summary_en": "Simulates multi-device push notification fan-out to verify collapse-key replacement, already-read suppression, DND deferral, and active-device priority savings.",
+  "summary_zh": "仿真多设备推送扇出流程，验证折叠键覆盖合并、已读消息抑制、免打扰延迟及活跃设备优先策略的降噪效果与节省比例。",
+  "homepage": "https://superai.fan/plugins/mobile-push-dedup",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-push-dedup",
+  "zero_trust_verified": true
+}

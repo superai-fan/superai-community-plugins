@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-notif-copy",
+  "slug": "mobile-notif-copy",
+  "name_en": "iOS/Android Push Copy Truncation & CTA QA",
+  "name_zh": "移动端推送标题截断与行动号召审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "push-copy",
+    "truncation-qa",
+    "cta-audit",
+    "cjk-width",
+    "ios-android",
+    "notification-ux",
+    "推送文案",
+    "截断预览",
+    "行动号召",
+    "双语宽度"
+  ],
+  "summary_en": "Audit EN/ZH push notification titles, subtitles, bodies, and CTA labels against iOS Lock Screen and Android shade display-width budgets with truncation previews.",
+  "summary_zh": "按中英文字符显示宽度审计 iOS 锁屏与 Android 通知栏下的推送标题、副标题、正文与按钮文案，提供截断预览及行动号召质量检查。",
+  "homepage": "https://superai.fan/plugins/mobile-notif-copy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-notif-copy",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-transcript-diarizer",
+  "slug": "transcript-diarizer",
+  "name_en": "Meeting Transcript Diarizer & Cleaner",
+  "name_zh": "会议转写分轨与口语精修器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "transcript-cleaner",
+    "speaker-diarization",
+    "meeting-notes",
+    "action-items",
+    "glossary-normalize",
+    "会议转写",
+    "口语精修",
+    "说话人统计",
+    "打断分析",
+    "待办提取"
+  ],
+  "summary_en": "Clean and analyze diarized meeting transcripts with bilingual filler removal, stutter collapsing, glossary normalization, same-speaker utterance merging, talk-ratio and interruption stats, and timestamped action-item extraction.",
+  "summary_zh": "面向双语会议转写文本的口语精修与分析插件，支持中英文口头禅清理、术语表归一化、同说话人语句合并、发言占比与打断统计以及带时间戳的待办事项提取。",
+  "homepage": "https://superai.fan/plugins/transcript-diarizer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/transcript-diarizer",
+  "zero_trust_verified": true
+}

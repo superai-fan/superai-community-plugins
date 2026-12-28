@@ -1,0 +1,30 @@
+{
+  "id": "superai-figma-token-diff",
+  "slug": "figma-token-diff",
+  "name_en": "Design Token Version Diff & Migration Mapper",
+  "name_zh": "设计令牌版本差异与迁移映射器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "token-diff",
+    "dtcg",
+    "migration",
+    "codemod",
+    "令牌差异",
+    "迁移映射",
+    "版本审计"
+  ],
+  "summary_en": "Diff v1 vs v2 W3C DTCG design token trees, classify added, removed, renamed, changed, and type-changed tokens, compute SemVer impact, and emit CSS codemod migration maps.",
+  "summary_zh": "比对 v1 与 v2 W3C DTCG 设计令牌树，识别新增、移除、重命名、值变更与类型变更，估算 SemVer 影响等级并生成 CSS 变量迁移映射表。",
+  "homepage": "https://superai.fan/plugins/figma-token-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/figma-token-diff",
+  "zero_trust_verified": true
+}

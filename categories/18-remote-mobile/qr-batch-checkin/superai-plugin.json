@@ -1,0 +1,32 @@
+{
+  "id": "superai-qr-batch-checkin",
+  "slug": "qr-batch-checkin",
+  "name_en": "Offline Event-Ticket & Check-In Code Kit",
+  "name_zh": "离线活动签到码与防伪核销套件",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "check-in",
+    "tickets",
+    "hmac",
+    "offline-verify",
+    "svg-badge",
+    "anti-replay",
+    "活动签到",
+    "防伪核销",
+    "离线验票",
+    "电子票卡"
+  ],
+  "summary_en": "Generates HMAC-SHA256-signed offline event check-in codes with deterministic SVG ticket matrices, constant-time verification, duplicate-redemption detection, and printable zero-CDN HTML ticket sheets.",
+  "summary_zh": "使用调用方临时密钥签发 HMAC-SHA256 离线活动签到码与纯 SVG 票面矩阵，提供恒定时间验签、防重复核销及零外链可打印票卡页。",
+  "homepage": "https://superai.fan/plugins/qr-batch-checkin",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/qr-batch-checkin",
+  "zero_trust_verified": true
+}

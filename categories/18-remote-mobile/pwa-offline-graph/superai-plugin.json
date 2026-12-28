@@ -1,0 +1,32 @@
+{
+  "id": "superai-pwa-offline-graph",
+  "slug": "pwa-offline-graph",
+  "name_en": "Service-Worker Route Strategy Graph Auditor",
+  "name_zh": "PWA 离线缓存路由策略图审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "service-worker",
+    "pwa-cache",
+    "route-strategy",
+    "offline-graph",
+    "cache-leak",
+    "precache-budget",
+    "离线策略图",
+    "缓存路由审计",
+    "预缓存预算",
+    "PWA离线"
+  ],
+  "summary_en": "Validate declarative Service Worker route-to-strategy graphs for auth/mutation cache leaks, shadowed matchers, fallback gaps, and precache bloat budgets.",
+  "summary_zh": "校验声明式 Service Worker 路由缓存策略图，检测鉴权与写接口误缓存泄漏、规则遮蔽、兜底缺失及预缓存体积超额风险。",
+  "homepage": "https://superai.fan/plugins/pwa-offline-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/pwa-offline-graph",
+  "zero_trust_verified": true
+}

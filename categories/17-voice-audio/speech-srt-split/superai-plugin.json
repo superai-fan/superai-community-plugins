@@ -1,0 +1,32 @@
+{
+  "id": "superai-speech-srt-split",
+  "slug": "speech-srt-split",
+  "name_en": "Word-Timestamp JSON to SRT/VTT Compiler",
+  "name_zh": "词级时间戳转精排 SRT/VTT 字幕编译器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "word-timestamps",
+    "asr-to-srt",
+    "vtt-compiler",
+    "cue-breaker",
+    "caption-layout",
+    "词级时间戳",
+    "转写转字幕",
+    "智能分句",
+    "双行断句",
+    "字幕排版"
+  ],
+  "summary_en": "Compile word-level ASR timestamp JSON arrays into balanced, punctuation-aware SRT or WebVTT subtitles respecting max chars/line, max lines, CPS, pause gaps, and dangling-word rules.",
+  "summary_zh": "将 ASR 词级时间戳 JSON 编译为均衡、遵循标点与停顿边界的 SRT/WebVTT 字幕，控制每行字数、行数、CPS 阅读速度并避免行尾虚词孤悬。",
+  "homepage": "https://superai.fan/plugins/speech-srt-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/speech-srt-split",
+  "zero_trust_verified": true
+}

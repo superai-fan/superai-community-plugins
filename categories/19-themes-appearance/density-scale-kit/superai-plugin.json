@@ -1,0 +1,30 @@
+{
+  "id": "superai-density-scale-kit",
+  "slug": "density-scale-kit",
+  "name_en": "UI Compact/Cozy/Spacious Density Token Kit",
+  "name_zh": "界面紧凑舒适宽松密度令牌套件",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ui-density",
+    "design-tokens",
+    "spacing-scale",
+    "touch-target",
+    "css-variables",
+    "界面密度",
+    "间距体系",
+    "触控热区"
+  ],
+  "summary_en": "Compute harmonized control heights, padding, spacing gaps, font sizes, icon sizes, and table row heights across compact, cozy, spacious, and touch density modes with target-size audits.",
+  "summary_zh": "跨紧凑、舒适、宽松与触控四种界面密度模式生成协调的控件高度、内边距、间距、字号、图标尺寸与表格行高令牌，并校验 WCAG 点击热区达标情况。",
+  "homepage": "https://superai.fan/plugins/density-scale-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/density-scale-kit",
+  "zero_trust_verified": true
+}

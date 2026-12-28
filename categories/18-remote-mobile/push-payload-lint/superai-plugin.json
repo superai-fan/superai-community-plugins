@@ -1,0 +1,32 @@
+{
+  "id": "superai-push-payload-lint",
+  "slug": "push-payload-lint",
+  "name_en": "Mobile Push Payload Size & Compliance Linter",
+  "name_zh": "移动端推送载荷体积与规范检查器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "push-notification",
+    "apns",
+    "fcm",
+    "web-push",
+    "payload-size",
+    "localization-parity",
+    "推送校验",
+    "载荷体积",
+    "多语言检查",
+    "锁屏预览"
+  ],
+  "summary_en": "Validate APNs, FCM, and WebPush JSON payload byte limits, localization key parity, collapse-key/TTL sanity, lock-screen truncation previews, and badge/channel/PII hygiene.",
+  "summary_zh": "校验 APNs、FCM 与 WebPush 推送 JSON 字节上限、多语言占位符一致性、折叠键与 TTL 合理性，输出锁屏截断预览及角标/渠道/敏感字段审计。",
+  "homepage": "https://superai.fan/plugins/push-payload-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/push-payload-lint",
+  "zero_trust_verified": true
+}

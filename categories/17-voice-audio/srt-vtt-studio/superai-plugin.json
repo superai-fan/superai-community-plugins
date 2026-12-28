@@ -1,0 +1,30 @@
+{
+  "id": "superai-srt-vtt-studio",
+  "slug": "srt-vtt-studio",
+  "name_en": "SRT VTT Studio",
+  "name_zh": "SRT/WebVTT 字幕转换工坊",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "srt",
+    "vtt",
+    "webvtt",
+    "subtitle",
+    "bilingual",
+    "retime",
+    "字幕转换",
+    "双语字幕"
+  ],
+  "summary_en": "Bidirectional SRT, WebVTT, plain-text, and JSON subtitle converter with timestamp shifting/stretching, CJK-aware line-wrap optimization, and bilingual track merging.",
+  "summary_zh": "双向 SRT、WebVTT、纯文本与 JSON 字幕格式转换工具，支持时间轴平移/拉伸、中英宽字符自动换行优化及双语字幕轨合并。",
+  "homepage": "https://superai.fan/plugins/srt-vtt-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-vtt-studio",
+  "zero_trust_verified": true
+}

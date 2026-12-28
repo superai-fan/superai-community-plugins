@@ -1,0 +1,30 @@
+{
+  "id": "superai-font-pair-advisor",
+  "slug": "font-pair-advisor",
+  "name_en": "Typography Scale & Font Pairing Advisor",
+  "name_zh": "字体搭配与阅读节奏顾问",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "typography",
+    "font-pairing",
+    "modular-scale",
+    "cjk-latin",
+    "readability",
+    "字体搭配",
+    "排版字阶",
+    "阅读节奏"
+  ],
+  "summary_en": "Recommend CJK + Latin font stacks by tone, generate modular typography scales (Minor Third, Perfect Fourth, Golden Ratio), score line-height and CPL readability, and emit CSS variables.",
+  "summary_zh": "按风格推荐中英文双语字体栈，生成模块化字阶（小三度、纯四度、黄金比例等），评估行高与每行字符数（CPL）阅读节奏，并导出 CSS 变量令牌。",
+  "homepage": "https://superai.fan/plugins/font-pair-advisor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/font-pair-advisor",
+  "zero_trust_verified": true
+}

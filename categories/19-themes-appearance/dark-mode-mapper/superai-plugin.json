@@ -1,0 +1,30 @@
+{
+  "id": "superai-dark-mode-mapper",
+  "slug": "dark-mode-mapper",
+  "name_en": "Light-to-Dark Palette Elevation Mapper",
+  "name_zh": "浅色转深色与层级表面映射器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dark-mode",
+    "surface-elevation",
+    "wcag-contrast",
+    "theme-mapping",
+    "css-tokens",
+    "深色模式",
+    "表面层级",
+    "配色映射"
+  ],
+  "summary_en": "Map light UI color palettes into elevated dark surfaces (bg-0 to bg-4), preserving semantic hues while enforcing WCAG AA/AAA text and border contrast with CSS and JSON theme export.",
+  "summary_zh": "将浅色界面配色映射为多层深色表面（bg-0 至 bg-4），保留语义色相并自动强制满足 WCAG AA/AAA 文本与边框对比度，导出 CSS 与 JSON 主题令牌。",
+  "homepage": "https://superai.fan/plugins/dark-mode-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/dark-mode-mapper",
+  "zero_trust_verified": true
+}

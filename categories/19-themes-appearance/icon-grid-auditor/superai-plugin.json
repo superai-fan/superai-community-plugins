@@ -1,0 +1,30 @@
+{
+  "id": "superai-icon-grid-auditor",
+  "slug": "icon-grid-auditor",
+  "name_en": "SVG Icon Grid & Stroke Consistency Auditor",
+  "name_zh": "SVG 图标网格与描边一致性审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-icon",
+    "design-system",
+    "stroke-audit",
+    "viewbox",
+    "accessibility",
+    "图标规范",
+    "描边一致性",
+    "SVG审计"
+  ],
+  "summary_en": "Audit SVG icons using pure-stdlib XML parsing for viewBox grid alignment, uniform stroke-width/linecap/linejoin, path complexity, hardcoded fills vs currentColor, and title/aria-hidden accessibility.",
+  "summary_zh": "基于纯标准库 XML 解析审计 SVG 图标的 viewBox 网格对齐、描边粗细与端点一致性、路径复杂度、硬编码颜色与 currentColor 规范及无障碍 title/aria-hidden 标注。",
+  "homepage": "https://superai.fan/plugins/icon-grid-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/icon-grid-auditor",
+  "zero_trust_verified": true
+}

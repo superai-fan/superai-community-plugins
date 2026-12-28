@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-bundle-sync",
+  "slug": "offline-bundle-sync",
+  "name_en": "Air-Gapped Delta Bundle Sync Kit",
+  "name_zh": "离线差分同步包与校验套件",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "offline-sync",
+    "air-gapped",
+    "sha256-manifest",
+    "delta-plan",
+    "conflict-detection",
+    "bandwidth-estimator",
+    "离线同步",
+    "差分打包",
+    "冲突检测",
+    "传输估算"
+  ],
+  "summary_en": "Build SHA-256 tree manifests, compute delta sync plans with 3-way conflict detection, verify bundle checksums safely, and estimate air-gapped transfer times.",
+  "summary_zh": "生成 SHA-256 目录树清单，计算差分同步计划并执行三方冲突检测，安全校验离线包摘要并估算跨介质传输耗时。",
+  "homepage": "https://superai.fan/plugins/offline-bundle-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-bundle-sync",
+  "zero_trust_verified": true
+}

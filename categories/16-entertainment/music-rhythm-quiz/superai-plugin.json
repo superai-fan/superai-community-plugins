@@ -1,0 +1,32 @@
+{
+  "id": "superai-music-rhythm-quiz",
+  "slug": "music-rhythm-quiz",
+  "name_en": "Ear-Training Interval & Scale Quiz Engine",
+  "name_zh": "乐理音程和弦与音阶刷题引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "music-theory",
+    "ear-training",
+    "intervals",
+    "scales",
+    "quiz-engine",
+    "adaptive-learning",
+    "乐理刷题",
+    "音程辨识",
+    "音阶调式",
+    "视唱练耳"
+  ],
+  "summary_en": "Pure-Python music-theory quiz engine: generates seeded questions covering intervals, chord qualities, scales/modes, and key signatures, grades answers with rich theory explanations, and computes adaptive weak-spot study summaries.",
+  "summary_zh": "纯 Python 乐理音程和弦与音阶刷题引擎，支持可复现的音程、和弦性质、音阶调式与调号题目生成、带音名/半音解析的判题反馈以及薄弱点自适应汇总。",
+  "homepage": "https://superai.fan/plugins/music-rhythm-quiz",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/music-rhythm-quiz",
+  "zero_trust_verified": true
+}

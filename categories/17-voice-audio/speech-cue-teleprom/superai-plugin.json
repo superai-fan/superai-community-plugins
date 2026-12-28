@@ -1,0 +1,32 @@
+{
+  "id": "superai-speech-cue-teleprom",
+  "slug": "speech-cue-teleprom",
+  "name_en": "Teleprompter & Cue-Sheet Timing Studio",
+  "name_zh": "提词器节奏与口播分镜计时工坊",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "teleprompter",
+    "cue-sheet",
+    "script-pacing",
+    "voiceover-timing",
+    "slide-cues",
+    "提词器",
+    "口播节奏",
+    "分镜计时",
+    "演讲排练",
+    "语速分析"
+  ],
+  "summary_en": "Pure-Python timed teleprompter cue segmenter with bilingual WPM/CPM pacing, pause/emphasis/slide markers, runtime fit calculations, breath-length auditing, and zero-CDN standalone HTML teleprompter export.",
+  "summary_zh": "纯 Python 提词器与口播分镜计时工具，支持中英文 WPM/CPM 节奏计算、停顿/重音/幻灯片切换标记、目标时长拟合、长难句换气审计以及零 CDN 离线 HTML 提词器导出。",
+  "homepage": "https://superai.fan/plugins/speech-cue-teleprom",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/speech-cue-teleprom",
+  "zero_trust_verified": true
+}

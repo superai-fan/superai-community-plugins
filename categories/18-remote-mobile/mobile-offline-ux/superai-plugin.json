@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-offline-ux",
+  "slug": "mobile-offline-ux",
+  "name_en": "Offline Banner, Queue & Conflict UX Spec",
+  "name_zh": "移动端弱网断网状态与冲突交互规范审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "offline-ux",
+    "mobile-ux",
+    "pending-queue",
+    "conflict-copy",
+    "retry-affordance",
+    "readiness",
+    "弱网交互",
+    "断网提示",
+    "离线队列",
+    "冲突文案"
+  ],
+  "summary_en": "Audits declarative mobile screen specs for offline banners, cached reads, pending-sync queues, retry affordances, and conflict UX while generating bilingual copy packs and zero-CDN readiness boards.",
+  "summary_zh": "审计移动端页面规格中的断网横幅、缓存读取、待同步队列、手动重试与冲突提示完整性，生成双语交互文案包与零外链就绪度看板。",
+  "homepage": "https://superai.fan/plugins/mobile-offline-ux",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-offline-ux",
+  "zero_trust_verified": true
+}

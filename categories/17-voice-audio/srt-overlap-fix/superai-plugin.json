@@ -1,0 +1,32 @@
+{
+  "id": "superai-srt-overlap-fix",
+  "slug": "srt-overlap-fix",
+  "name_en": "Subtitle Timestamp Overlap & Gap Fixer",
+  "name_zh": "字幕时间轴重叠冲突与极短间隙自动修复器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "srt",
+    "webvtt",
+    "overlap-fix",
+    "gap-snap",
+    "timeline-repair",
+    "字幕修复",
+    "时间轴重叠",
+    "极短间隙",
+    "自动校时"
+  ],
+  "summary_en": "Pure-Python SRT/WebVTT timeline doctor that detects and repairs overlapping cues, snaps micro-gaps under thresholds, enforces minimum cue durations, and emits detailed repair diffs.",
+  "summary_zh": "纯 Python SRT/WebVTT 字幕时间轴修复器，自动检测并修复重叠冲突、吸附极短间隙、保底最小时长，并输出逐条修改差异清单。",
+  "homepage": "https://superai.fan/plugins/srt-overlap-fix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-overlap-fix",
+  "zero_trust_verified": true
+}

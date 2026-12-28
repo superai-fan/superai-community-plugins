@@ -1,0 +1,32 @@
+{
+  "id": "superai-srt-shift-stretch",
+  "slug": "srt-shift-stretch",
+  "name_en": "Two-Point Subtitle Drift Linear Calib",
+  "name_zh": "双锚点字幕偏移与帧率漂移线性校准器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "srt",
+    "webvtt",
+    "drift-fix",
+    "framerate",
+    "sync-calibration",
+    "字幕校时",
+    "帧率漂移",
+    "双锚点",
+    "线性回归"
+  ],
+  "summary_en": "Pure-Python SRT/WebVTT affine timing calibrator solving t' = a*t + b from two anchor cues or standard PAL/NTSC framerate ratios (23.976, 24, 25, 29.97 fps) across entire subtitle files.",
+  "summary_zh": "纯 Python 双锚点字幕线性校准器，根据两个对齐锚点或标准 PAL/NTSC 帧率比例求解 t' = a*t + b，一键修复整份 SRT/WebVTT 的偏移与累积漂移。",
+  "homepage": "https://superai.fan/plugins/srt-shift-stretch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-shift-stretch",
+  "zero_trust_verified": true
+}

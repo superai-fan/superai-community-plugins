@@ -1,0 +1,32 @@
+{
+  "id": "superai-nim-game-theory",
+  "slug": "nim-game-theory",
+  "name_en": "Nim, Sprague-Grundy & Impartial Game Lab",
+  "name_zh": "尼姆博弈与 SG 必胜策略数学工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "nim",
+    "sprague-grundy",
+    "game-theory",
+    "misere-nim",
+    "combinatorial-games",
+    "xor-strategy",
+    "尼姆博弈",
+    "SG函数",
+    "组合博弈论",
+    "必胜策略"
+  ],
+  "summary_en": "Computes Nim-sum XOR winning moves for normal and Misere Nim, Sprague-Grundy mex tables for subtraction/splitting games, and step-by-step optimal play explanations.",
+  "summary_zh": "纯标准库组合博弈论数学工坊，支持标准与反尼姆（Misere Nim）异或必胜着法计算、取子/分堆博弈 Sprague-Grundy 函数（mex）打表及最优对弈解析。",
+  "homepage": "https://superai.fan/plugins/nim-game-theory",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/nim-game-theory",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-origami-fold-sim",
+  "slug": "origami-fold-sim",
+  "name_en": "2D Paper-Fold Crease Pattern & Geometry Lab",
+  "name_zh": "折纸折痕几何与平折校验工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "origami",
+    "crease-pattern",
+    "kawasaki",
+    "maekawa",
+    "geometry",
+    "svg-diagram",
+    "折纸",
+    "折痕几何",
+    "平折校验",
+    "矢量图示"
+  ],
+  "summary_en": "Pure-Python origami crease-pattern geometry lab: checks interior vertex flat-foldability using Kawasaki's and Maekawa's theorems, generates classic bases (waterbomb, Miura-ori, pinwheel), and exports zero-CDN mountain/valley SVG diagrams.",
+  "summary_zh": "纯 Python 折纸折痕几何与平折校验工坊，支持基于川崎定理（Kawasaki）与前川定理（Maekawa）的内顶点平折性检查、经典折纸基础型生成，以及零 CDN 山线/谷线 SVG 图示导出。",
+  "homepage": "https://superai.fan/plugins/origami-fold-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/origami-fold-sim",
+  "zero_trust_verified": true
+}

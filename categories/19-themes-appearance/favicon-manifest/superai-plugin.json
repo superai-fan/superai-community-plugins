@@ -1,0 +1,30 @@
+{
+  "id": "superai-favicon-manifest",
+  "slug": "favicon-manifest",
+  "name_en": "Favicon, Meta-Theme & App-Icon Spec Auditor",
+  "name_zh": "网站图标与多端主题色清单审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "favicon",
+    "meta-theme-color",
+    "app-icon",
+    "maskable",
+    "dark-mode",
+    "网站图标",
+    "主题色清单",
+    "多端适配"
+  ],
+  "summary_en": "Audit HTML <head> favicon, apple-touch-icon, manifest, and light/dark meta theme-color tags, validate app-icon size and maskable safe-zone inventories, and emit compliant snippet templates.",
+  "summary_zh": "审计 HTML <head> 中的 favicon、apple-touch-icon、manifest 与浅深色 meta theme-color 标签，校验多端图标尺寸与 maskable 安全区并生成合规模板。",
+  "homepage": "https://superai.fan/plugins/favicon-manifest",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/favicon-manifest",
+  "zero_trust_verified": true
+}

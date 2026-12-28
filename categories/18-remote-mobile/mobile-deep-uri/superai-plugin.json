@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-deep-uri",
+  "slug": "mobile-deep-uri",
+  "name_en": "Mobile Deep-Link URI Template & Param QA",
+  "name_zh": "移动端深链 URI 模板与参数安全校验器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "uri-template",
+    "deep-link",
+    "param-validation",
+    "open-redirect",
+    "allowlist",
+    "mobile-routing",
+    "URI模板",
+    "深链校验",
+    "参数安全",
+    "防跳转劫持"
+  ],
+  "summary_en": "Parses and expands mobile deep-link URI templates, validates typed path and query parameters, enforces scheme/host allowlists, and detects open-redirect or injection risks.",
+  "summary_zh": "解析并展开移动端深链 URI 模板，校验路径与查询参数类型边界，强制协议与域名白名单并识别开放重定向与注入风险。",
+  "homepage": "https://superai.fan/plugins/mobile-deep-uri",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-deep-uri",
+  "zero_trust_verified": true
+}

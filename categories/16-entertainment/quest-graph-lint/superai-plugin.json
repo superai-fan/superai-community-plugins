@@ -1,0 +1,32 @@
+{
+  "id": "superai-quest-graph-lint",
+  "slug": "quest-graph-lint",
+  "name_en": "RPG Quest Dependency & Branching Linter",
+  "name_zh": "RPG 任务链依赖与多结局可达性审计器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rpg",
+    "quest-design",
+    "dag-linter",
+    "narrative-qa",
+    "soft-lock",
+    "mermaid",
+    "任务链",
+    "剧情分支",
+    "多结局可达性",
+    "游戏设计"
+  ],
+  "summary_en": "Validates RPG quest DAGs for circular prerequisites, missing references, unreachable endings, item soft-locks, and pacing balance with Mermaid graph export.",
+  "summary_zh": "审计 RPG 游戏任务依赖有向无环图（DAG），检测循环前置、缺失引用、不可达结局、道具软锁与奖励节奏失衡，并导出 Mermaid 任务流程图。",
+  "homepage": "https://superai.fan/plugins/quest-graph-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/quest-graph-lint",
+  "zero_trust_verified": true
+}

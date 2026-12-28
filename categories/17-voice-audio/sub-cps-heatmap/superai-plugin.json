@@ -1,0 +1,32 @@
+{
+  "id": "superai-sub-cps-heatmap",
+  "slug": "sub-cps-heatmap",
+  "name_en": "Subtitle Reading-Speed Heatmap & QA",
+  "name_zh": "字幕阅读速度分布热力与超速标红器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "cps",
+    "wpm",
+    "reading-speed",
+    "heatmap",
+    "svg",
+    "阅读速度",
+    "字幕热力图",
+    "超速标红",
+    "字幕质检"
+  ],
+  "summary_en": "Pure-Python SRT/WebVTT reading-speed auditor computing per-cue CPS and WPM, percentile distributions, fast-cue hotspot flags, and standalone zero-CDN SVG speed timeline heatmaps.",
+  "summary_zh": "纯 Python SRT/WebVTT 字幕阅读速度质检与热力图工具，计算逐条 CPS/WPM 与分位统计、标红超速条目，并渲染零依赖纯 SVG 速度时间轴热力图。",
+  "homepage": "https://superai.fan/plugins/sub-cps-heatmap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/sub-cps-heatmap",
+  "zero_trust_verified": true
+}

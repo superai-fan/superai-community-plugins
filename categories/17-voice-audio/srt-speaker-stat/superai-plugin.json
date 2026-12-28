@@ -1,0 +1,32 @@
+{
+  "id": "superai-srt-speaker-stat",
+  "slug": "srt-speaker-stat",
+  "name_en": "SRT/VTT Multi-Speaker Talk-Time Analytics",
+  "name_zh": "字幕多说话人发言时长与轮转分析器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "speaker-stats",
+    "talk-time",
+    "diarization",
+    "gini",
+    "podcast",
+    "说话人统计",
+    "发言占比",
+    "轮转分析",
+    "字幕质检"
+  ],
+  "summary_en": "Pure-Python SRT/WebVTT analytics extracting speaker turns, talk-time share, WPM speaking pace, transition matrices, rapid-switch counts, and Gini balance scores.",
+  "summary_zh": "纯 Python SRT/WebVTT 多说话人发言分析器，统计发言时长占比、语速 WPM、轮转切换矩阵、快速抢话次数与基尼均衡度指数。",
+  "homepage": "https://superai.fan/plugins/srt-speaker-stat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-speaker-stat",
+  "zero_trust_verified": true
+}

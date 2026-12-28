@@ -1,0 +1,32 @@
+{
+  "id": "superai-eyecare-warm-theme",
+  "slug": "eyecare-warm-theme",
+  "name_en": "EyeCare Warm Theme",
+  "name_zh": "护眼暖纸低蓝光主题",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eyecare",
+    "warm-paper",
+    "low-blue-light",
+    "sepia-theme",
+    "reading-comfort",
+    "护眼主题",
+    "暖纸配色",
+    "低蓝光",
+    "阅读模式",
+    "琥珀色阶"
+  ],
+  "summary_en": "Eye-care warm-paper low-blue-light theme preset generator featuring blue-light attenuation scoring, amber/sepia tonal ramps, CSS variables, and reading-comfort comparisons.",
+  "summary_zh": "护眼暖纸低蓝光主题预设生成器，提供蓝光衰减评分、琥珀与羊皮纸色阶计算、CSS 变量导出及阅读舒适度对比。",
+  "homepage": "https://superai.fan/plugins/eyecare-warm-theme",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/eyecare-warm-theme",
+  "zero_trust_verified": true
+}

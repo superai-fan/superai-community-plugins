@@ -1,0 +1,32 @@
+{
+  "id": "superai-logic-grid-forge",
+  "slug": "logic-grid-forge",
+  "name_en": "Einstein / Zebra Logic Grid Puzzle Studio",
+  "name_zh": "爱因斯坦逻辑网格谜题生成与求解工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "zebra-puzzle",
+    "einstein-riddle",
+    "logic-grid",
+    "constraint-solver",
+    "deduction",
+    "brain-teaser",
+    "爱因斯坦谜题",
+    "斑马谜题",
+    "逻辑网格",
+    "约束求解"
+  ],
+  "summary_en": "Pure-Python Einstein/Zebra logic grid puzzle studio: solves multi-attribute relational clues (same, different, at, left_of, adjacent) with constraint pruning and backtracking, verifies uniqueness, loads built-in presets, and renders ASCII tables.",
+  "summary_zh": "纯 Python 爱因斯坦/斑马逻辑网格谜题工坊，支持多属性关系线索（同行/互斥/定位置/左邻/相邻）剪枝回溯求解、唯一解校验、经典预设题库及 ASCII 表格渲染。",
+  "homepage": "https://superai.fan/plugins/logic-grid-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/logic-grid-forge",
+  "zero_trust_verified": true
+}

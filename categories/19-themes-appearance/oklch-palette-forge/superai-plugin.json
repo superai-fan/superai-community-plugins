@@ -1,0 +1,30 @@
+{
+  "id": "superai-oklch-palette-forge",
+  "slug": "oklch-palette-forge",
+  "name_en": "OKLCH Perceptual Palette & Scale Forge",
+  "name_zh": "OKLCH 感知均匀色阶工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oklch",
+    "palette",
+    "color-scale",
+    "wcag-contrast",
+    "design-tokens",
+    "色阶生成",
+    "感知均匀色彩",
+    "主题配色"
+  ],
+  "summary_en": "Convert sRGB, linear RGB, Oklab, and OKLCH colors with perceptual gamut mapping, generate 11-step 50-950 scales, audit WCAG contrast pairings, and export CSS or JSON design tokens.",
+  "summary_zh": "支持 sRGB、线性 RGB、Oklab 与 OKLCH 精确互转与色域映射，生成 11 阶（50–950）感知均匀色阶，审计 WCAG 对比度配对并导出 CSS/JSON 设计令牌。",
+  "homepage": "https://superai.fan/plugins/oklch-palette-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/oklch-palette-forge",
+  "zero_trust_verified": true
+}

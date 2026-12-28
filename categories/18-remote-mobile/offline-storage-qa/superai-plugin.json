@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-storage-qa",
+  "slug": "offline-storage-qa",
+  "name_en": "Client LocalStorage/IndexedDB Quota Planner",
+  "name_zh": "客户端离线存储配额与淘汰策略规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "indexeddb",
+    "localstorage",
+    "offline-quota",
+    "eviction-sim",
+    "lru-lfu",
+    "schema-migration",
+    "离线存储",
+    "配额规划",
+    "淘汰策略",
+    "迁移审计"
+  ],
+  "summary_en": "Plan browser and mobile offline store quotas, simulate LRU/LFU/TTL eviction hit rates, validate schema-version migration chains, and build quota-exceeded recovery plans.",
+  "summary_zh": "规划浏览器与移动端离线存储配额，仿真 LRU/LFU/TTL 淘汰命中率，校验 Schema 版本迁移链并生成超额恢复预案。",
+  "homepage": "https://superai.fan/plugins/offline-storage-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-storage-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-srt-merge-split",
+  "slug": "srt-merge-split",
+  "name_en": "Multi-Part Subtitle Splitter & Offset Joiner",
+  "name_zh": "多段字幕按时长拆分与无缝拼接器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle-split",
+    "subtitle-merge",
+    "srt-joiner",
+    "time-offset",
+    "reel-sync",
+    "字幕拆分",
+    "字幕拼接",
+    "时间轴平移",
+    "多段合成",
+    "分卷字幕"
+  ],
+  "summary_en": "Split SRT/VTT subtitle files by max reel duration or explicit chapter markers with optional timestamp rebasing, join multi-part reels with cumulative offsets, and shift full tracks precisely.",
+  "summary_zh": "支持按最大时长或指定章节标记拆分 SRT/VTT 字幕并可选重置时间轴起点，将多段分卷字幕按累计偏移无缝拼接，以及整体精确平移时间轴。",
+  "homepage": "https://superai.fan/plugins/srt-merge-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-merge-split",
+  "zero_trust_verified": true
+}

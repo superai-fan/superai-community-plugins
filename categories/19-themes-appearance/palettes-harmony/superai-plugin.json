@@ -1,0 +1,30 @@
+{
+  "id": "superai-palettes-harmony",
+  "slug": "palettes-harmony",
+  "name_en": "Color Wheel Harmony & Accent Pair Studio",
+  "name_zh": "色轮和谐配色与强调色搭配工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "color-harmony",
+    "color-wheel",
+    "oklch",
+    "accent-pair",
+    "wcag-contrast",
+    "和谐配色",
+    "强调色搭配",
+    "色轮方案"
+  ],
+  "summary_en": "Generate complementary, split-complementary, triadic, tetradic, analogous, and monochromatic brand schemes in OKLCH or HSL with semantic surface/accent roles and WCAG contrast verification.",
+  "summary_zh": "在 OKLCH 或 HSL 色彩空间生成互补、分裂互补、三色、四色、类似色与单色和谐配色方案，自动分配背景/强调色语义角色并校验 WCAG 对比度。",
+  "homepage": "https://superai.fan/plugins/palettes-harmony",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/palettes-harmony",
+  "zero_trust_verified": true
+}

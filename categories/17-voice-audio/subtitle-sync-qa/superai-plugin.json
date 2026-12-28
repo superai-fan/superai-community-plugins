@@ -1,0 +1,32 @@
+{
+  "id": "superai-subtitle-sync-qa",
+  "slug": "subtitle-sync-qa",
+  "name_en": "Multi-Language Subtitle Sync & Gap Auditor",
+  "name_zh": "多语种字幕同步偏移与缺口审计器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle-sync",
+    "multilang-qa",
+    "timing-drift",
+    "orphan-flash",
+    "srt-audit",
+    "多语种字幕",
+    "同步偏移",
+    "缺口检测",
+    "闪帧检查",
+    "字幕质检"
+  ],
+  "summary_en": "Audit multi-language SRT/VTT subtitle packs against a reference track for timestamp drift, linear offset/slope skew, missing or extra cues, orphan micro-flashes, and duration-ratio anomalies.",
+  "summary_zh": "对照参考轨审计多语种 SRT/VTT 字幕包的时间戳漂移、线性偏移斜率、漏译/多余字幕条目、超短闪帧以及时长比例异常。",
+  "homepage": "https://superai.fan/plugins/subtitle-sync-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/subtitle-sync-qa",
+  "zero_trust_verified": true
+}

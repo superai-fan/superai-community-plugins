@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-font-scale",
+  "slug": "mobile-font-scale",
+  "name_en": "iOS Dynamic Type & Android Font-Scale QA",
+  "name_zh": "移动端大字号缩放与防截断无障碍审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dynamic-type",
+    "font-scale",
+    "accessibility",
+    "text-clipping",
+    "mobile-a11y",
+    "cjk-wrap",
+    "大字号适配",
+    "防截断",
+    "字体缩放",
+    "无障碍审计"
+  ],
+  "summary_en": "Tests declarative mobile UI text-container specs across 1.0x to 2.0x iOS Dynamic Type and Android font scales, flagging clipping, fixed-height overflow, and non-scaling opt-outs with CJK-aware wrapping.",
+  "summary_zh": "在 1.0x 至 2.0x 动态字号下模拟中英文本换行并审计移动端 UI 文本框规格，识别截断、固定高度溢出与禁用缩放风险并给出弹性尺寸建议。",
+  "homepage": "https://superai.fan/plugins/mobile-font-scale",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-font-scale",
+  "zero_trust_verified": true
+}

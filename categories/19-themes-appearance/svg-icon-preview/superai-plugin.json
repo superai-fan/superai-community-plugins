@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-icon-preview",
+  "slug": "svg-icon-preview",
+  "name_en": "Icon Library Zero-JS Contact Sheet HTML",
+  "name_zh": "图标库零脚本预览目录页生成器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "icon-library",
+    "contact-sheet",
+    "svg-preview",
+    "zero-js",
+    "html-catalog",
+    "图标目录页",
+    "零脚本预览",
+    "SVG图库"
+  ],
+  "summary_en": "Compile named SVG icon libraries into crisp zero-CDN, zero-JS HTML contact sheets with light and dark surface rows, viewBox metadata, byte sizes, primitive counts, and stroke summaries.",
+  "summary_zh": "将 SVG 图标库编译为零外链、零脚本的 HTML 预览目录页，同步展示浅深色背景效果、viewBox 尺寸、字节大小、图元数量与描边摘要。",
+  "homepage": "https://superai.fan/plugins/svg-icon-preview",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-icon-preview",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-kanban-retro-game",
+  "slug": "kanban-retro-game",
+  "name_en": "Agile Sprint Retro & Icebreaker Game Host",
+  "name_zh": "敏捷迭代复盘与团队破冰活动主机",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retrospective",
+    "icebreaker",
+    "team-game",
+    "dot-voting",
+    "agile",
+    "facilitation",
+    "团队复盘",
+    "破冰游戏",
+    "点投票",
+    "敏捷活动"
+  ],
+  "summary_en": "Pure-Python agile retro and icebreaker host: deals seeded retro formats (Start/Stop/Continue, Sailboat, 4Ls, Mad/Sad/Glad) and team icebreakers, tallies budget-enforced dot votes, clusters sticky notes by theme, and exports action cards.",
+  "summary_zh": "纯 Python 敏捷迭代复盘与团队破冰活动主机，支持多种复盘框架与破冰问答抽取、带票数上限校验的点投票统计、便签关键词主题聚类及行动卡 Markdown/JSON 导出。",
+  "homepage": "https://superai.fan/plugins/kanban-retro-game",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/kanban-retro-game",
+  "zero_trust_verified": true
+}

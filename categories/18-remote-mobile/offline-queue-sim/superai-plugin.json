@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-queue-sim",
+  "slug": "offline-queue-sim",
+  "name_en": "Mobile Offline-First Sync Queue Simulator",
+  "name_zh": "移动端离线队列与冲突合并模拟器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "offline-first",
+    "sync-queue",
+    "vector-clock",
+    "conflict-merge",
+    "idempotency",
+    "backoff-drain",
+    "离线队列",
+    "冲突合并",
+    "向量时钟",
+    "重连排空"
+  ],
+  "summary_en": "Simulate mobile offline-first mutation queues with idempotency deduplication, optimistic state projection, vector-clock/LWW conflict merging, and exponential reconnect draining.",
+  "summary_zh": "模拟移动端离线写操作队列，支持幂等去重、乐观状态投影、向量时钟与 LWW 冲突合并以及指数退避重连排空分析。",
+  "homepage": "https://superai.fan/plugins/offline-queue-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-queue-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-perf-budget",
+  "slug": "mobile-perf-budget",
+  "name_en": "Mobile App Size, Cold-Start & Frame Budgeter",
+  "name_zh": "移动端包体冷启动与帧率预算器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-perf",
+    "app-size",
+    "cold-start",
+    "frame-budget",
+    "jank-audit",
+    "regression-gate",
+    "包体预算",
+    "冷启动分析",
+    "帧率审计",
+    "性能门禁"
+  ],
+  "summary_en": "Analyze mobile app module bundle sizes, cold-start span traces, and frame timings against 16.67ms/8.33ms budgets, flagging regressions against baselines.",
+  "summary_zh": "分析移动端应用模块包体构成、冷启动耗时跨度及帧耗时样本，对照 16.67ms/8.33ms 帧预算识别卡顿与基线回归。",
+  "homepage": "https://superai.fan/plugins/mobile-perf-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-perf-budget",
+  "zero_trust_verified": true
+}

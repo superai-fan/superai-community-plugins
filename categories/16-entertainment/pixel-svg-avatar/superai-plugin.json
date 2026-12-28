@@ -1,0 +1,32 @@
+{
+  "id": "superai-pixel-svg-avatar",
+  "slug": "pixel-svg-avatar",
+  "name_en": "Deterministic Identicon & Pixel Avatar Lab",
+  "name_zh": "确定性像素头像与几何图腾工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "identicon",
+    "pixel-art",
+    "avatar",
+    "svg-generator",
+    "wcag-contrast",
+    "deterministic",
+    "像素头像",
+    "几何图腾",
+    "矢量图生成",
+    "对比度校验"
+  ],
+  "summary_en": "Pure-Python deterministic avatar lab: generates hash-seeded 8x8/12x12/16x16 symmetric pixel avatars and geometric SVG identicons with WCAG contrast-checked palettes and zero-CDN gallery HTML exports.",
+  "summary_zh": "纯 Python 确定性像素头像与几何图腾工坊，支持基于哈希种子的 8x8/12x12/16x16 对称像素头像与几何 SVG 图腾生成、WCAG 配色对比度检查以及零 CDN 图库 HTML 导出。",
+  "homepage": "https://superai.fan/plugins/pixel-svg-avatar",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/pixel-svg-avatar",
+  "zero_trust_verified": true
+}

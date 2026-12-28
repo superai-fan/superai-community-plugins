@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/18-remote-mobile/`).
 
 - **Official Category ID**: `remote-mobile`
-- **Live Plugins in This Batch**: `25` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (25)
+## Included Plugins (50)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,3 +35,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`mobile-card-bridge`](./mobile-card-bridge/) | 移动端轻指令与审批卡片桥 / Mobile-First Command & Approval Bridge | `hybrid` | `MIT` | 构建零 CDN 移动端视口审批卡片（HTML/JSON），支持调用方临时密钥 HMAC-SHA256 TTL 令牌签名与常量时间验签，并 |
 | [`mobile-crash-group`](./mobile-crash-group/) | 移动端崩溃堆栈归一化与聚类器 / Mobile Stacktrace Normalizer & Crash Grouper | `cloud_mcp` | `MIT` | 对 iOS、Android 与 JS 崩溃堆栈进行地址偏移与行号归一化处理，生成稳定指纹聚类并输出按影响面排序的分诊摘要。 |
 | [`mobile-deep-qr`](./mobile-deep-qr/) | 多端下载与深链二维码落地卡片生成器 / App-Link Universal QR & Fallback Sheet | `cloud_mcp` | `MIT` | 生成零 CDN 内联 SVG 矩阵二维码的多端下载与深链落地卡片 HTML，校验通用链接回退完整性并导出 iOS/Android 域名关 |
+| [`mobile-deep-test`](./mobile-deep-test/) | 移动端路由正则匹配与边界测试器 / Cross-OS Route-Pattern Matcher & Fuzzer | `cloud_mcp` | `MIT` | 针对声明式移动端路由规则生成确定性边界测试 URL，识别优先级歧义、缺失参数、尾斜杠漂移及异常编码问题。 |
+| [`mobile-deep-uri`](./mobile-deep-uri/) | 移动端深链 URI 模板与参数安全校验器 / Mobile Deep-Link URI Template & Param QA | `cloud_mcp` | `MIT` | 解析并展开移动端深链 URI 模板，校验路径与查询参数类型边界，强制协议与域名白名单并识别开放重定向与注入风险。 |
+| [`mobile-font-scale`](./mobile-font-scale/) | 移动端大字号缩放与防截断无障碍审计器 / iOS Dynamic Type & Android Font-Scale QA | `cloud_mcp` | `MIT` | 在 1.0x 至 2.0x 动态字号下模拟中英文本换行并审计移动端 UI 文本框规格，识别截断、固定高度溢出与禁用缩放风险并给出弹性尺寸 |
+| [`mobile-form-kb`](./mobile-form-kb/) | 移动端软键盘类型与自动填充审计器 / Mobile Input Keyboard & Autofill Spec QA | `cloud_mcp` | `MIT` | 审计 HTML 与 JSON 移动端表单字段的 inputmode、enterkeyhint、autocomplete 与自动大写/纠错 |
+| [`mobile-grid-spec`](./mobile-grid-spec/) | 移动端自适应栅格与刘海安全区规格器 / iOS/Android Adaptive Layout & Safe-Inset | `cloud_mcp` | `MIT` | 计算手机、平板与折叠屏的响应式栅格列宽、折痕分栏与安全区预算，导出 CSS env() 变量及 iOS/Android 约束规格令牌与断 |
+| [`mobile-icon-sizes`](./mobile-icon-sizes/) | 多端应用图标分辨率与安全区清单器 / iOS/Android/PWA App-Icon Asset Matrix | `cloud_mcp` | `MIT` | 对照 iOS AppIcon、Android 自适应前背景与 PWA maskable 规范审计应用图标资源清单，检测缺漏尺寸、透明通道 |
+| [`mobile-notif-copy`](./mobile-notif-copy/) | 移动端推送标题截断与行动号召审计器 / iOS/Android Push Copy Truncation & CTA QA | `cloud_mcp` | `MIT` | 按中英文字符显示宽度审计 iOS 锁屏与 Android 通知栏下的推送标题、副标题、正文与按钮文案，提供截断预览及行动号召质量检查。 |
+| [`mobile-offline-ux`](./mobile-offline-ux/) | 移动端弱网断网状态与冲突交互规范审计器 / Offline Banner, Queue & Conflict UX Spec | `hybrid` | `MIT` | 审计移动端页面规格中的断网横幅、缓存读取、待同步队列、手动重试与冲突提示完整性，生成双语交互文案包与零外链就绪度看板。 |
+| [`mobile-perf-budget`](./mobile-perf-budget/) | 移动端包体冷启动与帧率预算器 / Mobile App Size, Cold-Start & Frame Budgeter | `cloud_mcp` | `MIT` | 分析移动端应用模块包体构成、冷启动耗时跨度及帧耗时样本，对照 16.67ms/8.33ms 帧预算识别卡顿与基线回归。 |
+| [`mobile-push-dedup`](./mobile-push-dedup/) | 多设备推送折叠键与重复提醒抑制模拟器 / Cross-Device Push Collapse & Dedup Sim | `cloud_mcp` | `MIT` | 仿真多设备推送扇出流程，验证折叠键覆盖合并、已读消息抑制、免打扰延迟及活跃设备优先策略的降噪效果与节省比例。 |
+| [`mobile-pwa-monitor`](./mobile-pwa-monitor/) | 移动端 PWA 状态监控生成器 / Mobile PWA Monitor | `local_bridge` | `MIT` | 100% 自包含移动端 PWA manifest JSON 生成器、离线 Service Worker 缓存策略蓝图、响应式状态卡片 H |
+| [`mobile-release-qa`](./mobile-release-qa/) | 移动端发版清单与上架前门禁校验器 / Mobile Binary Release Gate & Checklist | `cloud_mcp` | `MIT` | 校验 iOS/Android 声明式发版清单中的构建号递增、最小 SDK 门槛、隐私声明、包体上限、多语言更新日志一致性与灰度比例，输出 |
+| [`offline-blob-sync`](./offline-blob-sync/) | 内容寻址分块去重与断点续传规划器 / Content-Addressed Chunk Sync & Dedup Lab | `hybrid` | `MIT` | 构建定长与滚动哈希内容寻址分块清单，计算跨文件去重率与存储节省，规划断点续传差分批次并校验重组完整性。 |
+| [`offline-bundle-sync`](./offline-bundle-sync/) | 离线差分同步包与校验套件 / Air-Gapped Delta Bundle Sync Kit | `local_bridge` | `MIT` | 生成 SHA-256 目录树清单，计算差分同步计划并执行三方冲突检测，安全校验离线包摘要并估算跨介质传输耗时。 |
+| [`offline-cache-lru`](./offline-cache-lru/) | 移动端离线缓存淘汰策略命中率模拟器 / Mobile LRU/LFU/S3-FIFO Cache Simulator | `hybrid` | `MIT` | 在字节容量上限下回放移动端访问轨迹，对比 LRU、LFU、FIFO 与 S3-FIFO 淘汰策略的命中率、字节命中率与容量拐点曲线。 |
+| [`offline-conflict`](./offline-conflict/) | 结构化 JSON 三路合并与冲突消解器 / Structured JSON Three-Way Merge & CRDT QA | `hybrid` | `MIT` | 执行确定性递归 JSON 三路合并并输出冲突路径报告，支持 G-Counter、OR-Set 与 LWW-Register CRDT 收 |
+| [`offline-queue-sim`](./offline-queue-sim/) | 移动端离线队列与冲突合并模拟器 / Mobile Offline-First Sync Queue Simulator | `hybrid` | `MIT` | 模拟移动端离线写操作队列，支持幂等去重、乐观状态投影、向量时钟与 LWW 冲突合并以及指数退避重连排空分析。 |
+| [`offline-schema-up`](./offline-schema-up/) | 离线客户端本地库版本迁移与回滚规划器 / Offline Client Schema Migration Planner | `hybrid` | `MIT` | 为离线移动端本地库规划最短路径多版本迁移步骤，检测破坏性删字段与缺少回滚步骤，支持样例记录迁移演练与结果校验。 |
+| [`offline-storage-qa`](./offline-storage-qa/) | 客户端离线存储配额与淘汰策略规划器 / Client LocalStorage/IndexedDB Quota Planner | `cloud_mcp` | `MIT` | 规划浏览器与移动端离线存储配额，仿真 LRU/LFU/TTL 淘汰命中率，校验 Schema 版本迁移链并生成超额恢复预案。 |
+| [`offline-sync-diff`](./offline-sync-diff/) | 端云状态快照差异与补丁对账引擎 / Client-Server State Snapshot Reconciler | `hybrid` | `MIT` | 计算端云 JSON 状态快照间的最小 RFC-6902 差分补丁，支持补丁安全应用与 SHA-256 后置校验，并提供三方合并与冲突检测 |
+| [`offline-sync-plan`](./offline-sync-plan/) | 移动离线增量水位与分批同步规划器 / Delta-Watermark & Batch Pagination Planner | `hybrid` | `MIT` | 规划移动端增量水位同步窗口，校验墓碑记录保留周期防止漏删，按弱网单包字节上限切分批次并生成断点恢复计划。 |
+| [`push-payload-lint`](./push-payload-lint/) | 移动端推送载荷体积与规范检查器 / Mobile Push Payload Size & Compliance Linter | `cloud_mcp` | `MIT` | 校验 APNs、FCM 与 WebPush 推送 JSON 字节上限、多语言占位符一致性、折叠键与 TTL 合理性，输出锁屏截断预览及角 |
+| [`pwa-manifest-audit`](./pwa-manifest-audit/) | PWA 清单与离线就绪审计器 / PWA Web Manifest & Offline Readiness Auditor | `cloud_mcp` | `MIT` | 校验 PWA manifest.webmanifest 字段、图标尺寸与用途矩阵、start_url/scope 一致性及可安装评分，并 |
+| [`pwa-offline-graph`](./pwa-offline-graph/) | PWA 离线缓存路由策略图审计器 / Service-Worker Route Strategy Graph Auditor | `cloud_mcp` | `MIT` | 校验声明式 Service Worker 路由缓存策略图，检测鉴权与写接口误缓存泄漏、规则遮蔽、兜底缺失及预缓存体积超额风险。 |
+| [`qr-batch-checkin`](./qr-batch-checkin/) | 离线活动签到码与防伪核销套件 / Offline Event-Ticket & Check-In Code Kit | `hybrid` | `MIT` | 使用调用方临时密钥签发 HMAC-SHA256 离线活动签到码与纯 SVG 票面矩阵，提供恒定时间验签、防重复核销及零外链可打印票卡页。 |

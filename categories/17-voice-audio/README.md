@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/17-voice-audio/`).
 
 - **Official Category ID**: `voice-audio`
-- **Live Plugins in This Batch**: `25` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (25)
+## Included Plugins (52)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,3 +35,30 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`podcast-rss-diff`](./podcast-rss-diff/) | 播客 RSS 订阅源版本差异与回归检测器 / Podcast Feed Snapshot Diff & Regression | `cloud_mcp` | `MIT` | 纯 Python 离线播客 RSS 订阅源版本差异与回归检测器，识别新增/删除单集、GUID 变更、音频地址/时长异常及频道元数据回退。 |
 | [`podcast-rss-lint`](./podcast-rss-lint/) | 播客 RSS 订阅源与剧集质检器 / Podcast RSS & Episode Feed Auditor | `cloud_mcp` | `MIT` | 基于标准库 ElementTree 的离线播客 RSS XML 质检器，校验频道与 iTunes 元数据、剧集 GUID 唯一性、enc |
 | [`podcast-rss-merge`](./podcast-rss-merge/) | 多档播客订阅源聚合与去重质检器 / Multi-Show Podcast Feed Aggregator & QA | `cloud_mcp` | `MIT` | 纯 Python 离线多档播客 RSS XML 聚合与质检工具，支持按时间倒序合并、节目前缀标记、GUID 与音频链接去重、统计摘要及  |
+| [`podcast-rss-size`](./podcast-rss-size/) | 播客 RSS 体积上限与历史剧集裁剪规划器 / Podcast Feed Byte-Size & Episode Cap QA | `cloud_mcp` | `MIT` | 纯 Python 离线播客 RSS 体积审计与裁剪规划器，对照平台 512KB-1MB 限制检测字节超限、定位膨胀的 HTML 节目简介 |
+| [`podcast-rss-tags`](./podcast-rss-tags/) | 播客标准命名空间与节目分类标签审计器 / Apple/Spotify Podcast Namespace Tag QA | `cloud_mcp` | `MIT` | 纯 Python 离线播客 RSS 命名空间质检器，校验 Apple iTunes 与 Podcasting 2.0 规范标签（分类、分 |
+| [`podcast-sched-op`](./podcast-sched-op/) | 播客排期节奏与存稿缓冲规划器 / Podcast Publishing Cadence & Buffer Planner | `cloud_mcp` | `MIT` | 规划播客录制/剪辑/质检/发布全流程排期，支持周更/双周更/月更节奏计算存稿缓冲周数、节假日顺延影响以及制作管线瓶颈预警。 |
+| [`podcast-show-pack`](./podcast-show-pack/) | 播客节目单时间戳与摘要打包器 / Podcast Show Notes, Timestamps & SEO Pack | `cloud_mcp` | `MIT` | 纯 Python 播客节目单打包器，将转写稿与章节信息编译为 Markdown/HTML 节目单、规范时间戳索引、精彩金句摘录、SEO  |
+| [`speech-cue-teleprom`](./speech-cue-teleprom/) | 提词器节奏与口播分镜计时工坊 / Teleprompter & Cue-Sheet Timing Studio | `cloud_mcp` | `MIT` | 纯 Python 提词器与口播分镜计时工具，支持中英文 WPM/CPM 节奏计算、停顿/重音/幻灯片切换标记、目标时长拟合、长难句换气审 |
+| [`speech-filler-stat`](./speech-filler-stat/) | 口播赘词语速与表达清晰度评分器 / Speech Disfluency, Pace & Clarity Scorer | `cloud_mcp` | `MIT` | 分析中英文口播转写文本的口头禅密度、重复短语与结巴、WPM/CPM 语速波动、句式复杂度与清晰度评分，并支持多次排练对比追踪。 |
+| [`speech-script-pace`](./speech-script-pace/) | 口播脚本语速与提词分析器 / Speech Script Pace | `cloud_mcp` | `MIT` | 中英文口播与播客脚本节奏分析工具，支持 WPM/CPM 时长估算、气口停顿标记注入、数字读法与绕口令检查以及提词器分屏卡片切分。 |
+| [`speech-srt-split`](./speech-srt-split/) | 词级时间戳转精排 SRT/VTT 字幕编译器 / Word-Timestamp JSON to SRT/VTT Compiler | `cloud_mcp` | `MIT` | 将 ASR 词级时间戳 JSON 编译为均衡、遵循标点与停顿边界的 SRT/WebVTT 字幕，控制每行字数、行数、CPS 阅读速度并避 |
+| [`srt-merge-lines`](./srt-merge-lines/) | 碎裂短字幕智能合并与停顿平滑器 / Over-Fragmented Subtitle Cue Consolidator | `cloud_mcp` | `MIT` | 纯 Python 碎裂短字幕合并器，将同一句内过于零碎的高频短字幕智能合并为易读条目，严守最大时长、字数、CPS、停顿与说话人边界。 |
+| [`srt-merge-split`](./srt-merge-split/) | 多段字幕按时长拆分与无缝拼接器 / Multi-Part Subtitle Splitter & Offset Joiner | `cloud_mcp` | `MIT` | 支持按最大时长或指定章节标记拆分 SRT/VTT 字幕并可选重置时间轴起点，将多段分卷字幕按累计偏移无缝拼接，以及整体精确平移时间轴。 |
+| [`srt-overlap-fix`](./srt-overlap-fix/) | 字幕时间轴重叠冲突与极短间隙自动修复器 / Subtitle Timestamp Overlap & Gap Fixer | `cloud_mcp` | `MIT` | 纯 Python SRT/WebVTT 字幕时间轴修复器，自动检测并修复重叠冲突、吸附极短间隙、保底最小时长，并输出逐条修改差异清单。 |
+| [`srt-prof-format`](./srt-prof-format/) | 广播级字幕断行标点与双行平衡精修器 / Broadcast Caption Line-Break & Styling QA | `cloud_mcp` | `MIT` | 纯 Python 广播级字幕断行与样式质检器，支持拉丁文 42 字符/中文 16 字上限校验、下宽上窄金字塔双行平衡与悬空介词避让。 |
+| [`srt-profanity-qa`](./srt-profanity-qa/) | 广播字幕敏感词合规筛查与脱敏器 / Broadcast Subtitle Compliance & Masking | `cloud_mcp` | `MIT` | 纯 Python SRT/WebVTT 字幕合规筛查与脱敏器，支持基于用户自定义词表的精确/边界匹配、上下文摘录、分级报告及多种掩码替换 |
+| [`srt-shift-stretch`](./srt-shift-stretch/) | 双锚点字幕偏移与帧率漂移线性校准器 / Two-Point Subtitle Drift Linear Calib | `cloud_mcp` | `MIT` | 纯 Python 双锚点字幕线性校准器，根据两个对齐锚点或标准 PAL/NTSC 帧率比例求解 t' = a*t + b，一键修复整份  |
+| [`srt-speaker-stat`](./srt-speaker-stat/) | 字幕多说话人发言时长与轮转分析器 / SRT/VTT Multi-Speaker Talk-Time Analytics | `cloud_mcp` | `MIT` | 纯 Python SRT/WebVTT 多说话人发言分析器，统计发言时长占比、语速 WPM、轮转切换矩阵、快速抢话次数与基尼均衡度指数。 |
+| [`srt-vtt-studio`](./srt-vtt-studio/) | SRT/WebVTT 字幕转换工坊 / SRT VTT Studio | `cloud_mcp` | `MIT` | 双向 SRT、WebVTT、纯文本与 JSON 字幕格式转换工具，支持时间轴平移/拉伸、中英宽字符自动换行优化及双语字幕轨合并。 |
+| [`ssml-speech-craft`](./ssml-speech-craft/) | SSML 韵律与口播标注生成器 / SSML Prosody & Speech Script Builder | `cloud_mcp` | `MIT` | 安全 XML 转义的 SSML 语音合成标注工具，支持停顿、重音、语速/音高/音量韵律控制、say-as 读法、音素提示、中英文口播时长 |
+| [`sub-color-style`](./sub-color-style/) | 字幕配色描边与背景盒无障碍审计器 / Accessible Subtitle Styling & Contrast QA | `cloud_mcp` | `MIT` | 基于 WCAG 2.1 相对亮度对比度评估字幕文字、描边与半透明背景盒在明暗视频画面上的可读性，提供修复建议并导出 WebVTT ::c |
+| [`sub-cps-heatmap`](./sub-cps-heatmap/) | 字幕阅读速度分布热力与超速标红器 / Subtitle Reading-Speed Heatmap & QA | `cloud_mcp` | `MIT` | 纯 Python SRT/WebVTT 字幕阅读速度质检与热力图工具，计算逐条 CPS/WPM 与分位统计、标红超速条目，并渲染零依赖纯 |
+| [`sub-speaker-tag`](./sub-speaker-tag/) | 无障碍字幕说话人标注与音效提示质检器 / Subtitle Speaker-Label & Hearing-A11y QA | `cloud_mcp` | `MIT` | 纯 Python SDH/CC 无障碍字幕质检器，检测说话人标签一致性、音效提示格式（如 [music]）、斜体标签闭合以及双人对话短横 |
+| [`subtitle-lang-diff`](./subtitle-lang-diff/) | 双语字幕行数长度比与漏译质检器 / Bilingual Subtitle Line-Count & Ratio QA | `cloud_mcp` | `MIT` | 纯 Python 双语 SRT/WebVTT 字幕质检器，检测源语言与译文轨道的条数一致性、时间轴偏差、中英文长度比异常、漏译与标点对齐 |
+| [`subtitle-qa-checker`](./subtitle-qa-checker/) | 字幕质量审计与自动修复器 / Subtitle QA Checker | `cloud_mcp` | `MIT` | 字幕质量审计与修复工具，自动检测阅读速度 CPS 超标、时间轴重叠或负数、行宽与行数溢出、孤立短词及标点规范问题，提供综合评分与安全自动 |
+| [`subtitle-read-qa`](./subtitle-read-qa/) | 字幕阅读速度与智能断行精排器 / Subtitle CPS/WPM Readability & Line Breaker | `cloud_mcp` | `MIT` | 纯 Python SRT/VTT 字幕可读性质检与精排工具，支持 CPS/WPM 阅读速度检测、中英文等宽视觉行长、两行平衡度、镜头切换 |
+| [`subtitle-sync-qa`](./subtitle-sync-qa/) | 多语种字幕同步偏移与缺口审计器 / Multi-Language Subtitle Sync & Gap Auditor | `cloud_mcp` | `MIT` | 对照参考轨审计多语种 SRT/VTT 字幕包的时间戳漂移、线性偏移斜率、漏译/多余字幕条目、超短闪帧以及时长比例异常。 |
+| [`superai-voice-input`](./superai-voice-input/) | SuperAI 语音输入转写引擎 / SuperAI Voice Input | `hybrid` | `MIT` | 净室纯标准库音频检测、能量 VAD 语音切片、兼容 SenseVoice/Whisper 的本地与云端语音转写请求构建及 SRT/VTT |
+| [`superai-voice-tts`](./superai-voice-tts/) | SuperAI 语音朗读合成引擎 / SuperAI Voice TTS | `hybrid` | `MIT` | 净室双语长文本断句切分器、多音色预设路由、兼容标准接口的 TTS 合成请求构建及离线 WAV 提示音生成引擎。 |
+| [`transcript-diarizer`](./transcript-diarizer/) | 会议转写分轨与口语精修器 / Meeting Transcript Diarizer & Cleaner | `cloud_mcp` | `MIT` | 面向双语会议转写文本的口语精修与分析插件，支持中英文口头禅清理、术语表归一化、同说话人语句合并、发言占比与打断统计以及带时间戳的待办事项 |

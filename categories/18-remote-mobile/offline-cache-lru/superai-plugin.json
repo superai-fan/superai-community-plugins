@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-cache-lru",
+  "slug": "offline-cache-lru",
+  "name_en": "Mobile LRU/LFU/S3-FIFO Cache Simulator",
+  "name_zh": "移动端离线缓存淘汰策略命中率模拟器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lru-cache",
+    "lfu",
+    "s3-fifo",
+    "eviction-policy",
+    "hit-rate",
+    "offline-cache",
+    "缓存淘汰",
+    "命中率",
+    "容量规划",
+    "离线缓存"
+  ],
+  "summary_en": "Replays mobile access traces across LRU, LFU, FIFO, and S3-FIFO eviction policies under byte-size caps, computing hit rates, byte-hit ratios, capacity knee curves, and trace skew profiles.",
+  "summary_zh": "在字节容量上限下回放移动端访问轨迹，对比 LRU、LFU、FIFO 与 S3-FIFO 淘汰策略的命中率、字节命中率与容量拐点曲线。",
+  "homepage": "https://superai.fan/plugins/offline-cache-lru",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-cache-lru",
+  "zero_trust_verified": true
+}

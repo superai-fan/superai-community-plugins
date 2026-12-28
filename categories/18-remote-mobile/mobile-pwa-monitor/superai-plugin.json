@@ -1,0 +1,30 @@
+{
+  "id": "superai-mobile-pwa-monitor",
+  "slug": "mobile-pwa-monitor",
+  "name_en": "Mobile PWA Monitor",
+  "name_zh": "移动端 PWA 状态监控生成器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pwa",
+    "mobile",
+    "service-worker",
+    "manifest",
+    "monitoring",
+    "alerts",
+    "移动监控",
+    "状态卡片"
+  ],
+  "summary_en": "Self-contained mobile PWA manifest JSON builder, offline service-worker cache-policy blueprint generator, responsive status-card HTML renderer, and metric alert checker.",
+  "summary_zh": "100% 自包含移动端 PWA manifest JSON 生成器、离线 Service Worker 缓存策略蓝图、响应式状态卡片 HTML 渲染器及指标告警阈值检查器（零外部 CDN）。",
+  "homepage": "https://superai.fan/plugins/mobile-pwa-monitor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-pwa-monitor",
+  "zero_trust_verified": true
+}

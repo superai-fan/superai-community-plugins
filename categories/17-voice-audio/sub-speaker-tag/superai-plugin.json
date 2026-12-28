@@ -1,0 +1,32 @@
+{
+  "id": "superai-sub-speaker-tag",
+  "slug": "sub-speaker-tag",
+  "name_en": "Subtitle Speaker-Label & Hearing-A11y QA",
+  "name_zh": "无障碍字幕说话人标注与音效提示质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sdh",
+    "closed-captions",
+    "accessibility",
+    "speaker-tags",
+    "subtitle-qa",
+    "audio-cues",
+    "无障碍字幕",
+    "说话人标注",
+    "音效提示",
+    "字幕质检"
+  ],
+  "summary_en": "Pure-Python SDH/CC subtitle accessibility auditor checking [Speaker] label consistency, non-speech audio cues like [music], balanced italics tags, and multi-speaker turn dashes.",
+  "summary_zh": "纯 Python SDH/CC 无障碍字幕质检器，检测说话人标签一致性、音效提示格式（如 [music]）、斜体标签闭合以及双人对话短横线规范。",
+  "homepage": "https://superai.fan/plugins/sub-speaker-tag",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/sub-speaker-tag",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-pixel-game-forge",
+  "slug": "pixel-game-forge",
+  "name_en": "Pixel Game Forge",
+  "name_zh": "像素游戏与精灵工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pixel-art",
+    "sprite-generator",
+    "tilemap",
+    "game-loop",
+    "像素艺术",
+    "精灵生成",
+    "瓦片地图",
+    "游戏循环"
+  ],
+  "summary_en": "Procedural 2D pixel-art sprite and mini-tilemap generator with symmetry, palette ramps, ASCII previews, crisp-edges inline SVG export, and retro game loop spec builder.",
+  "summary_zh": "程序化 2D 像素精灵与迷你瓦片地图生成器，支持对称绘制、调色板梯度、ASCII 预览、高清像素内联 SVG 导出与复古游戏循环架构规范。",
+  "homepage": "https://superai.fan/plugins/pixel-game-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/pixel-game-forge",
+  "zero_trust_verified": true
+}

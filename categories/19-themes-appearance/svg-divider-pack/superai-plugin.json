@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-divider-pack",
+  "slug": "svg-divider-pack",
+  "name_en": "Geometric Section Divider SVG Pack",
+  "name_zh": "几何页面分割线纯 SVG 套装生成器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-divider",
+    "geometric",
+    "section-transition",
+    "css-mask",
+    "ui-pack",
+    "几何分割线",
+    "页面过渡",
+    "纯SVG套装",
+    "遮罩样式"
+  ],
+  "summary_en": "Generates deterministic geometric SVG section dividers (zigzag, scallop, bracket, chevron, slant_split, steps) with flip controls, bundle export, and zero-CDN CSS data-URI rules.",
+  "summary_zh": "生成确定性几何页面分割线纯 SVG 套装（锯齿、扇贝弧、括号、V 形折角、对角斜切、阶梯），支持翻转与自定义配色，并导出零 CDN 的 CSS data-URI 与遮罩规则。",
+  "homepage": "https://superai.fan/plugins/svg-divider-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-divider-pack",
+  "zero_trust_verified": true
+}

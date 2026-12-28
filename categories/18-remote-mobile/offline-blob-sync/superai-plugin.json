@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-blob-sync",
+  "slug": "offline-blob-sync",
+  "name_en": "Content-Addressed Chunk Sync & Dedup Lab",
+  "name_zh": "内容寻址分块去重与断点续传规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "content-addressed",
+    "chunk-sync",
+    "deduplication",
+    "resumable-transfer",
+    "sha256",
+    "offline-sync",
+    "分块同步",
+    "去重率",
+    "断点续传",
+    "内容寻址"
+  ],
+  "summary_en": "Builds fixed and rolling SHA-256 content-addressed chunk manifests, computes deduplication savings across blobs, plans resumable missing-chunk deltas, and verifies reassembled integrity.",
+  "summary_zh": "构建定长与滚动哈希内容寻址分块清单，计算跨文件去重率与存储节省，规划断点续传差分批次并校验重组完整性。",
+  "homepage": "https://superai.fan/plugins/offline-blob-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-blob-sync",
+  "zero_trust_verified": true
+}

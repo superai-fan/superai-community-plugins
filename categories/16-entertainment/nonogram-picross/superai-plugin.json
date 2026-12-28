@@ -1,0 +1,32 @@
+{
+  "id": "superai-nonogram-picross",
+  "slug": "nonogram-picross",
+  "name_en": "Nonogram / Picross Generator & Line Solver",
+  "name_zh": "数织逻辑画谜生成与求解工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "nonogram",
+    "picross",
+    "logic-puzzle",
+    "line-solver",
+    "constraint-propagation",
+    "svg-export",
+    "数织",
+    "逻辑画谜",
+    "唯一解校验",
+    "解谜工坊"
+  ],
+  "summary_en": "Pure-Python Nonogram/Picross studio: extracts row/column clues from binary grids, solves puzzles using line constraint propagation and backtracking, checks solution uniqueness, and exports zero-CDN SVG and ASCII sheets.",
+  "summary_zh": "纯 Python 数织（Nonogram/Picross）逻辑画谜工坊，支持从二值图形提取行列提示、行约束传播与回溯求解、唯一解校验，以及 ASCII 与零 CDN SVG 题面导出。",
+  "homepage": "https://superai.fan/plugins/nonogram-picross",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/nonogram-picross",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-release-qa",
+  "slug": "mobile-release-qa",
+  "name_en": "Mobile Binary Release Gate & Checklist",
+  "name_zh": "移动端发版清单与上架前门禁校验器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-release",
+    "app-store",
+    "release-gate",
+    "semver",
+    "changelog",
+    "rollout",
+    "移动端发版",
+    "上架门禁",
+    "版本号校验",
+    "灰度发布"
+  ],
+  "summary_en": "Validates declarative iOS and Android release manifests for monotonic build codes, SDK floors, privacy declarations, binary budgets, changelog parity, and staged rollout caps with go/no-go gates.",
+  "summary_zh": "校验 iOS/Android 声明式发版清单中的构建号递增、最小 SDK 门槛、隐私声明、包体上限、多语言更新日志一致性与灰度比例，输出上架放行门禁与签署清单。",
+  "homepage": "https://superai.fan/plugins/mobile-release-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-release-qa",
+  "zero_trust_verified": true
+}

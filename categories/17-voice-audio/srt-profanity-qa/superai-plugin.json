@@ -1,0 +1,32 @@
+{
+  "id": "superai-srt-profanity-qa",
+  "slug": "srt-profanity-qa",
+  "name_en": "Broadcast Subtitle Compliance & Masking",
+  "name_zh": "广播字幕敏感词合规筛查与脱敏器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "srt",
+    "webvtt",
+    "compliance",
+    "masking",
+    "term-audit",
+    "字幕合规",
+    "脱敏掩码",
+    "广播质检",
+    "自定义词表"
+  ],
+  "summary_en": "Pure-Python SRT/WebVTT broadcast compliance scanner that matches user-supplied term lists with word-boundary/substring rules, context snippets, severity stats, and configurable masking outputs.",
+  "summary_zh": "纯 Python SRT/WebVTT 字幕合规筛查与脱敏器，支持基于用户自定义词表的精确/边界匹配、上下文摘录、分级报告及多种掩码替换输出。",
+  "homepage": "https://superai.fan/plugins/srt-profanity-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-profanity-qa",
+  "zero_trust_verified": true
+}

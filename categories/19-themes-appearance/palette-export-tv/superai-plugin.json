@@ -1,0 +1,31 @@
+{
+  "id": "superai-palette-export-tv",
+  "slug": "palette-export-tv",
+  "name_en": "Color Palette Exporter CSS/JSON/ASE-Text",
+  "name_zh": "配色方案多格式编译器与语义映射器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "color-palette",
+    "token-export",
+    "css-vars",
+    "scss-map",
+    "tailwind-config",
+    "配色导出",
+    "色板编译",
+    "语义映射",
+    "设计令牌"
+  ],
+  "summary_en": "Compiles flat or nested hex color palettes into CSS variables, SCSS maps, DTCG JSON tokens, Tailwind-style configs, ASE-text swatch exchange specs, and Markdown tables with semantic mapping.",
+  "summary_zh": "将扁平或嵌套的十六进制配色方案一键编译为 CSS 变量、SCSS 映射、DTCG JSON 令牌、Tailwind 风格配置、ASE 文本色板表与 Markdown 文档，并支持亮度语义角色映射。",
+  "homepage": "https://superai.fan/plugins/palette-export-tv",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/palette-export-tv",
+  "zero_trust_verified": true
+}

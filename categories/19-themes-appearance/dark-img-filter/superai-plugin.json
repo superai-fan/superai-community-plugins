@@ -1,0 +1,30 @@
+{
+  "id": "superai-dark-img-filter",
+  "slug": "dark-img-filter",
+  "name_en": "Dark-Mode Media, Diagram & Invert CSS Helper",
+  "name_zh": "深色模式图片与图表适配滤镜助手",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dark-mode",
+    "css-filter",
+    "image-dimming",
+    "diagram-invert",
+    "accessibility",
+    "图片暗黑适配",
+    "滤镜参数",
+    "图表反色"
+  ],
+  "summary_en": "Compute adaptive brightness, contrast, saturation, and invert/hue-rotate CSS filters for photos, diagrams, charts, and logos in dark mode, with color simulation and scoped stylesheet export.",
+  "summary_zh": "为深色模式下的照片、插画、线框图、图表与徽标生成自适应 brightness/contrast/invert/hue-rotate CSS 滤镜规则，支持色彩变换模拟与双触发样式表导出。",
+  "homepage": "https://superai.fan/plugins/dark-img-filter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/dark-img-filter",
+  "zero_trust_verified": true
+}

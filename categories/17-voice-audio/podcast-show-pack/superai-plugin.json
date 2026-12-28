@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-show-pack",
+  "slug": "podcast-show-pack",
+  "name_en": "Podcast Show Notes, Timestamps & SEO Pack",
+  "name_zh": "播客节目单时间戳与摘要打包器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast-notes",
+    "timestamps-index",
+    "pull-quotes",
+    "seo-keywords",
+    "link-cards",
+    "播客节目单",
+    "时间戳索引",
+    "金句提取",
+    "摘要打包",
+    "SEO标签"
+  ],
+  "summary_en": "Compile podcast transcripts and chapters into Markdown/HTML show notes, normalized timestamp indexes, extractive pull-quotes, SEO keyword tags, and clean link cards using pure Python stdlib.",
+  "summary_zh": "纯 Python 播客节目单打包器，将转写稿与章节信息编译为 Markdown/HTML 节目单、规范时间戳索引、精彩金句摘录、SEO 关键词标签与安全链接卡片。",
+  "homepage": "https://superai.fan/plugins/podcast-show-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-show-pack",
+  "zero_trust_verified": true
+}

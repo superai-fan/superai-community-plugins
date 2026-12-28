@@ -1,0 +1,32 @@
+{
+  "id": "superai-minesweep-logic",
+  "slug": "minesweep-logic",
+  "name_en": "Solvable Minesweeper Board & Logic Solver",
+  "name_zh": "无猜扫雷棋盘生成与逻辑推理工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "minesweeper",
+    "logic-solver",
+    "no-guess",
+    "constraint-satisfaction",
+    "puzzle-game",
+    "svg-export",
+    "扫雷",
+    "无猜推理",
+    "逻辑解谜",
+    "棋盘生成"
+  ],
+  "summary_en": "Pure-Python Minesweeper logic lab: generates seeded boards with safe opening clicks, deduces safe cells and mines via single-cell and pairwise subset constraints (no guessing), checks solvability, and exports ASCII and zero-CDN SVG snapshots.",
+  "summary_zh": "纯 Python 无猜扫雷棋盘生成与逻辑推理工坊，支持首击安全随机布雷、单格与子集差分约束无猜推理、可解性校验，以及 ASCII 字符图与零 CDN SVG 棋盘快照导出。",
+  "homepage": "https://superai.fan/plugins/minesweep-logic",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/minesweep-logic",
+  "zero_trust_verified": true
+}

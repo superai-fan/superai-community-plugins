@@ -1,0 +1,32 @@
+{
+  "id": "superai-mono-minimal-theme",
+  "slug": "mono-minimal-theme",
+  "name_en": "Mono Minimal Theme",
+  "name_zh": "极简黑白主题包",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "theme",
+    "monochrome",
+    "minimal",
+    "design-tokens",
+    "wcag-contrast",
+    "css-variables",
+    "极简主题",
+    "黑白配色",
+    "高对比度",
+    "设计令牌"
+  ],
+  "summary_en": "High-contrast monochrome minimal design-token theme pack generating CSS custom properties, JSON tokens, WCAG contrast reports, and self-contained light/dark HTML previews.",
+  "summary_zh": "高对比度极简黑白设计令牌主题包，离线生成 CSS 变量、JSON 令牌、WCAG 对比度报告与无外部依赖的明暗双色 HTML 预览。",
+  "homepage": "https://superai.fan/plugins/mono-minimal-theme",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/mono-minimal-theme",
+  "zero_trust_verified": true
+}

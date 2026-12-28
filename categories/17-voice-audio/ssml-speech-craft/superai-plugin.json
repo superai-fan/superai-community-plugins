@@ -1,0 +1,32 @@
+{
+  "id": "superai-ssml-speech-craft",
+  "slug": "ssml-speech-craft",
+  "name_en": "SSML Prosody & Speech Script Builder",
+  "name_zh": "SSML 韵律与口播标注生成器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ssml-builder",
+    "tts-prosody",
+    "speech-script",
+    "voiceover-timing",
+    "ssml-validator",
+    "语音合成标注",
+    "韵律控制",
+    "口播稿",
+    "时长估算",
+    "SSML校验"
+  ],
+  "summary_en": "Safe XML-escaped SSML builder for TTS voiceovers supporting breaks, emphasis, prosody rate/pitch/volume, say-as, phoneme hints, bilingual speech duration estimation, and SSML validation.",
+  "summary_zh": "安全 XML 转义的 SSML 语音合成标注工具，支持停顿、重音、语速/音高/音量韵律控制、say-as 读法、音素提示、中英文口播时长估算以及 SSML 语法与属性校验。",
+  "homepage": "https://superai.fan/plugins/ssml-speech-craft",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/ssml-speech-craft",
+  "zero_trust_verified": true
+}

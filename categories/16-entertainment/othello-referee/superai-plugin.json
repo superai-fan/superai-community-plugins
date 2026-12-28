@@ -1,0 +1,32 @@
+{
+  "id": "superai-othello-referee",
+  "slug": "othello-referee",
+  "name_en": "Reversi / Othello Rules & Mobility Engine",
+  "name_zh": "黑白棋规则裁判与行动力评估引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "othello",
+    "reversi",
+    "board-game",
+    "referee",
+    "mobility",
+    "svg-board",
+    "黑白棋",
+    "翻转棋",
+    "规则裁判",
+    "行动力评估"
+  ],
+  "summary_en": "8x8 Othello/Reversi legal-move generator, disc-flip move referee, pass and game-over detector, corner/mobility positional evaluator, and zero-CDN ASCII/SVG renderer.",
+  "summary_zh": "纯标准库 8x8 黑白棋（翻转棋）合法着法生成器、落子翻子裁判、停手与终局判定器、角位与行动力估值引擎及零 CDN ASCII/SVG 棋盘渲染器。",
+  "homepage": "https://superai.fan/plugins/othello-referee",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/othello-referee",
+  "zero_trust_verified": true
+}

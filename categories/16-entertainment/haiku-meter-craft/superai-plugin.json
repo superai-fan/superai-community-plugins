@@ -1,0 +1,32 @@
+{
+  "id": "superai-haiku-meter-craft",
+  "slug": "haiku-meter-craft",
+  "name_en": "Haiku, Tanka & Poetic Rhythm Analyzer",
+  "name_zh": "俳句短歌与格律节奏分析工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "poetry",
+    "haiku",
+    "tanka",
+    "syllable-counter",
+    "meter",
+    "rhyme",
+    "俳句",
+    "短歌",
+    "格律分析",
+    "节奏工坊"
+  ],
+  "summary_en": "Pure-Python poetic meter and rhythm lab: estimates English syllables and CJK/kana mora, validates Haiku (5-7-5), Tanka (5-7-5-7-7), limerick, and couplet forms, detects rhyme schemes and kigo season words, and suggests edits.",
+  "summary_zh": "纯 Python 俳句短歌与格律节奏分析工坊，支持英文音节与中日文拍数估算、俳句 5-7-5/短歌 5-7-5-7-7/打油诗/对偶格律校验、押韵与季语识别以及改写建议。",
+  "homepage": "https://superai.fan/plugins/haiku-meter-craft",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/haiku-meter-craft",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-srt-merge-lines",
+  "slug": "srt-merge-lines",
+  "name_en": "Over-Fragmented Subtitle Cue Consolidator",
+  "name_zh": "碎裂短字幕智能合并与停顿平滑器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle",
+    "srt",
+    "webvtt",
+    "merge-cues",
+    "asr-cleanup",
+    "cps",
+    "碎裂字幕",
+    "智能合并",
+    "停顿平滑",
+    "可读性优化"
+  ],
+  "summary_en": "Pure-Python consolidator that merges overly short, rapid-fire ASR subtitle cues belonging to the same sentence while respecting max duration, max characters, CPS, gap, and speaker boundaries.",
+  "summary_zh": "纯 Python 碎裂短字幕合并器，将同一句内过于零碎的高频短字幕智能合并为易读条目，严守最大时长、字数、CPS、停顿与说话人边界。",
+  "homepage": "https://superai.fan/plugins/srt-merge-lines",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/srt-merge-lines",
+  "zero_trust_verified": true
+}

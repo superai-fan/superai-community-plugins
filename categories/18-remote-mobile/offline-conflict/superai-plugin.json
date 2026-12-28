@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-conflict",
+  "slug": "offline-conflict",
+  "name_en": "Structured JSON Three-Way Merge & CRDT QA",
+  "name_zh": "结构化 JSON 三路合并与冲突消解器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "three-way-merge",
+    "crdt",
+    "json-merge",
+    "conflict-resolution",
+    "lww-register",
+    "or-set",
+    "三路合并",
+    "冲突消解",
+    "CRDT校验",
+    "最终一致"
+  ],
+  "summary_en": "Perform deterministic recursive three-way JSON merges with conflict reports and verify convergence of G-Counter, OR-Set, and LWW-Register CRDT states.",
+  "summary_zh": "执行确定性递归 JSON 三路合并并输出冲突路径报告，支持 G-Counter、OR-Set 与 LWW-Register CRDT 收敛性验证。",
+  "homepage": "https://superai.fan/plugins/offline-conflict",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-conflict",
+  "zero_trust_verified": true
+}

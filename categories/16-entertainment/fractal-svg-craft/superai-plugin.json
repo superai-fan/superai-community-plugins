@@ -1,0 +1,32 @@
+{
+  "id": "superai-fractal-svg-craft",
+  "slug": "fractal-svg-craft",
+  "name_en": "L-System & Mathematical Fractal SVG Studio",
+  "name_zh": "L-系统与分形几何纯 SVG 艺术工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fractal",
+    "l-system",
+    "svg-art",
+    "turtle-graphics",
+    "generative-art",
+    "geometry",
+    "分形几何",
+    "L系统",
+    "生成艺术",
+    "矢量图工坊"
+  ],
+  "summary_en": "Pure-Python L-system fractal studio: expands Lindenmayer grammars (Koch, Dragon, Sierpinski, Hilbert, Tree, Fern) or custom rules, renders bounding-box-normalized standalone zero-CDN SVG via turtle geometry, and reports fractal stats.",
+  "summary_zh": "纯 Python L-系统与分形几何纯 SVG 艺术工坊，支持科赫雪花、龙曲线、谢尔宾斯基三角、希尔伯特曲线、分形树与自定义语法展开、海龟几何渲染零 CDN SVG 及段数统计。",
+  "homepage": "https://superai.fan/plugins/fractal-svg-craft",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/fractal-svg-craft",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-music-chord-studio",
+  "slug": "music-chord-studio",
+  "name_en": "Music Theory & Chord Progression Lab",
+  "name_zh": "乐理和弦进行与编曲工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "music-theory",
+    "chord",
+    "scale",
+    "transpose",
+    "abc-notation",
+    "voice-leading",
+    "乐理",
+    "和弦进行",
+    "转调",
+    "编曲工坊"
+  ],
+  "summary_en": "Pure-Python music theory studio: parses chord symbols, generates scales/modes and diatonic harmonies, transposes chord sheets enharmonically, scores voice leading, and exports event tracks and ABC notation.",
+  "summary_zh": "纯 Python 乐理与和弦进行工坊，支持和弦符号解析、音阶/调式与顺阶和弦生成、和弦谱等音转调、声部连接评分，以及 MIDI 事件轨与 ABC 简谱输出。",
+  "homepage": "https://superai.fan/plugins/music-chord-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/music-chord-studio",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-midnight-oled-theme",
+  "slug": "midnight-oled-theme",
+  "name_en": "Midnight OLED Theme",
+  "name_zh": "午夜真黑 OLED 主题",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oled",
+    "true-black",
+    "dark-theme",
+    "battery-saving",
+    "phosphor-accent",
+    "真黑主题",
+    "OLED省电",
+    "深色模式",
+    "荧光强调色",
+    "零眩光"
+  ],
+  "summary_en": "True-black OLED deep-night theme pack with zero-glare surface elevation ladder, phosphor accent variants, battery-saving dark-pixel ratio estimator, and CSS/JSON export.",
+  "summary_zh": "午夜真黑 OLED 主题包，内置零眩光层级灰阶、五种荧光强调色变体、暗像素比例与省电估算模型，并支持 CSS/JSON 导出。",
+  "homepage": "https://superai.fan/plugins/midnight-oled-theme",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/midnight-oled-theme",
+  "zero_trust_verified": true
+}

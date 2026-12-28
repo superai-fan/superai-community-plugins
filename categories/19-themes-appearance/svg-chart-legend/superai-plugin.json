@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-chart-legend",
+  "slug": "svg-chart-legend",
+  "name_en": "Accessible Chart Legend & Swatch SVG Kit",
+  "name_zh": "无障碍图表图例与色块组件纯 SVG 套件",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chart-legend",
+    "svg-kit",
+    "colorblind-safe",
+    "accessibility",
+    "swatch",
+    "图表图例",
+    "色盲友好",
+    "几何标记",
+    "无障碍组件"
+  ],
+  "summary_en": "Renders horizontal, vertical, and wrapped zero-CDN SVG and HTML chart legends pairing colorblind-safe palettes with distinct geometric markers (circle, square, triangle, diamond, dash).",
+  "summary_zh": "生成横向、纵向与自动折行的零 CDN 纯 SVG 及 HTML 图表图例组件，将色盲友好调色板与几何形状标记（圆/方/三角/菱形/虚线）结合，避免仅靠颜色区分数据系列。",
+  "homepage": "https://superai.fan/plugins/svg-chart-legend",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-chart-legend",
+  "zero_trust_verified": true
+}

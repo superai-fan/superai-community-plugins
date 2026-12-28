@@ -1,0 +1,30 @@
+{
+  "id": "superai-motion-curve-studio",
+  "slug": "motion-curve-studio",
+  "name_en": "UI Motion & Spring Easing Studio",
+  "name_zh": "UI 动效弹簧与贝塞尔曲线工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cubic-bezier",
+    "spring-physics",
+    "css-linear",
+    "motion-tokens",
+    "reduced-motion",
+    "动效曲线",
+    "弹簧物理",
+    "无障碍动效"
+  ],
+  "summary_en": "Sample cubic-bezier curves and solve analytical damped-spring physics (settling time, overshoot, damping ratio), then emit CSS linear(...), @keyframes, and prefers-reduced-motion tokens.",
+  "summary_zh": "精确求解三次贝塞尔曲线与阻尼弹簧物理方程（稳定时间、过冲百分比、阻尼比），并生成 CSS linear(...)、@keyframes 与 prefers-reduced-motion 动效令牌。",
+  "homepage": "https://superai.fan/plugins/motion-curve-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/motion-curve-studio",
+  "zero_trust_verified": true
+}

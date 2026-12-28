@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-sync-diff",
+  "slug": "offline-sync-diff",
+  "name_en": "Client-Server State Snapshot Reconciler",
+  "name_zh": "端云状态快照差异与补丁对账引擎",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-patch",
+    "rfc-6902",
+    "state-sync",
+    "snapshot-diff",
+    "reconciliation",
+    "offline-first",
+    "状态同步",
+    "快照差异",
+    "补丁对账",
+    "离线协同"
+  ],
+  "summary_en": "Computes minimal RFC-6902-style JSON Patch deltas between client and server state snapshots, applies patches safely with post-hash verification, and performs three-way conflict reconciliation.",
+  "summary_zh": "计算端云 JSON 状态快照间的最小 RFC-6902 差分补丁，支持补丁安全应用与 SHA-256 后置校验，并提供三方合并与冲突检测报告。",
+  "homepage": "https://superai.fan/plugins/offline-sync-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-sync-diff",
+  "zero_trust_verified": true
+}

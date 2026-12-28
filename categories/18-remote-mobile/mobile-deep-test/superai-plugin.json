@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-deep-test",
+  "slug": "mobile-deep-test",
+  "name_en": "Cross-OS Route-Pattern Matcher & Fuzzer",
+  "name_zh": "移动端路由正则匹配与边界测试器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "route-testing",
+    "deep-link-fuzz",
+    "pattern-matcher",
+    "precedence",
+    "encoding-edge",
+    "mobile-routing",
+    "路由测试",
+    "边界用例",
+    "优先级冲突",
+    "编码校验"
+  ],
+  "summary_en": "Test declarative mobile route patterns against deterministic edge-case URLs catching ambiguous precedence, missing params, trailing-slash drift, and invalid encodings.",
+  "summary_zh": "针对声明式移动端路由规则生成确定性边界测试 URL，识别优先级歧义、缺失参数、尾斜杠漂移及异常编码问题。",
+  "homepage": "https://superai.fan/plugins/mobile-deep-test",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-deep-test",
+  "zero_trust_verified": true
+}

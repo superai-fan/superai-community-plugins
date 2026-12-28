@@ -1,0 +1,32 @@
+{
+  "id": "superai-haiku-chain-renga",
+  "slug": "haiku-chain-renga",
+  "name_en": "Collaborative Linked-Verse & Acrostic Lab",
+  "name_zh": "联句藏头诗与格律接龙创作工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "renga",
+    "acrostic",
+    "linked-verse",
+    "poetry-game",
+    "haiku",
+    "anthology",
+    "联句接龙",
+    "藏头诗",
+    "格律校验",
+    "诗集导出"
+  ],
+  "summary_en": "Pure-Python collaborative poetry studio: validates alternating Renga linked-verse stanzas (5-7-5 / 7-7) and author turns, verifies acrostic head-letter/character alignment, and exports formatted anthologies in Markdown and zero-CDN HTML.",
+  "summary_zh": "纯 Python 联句藏头诗与格律接龙创作工坊，支持连歌 5-7-5 / 7-7 交替接龙校验、重复词规避与作者轮换检查、中英文藏头诗对齐校验及零 CDN 诗集 HTML/MD 导出。",
+  "homepage": "https://superai.fan/plugins/haiku-chain-renga",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/haiku-chain-renga",
+  "zero_trust_verified": true
+}

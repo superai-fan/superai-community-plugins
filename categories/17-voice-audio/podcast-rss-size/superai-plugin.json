@@ -1,0 +1,32 @@
+{
+  "id": "superai-podcast-rss-size",
+  "slug": "podcast-rss-size",
+  "name_en": "Podcast Feed Byte-Size & Episode Cap QA",
+  "name_zh": "播客 RSS 体积上限与历史剧集裁剪规划器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "podcast",
+    "rss",
+    "byte-budget",
+    "xml-size",
+    "archive-trim",
+    "show-notes",
+    "播客订阅源",
+    "体积上限",
+    "剧集裁剪",
+    "HTML瘦身"
+  ],
+  "summary_en": "Offline pure-Python podcast RSS XML byte-size auditor checking feeds against directory size limits (512KB-1MB), spotting bloated HTML show notes, and planning safe archive truncation.",
+  "summary_zh": "纯 Python 离线播客 RSS 体积审计与裁剪规划器，对照平台 512KB-1MB 限制检测字节超限、定位膨胀的 HTML 节目简介，并生成安全归档裁剪方案。",
+  "homepage": "https://superai.fan/plugins/podcast-rss-size",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/podcast-rss-size",
+  "zero_trust_verified": true
+}

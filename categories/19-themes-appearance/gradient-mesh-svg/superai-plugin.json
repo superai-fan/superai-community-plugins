@@ -1,0 +1,30 @@
+{
+  "id": "superai-gradient-mesh-svg",
+  "slug": "gradient-mesh-svg",
+  "name_en": "Perceptual OKLCH Gradient & SVG Mesh Studio",
+  "name_zh": "OKLCH 平滑渐变与 SVG 网格背景工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oklch-gradient",
+    "svg-mesh",
+    "wallpaper",
+    "css-gradient",
+    "contrast-scrim",
+    "平滑渐变",
+    "网格背景",
+    "色彩插值"
+  ],
+  "summary_en": "Generate banding-free multi-stop OKLCH gradients with sRGB fallback stops, soft radial-mesh SVG wallpapers, and WCAG contrast scrim recommendations for overlaid text.",
+  "summary_zh": "生成无色带的多阶 OKLCH 感知平滑渐变与 sRGB 回退色标、柔和径向网格 SVG 壁纸，并提供前景文字的 WCAG 对比度与遮罩层建议。",
+  "homepage": "https://superai.fan/plugins/gradient-mesh-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/gradient-mesh-svg",
+  "zero_trust_verified": true
+}

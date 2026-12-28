@@ -1,0 +1,32 @@
+{
+  "id": "superai-maze-dungeon-gen",
+  "slug": "maze-dungeon-gen",
+  "name_en": "Procedural Maze & Dungeon Map Forge",
+  "name_zh": "程序化迷宫与地牢地图工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "maze",
+    "dungeon",
+    "procedural-generation",
+    "bsp-tree",
+    "pathfinding",
+    "svg-map",
+    "迷宫生成",
+    "地牢地图",
+    "路径求解",
+    "程序化关卡"
+  ],
+  "summary_en": "Pure-Python procedural maze and dungeon forge: generates seeded recursive-backtracker/Prim mazes and BSP room-corridor dungeons, solves shortest paths with BFS, and exports ASCII and zero-CDN SVG maps.",
+  "summary_zh": "纯 Python 程序化迷宫与地牢地图工坊，支持可复现的回溯/Prim 迷宫与 BSP 房间走廊地牢生成、BFS 最短路径求解，以及 ASCII 字符图与零 CDN SVG 地图导出。",
+  "homepage": "https://superai.fan/plugins/maze-dungeon-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/maze-dungeon-gen",
+  "zero_trust_verified": true
+}

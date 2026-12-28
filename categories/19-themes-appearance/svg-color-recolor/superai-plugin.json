@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-color-recolor",
+  "slug": "svg-color-recolor",
+  "name_en": "Multi-Theme SVG Palette Swapper & Linter",
+  "name_zh": "多主题 SVG 配色批量映射与重着色器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-recolor",
+    "palette-swap",
+    "multi-theme",
+    "dark-mode",
+    "currentcolor",
+    "SVG重着色",
+    "配色映射",
+    "多主题图标",
+    "硬编码审计"
+  ],
+  "summary_en": "Safely parses XML SVG assets to extract colors, swap palettes via mapping tables, generate light/dark/mono/brand theme variants, and lint hardcoded color literals.",
+  "summary_zh": "安全解析 XML SVG 矢量资源并提取色值，支持通过映射表批量重着色、一键生成浅色/深色/单色/品牌四套主题变体，以及审计硬编码颜色以提升主题复用性。",
+  "homepage": "https://superai.fan/plugins/svg-color-recolor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-color-recolor",
+  "zero_trust_verified": true
+}

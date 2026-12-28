@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-sync-plan",
+  "slug": "offline-sync-plan",
+  "name_en": "Delta-Watermark & Batch Pagination Planner",
+  "name_zh": "移动离线增量水位与分批同步规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "delta-sync",
+    "watermark",
+    "tombstone",
+    "batch-pagination",
+    "resume-plan",
+    "offline-mobile",
+    "增量水位",
+    "墓碑过期",
+    "分批同步",
+    "断点恢复"
+  ],
+  "summary_en": "Plan mobile delta-sync watermark windows, verify tombstone retention TTL safety, size batches under cellular payload caps, and generate resume checkpoints.",
+  "summary_zh": "规划移动端增量水位同步窗口，校验墓碑记录保留周期防止漏删，按弱网单包字节上限切分批次并生成断点恢复计划。",
+  "homepage": "https://superai.fan/plugins/offline-sync-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-sync-plan",
+  "zero_trust_verified": true
+}

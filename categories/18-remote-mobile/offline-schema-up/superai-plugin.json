@@ -1,0 +1,32 @@
+{
+  "id": "superai-offline-schema-up",
+  "slug": "offline-schema-up",
+  "name_en": "Offline Client Schema Migration Planner",
+  "name_zh": "离线客户端本地库版本迁移与回滚规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "schema-migration",
+    "offline-storage",
+    "rollback",
+    "version-upgrade",
+    "data-integrity",
+    "local-db",
+    "本地库迁移",
+    "版本升级",
+    "回滚规划",
+    "离线存储"
+  ],
+  "summary_en": "Plans shortest-path multi-version schema migrations for offline mobile stores, flags destructive drops or missing rollbacks, simulates JSON record transforms, and verifies final hashes.",
+  "summary_zh": "为离线移动端本地库规划最短路径多版本迁移步骤，检测破坏性删字段与缺少回滚步骤，支持样例记录迁移演练与结果校验。",
+  "homepage": "https://superai.fan/plugins/offline-schema-up",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/offline-schema-up",
+  "zero_trust_verified": true
+}

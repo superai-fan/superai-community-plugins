@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-badge-forge",
+  "slug": "svg-badge-forge",
+  "name_en": "Shield-Style Status Badge SVG Generator",
+  "name_zh": "开源状态徽章纯 SVG 生成工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-badge",
+    "status-badge",
+    "shield-style",
+    "bilingual",
+    "wcag-contrast",
+    "状态徽章",
+    "SVG徽章",
+    "开源标识"
+  ],
+  "summary_en": "Generate crisp standalone flat, flat-square, and plastic SVG status badges with bilingual Latin/CJK text-width estimation, automatic WCAG contrast ink selection, and accessible <title> markup.",
+  "summary_zh": "生成 flat、flat-square 与 plastic 风格的独立纯 SVG 状态徽章，支持中英文双语宽度估算、自动 WCAG 对比度文字反色与无障碍 <title> 标注。",
+  "homepage": "https://superai.fan/plugins/svg-badge-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-badge-forge",
+  "zero_trust_verified": true
+}

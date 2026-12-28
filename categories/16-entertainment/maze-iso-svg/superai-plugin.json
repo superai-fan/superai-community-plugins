@@ -1,0 +1,32 @@
+{
+  "id": "superai-maze-iso-svg",
+  "slug": "maze-iso-svg",
+  "name_en": "Isometric Grid & Dungeon Room SVG Craft",
+  "name_zh": "等轴测网格与像素房间纯 SVG 绘制工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "isometric",
+    "svg-art",
+    "dungeon-map",
+    "pixel-room",
+    "level-design",
+    "procedural-gen",
+    "等轴测",
+    "SVG绘图",
+    "地牢地图",
+    "关卡设计"
+  ],
+  "summary_en": "Generates seeded 2.5D isometric dungeon room heightmaps, validates walkable floor connectivity, and renders shaded block scenes as standalone zero-CDN SVG and HTML.",
+  "summary_zh": "纯标准库确定性 2.5D 等轴测地牢房间高度图生成器，支持可行走连通性校验、多主题明暗三面体着色及零 CDN 独立 SVG/HTML 场景导出。",
+  "homepage": "https://superai.fan/plugins/maze-iso-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/maze-iso-svg",
+  "zero_trust_verified": true
+}

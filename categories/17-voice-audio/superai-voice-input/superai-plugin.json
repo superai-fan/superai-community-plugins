@@ -1,0 +1,31 @@
+{
+  "id": "superai-voice-input",
+  "slug": "superai-voice-input",
+  "name_en": "SuperAI Voice Input",
+  "name_zh": "SuperAI 语音输入转写引擎",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "voice",
+    "asr",
+    "sensevoice",
+    "whisper",
+    "vad",
+    "captions",
+    "语音输入",
+    "语音转文字",
+    "字幕生成"
+  ],
+  "summary_en": "Clean-room WAV audio inspector, energy-based VAD speech segmenter, SenseVoice/Whisper-compatible ASR request builder, and SRT/VTT caption formatter.",
+  "summary_zh": "净室纯标准库音频检测、能量 VAD 语音切片、兼容 SenseVoice/Whisper 的本地与云端语音转写请求构建及 SRT/VTT 字幕格式化引擎。",
+  "homepage": "https://superai.fan/plugins/superai-voice-input",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/superai-voice-input",
+  "zero_trust_verified": true
+}

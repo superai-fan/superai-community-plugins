@@ -1,0 +1,32 @@
+{
+  "id": "superai-mobile-form-kb",
+  "slug": "mobile-form-kb",
+  "name_en": "Mobile Input Keyboard & Autofill Spec QA",
+  "name_zh": "移动端软键盘类型与自动填充审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-forms",
+    "inputmode",
+    "autofill",
+    "enterkeyhint",
+    "soft-keyboard",
+    "touch-ux",
+    "软键盘适配",
+    "自动填充",
+    "表单审计",
+    "移动输入"
+  ],
+  "summary_en": "Audit HTML and JSON mobile form fields for optimal inputmode, enterkeyhint, autocomplete, autocapitalize, and autocorrect ergonomics, and emit patched input markup.",
+  "summary_zh": "审计 HTML 与 JSON 移动端表单字段的 inputmode、enterkeyhint、autocomplete 与自动大写/纠错属性，并生成优化后的输入控件代码。",
+  "homepage": "https://superai.fan/plugins/mobile-form-kb",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/mobile-form-kb",
+  "zero_trust_verified": true
+}

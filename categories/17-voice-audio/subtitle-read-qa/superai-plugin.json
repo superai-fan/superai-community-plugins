@@ -1,0 +1,32 @@
+{
+  "id": "superai-subtitle-read-qa",
+  "slug": "subtitle-read-qa",
+  "name_en": "Subtitle CPS/WPM Readability & Line Breaker",
+  "name_zh": "字幕阅读速度与智能断行精排器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "subtitle-qa",
+    "cps-wpm",
+    "line-breaker",
+    "shot-boundary",
+    "srt-vtt",
+    "字幕质检",
+    "阅读速度",
+    "智能断行",
+    "镜头对齐",
+    "双语排版"
+  ],
+  "summary_en": "Pure-Python SRT/VTT readability auditor checking CPS, WPM, CJK-aware line width, line balance, and shot-boundary clearance, plus semantic two-line rebalancing and shot-cut snapping.",
+  "summary_zh": "纯 Python SRT/VTT 字幕可读性质检与精排工具，支持 CPS/WPM 阅读速度检测、中英文等宽视觉行长、两行平衡度、镜头切换边界净空检查以及语义断行与镜头吸附。",
+  "homepage": "https://superai.fan/plugins/subtitle-read-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/subtitle-read-qa",
+  "zero_trust_verified": true
+}
