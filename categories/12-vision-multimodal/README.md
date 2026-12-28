@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/12-vision-multimodal/`).
 
 - **Official Category ID**: `vision-multimodal`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (52)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`pixel-grid-codec`](./pixel-grid-codec/) | 像素网格与精灵编解码工坊 / Pixel Grid & Sprite Codec | `cloud_mcp` | `MIT` | 纯 Python 像素画与位图图标网格编解码插件，支持 ASCII 网格转 SVG 精灵（可选行合并）、翻转旋转裁剪放大、RLE 游程压 |
 | [`sprite-atlas-pack`](./sprite-atlas-pack/) | 2D 精灵图集打包与坐标映射工具 / Sprite Atlas 2D Packer | `cloud_mcp` | `MIT` | 纯 Python 2D 矩形与精灵图集打包插件，支持 Shelf 与 MaxRects-lite 装箱算法、2 的幂次图集尺寸、边距防渗 |
 | [`svg-alluvial-flow`](./svg-alluvial-flow/) | SVG 多阶段冲击流向图 / SVG Alluvial Flow Diagram | `cloud_mcp` | `MIT` | 纯 Python 多阶段分类冲击流向图 SVG 生成插件，支持 3 列及以上阶段流转、排序贝塞尔丝带宽度、留存与流失率标注、路径追踪及明 |
+| [`svg-area-band`](./svg-area-band/) | SVG 预测不确定性扇形带图 / SVG Forecast Fan Chart | `cloud_mcp` | `MIT` | 纯 Python 预测不确定性扇形带图 SVG 生成插件，支持 P10/P25/P50/P75/P90 嵌套分位数色带、实际值折线叠加、 |
+| [`svg-bullet-gauge`](./svg-bullet-gauge/) | KPI 子弹图与仪表盘弧形刻度 SVG / KPI Bullet & Radial Gauge SVG | `cloud_mcp` | `MIT` | 纯 Python Stephen Few 风格 KPI 子弹图与半圆弧形仪表盘 SVG 生成插件，支持定性区间底带、实际进度条、目标标线 |
+| [`svg-calendar-heat`](./svg-calendar-heat/) | 活动日历热力图 SVG 生成器 / Calendar Activity Heatmap SVG | `cloud_mcp` | `MIT` | 纯 Python 活动日历热力图 SVG 生成插件（贡献网格风格），支持分位数/线性分档、连续活跃天数统计、周期对比、高峰周排行及无障碍 |
+| [`svg-candlestick`](./svg-candlestick/) | SVG K线蜡烛图 / SVG Candlestick Chart | `cloud_mcp` | `MIT` | 纯 Python 金融 OHLC K 线蜡烛图 SVG 生成插件，支持成交量副图、SMA/EMA 均线叠加、十字星与吞没形态识别、色盲友 |
+| [`svg-chart-forge`](./svg-chart-forge/) | 无障碍 SVG 图表工坊 / SVG Chart Forge | `cloud_mcp` | `MIT` | 纯 Python 无障碍 SVG 图表生成插件，支持柱状图、水平条形图、折线图、散点图、饼图/环形图与迷你趋势图，内置自动刻度、明暗主题 |
+| [`svg-chord-lite`](./svg-chord-lite/) | 桑基流向带与比例流图 SVG 生成器 / Sankey-Lite Flow Ribbon SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 轻量桑基图与比例流向带 SVG 生成插件，支持多阶段布局、平滑三次贝塞尔流带、节点流量守恒检测、小流量合并及无障碍明暗 |
+| [`svg-contour-grid`](./svg-contour-grid/) | 二维标量场等高线与高程带 SVG 生成器 / Scalar Field Contour Map SVG | `cloud_mcp` | `MIT` | 纯 Python 二维标量场等高线与高程带 SVG 生成插件（轻量 Marching Squares 插值），支持等值线段提取、极值峰谷 |
+| [`svg-dendrogram`](./svg-dendrogram/) | SVG 层次聚类树状图 / SVG Hierarchical Dendrogram | `cloud_mcp` | `MIT` | 纯 Python 凝聚式层次聚类（单连接/全连接/平均连接）与树状图 SVG 生成插件，支持切割高度分簇着色、共表型相关系数评估、距离刻 |
+| [`svg-diff-heatmap`](./svg-diff-heatmap/) | SVG 矩阵热力图与差异对比生成器 / SVG Matrix & Diff Heatmap Forge | `cloud_mcp` | `MIT` | 纯 Python 二维数值矩阵热力图与差异对比 SVG 生成插件，支持连续与发散配色方案、自适应反色标签、色标条、热点排行及归一化处理。 |
+| [`svg-dot-matrix`](./svg-dot-matrix/) | SVG 点阵与华夫饼图 / SVG Dot Matrix & Waffle | `cloud_mcp` | `MIT` | 纯 Python 无障碍 Wilkinson 点图、10×10 华夫饼图与象形网格 SVG 生成插件，采用最大余数法精确凑整 100 格 |
+| [`svg-ecdf-step`](./svg-ecdf-step/) | SVG 经验累积分布与 KS 对比图 / SVG ECDF & KS Comparison | `cloud_mcp` | `MIT` | 纯 Python 双样本经验累积分布阶梯图与 KS 距离对比 SVG 生成插件，支持 p50/p90/p99 十字参考线、最大差值连线标 |
+| [`svg-euler-venn`](./svg-euler-venn/) | SVG 比例韦恩与欧拉图 / SVG Euler & Venn Diagram | `cloud_mcp` | `MIT` | 纯 Python 比例 2 集合与 3 集合韦恩/欧拉重叠图 SVG 生成插件，支持精确分区计数与百分比、Jaccard 相似度、双圆面 |
+| [`svg-flame-graph`](./svg-flame-graph/) | SVG 火焰图与冰柱图 / SVG Flame Graph | `cloud_mcp` | `MIT` | 纯 Python 折叠调用栈火焰图与冰柱图 SVG 生成插件，支持宽度按采样占比缩放、深度/热力着色、关键词搜索高亮、热点函数统计与悬停 |
+| [`svg-flow-layout`](./svg-flow-layout/) | 分层有向图自动布局与 SVG 流程图 / Layered DAG Flow SVG Layout | `cloud_mcp` | `MIT` | 纯 Python 分层有向图自动布局插件（Sugiyama-lite），支持最长路径分层、重心法减少边交叉、横向/纵向箭头路由、环路检测 |
+| [`svg-gantt-compare`](./svg-gantt-compare/) | SVG 甘特图基线对比 / SVG Gantt Baseline Compare | `cloud_mcp` | `MIT` | 纯 Python 计划基线与实际进度对比甘特图 SVG 生成插件，支持延期差值计算、关键路径标识、里程碑菱形、进度健康度统计与明暗主题无 |
+| [`svg-gantt-deps`](./svg-gantt-deps/) | SVG 关键路径依赖网络图 / SVG PERT/CPM Network | `cloud_mcp` | `MIT` | 纯 Python PERT/CPM 关键路径依赖网络图 SVG 生成插件，支持正反向 ES/EF/LS/LF 与浮动时间求解、循环依赖检 |
+| [`svg-gantt-heat`](./svg-gantt-heat/) | SVG 资源负载热力甘特图 / SVG Resource Utilization Heatmap | `cloud_mcp` | `MIT` | 纯 Python 多团队资源利用率热力图与容量对比柱状图 SVG 生成插件，支持超载红框预警、容量基线、负载再平衡建议、明暗主题与无障碍 |
+| [`svg-hexbin-map`](./svg-hexbin-map/) | SVG 六边形热力分箱图 / SVG Hexbin Density Map | `cloud_mcp` | `MIT` | 纯 Python 平顶六边形密度分箱 SVG 生成插件，支持散点聚合计数/均值/求和、离散分位数色带、热点单元识别、GeoJSON 导出 |
+| [`svg-horizon-grid`](./svg-horizon-grid/) | SVG 高管 SLA 迷你面板墙 / SVG Executive Spark Panels | `cloud_mcp` | `MIT` | 纯 Python 多指标高管迷你面板墙 SVG 生成插件，支持 SLA 红区阈值带、异常点标记、健康度状态徽章、顶部汇总抬头与明暗主题无 |
+| [`svg-icicle-flame`](./svg-icicle-flame/) | SVG 冰柱层级空间分布图 / SVG Icicle Partition Explorer | `cloud_mcp` | `MIT` | 纯 Python 自顶向下冰柱层级分区图与磁盘/内存占比浏览 SVG 生成插件，支持宽度等比例映射、深度色阶、重型子树排行、最小占比裁剪 |
+| [`svg-icon-grid`](./svg-icon-grid/) | SVG 图标网格、徽章与几何头像工坊 / SVG Icon, Badge & Shield Forge | `cloud_mcp` | `MIT` | 纯 Python SVG 图标、状态徽章、哈希几何头像、环形进度条与图标网格生成插件，内置严格 XML 转义、ARIA 无障碍属性及静态 |
+| [`svg-icon-optimizer`](./svg-icon-optimizer/) | SVG 图标优化器 / SVG Icon Optimizer | `cloud_mcp` | `MIT` | 安全清洗并优化 SVG 图标：移除危险脚本节点、事件处理属性与外链引用，坐标舍入、规范化 viewBox、压缩空白字符并输出体积节省报告 |
+| [`svg-lollipop-dot`](./svg-lollipop-dot/) | SVG 棒棒糖与哑铃差值图 / SVG Lollipop & Cleveland Dot | `cloud_mcp` | `MIT` | 纯 Python 克利夫兰点图、棒棒糖排行与双群组哑铃差值图 SVG 生成插件，支持差值排序标注、最大差距识别、增减统计、明暗主题与无障 |
+| [`svg-lorenz-curve`](./svg-lorenz-curve/) | SVG 洛伦兹曲线与基尼系数 / SVG Lorenz Curve & Gini | `cloud_mcp` | `MIT` | 纯 Python 洛伦兹不平等曲线与基尼系数 SVG 生成插件，支持绝对平等对角线、基尼阴影面积、多群组叠加对比、胡佛指数、帕尔马比率与 |
+| [`svg-marimekko-gen`](./svg-marimekko-gen/) | 马赛克变宽堆叠图 SVG 生成器 / Marimekko Mosaic Chart SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 马赛克图/变宽堆叠柱状图 SVG 生成插件，支持列宽按总量比例分配、段内占比、皮尔逊独立性残差分析、小块文字抑制及无障 |
+| [`svg-matrix-plot`](./svg-matrix-plot/) | SVG 相关与混淆矩阵图 / SVG Matrix Plot | `cloud_mcp` | `MIT` | 纯 Python 相关性与混淆矩阵 SVG 生成插件，支持发散/顺序热力色阶、单元数值标注、对角线高亮框、精确率与召回率边际栏及明暗主题 |

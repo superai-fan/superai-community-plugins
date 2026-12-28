@@ -1,0 +1,30 @@
+{
+  "id": "superai-oauth-device-flow",
+  "slug": "oauth-device-flow",
+  "name_en": "OAuth Device Flow Simulator",
+  "name_zh": "OAuth 设备授权流模拟器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oauth-device-flow",
+    "rfc8628-validator",
+    "user-code-format",
+    "polling-simulator",
+    "slow-down-backoff",
+    "device-auth-grant",
+    "设备授权流",
+    "轮询退避仿真"
+  ],
+  "summary_en": "Offline RFC 8628 OAuth 2.0 Device Authorization Grant validator and polling simulator that generates high-readability user codes, validates polling intervals, models slow_down backoff and expiry, and audits configs.",
+  "summary_zh": "离线 RFC 8628 OAuth 2.0 设备授权流校验与轮询模拟器，支持生成易读用户码、校验轮询间隔、模拟 slow_down 退避与过期状态及安全配置审计。",
+  "homepage": "https://superai.fan/plugins/oauth-device-flow",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oauth-device-flow",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-link-doctor",
+  "slug": "md-link-doctor",
+  "name_en": "Markdown Internal Link & Anchor Doctor",
+  "name_zh": "Markdown 站内链接与锚点体检医生",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "link-checker",
+    "anchors",
+    "gfm-slug",
+    "alt-text",
+    "orphan-docs",
+    "链接体检",
+    "锚点校验",
+    "孤儿文档",
+    "图片描述"
+  ],
+  "summary_en": "Validate relative links, GFM heading slug anchors, duplicate IDs, image alt text, and orphan documents across multi-file Markdown documentation sets.",
+  "summary_zh": "体检多文件 Markdown 文档集中的相对路径链接、GFM 标题锚点、重复 ID、图片 alt 描述缺失与孤儿页面，并输出可执行的修复建议。",
+  "homepage": "https://superai.fan/plugins/md-link-doctor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-link-doctor",
+  "zero_trust_verified": true
+}

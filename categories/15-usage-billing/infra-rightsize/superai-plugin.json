@@ -1,0 +1,32 @@
+{
+  "id": "superai-infra-rightsize",
+  "slug": "infra-rightsize",
+  "name_en": "Compute CPU/RAM Utilization Right-Sizer",
+  "name_zh": "计算节点 CPU/内存利用率缩容推荐器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rightsizing",
+    "cpu-utilization",
+    "ram-utilization",
+    "instance-sku",
+    "cloud-savings",
+    "节点缩容",
+    "规格推荐",
+    "利用率分析",
+    "闲置算力",
+    "年化节省"
+  ],
+  "summary_en": "Analyzes p50, p95, and p99 CPU and memory utilization series against instance SKU catalogs to recommend safe right-sizing downgrades and quantify monthly and annual savings.",
+  "summary_zh": "分析计算节点的 P50/P95/P99 CPU 与内存利用率序列，匹配实例规格表并给出安全缩容/扩容建议与年化节省金额。",
+  "homepage": "https://superai.fan/plugins/infra-rightsize",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/infra-rightsize",
+  "zero_trust_verified": true
+}

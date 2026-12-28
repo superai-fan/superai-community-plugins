@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-link-ref-norm",
+  "slug": "md-link-ref-norm",
+  "name_en": "Inline vs Reference Markdown Link Tidier",
+  "name_zh": "Markdown 内联链接与文末引用互转整理器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "links",
+    "reference-links",
+    "tidier",
+    "deduplication",
+    "链接整理",
+    "引用式链接",
+    "去重",
+    "悬空引用",
+    "文档规范"
+  ],
+  "summary_en": "Converts between inline Markdown links and deduplicated reference-style link definitions while skipping code fences and auditing broken or duplicate labels.",
+  "summary_zh": "在 Markdown 内联链接与去重后的文末引用式链接之间双向互转（严格跳过代码块），并审计悬空标签、未用定义与重复引用。",
+  "homepage": "https://superai.fan/plugins/md-link-ref-norm",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-link-ref-norm",
+  "zero_trust_verified": true
+}

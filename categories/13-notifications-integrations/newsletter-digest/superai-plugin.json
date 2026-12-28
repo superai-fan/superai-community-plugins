@@ -1,0 +1,30 @@
+{
+  "id": "superai-newsletter-digest",
+  "slug": "newsletter-digest",
+  "name_en": "Multi-Topic Newsletter & Digest Assembler",
+  "name_zh": "多主题通讯简报与邮件排版组装器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "newsletter",
+    "digest",
+    "email-html",
+    "curation",
+    "通讯简报",
+    "邮件排版",
+    "阅读时长",
+    "多主题聚合"
+  ],
+  "summary_en": "Curate multi-topic articles into deduplicated, ranked bilingual digests with reading-time badges, inline-CSS zero-CDN email HTML, Markdown, and plain-text fallbacks using RFC 2606 links.",
+  "summary_zh": "将多主题文章去重排序并编排为双语通讯简报，自动计算阅读时长徽章，输出零外部 CDN 内联样式邮件 HTML、Markdown 与纯文本回退版本。",
+  "homepage": "https://superai.fan/plugins/newsletter-digest",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/newsletter-digest",
+  "zero_trust_verified": true
+}

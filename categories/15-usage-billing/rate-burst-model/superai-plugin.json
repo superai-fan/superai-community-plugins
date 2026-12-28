@@ -1,0 +1,32 @@
+{
+  "id": "superai-rate-burst-model",
+  "slug": "rate-burst-model",
+  "name_en": "Token-Bucket & Leaky-Bucket Burst Modeler",
+  "name_zh": "令牌桶与漏桶突发限流建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "token-bucket",
+    "leaky-bucket",
+    "sliding-window",
+    "rate-limiter",
+    "burst-headroom",
+    "令牌桶",
+    "漏桶限流",
+    "滑动窗口",
+    "突发流量",
+    "丢包率"
+  ],
+  "summary_en": "Simulates discrete-time token-bucket, leaky-bucket, and sliding-window rate limiters, reporting drop rates, p95 wait delays, queue utilization, and safe burst headroom sizing.",
+  "summary_zh": "离散时间仿真令牌桶、漏桶与滑动窗口限流器，输出丢弃率、P95 等待延时、队列水位以及安全突发容量配置建议。",
+  "homepage": "https://superai.fan/plugins/rate-burst-model",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/rate-burst-model",
+  "zero_trust_verified": true
+}

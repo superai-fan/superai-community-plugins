@@ -1,0 +1,32 @@
+{
+  "id": "superai-llm-context-cost",
+  "slug": "llm-context-cost",
+  "name_en": "Multi-Turn Chat Quadratic Token Cost Model",
+  "name_zh": "多轮长对话二次方 Token 成本建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multi-turn",
+    "quadratic-cost",
+    "sliding-window",
+    "context-compaction",
+    "prefix-cache",
+    "多轮对话",
+    "二次方成本",
+    "滑动窗口",
+    "摘要压缩",
+    "前缀缓存"
+  ],
+  "summary_en": "Simulates cumulative multi-turn conversation token growth and spend across full-history, sliding-window, summary-compaction, and prefix-cached strategies to quantify savings.",
+  "summary_zh": "仿真多轮长对话在全量历史、滑动窗口、摘要压缩与前缀缓存策略下的累计 Token 膨胀与费用，对比并量化省费空间。",
+  "homepage": "https://superai.fan/plugins/llm-context-cost",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/llm-context-cost",
+  "zero_trust_verified": true
+}

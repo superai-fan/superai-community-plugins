@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-footnotes-to-end",
+  "slug": "md-footnotes-to-end",
+  "name_en": "Inline Citation, Endnote & Bib Converter",
+  "name_zh": "内联引用尾注与参考文献格式互转器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "footnotes",
+    "endnotes",
+    "citations",
+    "bibliography",
+    "脚注转换",
+    "尾注",
+    "参考文献",
+    "IEEE",
+    "APA"
+  ],
+  "summary_en": "Converts between Markdown inline footnotes, numbered endnotes, and IEEE/APA-style bibliography lists while auditing orphaned or undefined references.",
+  "summary_zh": "在 Markdown 行内脚注、编号尾注及 IEEE/APA 风格参考文献列表之间互转，并审计悬空引用与未定义注脚。",
+  "homepage": "https://superai.fan/plugins/md-footnotes-to-end",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-footnotes-to-end",
+  "zero_trust_verified": true
+}

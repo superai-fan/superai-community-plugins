@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/11-identity-comms/`).
 
 - **Official Category ID**: `identity-comms`
-- **Live Plugins in This Batch**: `25` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (25)
+## Included Plugins (50)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,3 +35,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`email-warmup-plan`](./email-warmup-plan/) | 多ISP邮件预热爬坡规划器 / Email Warmup Ramp Planner | `cloud_mcp` | `MIT` | 离线多 ISP 与域名发件预热爬坡规划器，支持生成每日放量曲线、校验投诉率与退信率上限、触发暂停或回退门禁及预估达成目标量天数。 |
 | [`escalation-path-sim`](./escalation-path-sim/) | 值班升级路径与覆盖模拟 / On-Call Escalation Simulator | `cloud_mcp` | `MIT` | 值班升级树与 7x24 覆盖缺口模拟工具，支持多层排班、临时顶班覆盖、时区换算、单点风险小时统计、告警疲劳度评估与均衡轮换排班生成。 |
 | [`group-sync-audit`](./group-sync-audit/) | 企业群组同步与治理审计器 / Enterprise Group Sync Auditor | `cloud_mcp` | `MIT` | 企业群组与团队成员治理工具，检测循环嵌套群组、无主孤儿群组、过期访客账号与超大群组，并计算带安全熔断阈值的成员同步差异操作。 |
+| [`i18n-plural-lint`](./i18n-plural-lint/) | i18n 复数与 ICU 消息校验器 / i18n ICU & Plural Linter | `cloud_mcp` | `MIT` | CLDR 复数与 ICU-lite 消息格式校验器，支持变量、plural 与 select 分支解析，检测缺失 other 分支、跨语 |
+| [`ics-attendee-opt`](./ics-attendee-opt/) | 跨时区会议公平轮换优化器 / Meeting Timezone Fairness Optimizer | `cloud_mcp` | `MIT` | 离线跨时区周期会议公平性优化器，支持候选 UTC 时段痛苦值评分、最优单一时段搜索、避免长期熬夜的轮换排期生成及团队公平度审计。 |
+| [`ics-recurrence-exp`](./ics-recurrence-exp/) | RFC 5545 重复规则展开器 / RFC 5545 RRULE Expander | `cloud_mcp` | `MIT` | 纯标准库 RFC 5545 RRULE 重复规则解析校验与夏令时展开器，支持日/周/月/年频率、序数星期、指定日、次数与截止日及 EXD |
+| [`ldap-dn-parser`](./ldap-dn-parser/) | LDAP DN 与过滤器解析器 / LDAP DN & Filter Parser | `local_bridge` | `MIT` | 纯标准库 RFC 4514 LDAP DN 与 RFC 4515 搜索过滤器解析器，支持 DN 转义规范化、过滤器语法树校验、目录条目匹 |
+| [`meeting-rsvp-plan`](./meeting-rsvp-plan/) | 跨时区会议与法定人数规划 / Meeting Availability & Quorum | `cloud_mcp` | `MIT` | 跨时区多人空闲时段交集与 RSVP 法定人数规划工具，支持必需/可选参会人加权、工作时间舒适度评分、时区转换及候选会议时段排序推荐。 |
+| [`mfa-totp-verifier`](./mfa-totp-verifier/) | MFA HOTP/TOTP 验证器 / MFA HOTP & TOTP Verifier | `local_bridge` | `MIT` | 纯标准库 RFC 4226 HOTP 与 RFC 6238 TOTP 动态口令生成校验器，支持 otpauth URI 解析构建、时间偏 |
+| [`msg-template-i18n`](./msg-template-i18n/) | 多语言消息模板引擎 / Message Template i18n | `cloud_mcp` | `MIT` | 多语言通知与对话模板引擎，支持安全的变量插值、复数规则渲染、缺失键与占位符一致性检查以及回退语言解析。 |
+| [`newsletter-qa-kit`](./newsletter-qa-kit/) | HTML 邮件简报预检工具 / HTML Newsletter QA Kit | `cloud_mcp` | `MIT` | HTML 邮件简报发送前预检工具，校验纯文本兜底一致性、退订合规性、链接密度、图文比例、缺失 alt 属性、内联样式提示及常见反垃圾触发 |
+| [`notify-fanout-est`](./notify-fanout-est/) | 大规模通知扇出容量估算器 / Notification Fanout Estimator | `cloud_mcp` | `MIT` | 离线大规模通知扇出容量估算器，建模订阅分层、批处理分块、重试尖峰、队列积压耗时与工作池扩容规模，并支持多配置横向对比。 |
+| [`oauth-device-flow`](./oauth-device-flow/) | OAuth 设备授权流模拟器 / OAuth Device Flow Simulator | `local_bridge` | `MIT` | 离线 RFC 8628 OAuth 2.0 设备授权流校验与轮询模拟器，支持生成易读用户码、校验轮询间隔、模拟 slow_down 退避 |
+| [`oauth-jwt-inspector`](./oauth-jwt-inspector/) | OAuth JWT 离线审计器 / OAuth JWT Inspector | `cloud_mcp` | `MIT` | 离线 JWT 头部与载荷解析器，支持 base64url 解码、exp/nbf/iat/aud/iss 声明审计、基于标准库 hmac  |
+| [`oauth-pkce-kit`](./oauth-pkce-kit/) | OAuth 2.0 PKCE 与 State 工具包 / OAuth 2.0 PKCE & State Kit | `local_bridge` | `MIT` | 纯标准库 RFC 7636 OAuth 2.0 PKCE（S256）校验码生成与恒定时间验证器，支持 state 随机串熵值审计及授权请 |
+| [`oauth-saml-bridge`](./oauth-saml-bridge/) | SAML 转 OIDC 声明迁移规划器 / SAML-to-OIDC Migration Planner | `cloud_mcp` | `MIT` | 离线 SAML 到 OIDC 联邦声明迁移规划器，支持将旧版断言属性映射为标准 OIDC 声明、验证测试账号角色一致性、识别未映射缺口并 |
+| [`oauth-token-audit`](./oauth-token-audit/) | OAuth/OIDC 发现文档审计器 / OAuth Discovery Linter | `cloud_mcp` | `MIT` | 离线 OAuth 2.0 与 OIDC 发现文档审计器，校验必填字段、HTTPS 端点、发行方域名一致性、PKCE S256 支持、签名 |
+| [`oidc-claim-mapper`](./oidc-claim-mapper/) | OIDC/SAML 身份声明映射器 / OIDC & SAML Claim Mapper | `cloud_mcp` | `MIT` | 离线 OIDC/SAML 身份声明规范化与组到角色映射工具，支持发现文档校验、声明时间窗检查、租户与域名白名单裁决及 SSO 入网角色分 |
+| [`oidc-frontchan`](./oidc-frontchan/) | OIDC 动态客户端注册校验器 / OIDC Dynamic Client Linter | `cloud_mcp` | `MIT` | 离线 RFC 7591 OIDC 动态客户端注册元数据校验器，审计 redirect_uris 回调地址、客户端认证方式、jwks_ur |
+| [`omni-bot-notifier`](./omni-bot-notifier/) | 多渠道机器人通知构建器 / Omni Bot Notifier | `cloud_mcp` | `MIT` | 离线多渠道机器人通知载荷构建器，支持通用 Webhook、飞书、钉钉、企业微信与 Bot 格式、HMAC-SHA256 签名、安全 Ma |
+| [`oncall-cost-calc`](./oncall-cost-calc/) | 值班津贴与升级成本计算器 / On-Call Stipend Calculator | `cloud_mcp` | `MIT` | 值班津贴与告警升级成本核算工具，支持工作日/周末/节假日倍率、响应加班费计算、预算差异分析、方案对比及团队发放公平性统计。 |
+| [`oncall-shadow-plan`](./oncall-shadow-plan/) | 值班跟岗排班与晋级规划器 / On-Call Shadow Planner | `cloud_mcp` | `MIT` | 离线值班跟岗排班与新人上手规划器，支持主值班与跟岗配对、周负荷上限审计、阶段里程碑覆盖校验、独立值班晋级评估及 Markdown 报告导 |
+| [`org-raci-matrix`](./org-raci-matrix/) | 组织 RACI 权责矩阵分析器 / Org RACI Matrix Validator | `cloud_mcp` | `MIT` | RACI 权责矩阵校验与负载均衡工具，支持唯一负责人（A）与至少一位执行者（R）约束检查、过载瓶颈识别、版本差异对比、重平衡建议及 Ma |
+| [`pager-fatigue-calc`](./pager-fatigue-calc/) | 告警噪声与值班疲劳分析器 / Pager Fatigue & Noise Analyzer | `cloud_mcp` | `MIT` | 告警噪声与值班疲劳分析工具，统计重复风暴比例、可行动率、非工作时段打扰次数与抖动规则，量化降噪调优收益并输出静音/调阈值建议。 |
+| [`rfc5322-addr-qa`](./rfc5322-addr-qa/) | RFC 5322 邮件地址头审计器 / RFC 5322 Address Auditor | `cloud_mcp` | `MIT` | 离线纯标准库 RFC 5322/6532 邮件地址与显示名列表解析校验器，支持群组语法、引号本地名、Unicode/IDNA 检测、显示 |
+| [`role-access-review`](./role-access-review/) | 权限定期复核与认证规划器 / Role Access Review Planner | `cloud_mcp` | `MIT` | 离线 SOC2/ISO27001 定期权限复核活动规划器，支持识别闲置与高危授权、分配独立复核人、跟踪认证 SLA 进度、生成完成度仪表 |
+| [`roster-fairness-qa`](./roster-fairness-qa/) | 轮班与审校公平性审计器 / Roster Fairness Auditor | `cloud_mcp` | `MIT` | 值班、轮换与代码审校分配公平性审计工具，计算基尼系数与 Jain 公平指数、周末节假日均衡度、连续排班告警及最小调换优化建议。 |
+| [`saml-meta-audit`](./saml-meta-audit/) | SAML 2.0 元数据审计器 / SAML 2.0 Metadata Auditor | `cloud_mcp` | `MIT` | 离线 SAML 2.0 IdP/SP XML 元数据解析与安全审计工具，校验 entityID、ACS/SLO 绑定、HTTPS 端点、 |

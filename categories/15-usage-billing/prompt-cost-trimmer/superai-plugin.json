@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-cost-trimmer",
+  "slug": "prompt-cost-trimmer",
+  "name_en": "Prompt Token & Cost Optimizer",
+  "name_zh": "提示词压缩与成本优化器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-compression",
+    "token-optimizer",
+    "cost-reduction",
+    "schema-compaction",
+    "deduplication",
+    "提示词压缩",
+    "Token优化",
+    "降本增效",
+    "冗余检测",
+    "Schema精简"
+  ],
+  "summary_en": "Detects redundant whitespace, duplicated instructions, verbose JSON, and oversized tool schemas, then produces lossless or lossy compressed prompts with token and cost savings metrics.",
+  "summary_zh": "识别提示词中的冗余空白、重复指令、冗长 JSON 与臃肿工具 Schema，支持无损与有损压缩并输出 Token 与成本节省指标。",
+  "homepage": "https://superai.fan/plugins/prompt-cost-trimmer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/prompt-cost-trimmer",
+  "zero_trust_verified": true
+}

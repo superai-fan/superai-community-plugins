@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-dot-matrix",
+  "slug": "svg-dot-matrix",
+  "name_en": "SVG Dot Matrix & Waffle",
+  "name_zh": "SVG 点阵与华夫饼图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "waffle-chart",
+    "dot-plot",
+    "wilkinson-dots",
+    "pictogram-grid",
+    "华夫饼图SVG",
+    "点阵图",
+    "占比网格",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible Wilkinson dot-plot, 10x10 waffle chart, and pictogram grid SVG generator with largest-remainder rounding, legends, dark/light themes, and tooltip titles.",
+  "summary_zh": "纯 Python 无障碍 Wilkinson 点图、10×10 华夫饼图与象形网格 SVG 生成插件，采用最大余数法精确凑整 100 格，支持明暗主题、图例与悬停提示。",
+  "homepage": "https://superai.fan/plugins/svg-dot-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-dot-matrix",
+  "zero_trust_verified": true
+}

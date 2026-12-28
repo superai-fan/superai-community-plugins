@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-gloss-extract",
+  "slug": "md-gloss-extract",
+  "name_en": "Candidate Domain Term Extractor for Docs",
+  "name_zh": "技术文档高频专有术语自动提取器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "glossary",
+    "term-extraction",
+    "tfidf",
+    "nlp",
+    "markdown",
+    "术语提取",
+    "专有名词",
+    "高频词",
+    "词频统计",
+    "文档词表"
+  ],
+  "summary_en": "Extracts candidate domain phrases, CamelCase, kebab-case, acronyms, and CJK technical terms from Markdown docs using n-gram and TF-IDF scoring.",
+  "summary_zh": "基于 n-gram 与 TF-IDF 打分从 Markdown 文档中自动提取 CamelCase、短横线标识符、缩写与中文专有术语候选表，快速初始化项目术语库。",
+  "homepage": "https://superai.fan/plugins/md-gloss-extract",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-gloss-extract",
+  "zero_trust_verified": true
+}

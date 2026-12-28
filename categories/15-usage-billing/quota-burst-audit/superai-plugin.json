@@ -1,0 +1,32 @@
+{
+  "id": "superai-quota-burst-audit",
+  "slug": "quota-burst-audit",
+  "name_en": "API Over-Quota Spike & Attribution Auditor",
+  "name_zh": "API 超额突发消费与归因审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quota-breach",
+    "burst-audit",
+    "spike-attribution",
+    "retry-storm",
+    "rate-cap",
+    "超额突发",
+    "归因审计",
+    "重试风暴",
+    "限额建议",
+    "调用溯源"
+  ],
+  "summary_en": "Detects minute and hour API quota breach episodes, attributes excess spend to root-cause callers, routes, and retry storms, and recommends protective burst caps.",
+  "summary_zh": "检测分钟与小时级 API 配额超额突发事件，按调用方、路由与重试风暴进行根因归因，并生成防护性突发限流阈值建议。",
+  "homepage": "https://superai.fan/plugins/quota-burst-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/quota-burst-audit",
+  "zero_trust_verified": true
+}

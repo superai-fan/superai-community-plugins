@@ -1,0 +1,32 @@
+{
+  "id": "superai-note-md-sync",
+  "slug": "note-md-sync",
+  "name_en": "Note Markdown Sync",
+  "name_zh": "Markdown 笔记双向同步规划器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown-sync",
+    "frontmatter",
+    "wikilinks",
+    "sha256",
+    "three-way-merge",
+    "笔记同步",
+    "双向规划",
+    "双链规范化",
+    "冲突合并",
+    "知识库"
+  ],
+  "summary_en": "Two-way Markdown knowledge-base sync planner with Obsidian/Notion-style frontmatter parsing, SHA-256 content hashing, wiki-link normalization, and 3-way conflict resolution.",
+  "summary_zh": "Markdown 知识库双向同步规划器，支持 Obsidian/Notion 风格前置元数据解析、SHA-256 内容哈希、Wiki 双链规范化与三方冲突合并。",
+  "homepage": "https://superai.fan/plugins/note-md-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/note-md-sync",
+  "zero_trust_verified": true
+}

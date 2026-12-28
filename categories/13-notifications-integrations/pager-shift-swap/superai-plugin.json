@@ -1,0 +1,30 @@
+{
+  "id": "superai-pager-shift-swap",
+  "slug": "pager-shift-swap",
+  "name_en": "On-Call Shift Swap & Coverage Validator",
+  "name_zh": "值班换班冲突与连续值守合规校验器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "on-call",
+    "shift-swap",
+    "fatigue-guard",
+    "coverage-audit",
+    "值班换班",
+    "冲突校验",
+    "连续值守",
+    "排班合规"
+  ],
+  "summary_en": "Validates proposed on-call shift swaps offline against back-to-back fatigue caps, primary/secondary collisions, timezone sleep-hour rules, and uncovered schedule gaps.",
+  "summary_zh": "离线校验值班换班申请，拦截连续值守疲劳违规、主备班重叠冲突、跨时区睡眠时段不适配以及排班空窗缺口。",
+  "homepage": "https://superai.fan/plugins/pager-shift-swap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/pager-shift-swap",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-oauth-pkce-kit",
+  "slug": "oauth-pkce-kit",
+  "name_en": "OAuth 2.0 PKCE & State Kit",
+  "name_zh": "OAuth 2.0 PKCE 与 State 工具包",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oauth2",
+    "pkce",
+    "rfc7636",
+    "s256",
+    "state-nonce",
+    "授权校验",
+    "防重放",
+    "身份安全"
+  ],
+  "summary_en": "Pure-stdlib RFC 7636 OAuth 2.0 PKCE code_verifier/code_challenge (S256) generator and constant-time verifier, state nonce entropy auditor, and authorization URL security validator.",
+  "summary_zh": "纯标准库 RFC 7636 OAuth 2.0 PKCE（S256）校验码生成与恒定时间验证器，支持 state 随机串熵值审计及授权请求 URL 安全合规检查。",
+  "homepage": "https://superai.fan/plugins/oauth-pkce-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oauth-pkce-kit",
+  "zero_trust_verified": true
+}

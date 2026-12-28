@@ -1,0 +1,30 @@
+{
+  "id": "superai-notif-template-qa",
+  "slug": "notif-template-qa",
+  "name_en": "Bilingual Notification Template & Slot QA",
+  "name_zh": "双语通知模板槽位完整性与防截断校验器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "templates",
+    "bilingual",
+    "i18n",
+    "notifications",
+    "双语模板",
+    "槽位校验",
+    "防截断",
+    "安全渲染"
+  ],
+  "summary_en": "Audit bilingual EN/ZH notification templates for placeholder parity, missing fallback defaults, unsafe HTML tags, and channel length overflows, with safe escaped rendering simulations.",
+  "summary_zh": "审计中英文双语通知模板的变量槽位一致性、兜底默认值缺失、危险 HTML 标签与各渠道字数溢出风险，并支持安全转义渲染校验。",
+  "homepage": "https://superai.fan/plugins/notif-template-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/notif-template-qa",
+  "zero_trust_verified": true
+}

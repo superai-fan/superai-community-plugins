@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-euler-venn",
+  "slug": "svg-euler-venn",
+  "name_en": "SVG Euler & Venn Diagram",
+  "name_zh": "SVG 比例韦恩与欧拉图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "venn-diagram",
+    "euler-diagram",
+    "set-overlap",
+    "area-proportional",
+    "韦恩图SVG",
+    "欧拉图",
+    "集合交集分析",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python proportional 2-set and 3-set Venn/Euler overlap diagram SVG generator with exact region counts, percentages, Jaccard similarity, bisection geometry solver, and dark/light themes.",
+  "summary_zh": "纯 Python 比例 2 集合与 3 集合韦恩/欧拉重叠图 SVG 生成插件，支持精确分区计数与百分比、Jaccard 相似度、双圆面积比例二分求解与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-euler-venn",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-euler-venn",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-readability-qa",
+  "slug": "doc-readability-qa",
+  "name_en": "Bilingual Tech-Doc Readability & Style QA",
+  "name_zh": "中英技术文档可读性与风格质检器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "readability",
+    "flesch",
+    "style-qa",
+    "tech-docs",
+    "passive-voice",
+    "markdown-lint",
+    "可读性",
+    "技术文档",
+    "被动语态",
+    "风格质检"
+  ],
+  "summary_en": "Evaluate English and Chinese technical documentation with Flesch/FK readability grades, CJK sentence-length variance, passive-voice and jargon checks, unlabeled code fences, and heading balance.",
+  "summary_zh": "评估中英文技术文档的 Flesch/FK 可读性等级、中文句长方差、被动语态与行话密度，检测无语言标记代码块与标题跳级并输出改进建议。",
+  "homepage": "https://superai.fan/plugins/doc-readability-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-readability-qa",
+  "zero_trust_verified": true
+}

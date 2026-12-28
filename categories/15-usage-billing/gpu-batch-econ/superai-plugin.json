@@ -1,0 +1,31 @@
+{
+  "id": "superai-gpu-batch-econ",
+  "slug": "gpu-batch-econ",
+  "name_en": "Inference Concurrency vs Cost-Per-Token",
+  "name_zh": "推理并发批大小与百万 Token 成本曲线",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gpu-inference",
+    "batch-economics",
+    "cost-per-1m-tokens",
+    "tpot-latency",
+    "finops",
+    "推理并发",
+    "批大小成本",
+    "百万令牌成本",
+    "利用率测算"
+  ],
+  "summary_en": "Models GPU hourly spend, dynamic batch size, KV-cache memory pressure, TTFT/TPOT latency, and effective cost per 1M tokens across utilization regimes to find optimal SLA-safe concurrency.",
+  "summary_zh": "综合 GPU 小时单价、动态批大小、显存占用、首字与单字延迟及利用率区间，测算不同并发下的百万 Token 有效成本并求解最优档位。",
+  "homepage": "https://superai.fan/plugins/gpu-batch-econ",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/gpu-batch-econ",
+  "zero_trust_verified": true
+}

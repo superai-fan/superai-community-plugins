@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-chart-forge",
+  "slug": "svg-chart-forge",
+  "name_en": "SVG Chart Forge",
+  "name_zh": "无障碍 SVG 图表工坊",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg",
+    "chart",
+    "visualization",
+    "accessibility",
+    "sparkline",
+    "数据可视化",
+    "图表生成",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible SVG chart generator supporting bar, horizontal bar, line, scatter, pie/donut, and sparkline charts with auto-scaling ticks, dark/light themes, legends, tooltips, and ARIA labels.",
+  "summary_zh": "纯 Python 无障碍 SVG 图表生成插件，支持柱状图、水平条形图、折线图、散点图、饼图/环形图与迷你趋势图，内置自动刻度、明暗主题、图例、悬停提示与 ARIA 标签。",
+  "homepage": "https://superai.fan/plugins/svg-chart-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-chart-forge",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-notif-dedup-key",
+  "slug": "notif-dedup-key",
+  "name_en": "Alert Fingerprinting & Grouping Key Tuner",
+  "name_zh": "告警指纹键与聚合分组规则调优器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alert-grouping",
+    "deduplication",
+    "fingerprint",
+    "noise-reduction",
+    "告警聚合",
+    "指纹调优",
+    "降噪分析",
+    "分组规则"
+  ],
+  "summary_en": "Evaluates candidate group_by label combinations over historical alert streams offline, balancing incident compression ratio against over-merging risk for distinct root faults.",
+  "summary_zh": "离线评估历史告警流上的候选 group_by 标签组合，在降噪聚合比与跨根因误合并风险之间寻找最优告警指纹键。",
+  "homepage": "https://superai.fan/plugins/notif-dedup-key",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/notif-dedup-key",
+  "zero_trust_verified": true
+}

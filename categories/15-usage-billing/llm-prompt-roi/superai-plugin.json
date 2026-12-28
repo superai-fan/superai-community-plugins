@@ -1,0 +1,31 @@
+{
+  "id": "superai-llm-prompt-roi",
+  "slug": "llm-prompt-roi",
+  "name_en": "Prompt Optimization Savings & Payback Lab",
+  "name_zh": "提示词优化省费与研发回本测算实验室",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-roi",
+    "token-reduction",
+    "payback-period",
+    "finops",
+    "npv-model",
+    "提示词优化",
+    "省费测算",
+    "回本周期",
+    "成本收益"
+  ],
+  "summary_en": "Models prompt token reduction percentages, engineering effort, traffic growth, and quality-regression buffers to calculate net savings, payback days, and sensitivity bands.",
+  "summary_zh": "综合提示词令牌压缩率、研发投入工时、流量增速与质量回归缓冲，精准测算净节省金额、回本天数与敏感性区间。",
+  "homepage": "https://superai.fan/plugins/llm-prompt-roi",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/llm-prompt-roi",
+  "zero_trust_verified": true
+}

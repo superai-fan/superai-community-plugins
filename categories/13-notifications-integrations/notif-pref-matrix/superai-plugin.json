@@ -1,0 +1,30 @@
+{
+  "id": "superai-notif-pref-matrix",
+  "slug": "notif-pref-matrix",
+  "name_en": "User Notification Preference & Channel Matrix",
+  "name_zh": "用户多渠道通知偏好与退订矩阵引擎",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "preferences",
+    "unsubscribe",
+    "channels",
+    "quiet-hours",
+    "通知偏好",
+    "退订矩阵",
+    "多渠道路由",
+    "免打扰"
+  ],
+  "summary_en": "Evaluate per-event by per-channel user notification preferences with mandatory security overrides, quiet-hour suppression, digest fallback routing, unsubscribe receipts, and cohort reach analytics.",
+  "summary_zh": "评估按事件与渠道二维配置的用户通知偏好矩阵，支持安全类强制透传、免打扰抑制、摘要兜底路由、退订回执生成以及群体触达率统计。",
+  "homepage": "https://superai.fan/plugins/notif-pref-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/notif-pref-matrix",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-dendrogram",
+  "slug": "svg-dendrogram",
+  "name_en": "SVG Hierarchical Dendrogram",
+  "name_zh": "SVG 层次聚类树状图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dendrogram",
+    "hierarchical-clustering",
+    "agglomerative",
+    "cophenetic",
+    "层次聚类树状图",
+    "聚合聚类",
+    "切割高度",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python agglomerative hierarchical clustering (single/complete/average linkage) and dendrogram SVG generator with cut-height cluster coloring, cophenetic correlation, and tooltip titles.",
+  "summary_zh": "纯 Python 凝聚式层次聚类（单连接/全连接/平均连接）与树状图 SVG 生成插件，支持切割高度分簇着色、共表型相关系数评估、距离刻度与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-dendrogram",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-dendrogram",
+  "zero_trust_verified": true
+}

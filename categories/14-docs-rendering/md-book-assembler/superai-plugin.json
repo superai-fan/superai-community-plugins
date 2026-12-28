@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-book-assembler",
+  "slug": "md-book-assembler",
+  "name_en": "Multi-Chapter Markdown Book Assembler",
+  "name_zh": "多章 Markdown 电子书组装器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "ebook",
+    "documentation",
+    "glossary",
+    "link-checker",
+    "html-book",
+    "电子书",
+    "多章组装",
+    "术语链接",
+    "阅读时长"
+  ],
+  "summary_en": "Assemble multi-chapter Markdown books from manifests, verify cross-chapter links and anchors, auto-link glossary terms, and render zero-CDN single-file HTML books with reading-time metrics.",
+  "summary_zh": "按章节清单组装多章 Markdown 电子书，校验跨章链接与锚点完整性，自动关联术语表，并渲染含阅读时长与打印样式的零外链单文件 HTML 书籍。",
+  "homepage": "https://superai.fan/plugins/md-book-assembler",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-book-assembler",
+  "zero_trust_verified": true
+}

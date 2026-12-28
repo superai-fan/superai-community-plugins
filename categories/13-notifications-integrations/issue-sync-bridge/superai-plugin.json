@@ -1,0 +1,32 @@
+{
+  "id": "superai-issue-sync-bridge",
+  "slug": "issue-sync-bridge",
+  "name_en": "Issue Sync Bridge",
+  "name_zh": "跨平台议题同步桥接器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "issue-sync",
+    "schema-mapping",
+    "github-linear-jira",
+    "idempotent-diff",
+    "status-translation",
+    "议题同步",
+    "字段映射",
+    "状态差异",
+    "标签优先级转换",
+    "幂等计划"
+  ],
+  "summary_en": "Offline cross-tracker issue schema mapper for GitHub, Linear, and Jira-style JSON with label/priority translation, status diffing, and idempotent sync action planning.",
+  "summary_zh": "离线跨平台议题同步桥接器，支持 GitHub/Linear/Jira 风格 JSON 标准化映射、标签与优先级转换、状态差异规划及幂等同步动作生成。",
+  "homepage": "https://superai.fan/plugins/issue-sync-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/issue-sync-bridge",
+  "zero_trust_verified": true
+}

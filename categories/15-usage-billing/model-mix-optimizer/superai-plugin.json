@@ -1,0 +1,32 @@
+{
+  "id": "superai-model-mix-optimizer",
+  "slug": "model-mix-optimizer",
+  "name_en": "Multi-Model Portfolio Cost-Quality Solver",
+  "name_zh": "多模型组合配比成本质量求解器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "model-portfolio",
+    "cost-quality",
+    "routing-mix",
+    "budget-solver",
+    "latency-cap",
+    "模型组合",
+    "成本质量",
+    "预算求解",
+    "延迟约束",
+    "任务路由"
+  ],
+  "summary_en": "Solves constrained task-to-model routing portfolios that maximize weighted quality under strict monthly USD budget and p95 latency caps, reporting savings vs all-flagship baselines.",
+  "summary_zh": "在月度预算上限与 P95 延迟约束下求解多任务到多模型的最优路由组合，最大化加权质量并输出相对全旗舰基线的省费报告。",
+  "homepage": "https://superai.fan/plugins/model-mix-optimizer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/model-mix-optimizer",
+  "zero_trust_verified": true
+}

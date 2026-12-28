@@ -1,0 +1,30 @@
+{
+  "id": "superai-org-raci-matrix",
+  "slug": "org-raci-matrix",
+  "name_en": "Org RACI Matrix Validator",
+  "name_zh": "组织 RACI 权责矩阵分析器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "raci",
+    "governance",
+    "workload",
+    "matrix",
+    "diff",
+    "权责矩阵",
+    "角色分工",
+    "负载平衡"
+  ],
+  "summary_en": "RACI responsibility matrix validator and workload balancer that enforces single Accountable and >=1 Responsible invariants, detects bottlenecks, diffs revisions, suggests rebalancing, and exports Markdown/CSV.",
+  "summary_zh": "RACI 权责矩阵校验与负载均衡工具，支持唯一负责人（A）与至少一位执行者（R）约束检查、过载瓶颈识别、版本差异对比、重平衡建议及 Markdown/CSV 导出。",
+  "homepage": "https://superai.fan/plugins/org-raci-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/org-raci-matrix",
+  "zero_trust_verified": true
+}

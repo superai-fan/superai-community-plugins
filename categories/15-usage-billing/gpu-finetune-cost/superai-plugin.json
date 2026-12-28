@@ -1,0 +1,31 @@
+{
+  "id": "superai-gpu-finetune-cost",
+  "slug": "gpu-finetune-cost",
+  "name_en": "LoRA / Full Fine-Tune vs Prompting TCO",
+  "name_zh": "微调训练与提示工程总拥有成本测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fine-tuning-tco",
+    "lora-cost",
+    "gpu-economics",
+    "prompt-vs-finetune",
+    "finops",
+    "微调成本",
+    "总拥有成本",
+    "算力测算",
+    "回本分析"
+  ],
+  "summary_en": "Compares LoRA and full fine-tuning plus dedicated hosting TCO against prompt-engineered API calls across token volume, model size, and retrain cadence to find exact break-even volume.",
+  "summary_zh": "对比 LoRA 微调、全参微调及专属部署总拥有成本与提示工程 API 调用账单，综合令牌规模、参数量与重训周期测算盈亏平衡点。",
+  "homepage": "https://superai.fan/plugins/gpu-finetune-cost",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/gpu-finetune-cost",
+  "zero_trust_verified": true
+}

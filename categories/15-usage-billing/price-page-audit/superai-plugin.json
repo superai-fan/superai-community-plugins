@@ -1,0 +1,32 @@
+{
+  "id": "superai-price-page-audit",
+  "slug": "price-page-audit",
+  "name_en": "SaaS Pricing Tier Coherence & Margin QA",
+  "name_zh": "SaaS 定价档位阶梯合理性与毛利审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pricing-audit",
+    "unit-price",
+    "margin-floor",
+    "annual-discount",
+    "tier-coherence",
+    "定价审计",
+    "阶梯倒挂",
+    "毛利底线",
+    "年付折扣",
+    "套餐结构"
+  ],
+  "summary_en": "Audits SaaS pricing tables for unit-price inversions, steep cliff jumps, gross-margin floor breaches, annual-discount parity, and price-anchor balance.",
+  "summary_zh": "审计 SaaS 定价表中的单价倒挂、陡峭跃升断层、毛利率底线违例、年付折扣一致性与锚点档位平衡度。",
+  "homepage": "https://superai.fan/plugins/price-page-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/price-page-audit",
+  "zero_trust_verified": true
+}

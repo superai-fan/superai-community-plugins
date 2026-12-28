@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-icon-grid",
+  "slug": "svg-icon-grid",
+  "name_en": "SVG Icon, Badge & Shield Forge",
+  "name_zh": "SVG 图标网格、徽章与几何头像工坊",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg",
+    "icons",
+    "badges",
+    "identicon",
+    "accessibility",
+    "图标生成",
+    "状态徽章",
+    "SVG审查"
+  ],
+  "summary_en": "Pure-Python SVG badge, status-shield, hash-seeded geometric identicon, progress-ring, and icon-grid generator with safe XML escaping, ARIA attributes, and static SVG security auditing.",
+  "summary_zh": "纯 Python SVG 图标、状态徽章、哈希几何头像、环形进度条与图标网格生成插件，内置严格 XML 转义、ARIA 无障碍属性及静态 SVG 安全审查。",
+  "homepage": "https://superai.fan/plugins/svg-icon-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-icon-grid",
+  "zero_trust_verified": true
+}

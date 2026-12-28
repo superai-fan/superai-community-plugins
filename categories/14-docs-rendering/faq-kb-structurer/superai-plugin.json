@@ -1,0 +1,32 @@
+{
+  "id": "superai-faq-kb-structurer",
+  "slug": "faq-kb-structurer",
+  "name_en": "Support FAQ & Knowledge-Base Auditor",
+  "name_zh": "帮助中心 FAQ 与知识库结构审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "faq",
+    "knowledge-base",
+    "json-ld",
+    "accordion-html",
+    "deduplication",
+    "help-center",
+    "帮助中心",
+    "问答聚类",
+    "知识库",
+    "结构化数据"
+  ],
+  "summary_en": "Parse Q&A knowledge-base Markdown into structured entries, cluster near-duplicate questions, audit dead cross-references, and emit FAQPage JSON-LD plus zero-CDN HTML accordions.",
+  "summary_zh": "解析 Q&A 知识库 Markdown，聚类检测重复或相似问题，校验内部交叉引用，并生成 FAQPage JSON-LD 结构化数据与零外链纯 HTML/CSS 折叠面板。",
+  "homepage": "https://superai.fan/plugins/faq-kb-structurer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/faq-kb-structurer",
+  "zero_trust_verified": true
+}

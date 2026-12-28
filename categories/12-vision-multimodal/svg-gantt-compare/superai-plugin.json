@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-gantt-compare",
+  "slug": "svg-gantt-compare",
+  "name_en": "SVG Gantt Baseline Compare",
+  "name_zh": "SVG 甘特图基线对比",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gantt-compare",
+    "schedule-variance",
+    "critical-path",
+    "milestone-diamonds",
+    "甘特图对比",
+    "基线偏差分析",
+    "关键路径",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python baseline-vs-actual comparative schedule Gantt SVG generator with slip deltas, critical-path indicators, milestone diamonds, schedule health stats, and dark/light themes.",
+  "summary_zh": "纯 Python 计划基线与实际进度对比甘特图 SVG 生成插件，支持延期差值计算、关键路径标识、里程碑菱形、进度健康度统计与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-gantt-compare",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-gantt-compare",
+  "zero_trust_verified": true
+}

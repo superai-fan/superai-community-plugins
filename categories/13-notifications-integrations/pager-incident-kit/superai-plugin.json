@@ -1,0 +1,30 @@
+{
+  "id": "superai-pager-incident-kit",
+  "slug": "pager-incident-kit",
+  "name_en": "Incident Pager & Postmortem Kit",
+  "name_zh": "故障响应与复盘套件",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "incident",
+    "pager",
+    "postmortem",
+    "sla",
+    "故障响应",
+    "复盘",
+    "告警分级",
+    "值班"
+  ],
+  "summary_en": "Classify SEV1-SEV4 incidents, build normalized response timelines, compute MTTA/MTTR and SLA error-budget burn, and generate status-page updates and blameless postmortem Markdown reports.",
+  "summary_zh": "支持 SEV1–SEV4 故障分级判定、事件时间线归档、MTTA/MTTR 与 SLA 错误预算消耗计算，并自动生成状态页公告与无指责复盘 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/pager-incident-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/pager-incident-kit",
+  "zero_trust_verified": true
+}

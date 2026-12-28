@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-flame-graph",
+  "slug": "svg-flame-graph",
+  "name_en": "SVG Flame Graph",
+  "name_zh": "SVG 火焰图与冰柱图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "flame-graph",
+    "icicle-chart",
+    "folded-stacks",
+    "profiling-svg",
+    "火焰图SVG",
+    "冰柱图",
+    "性能剖析",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python folded-stack profiling flamegraph and icicle chart SVG generator with width-proportional frames, depth coloring, search highlighting, hotspot summaries, and tooltip titles.",
+  "summary_zh": "纯 Python 折叠调用栈火焰图与冰柱图 SVG 生成插件，支持宽度按采样占比缩放、深度/热力着色、关键词搜索高亮、热点函数统计与悬停提示，零外部脚本。",
+  "homepage": "https://superai.fan/plugins/svg-flame-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-flame-graph",
+  "zero_trust_verified": true
+}

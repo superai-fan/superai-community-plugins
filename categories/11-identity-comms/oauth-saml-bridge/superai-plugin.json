@@ -1,0 +1,30 @@
+{
+  "id": "superai-oauth-saml-bridge",
+  "slug": "oauth-saml-bridge",
+  "name_en": "SAML-to-OIDC Migration Planner",
+  "name_zh": "SAML 转 OIDC 声明迁移规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "saml-to-oidc",
+    "federation-migration",
+    "claim-mapping",
+    "role-parity-test",
+    "attribute-audit",
+    "sso-modernization",
+    "SAML转OIDC",
+    "声明映射校验"
+  ],
+  "summary_en": "Offline SAML-to-OIDC federation claim-migration planner that translates legacy assertion attributes into standard OIDC claims, verifies role parity across test personas, flags unmapped gaps, and emits migration checklists.",
+  "summary_zh": "离线 SAML 到 OIDC 联邦声明迁移规划器，支持将旧版断言属性映射为标准 OIDC 声明、验证测试账号角色一致性、识别未映射缺口并生成迁移检查清单。",
+  "homepage": "https://superai.fan/plugins/oauth-saml-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oauth-saml-bridge",
+  "zero_trust_verified": true
+}

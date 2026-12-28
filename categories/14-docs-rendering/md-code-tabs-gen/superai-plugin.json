@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-code-tabs-gen",
+  "slug": "md-code-tabs-gen",
+  "name_en": "Multi-Language Tabbed Code Block Forge",
+  "name_zh": "跨平台多语言代码选项卡生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "code-tabs",
+    "mkdocs",
+    "docusaurus",
+    "html",
+    "代码选项卡",
+    "多语言示例",
+    "语法互转",
+    "文档组件",
+    "零JS"
+  ],
+  "summary_en": "Compiles multi-language code snippet groups into MkDocs Material tabs, Docusaurus <Tabs>, or zero-JS CSS radio-tab HTML and converts between dialects.",
+  "summary_zh": "将多语言代码示例组编译为 MkDocs Material 选项卡、Docusaurus <Tabs> 或零脚本纯 CSS HTML 选项卡，并支持跨平台语法互转。",
+  "homepage": "https://superai.fan/plugins/md-code-tabs-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-code-tabs-gen",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-code-excerpt",
+  "slug": "md-code-excerpt",
+  "name_en": "Source Snippet Sync & Line-Anchor Sync",
+  "name_zh": "文档代码摘录与源码行号同步校验器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "code-snippets",
+    "doc-drift",
+    "sync",
+    "diff",
+    "代码摘录",
+    "文档同步",
+    "漂移检测",
+    "锚点校验",
+    "差异补丁"
+  ],
+  "summary_en": "Validates fenced code excerpts embedded in Markdown docs against canonical source blocks, flagging drifted snippets and generating unified patch diffs.",
+  "summary_zh": "校验嵌入 Markdown 文档的代码摘录与标准源码块是否一致，精准标记过期漂移片段、生成统一 diff 并支持一键同步刷新。",
+  "homepage": "https://superai.fan/plugins/md-code-excerpt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-code-excerpt",
+  "zero_trust_verified": true
+}

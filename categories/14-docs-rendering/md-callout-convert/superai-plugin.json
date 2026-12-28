@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-callout-convert",
+  "slug": "md-callout-convert",
+  "name_en": "Cross-Platform Markdown Callout Converter",
+  "name_zh": "跨平台 Markdown 提示框语法转换器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "callout",
+    "admonition",
+    "github-alerts",
+    "docusaurus",
+    "提示框",
+    "语法转换",
+    "跨平台文档",
+    "Obsidian",
+    "MkDocs"
+  ],
+  "summary_en": "Converts Markdown callout and admonition blocks across GitHub Alerts, Obsidian, MkDocs/PyMdown, Docusaurus directives, and semantic HTML aside elements.",
+  "summary_zh": "在 GitHub Alerts、Obsidian、MkDocs/PyMdown、Docusaurus 指令与语义化 HTML aside 提示框语法之间无损互转并审计类型分布。",
+  "homepage": "https://superai.fan/plugins/md-callout-convert",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-callout-convert",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-incident-role-kit",
+  "slug": "incident-role-kit",
+  "name_en": "Incident Command Role Matrix & Handoff Kit",
+  "name_zh": "故障响应角色矩阵与交接套件",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "incident-command",
+    "role-matrix",
+    "handoff",
+    "on-call",
+    "故障指挥",
+    "角色矩阵",
+    "值班交接",
+    "响应编排"
+  ],
+  "summary_en": "Validates incident command role rosters (IC, Comms, Ops, Scribe) offline, flagging missing critical roles, dual-hatted overload, readiness gaps, and generating role handoff briefs.",
+  "summary_zh": "离线校验故障响应指挥角色编组（IC、沟通、运维、记录），识别缺失关键角色、一人兼任过载与备份缺口，并生成角色交接简报。",
+  "homepage": "https://superai.fan/plugins/incident-role-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/incident-role-kit",
+  "zero_trust_verified": true
+}

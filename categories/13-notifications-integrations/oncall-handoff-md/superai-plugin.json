@@ -1,0 +1,30 @@
+{
+  "id": "superai-oncall-handoff-md",
+  "slug": "oncall-handoff-md",
+  "name_en": "Weekly On-Call Summary & Escalation Doc",
+  "name_zh": "周度值班汇总与升级复盘简报生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "on-call",
+    "shift-handoff",
+    "weekly-report",
+    "escalation",
+    "值班交接",
+    "周度简报",
+    "升级复盘",
+    "告警统计"
+  ],
+  "summary_en": "Compiles weekly paging logs, escalation counts, active silences, and carryover risks offline into bilingual executive and engineer on-call handoff briefings.",
+  "summary_zh": "离线汇总周度值班告警日志、升级次数、活跃静默规则及遗留风险，生成双语管理层与工程师交接简报。",
+  "homepage": "https://superai.fan/plugins/oncall-handoff-md",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/oncall-handoff-md",
+  "zero_trust_verified": true
+}

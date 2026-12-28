@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-section-split",
+  "slug": "md-section-split",
+  "name_en": "Long Markdown Splitter & Frontmatter Kit",
+  "name_zh": "长篇 Markdown 按章节拆分与索引构建器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "splitter",
+    "chapters",
+    "frontmatter",
+    "sidebar",
+    "章节拆分",
+    "文档分页",
+    "侧边栏索引",
+    "上下章导航",
+    "长文治理"
+  ],
+  "summary_en": "Splits monolithic Markdown guides by heading depth into chapter payloads with YAML frontmatter, prev/next navigation links, slugs, and sidebar index JSON.",
+  "summary_zh": "按标题层级将超长 Markdown 文档拆分为带 YAML Frontmatter、上下章导航链接与唯一 slug 的章节数组，并生成侧边栏索引 JSON。",
+  "homepage": "https://superai.fan/plugins/md-section-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-section-split",
+  "zero_trust_verified": true
+}

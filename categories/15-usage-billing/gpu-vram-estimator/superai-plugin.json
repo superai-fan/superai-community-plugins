@@ -1,0 +1,32 @@
+{
+  "id": "superai-gpu-vram-estimator",
+  "slug": "gpu-vram-estimator",
+  "name_en": "LLM GPU VRAM & Quantization Estimator",
+  "name_zh": "大模型显存与量化成本估算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gpu-vram",
+    "quantization",
+    "kv-cache",
+    "tensor-parallel",
+    "cloud-gpu-cost",
+    "显存估算",
+    "模型量化",
+    "算力选型",
+    "GPU成本",
+    "推理部署"
+  ],
+  "summary_en": "Estimates LLM weight, KV-cache, and activation VRAM across FP16, BF16, FP8, INT8, and INT4 quantization, recommends tensor-parallel GPU topologies, and compares hourly cloud costs.",
+  "summary_zh": "估算大模型在 FP16/BF16/INT8/INT4 等量化精度下的权重、KV 缓存与激活显存，推荐张量并行 GPU 规格并对比小时级云端算力成本。",
+  "homepage": "https://superai.fan/plugins/gpu-vram-estimator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/gpu-vram-estimator",
+  "zero_trust_verified": true
+}

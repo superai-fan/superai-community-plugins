@@ -1,0 +1,30 @@
+{
+  "id": "superai-invoice-cost-split",
+  "slug": "invoice-cost-split",
+  "name_en": "Invoice Cost Splitter",
+  "name_zh": "账单分摊核算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "invoice",
+    "chargeback",
+    "allocation",
+    "tax",
+    "csv",
+    "reconciliation",
+    "账单分摊",
+    "内部结算"
+  ],
+  "summary_en": "Team and department AI cost allocator supporting proportional, seat, usage, and tiered rules with tax and discount adjustments, cent-exact reconciliation, and CSV/Markdown chargeback statements.",
+  "summary_zh": "团队与部门 AI 账单分摊工具：支持按比例、按席位、按用量及阶梯规则分摊，内置税费与折扣调整、分位级对账校验，并导出 CSV 与 Markdown 结算单。",
+  "homepage": "https://superai.fan/plugins/invoice-cost-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/invoice-cost-split",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-finops-unit-kpi",
+  "slug": "finops-unit-kpi",
+  "name_en": "Cloud Cost-Per-Order & Unit Metric Engine",
+  "name_zh": "单笔订单与活跃用户云成本度量引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "unit-economics",
+    "cost-per-order",
+    "cost-per-dau",
+    "elasticity",
+    "finops-kpi",
+    "单笔成本",
+    "单位指标",
+    "成本弹性",
+    "异常检测",
+    "效率趋势"
+  ],
+  "summary_en": "Joins cloud and AI spend series with business drivers such as DAU, orders, and API calls to compute unit-cost trends, spend elasticity, and unit-efficiency anomalies.",
+  "summary_zh": "关联云与 AI 账单序列和业务驱动指标（DAU、订单数、API 调用），计算单位成本趋势、支出弹性与效率异常波动。",
+  "homepage": "https://superai.fan/plugins/finops-unit-kpi",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/finops-unit-kpi",
+  "zero_trust_verified": true
+}

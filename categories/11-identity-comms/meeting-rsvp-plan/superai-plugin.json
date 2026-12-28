@@ -1,0 +1,30 @@
+{
+  "id": "superai-meeting-rsvp-plan",
+  "slug": "meeting-rsvp-plan",
+  "name_en": "Meeting Availability & Quorum",
+  "name_zh": "跨时区会议与法定人数规划",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting",
+    "rsvp",
+    "quorum",
+    "scheduling",
+    "timezone",
+    "跨时区会议",
+    "日程协调",
+    "法定人数"
+  ],
+  "summary_en": "Multi-attendee availability overlap and RSVP quorum solver intersecting free/busy intervals across timezones, weighting required vs optional attendees, and ranking candidate meeting slots.",
+  "summary_zh": "跨时区多人空闲时段交集与 RSVP 法定人数规划工具，支持必需/可选参会人加权、工作时间舒适度评分、时区转换及候选会议时段排序推荐。",
+  "homepage": "https://superai.fan/plugins/meeting-rsvp-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/meeting-rsvp-plan",
+  "zero_trust_verified": true
+}

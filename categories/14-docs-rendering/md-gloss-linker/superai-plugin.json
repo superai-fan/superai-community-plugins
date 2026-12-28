@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-gloss-linker",
+  "slug": "md-gloss-linker",
+  "name_en": "Markdown Abbreviation & Hover-Title Gen",
+  "name_zh": "Markdown 术语缩写解释与标题标注器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "abbreviation",
+    "abbr",
+    "glossary",
+    "tooltip",
+    "缩写定义",
+    "术语标注",
+    "悬浮提示",
+    "HTML标签",
+    "文档规范"
+  ],
+  "summary_en": "Extracts and inserts Markdown abbreviation definitions (*[ACR]: expansion) outside code fences, converts them to HTML <abbr> tags, and audits undefined items.",
+  "summary_zh": "在跳过代码块的前提下管理 Markdown 缩写定义（*[ACR]: 全称），支持批量插入、审计未定义或未用缩写以及渲染 HTML <abbr> 悬浮提示。",
+  "homepage": "https://superai.fan/plugins/md-gloss-linker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-gloss-linker",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-saml-meta-audit",
+  "slug": "saml-meta-audit",
+  "name_en": "SAML 2.0 Metadata Auditor",
+  "name_zh": "SAML 2.0 元数据审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "saml",
+    "sso",
+    "metadata",
+    "idp",
+    "sp",
+    "元数据审计",
+    "单点登录",
+    "签名配置"
+  ],
+  "summary_en": "Offline SAML 2.0 IdP and SP XML metadata parser and auditor validating entityID, ACS/SLO bindings, HTTPS endpoints, validUntil/cert expiry, signing flags, and IdP-SP compatibility.",
+  "summary_zh": "离线 SAML 2.0 IdP/SP XML 元数据解析与安全审计工具，校验 entityID、ACS/SLO 绑定、HTTPS 端点、过期时间、签名开关及 IdP-SP 兼容性。",
+  "homepage": "https://superai.fan/plugins/saml-meta-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/saml-meta-audit",
+  "zero_trust_verified": true
+}

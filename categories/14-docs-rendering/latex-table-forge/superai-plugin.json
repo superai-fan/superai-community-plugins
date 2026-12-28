@@ -1,0 +1,32 @@
+{
+  "id": "superai-latex-table-forge",
+  "slug": "latex-table-forge",
+  "name_en": "Data-to-LaTeX Booktabs Table Forge",
+  "name_zh": "数据转 LaTeX 学术三线表工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "latex",
+    "booktabs",
+    "longtable",
+    "tabularx",
+    "academic-table",
+    "csv-to-latex",
+    "三线表",
+    "学术排版",
+    "表格转换",
+    "最优加粗"
+  ],
+  "summary_en": "Convert CSV, JSON, or Markdown tables into publication-ready LaTeX booktabs, longtable, or tabularx environments with numeric alignment, bold-best highlighting, and safe escaping.",
+  "summary_zh": "将 CSV、JSON 或 Markdown 表格转换为符合学术规范的 LaTeX booktabs/longtable/tabularx 三线表，支持数值对齐、最优值加粗、次优下划线及特殊字符安全转义。",
+  "homepage": "https://superai.fan/plugins/latex-table-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/latex-table-forge",
+  "zero_trust_verified": true
+}

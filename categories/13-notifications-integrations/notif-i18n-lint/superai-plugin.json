@@ -1,0 +1,30 @@
+{
+  "id": "superai-notif-i18n-lint",
+  "slug": "notif-i18n-lint",
+  "name_en": "Multilingual Notification Locale Parity",
+  "name_zh": "多语种通知模板变量与复数规则审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n",
+    "localization",
+    "notifications",
+    "placeholders",
+    "多语种审计",
+    "模板变量",
+    "复数规则",
+    "本地化校验"
+  ],
+  "summary_en": "Audits multi-locale notification catalogs offline for missing translation keys, placeholder mismatches, plural-form gaps, and RTL or CJK length-expansion risks.",
+  "summary_zh": "离线审计多语种通知文案目录，检查缺失词条、占位符变量不一致、复数形态缺口以及 RTL/CJK 长度膨胀风险。",
+  "homepage": "https://superai.fan/plugins/notif-i18n-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/notif-i18n-lint",
+  "zero_trust_verified": true
+}

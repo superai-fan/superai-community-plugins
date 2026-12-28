@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-heading-lint",
+  "slug": "doc-heading-lint",
+  "name_en": "Markdown Heading Hierarchy & Style Auditor",
+  "name_zh": "Markdown 标题层级编号与风格规范校验器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "headings",
+    "linter",
+    "numbering",
+    "style-guide",
+    "标题层级",
+    "自动编号",
+    "文档规范",
+    "结构校验",
+    "大纲审计"
+  ],
+  "summary_en": "Audits Markdown heading skip levels, duplicate titles, trailing punctuation, max depth, and missing H1, and optionally auto-numbers sections cleanly.",
+  "summary_zh": "审计 Markdown 文档标题跳级、重名、末尾标点、过深层级与缺失 H1，并支持安全地自动生成或移除多级章节编号。",
+  "homepage": "https://superai.fan/plugins/doc-heading-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-heading-lint",
+  "zero_trust_verified": true
+}

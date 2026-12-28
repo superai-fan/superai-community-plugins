@@ -1,0 +1,32 @@
+{
+  "id": "superai-legal-privacy-map",
+  "slug": "legal-privacy-map",
+  "name_en": "Data Flow & Privacy Notice Checklist Kit",
+  "name_zh": "数据流向与隐私声明合规核对套件",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "privacy",
+    "data-flow",
+    "ropa",
+    "compliance",
+    "retention",
+    "html-notice",
+    "隐私声明",
+    "数据流向",
+    "合规核对",
+    "留存期限"
+  ],
+  "summary_en": "Audit declarative application data-collection inventories for purpose, legal basis, retention, encryption, and deletion paths, then render bilingual privacy summary tables in Markdown or HTML.",
+  "summary_zh": "审计应用数据收集清单中的收集目的、合法依据、留存期限、加密与删除路径，生成双语隐私声明摘要表（Record of Processing Activities）Markdown 或零外链 HTML。",
+  "homepage": "https://superai.fan/plugins/legal-privacy-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/legal-privacy-map",
+  "zero_trust_verified": true
+}

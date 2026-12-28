@@ -1,0 +1,30 @@
+{
+  "id": "superai-oauth-token-audit",
+  "slug": "oauth-token-audit",
+  "name_en": "OAuth Discovery Linter",
+  "name_zh": "OAuth/OIDC 发现文档审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oauth-discovery-lint",
+    "oidc-metadata-audit",
+    "pkce-s256-check",
+    "signing-alg-policy",
+    "grant-type-review",
+    "endpoint-consistency",
+    "OIDC发现文档审计",
+    "授权配置体检"
+  ],
+  "summary_en": "Offline OAuth 2.0 and OIDC discovery metadata linter that checks required fields, HTTPS endpoints, same-issuer host consistency, PKCE S256 support, signing algorithms, legacy grants, and version diffs.",
+  "summary_zh": "离线 OAuth 2.0 与 OIDC 发现文档审计器，校验必填字段、HTTPS 端点、发行方域名一致性、PKCE S256 支持、签名算法、旧版授权风险及版本差异对比。",
+  "homepage": "https://superai.fan/plugins/oauth-token-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oauth-token-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-incident-sev-matrix",
+  "slug": "incident-sev-matrix",
+  "name_en": "Impact-Urgency Severity Matrix Classifier",
+  "name_zh": "故障影响面与紧急度定级矩阵分类器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "severity",
+    "matrix",
+    "escalation",
+    "itil",
+    "故障定级",
+    "影响矩阵",
+    "升级树",
+    "SLA目标"
+  ],
+  "summary_en": "Classify incidents into SEV1-SEV4 using an impact-by-urgency matrix with revenue, data-loss, security, and workaround overrides, plus SLA targets, escalation trees, and Markdown matrix docs.",
+  "summary_zh": "基于影响面×紧急度二维矩阵并结合营收、数据丢失、安全风险与绕过方案规则判定 SEV1–SEV4 等级，自动生成 SLA 目标、升级树与 Markdown 矩阵表。",
+  "homepage": "https://superai.fan/plugins/incident-sev-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/incident-sev-matrix",
+  "zero_trust_verified": true
+}

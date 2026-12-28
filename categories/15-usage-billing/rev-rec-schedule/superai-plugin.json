@@ -1,0 +1,32 @@
+{
+  "id": "superai-rev-rec-schedule",
+  "slug": "rev-rec-schedule",
+  "name_en": "Annual SaaS Deferred Revenue Schedule Gen",
+  "name_zh": "年付订阅递延收入与月度确认排期表",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "revenue-recognition",
+    "deferred-revenue",
+    "asc-606",
+    "saas-accounting",
+    "amortization",
+    "递延收入",
+    "收入确认",
+    "年付摊销",
+    "月度排期",
+    "合同变更"
+  ],
+  "summary_en": "Generates exact Decimal ASC-606-style straight-line monthly revenue recognition schedules for annual SaaS contracts, handling mid-month starts, upgrades, and cancellations.",
+  "summary_zh": "基于精确 Decimal 生成年付 SaaS 合同的直线法月度收入确认与递延收入余额排期表，支持月中起算、中途升级与退订冲销。",
+  "homepage": "https://superai.fan/plugins/rev-rec-schedule",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/rev-rec-schedule",
+  "zero_trust_verified": true
+}

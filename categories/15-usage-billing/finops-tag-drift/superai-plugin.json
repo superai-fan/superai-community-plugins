@@ -1,0 +1,32 @@
+{
+  "id": "superai-finops-tag-drift",
+  "slug": "finops-tag-drift",
+  "name_en": "Cloud & AI Resource Tag Compliance Auditor",
+  "name_zh": "云与 AI 资源标签合规与漂移审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tag-drift",
+    "finops-policy",
+    "resource-tags",
+    "unallocated-spend",
+    "multi-cloud",
+    "标签漂移",
+    "资源标签",
+    "合规审计",
+    "未归属支出",
+    "Owner校验"
+  ],
+  "summary_en": "Audits multi-cloud and AI resource inventories against mandatory FinOps tag regexes, allowed enums, and owner policies, tracking baseline-to-current tag drift and unallocated spend.",
+  "summary_zh": "依据强制正则、枚举字典与 Owner 规则审计多云与 AI 资源标签，对比基线与当前快照定位标签漂移及未归属支出风险。",
+  "homepage": "https://superai.fan/plugins/finops-tag-drift",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/finops-tag-drift",
+  "zero_trust_verified": true
+}

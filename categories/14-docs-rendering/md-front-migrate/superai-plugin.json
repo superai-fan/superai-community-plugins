@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-front-migrate",
+  "slug": "md-front-migrate",
+  "name_en": "Static-Site Frontmatter Schema Migrator",
+  "name_zh": "静态站点文档元数据批量迁移器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "frontmatter",
+    "hugo",
+    "astro",
+    "docusaurus",
+    "vitepress",
+    "migration",
+    "元数据迁移",
+    "静态站点",
+    "批量转换",
+    "差异预览"
+  ],
+  "summary_en": "Migrate Markdown frontmatter schemas across Hugo, Astro, Docusaurus, and VitePress conventions with field remapping, target-schema validation, dry-run diffs, and batch statistics.",
+  "summary_zh": "在 Hugo、Astro、Docusaurus 与 VitePress 静态站点规范间批量迁移 Markdown 前置元数据，支持字段映射、目标规范校验、干跑差异预览与统计汇总。",
+  "homepage": "https://superai.fan/plugins/md-front-migrate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-front-migrate",
+  "zero_trust_verified": true
+}

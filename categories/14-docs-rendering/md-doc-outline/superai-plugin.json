@@ -1,0 +1,31 @@
+{
+  "id": "superai-md-doc-outline",
+  "slug": "md-doc-outline",
+  "name_en": "Markdown Doc Outline",
+  "name_zh": "Markdown 文档大纲与排版器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "outline",
+    "toc",
+    "print-html",
+    "slides",
+    "大纲",
+    "目录",
+    "排版",
+    "幻灯片"
+  ],
+  "summary_en": "Convert Markdown into structured heading outlines with anchors, print-ready self-contained HTML for Word/PDF, and PPT slide-deck outlines.",
+  "summary_zh": "将 Markdown 转换为带锚点的结构化目录大纲、可直接打印导出 PDF/Word 的独立 HTML，以及按标题拆分的 PPT 幻灯片大纲。",
+  "homepage": "https://superai.fan/plugins/md-doc-outline",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-doc-outline",
+  "zero_trust_verified": true
+}

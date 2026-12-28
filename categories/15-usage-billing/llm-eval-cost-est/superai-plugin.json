@@ -1,0 +1,31 @@
+{
+  "id": "superai-llm-eval-cost-est",
+  "slug": "llm-eval-cost-est",
+  "name_en": "Offline Benchmark & Judge Run Cost Planner",
+  "name_zh": "大模型评测集与裁判调用成本预算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "eval-cost",
+    "llm-judge",
+    "pass-at-k",
+    "benchmark-budget",
+    "finops",
+    "评测预算",
+    "裁判模型成本",
+    "基准测试",
+    "令牌测算"
+  ],
+  "summary_en": "Estimates token and dollar budgets for N-prompt by K-model by M-sample (pass@k) benchmark sweeps plus LLM-judge grading passes with batch and prompt-cache discounts.",
+  "summary_zh": "精确测算 N 条用例 × K 个模型 × M 次采样（pass@k）离线评测及 LLM 裁判打分调用的总令牌与费用预算，支持批处理与缓存折扣。",
+  "homepage": "https://superai.fan/plugins/llm-eval-cost-est",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/llm-eval-cost-est",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-footnote-tidy",
+  "slug": "md-footnote-tidy",
+  "name_en": "Markdown Footnote, Citation & Ref Tidier",
+  "name_zh": "Markdown 脚注与引用编号整理器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "footnotes",
+    "citations",
+    "references",
+    "bibliography",
+    "formatting",
+    "脚注整理",
+    "引用编号",
+    "参考文献",
+    "文档排版"
+  ],
+  "summary_en": "Sequentially renumber Markdown footnotes, convert inline links into clean reference-style definitions, detect orphan or undefined citations, and append formatted bibliography sections.",
+  "summary_zh": "自动按出现顺序重排 Markdown 脚注编号，将行内链接转换为规范引用式链接，检测孤立或未定义脚注，并生成格式化的参考文献汇总章节。",
+  "homepage": "https://superai.fan/plugins/md-footnote-tidy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-footnote-tidy",
+  "zero_trust_verified": true
+}

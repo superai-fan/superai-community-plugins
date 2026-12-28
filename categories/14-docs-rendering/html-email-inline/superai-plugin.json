@@ -1,0 +1,32 @@
+{
+  "id": "superai-html-email-inline",
+  "slug": "html-email-inline",
+  "name_en": "CSS-to-Inline-Style Email HTML Compiler",
+  "name_zh": "邮件 CSS 样式内联化与兼容性编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "email",
+    "html",
+    "css-inliner",
+    "newsletter",
+    "compatibility",
+    "邮件模板",
+    "CSS内联",
+    "兼容性审计",
+    "HTML编译",
+    "零外部依赖"
+  ],
+  "summary_en": "Pure-stdlib html.parser compiler that inlines <style> CSS rules onto matching HTML email elements, strips unsupported properties, and emits client-compatibility warnings.",
+  "summary_zh": "基于纯标准库 html.parser 将邮件模板中的 <style> 样式内联到匹配元素，剔除不兼容属性并输出邮件客户端兼容性警告。",
+  "homepage": "https://superai.fan/plugins/html-email-inline",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/html-email-inline",
+  "zero_trust_verified": true
+}

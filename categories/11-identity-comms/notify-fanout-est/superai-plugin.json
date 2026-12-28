@@ -1,0 +1,30 @@
+{
+  "id": "superai-notify-fanout-est",
+  "slug": "notify-fanout-est",
+  "name_en": "Notification Fanout Estimator",
+  "name_zh": "大规模通知扇出容量估算器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "notification-fanout",
+    "capacity-estimator",
+    "batch-chunking",
+    "queue-lag-model",
+    "worker-sizing",
+    "retry-overhead",
+    "通知扇出估算",
+    "队列容量规划"
+  ],
+  "summary_en": "Offline high-volume notification fanout capacity estimator that models subscriber tiers, batch chunking, retry spikes, queue drain lag, and worker-pool sizing with side-by-side scenario comparisons.",
+  "summary_zh": "离线大规模通知扇出容量估算器，建模订阅分层、批处理分块、重试尖峰、队列积压耗时与工作池扩容规模，并支持多配置横向对比。",
+  "homepage": "https://superai.fan/plugins/notify-fanout-est",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/notify-fanout-est",
+  "zero_trust_verified": true
+}

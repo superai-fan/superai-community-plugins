@@ -1,0 +1,30 @@
+{
+  "id": "superai-msg-template-i18n",
+  "slug": "msg-template-i18n",
+  "name_en": "Message Template i18n",
+  "name_zh": "多语言消息模板引擎",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n",
+    "templates",
+    "localization",
+    "pluralization",
+    "fallback-locale",
+    "多语言模板",
+    "复数规则",
+    "缺失键检查"
+  ],
+  "summary_en": "Multi-language notification and chat template engine with safe variable interpolation, pluralization rules, missing-key linting, and fallback-locale resolution.",
+  "summary_zh": "多语言通知与对话模板引擎，支持安全的变量插值、复数规则渲染、缺失键与占位符一致性检查以及回退语言解析。",
+  "homepage": "https://superai.fan/plugins/msg-template-i18n",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/msg-template-i18n",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-org-chargeback-rpt",
+  "slug": "org-chargeback-rpt",
+  "name_en": "Department AI Chargeback & Showback Engine",
+  "name_zh": "部门级 AI 算力分账与成本报表引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chargeback",
+    "showback",
+    "department-billing",
+    "budget-variance",
+    "csv-ledger",
+    "部门分账",
+    "成本报表",
+    "预算偏差",
+    "共享分摊",
+    "账单导出"
+  ],
+  "summary_en": "Computes department AI chargeback and showback statements with shared-overhead split rules, budget variance alerts, and clean Markdown and CSV financial ledgers.",
+  "summary_zh": "生成部门级 AI 算力分账与 Showback 报表，支持共享开销比例分摊、预算偏差预警，并导出结构化 Markdown 与 CSV 账单明细。",
+  "homepage": "https://superai.fan/plugins/org-chargeback-rpt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/org-chargeback-rpt",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-gpu-cluster-sched",
+  "slug": "gpu-cluster-sched",
+  "name_en": "Inference Batch & Replica Autoscaling Modeler",
+  "name_zh": "推理集群副本数与批处理扩缩容建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "autoscaling",
+    "dynamic-batching",
+    "gpu-cluster",
+    "queue-latency",
+    "fleet-cost",
+    "副本扩缩容",
+    "动态批处理",
+    "推理集群",
+    "队列延时",
+    "算力成本"
+  ],
+  "summary_en": "Models dynamic-batching throughput, queueing p95 latency, replica autoscaling schedules, and hourly GPU fleet costs across diurnal traffic curves with warm-spare headroom.",
+  "summary_zh": "建模推理服务动态批处理吞吐、队列 P95 延时、副本自动扩缩容计划以及全天潮汐流量下的 GPU 集群小时与月度成本。",
+  "homepage": "https://superai.fan/plugins/gpu-cluster-sched",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/gpu-cluster-sched",
+  "zero_trust_verified": true
+}

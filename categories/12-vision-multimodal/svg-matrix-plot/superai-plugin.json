@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-matrix-plot",
+  "slug": "svg-matrix-plot",
+  "name_en": "SVG Matrix Plot",
+  "name_zh": "SVG 相关与混淆矩阵图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "correlation-matrix",
+    "confusion-matrix",
+    "diverging-heatmap",
+    "precision-recall",
+    "相关性矩阵",
+    "混淆矩阵SVG",
+    "热力色阶",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python pairwise correlation and confusion matrix SVG generator with diverging/sequential color scales, numeric cell labels, diagonal framing, precision/recall marginals, and tooltip titles.",
+  "summary_zh": "纯 Python 相关性与混淆矩阵 SVG 生成插件，支持发散/顺序热力色阶、单元数值标注、对角线高亮框、精确率与召回率边际栏及明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-matrix-plot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-matrix-plot",
+  "zero_trust_verified": true
+}

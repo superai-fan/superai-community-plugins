@@ -1,0 +1,30 @@
+{
+  "id": "superai-oncall-rot-builder",
+  "slug": "oncall-rot-builder",
+  "name_en": "Fair On-Call Rotation & Override Planner",
+  "name_zh": "公平值班排班与调班冲突规划器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oncall",
+    "rotation",
+    "schedule",
+    "ical",
+    "值班排班",
+    "调班冲突",
+    "公平性评分",
+    "休假替班"
+  ],
+  "summary_en": "Generate fair weekly, daily, or follow-the-sun on-call rotations with holiday and OOO overrides, detect double-booking conflicts, score equity, and export RFC 5545 ICS schedules.",
+  "summary_zh": "生成公平的按周/按日/跨时区跟随式值班排班表，支持节假日与休假替班覆盖、冲突检测、公平度评分与 RFC 5545 ICS 日历导出。",
+  "homepage": "https://superai.fan/plugins/oncall-rot-builder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/oncall-rot-builder",
+  "zero_trust_verified": true
+}

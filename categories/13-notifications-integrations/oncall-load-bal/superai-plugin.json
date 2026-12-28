@@ -1,0 +1,30 @@
+{
+  "id": "superai-oncall-load-bal",
+  "slug": "oncall-load-bal",
+  "name_en": "Multi-Team On-Call Equity & Holiday Audit",
+  "name_zh": "多团队值班公平性与节假日补偿审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oncall",
+    "equity",
+    "holidays",
+    "compensation",
+    "值班公平",
+    "节假日补偿",
+    "多团队审计",
+    "调班余额"
+  ],
+  "summary_en": "Audit multi-team on-call rotation logs for weekend, night, and holiday burden equity, compute Gini imbalance and burnout flags, and reconcile swap compensation balances across responders.",
+  "summary_zh": "审计多团队值班日志中的周末、夜间与节假日负担公平性，计算基尼不均衡系数与疲劳预警标记，并结算成员间的调班补偿余额。",
+  "homepage": "https://superai.fan/plugins/oncall-load-bal",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/oncall-load-bal",
+  "zero_trust_verified": true
+}

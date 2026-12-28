@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-candlestick",
+  "slug": "svg-candlestick",
+  "name_en": "SVG Candlestick Chart",
+  "name_zh": "SVG K线蜡烛图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "candlestick-chart",
+    "ohlc-svg",
+    "moving-average",
+    "colorblind-safe",
+    "K线蜡烛图",
+    "成交量副图",
+    "均线叠加",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python financial OHLC candlestick chart SVG generator with volume sub-chart, SMA/EMA moving-average overlays, doji/engulfing pattern flags, colorblind-safe styles, and tooltip titles.",
+  "summary_zh": "纯 Python 金融 OHLC K 线蜡烛图 SVG 生成插件，支持成交量副图、SMA/EMA 均线叠加、十字星与吞没形态识别、色盲友好配色与无障碍明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-candlestick",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-candlestick",
+  "zero_trust_verified": true
+}

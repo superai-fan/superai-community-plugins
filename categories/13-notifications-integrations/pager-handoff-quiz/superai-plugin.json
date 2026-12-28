@@ -1,0 +1,30 @@
+{
+  "id": "superai-pager-handoff-quiz",
+  "slug": "pager-handoff-quiz",
+  "name_en": "On-Call Readiness & Incident Drill Scorer",
+  "name_zh": "值班上岗演练与应急响应评测器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oncall",
+    "drill",
+    "readiness",
+    "training",
+    "值班演练",
+    "应急评测",
+    "上岗考核",
+    "升级回忆"
+  ],
+  "summary_en": "Run scenario-based on-call readiness drills, grade severity triage, escalation-contact recall, runbook lookup, and mitigation judgment, and produce team readiness scorecards with remediation gaps.",
+  "summary_zh": "提供基于场景的值班上岗应急演练，自动评分故障分级判定、升级联系人回忆、手册查找与止血决策，并生成团队值班就绪度评分卡。",
+  "homepage": "https://superai.fan/plugins/pager-handoff-quiz",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/pager-handoff-quiz",
+  "zero_trust_verified": true
+}

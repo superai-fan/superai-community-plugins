@@ -1,0 +1,30 @@
+{
+  "id": "superai-notif-channel-sla",
+  "slug": "notif-channel-sla",
+  "name_en": "Multi-Channel Delivery SLA & Fallback Map",
+  "name_zh": "多渠道通知送达 SLA 与降级链路规划器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "notification",
+    "fallback-chain",
+    "delivery-sla",
+    "failover",
+    "多渠道通知",
+    "降级链路",
+    "送达率测算",
+    "尾部延迟"
+  ],
+  "summary_en": "Evaluates multi-channel notification fallback chains offline across email, chat, push, and abstract SMS routes, computing composite delivery reliability, tail latency, and loop risks.",
+  "summary_zh": "离线评估邮件、群聊、推送与短信等多渠道通知降级链路，测算组合送达可靠性、尾部延迟并检测故障转移环路。",
+  "homepage": "https://superai.fan/plugins/notif-channel-sla",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/notif-channel-sla",
+  "zero_trust_verified": true
+}

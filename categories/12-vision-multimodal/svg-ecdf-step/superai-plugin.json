@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-ecdf-step",
+  "slug": "svg-ecdf-step",
+  "name_en": "SVG ECDF & KS Comparison",
+  "name_zh": "SVG 经验累积分布与 KS 对比图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ecdf-plot",
+    "ks-distance",
+    "percentile-shift",
+    "step-cdf",
+    "经验累积分布",
+    "KS距离对比",
+    "分位数偏移",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python dual-sample ECDF step-curve and Kolmogorov-Smirnov distance SVG generator with p50/p90/p99 crosshair guides, KS max-gap callout, percentile shifts, and tooltip titles.",
+  "summary_zh": "纯 Python 双样本经验累积分布阶梯图与 KS 距离对比 SVG 生成插件，支持 p50/p90/p99 十字参考线、最大差值连线标注、分位数偏移对比与明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-ecdf-step",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-ecdf-step",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-hexbin-map",
+  "slug": "svg-hexbin-map",
+  "name_en": "SVG Hexbin Density Map",
+  "name_zh": "SVG 六边形热力分箱图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hexbin",
+    "scatter-density",
+    "quantile-ramp",
+    "svg-heatmap",
+    "六边形分箱",
+    "散点密度图",
+    "分位数色带",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python flat-top hexagonal binning (hexbin) SVG density map generator with quantile color ramps, hotspot detection, GeoJSON export, dark/light themes, legends, and tooltip titles.",
+  "summary_zh": "纯 Python 平顶六边形密度分箱 SVG 生成插件，支持散点聚合计数/均值/求和、离散分位数色带、热点单元识别、GeoJSON 导出与无障碍明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-hexbin-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-hexbin-map",
+  "zero_trust_verified": true
+}

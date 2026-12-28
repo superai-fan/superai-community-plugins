@@ -1,0 +1,30 @@
+{
+  "id": "superai-rss-opml-curator",
+  "slug": "rss-opml-curator",
+  "name_en": "OPML Feed List Validator, Deduper & Merger",
+  "name_zh": "OPML 订阅源列表去重分类与合并器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "opml",
+    "rss",
+    "feeds",
+    "dedup",
+    "订阅源",
+    "OPML合并",
+    "分类整理",
+    "链接体检"
+  ],
+  "summary_en": "Parse, validate, deduplicate, and merge multiple OPML 2.0 feed lists offline using pure stdlib XML, flagging insecure HTTP feeds and missing titles, and exporting clean OPML and Markdown directories.",
+  "summary_zh": "基于纯标准库 XML 离线解析、校验、去重并合并多份 OPML 2.0 订阅源列表，检测不安全 HTTP 与缺失标题，并导出整洁的 OPML 与 Markdown 目录。",
+  "homepage": "https://superai.fan/plugins/rss-opml-curator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/rss-opml-curator",
+  "zero_trust_verified": true
+}

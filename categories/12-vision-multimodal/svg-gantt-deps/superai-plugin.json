@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-gantt-deps",
+  "slug": "svg-gantt-deps",
+  "name_en": "SVG PERT/CPM Network",
+  "name_zh": "SVG 关键路径依赖网络图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pert-diagram",
+    "cpm-network",
+    "critical-path",
+    "slack-analysis",
+    "关键路径图",
+    "PERT网络图",
+    "浮动时间",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python PERT/CPM critical-path network diagram SVG generator with forward/backward ES/EF/LS/LF/slack calculation, cycle checks, delay simulation, topological layout, and tooltip titles.",
+  "summary_zh": "纯 Python PERT/CPM 关键路径依赖网络图 SVG 生成插件，支持正反向 ES/EF/LS/LF 与浮动时间求解、循环依赖检测、延期影响模拟与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-gantt-deps",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-gantt-deps",
+  "zero_trust_verified": true
+}

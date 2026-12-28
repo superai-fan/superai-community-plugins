@@ -1,0 +1,30 @@
+{
+  "id": "superai-maintenance-win-pub",
+  "slug": "maintenance-win-pub",
+  "name_en": "Scheduled Maintenance Window & Notice Kit",
+  "name_zh": "计划维护窗口公告与时区通知套件",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "maintenance",
+    "notice",
+    "timezone",
+    "ics",
+    "计划维护",
+    "维护公告",
+    "多时区通知",
+    "窗口冲突"
+  ],
+  "summary_en": "Generate multi-timezone scheduled maintenance notices (banner, email copy, RFC 5545 ICS), detect overlapping service windows, and build pre-maintenance reminder countdown schedules.",
+  "summary_zh": "生成支持多时区展示的计划维护公告（横幅、邮件正文与 RFC 5545 ICS 日历），检测服务维护窗口重叠冲突并规划倒计时提醒节点。",
+  "homepage": "https://superai.fan/plugins/maintenance-win-pub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/maintenance-win-pub",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-pager-esc-audit",
+  "slug": "pager-esc-audit",
+  "name_en": "Escalation Policy Gap & Single-Owner QA",
+  "name_zh": "升级策略空窗与单点值守审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "on-call",
+    "escalation-policy",
+    "incident-response",
+    "spof-audit",
+    "升级策略",
+    "值守审计",
+    "单点风险",
+    "告警升级"
+  ],
+  "summary_en": "Audits multi-tier on-call escalation policies offline to detect missing backup targets, circular escalation loops, unreachable delay steps, and single-person bottleneck risks.",
+  "summary_zh": "离线审计多层值班升级策略，自动识别缺失备份接收人、循环升级环路、不可达延迟层级以及单点值守瓶颈风险。",
+  "homepage": "https://superai.fan/plugins/pager-esc-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/pager-esc-audit",
+  "zero_trust_verified": true
+}

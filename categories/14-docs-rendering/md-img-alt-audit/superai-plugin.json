@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-img-alt-audit",
+  "slug": "md-img-alt-audit",
+  "name_en": "Markdown Image Alt, Path & Size Auditor",
+  "name_zh": "Markdown 图片替代文本与路径审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "images",
+    "alt-text",
+    "accessibility",
+    "hotlink",
+    "图片审计",
+    "替代文本",
+    "无障碍",
+    "路径校验",
+    "格式优化"
+  ],
+  "summary_en": "Scans Markdown docs for missing or filename-like image alt text, unoptimized formats, broken relative asset paths, and external hotlink risks.",
+  "summary_zh": "扫描 Markdown 文档中的缺失或文件名式图片替代文本、未优化位图格式、失效相对路径与外链盗链风险。",
+  "homepage": "https://superai.fan/plugins/md-img-alt-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-img-alt-audit",
+  "zero_trust_verified": true
+}

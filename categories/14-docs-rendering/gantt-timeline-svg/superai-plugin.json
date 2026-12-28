@@ -1,0 +1,32 @@
+{
+  "id": "superai-gantt-timeline-svg",
+  "slug": "gantt-timeline-svg",
+  "name_en": "Milestone & Dependency Gantt SVG Renderer",
+  "name_zh": "项目里程碑与甘特图纯 SVG 渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gantt",
+    "timeline",
+    "critical-path",
+    "svg",
+    "mermaid",
+    "project-plan",
+    "甘特图",
+    "里程碑",
+    "关键路径",
+    "矢量图"
+  ],
+  "summary_en": "Schedule dependent tasks using the Critical Path Method (CPM) with slack and cycle detection, then render zero-CDN pure-SVG Gantt charts with milestones or Mermaid gantt blocks.",
+  "summary_zh": "基于关键路径法（CPM）对含依赖任务进行排期并计算浮动时间与环检测，渲染带里程碑菱形、关键路径高亮与进度条的零外链纯 SVG 甘特图及 Mermaid gantt 代码。",
+  "homepage": "https://superai.fan/plugins/gantt-timeline-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/gantt-timeline-svg",
+  "zero_trust_verified": true
+}

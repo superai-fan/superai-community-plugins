@@ -1,0 +1,30 @@
+{
+  "id": "superai-roster-fairness-qa",
+  "slug": "roster-fairness-qa",
+  "name_en": "Roster Fairness Auditor",
+  "name_zh": "轮班与审校公平性审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fairness",
+    "gini",
+    "roster",
+    "reviewer-rotation",
+    "equity",
+    "轮班公平",
+    "基尼系数",
+    "负载调换"
+  ],
+  "summary_en": "Rotation, on-call, and reviewer assignment fairness auditor computing Gini and Jain indices, weekend/holiday equity, consecutive-streak alerts, and minimal swap recommendations.",
+  "summary_zh": "值班、轮换与代码审校分配公平性审计工具，计算基尼系数与 Jain 公平指数、周末节假日均衡度、连续排班告警及最小调换优化建议。",
+  "homepage": "https://superai.fan/plugins/roster-fairness-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/roster-fairness-qa",
+  "zero_trust_verified": true
+}

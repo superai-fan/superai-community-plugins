@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-area-band",
+  "slug": "svg-area-band",
+  "name_en": "SVG Forecast Fan Chart",
+  "name_zh": "SVG 预测不确定性扇形带图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fan-chart",
+    "uncertainty-band",
+    "forecast-svg",
+    "quantile-ribbons",
+    "预测扇形图",
+    "置信带图",
+    "分位数预测",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python forecast uncertainty-band fan chart SVG generator with nested P10/P25/P50/P75/P90 ribbons, realized actuals line, empirical coverage calibration, and tooltip titles.",
+  "summary_zh": "纯 Python 预测不确定性扇形带图 SVG 生成插件，支持 P10/P25/P50/P75/P90 嵌套分位数色带、实际值折线叠加、区间覆盖率校准与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-area-band",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-area-band",
+  "zero_trust_verified": true
+}

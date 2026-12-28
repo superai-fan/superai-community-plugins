@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-table-beautify",
+  "slug": "md-table-beautify",
+  "name_en": "Markdown Table Formatter, Sorter & Linter",
+  "name_zh": "Markdown 表格对齐排序与规范整理器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "gfm-table",
+    "formatter",
+    "cjk-width",
+    "sorter",
+    "csv-json",
+    "表格对齐",
+    "宽字符",
+    "表格排序",
+    "格式校验"
+  ],
+  "summary_en": "Parse, lint, align, and sort GFM Markdown tables with accurate CJK wide-character padding, detect ragged rows and alignment errors, and convert cleanly to CSV or JSON.",
+  "summary_zh": "解析、校验、对齐并排序 GFM Markdown 表格，精确计算中英文宽字符显示宽度进行补齐，检测参差不齐的行列并支持一键转换为 CSV 或 JSON。",
+  "homepage": "https://superai.fan/plugins/md-table-beautify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-table-beautify",
+  "zero_trust_verified": true
+}

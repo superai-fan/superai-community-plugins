@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-lorenz-curve",
+  "slug": "svg-lorenz-curve",
+  "name_en": "SVG Lorenz Curve & Gini",
+  "name_zh": "SVG 洛伦兹曲线与基尼系数",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lorenz-curve",
+    "gini-coefficient",
+    "inequality-svg",
+    "palma-ratio",
+    "洛伦兹曲线",
+    "基尼系数",
+    "分布不平等",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python Lorenz inequality curve and Gini coefficient SVG generator with shaded Gini area, equality diagonal, multi-cohort overlays, Hoover index, Palma ratio, and quantile shares.",
+  "summary_zh": "纯 Python 洛伦兹不平等曲线与基尼系数 SVG 生成插件，支持绝对平等对角线、基尼阴影面积、多群组叠加对比、胡佛指数、帕尔马比率与分位数份额分析。",
+  "homepage": "https://superai.fan/plugins/svg-lorenz-curve",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-lorenz-curve",
+  "zero_trust_verified": true
+}

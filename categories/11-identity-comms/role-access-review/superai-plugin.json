@@ -1,0 +1,30 @@
+{
+  "id": "superai-role-access-review",
+  "slug": "role-access-review",
+  "name_en": "Role Access Review Planner",
+  "name_zh": "权限定期复核与认证规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "access-recertification",
+    "soc2-review",
+    "iso27001-audit",
+    "privileged-grants",
+    "stale-permissions",
+    "attestation-sla",
+    "权限定期复核",
+    "合规认证追踪"
+  ],
+  "summary_en": "Offline SOC2/ISO27001 periodic access-recertification campaign planner that flags stale and privileged grants, assigns independent reviewers, tracks attestation SLAs, and builds completion dashboards.",
+  "summary_zh": "离线 SOC2/ISO27001 定期权限复核活动规划器，支持识别闲置与高危授权、分配独立复核人、跟踪认证 SLA 进度、生成完成度仪表盘及 Markdown 审计报告。",
+  "homepage": "https://superai.fan/plugins/role-access-review",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/role-access-review",
+  "zero_trust_verified": true
+}

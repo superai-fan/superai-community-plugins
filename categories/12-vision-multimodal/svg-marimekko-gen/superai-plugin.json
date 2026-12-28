@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-marimekko-gen",
+  "slug": "svg-marimekko-gen",
+  "name_en": "Marimekko Mosaic Chart SVG Forge",
+  "name_zh": "马赛克变宽堆叠图 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "marimekko",
+    "mosaic-chart",
+    "svg",
+    "stacked-bar",
+    "cross-tab",
+    "马赛克图",
+    "变宽柱图",
+    "交叉分析"
+  ],
+  "summary_en": "Pure-Python Marimekko and mosaic variable-width stacked bar chart SVG generator with column/segment shares, Pearson independence residuals, label-fit suppression, legends, and accessible dark/light SVGs.",
+  "summary_zh": "纯 Python 马赛克图/变宽堆叠柱状图 SVG 生成插件，支持列宽按总量比例分配、段内占比、皮尔逊独立性残差分析、小块文字抑制及无障碍明暗主题 SVG。",
+  "homepage": "https://superai.fan/plugins/svg-marimekko-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-marimekko-gen",
+  "zero_trust_verified": true
+}

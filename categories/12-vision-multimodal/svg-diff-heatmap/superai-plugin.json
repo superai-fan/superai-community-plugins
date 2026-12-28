@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-diff-heatmap",
+  "slug": "svg-diff-heatmap",
+  "name_en": "SVG Matrix & Diff Heatmap Forge",
+  "name_zh": "SVG 矩阵热力图与差异对比生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "heatmap",
+    "matrix",
+    "diff",
+    "svg",
+    "colormap",
+    "热力图",
+    "矩阵对比",
+    "数据可视化"
+  ],
+  "summary_en": "Pure-Python 2D numeric matrix heatmap and side-by-side diff SVG generator supporting sequential and diverging colormaps, auto-contrast cell labels, colorbars, hotspot ranking, and normalization.",
+  "summary_zh": "纯 Python 二维数值矩阵热力图与差异对比 SVG 生成插件，支持连续与发散配色方案、自适应反色标签、色标条、热点排行及归一化处理。",
+  "homepage": "https://superai.fan/plugins/svg-diff-heatmap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-diff-heatmap",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-flow-layout",
+  "slug": "svg-flow-layout",
+  "name_en": "Layered DAG Flow SVG Layout",
+  "name_zh": "分层有向图自动布局与 SVG 流程图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dag",
+    "flowchart",
+    "sugiyama",
+    "graph-layout",
+    "svg",
+    "有向图布局",
+    "流程图生成",
+    "层次布局"
+  ],
+  "summary_en": "Pure-Python layered DAG flowchart auto-layout engine (Sugiyama-lite) with longest-path ranking, barycenter edge-crossing minimization, LR/TB routing, cycle detection, and accessible dark/light SVG rendering.",
+  "summary_zh": "纯 Python 分层有向图自动布局插件（Sugiyama-lite），支持最长路径分层、重心法减少边交叉、横向/纵向箭头路由、环路检测及无障碍明暗主题 SVG 渲染。",
+  "homepage": "https://superai.fan/plugins/svg-flow-layout",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-flow-layout",
+  "zero_trust_verified": true
+}

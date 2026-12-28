@@ -1,0 +1,30 @@
+{
+  "id": "superai-mfa-totp-verifier",
+  "slug": "mfa-totp-verifier",
+  "name_en": "MFA HOTP & TOTP Verifier",
+  "name_zh": "MFA HOTP/TOTP 验证器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mfa",
+    "totp",
+    "hotp",
+    "otpauth",
+    "2fa",
+    "双因素认证",
+    "动态口令",
+    "恢复码"
+  ],
+  "summary_en": "Pure-stdlib RFC 4226 HOTP and RFC 6238 TOTP generator/verifier with otpauth URI parsing, SHA1/SHA256/SHA512 support, drift windows, replay-slot tracking, and hashed backup-code verification.",
+  "summary_zh": "纯标准库 RFC 4226 HOTP 与 RFC 6238 TOTP 动态口令生成校验器，支持 otpauth URI 解析构建、时间偏移窗、防重放槽位追踪及哈希恢复码单次校验。",
+  "homepage": "https://superai.fan/plugins/mfa-totp-verifier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/mfa-totp-verifier",
+  "zero_trust_verified": true
+}

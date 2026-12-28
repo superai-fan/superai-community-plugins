@@ -1,0 +1,32 @@
+{
+  "id": "superai-rss-digest-mailer",
+  "slug": "rss-digest-mailer",
+  "name_en": "RSS Digest Mailer",
+  "name_zh": "RSS 摘要邮件草稿生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rss-digest",
+    "newsletter",
+    "deduplication",
+    "topic-grouping",
+    "html-email",
+    "订阅摘要",
+    "邮件草稿",
+    "主题聚类",
+    "相关性评分",
+    "去重"
+  ],
+  "summary_en": "Feed and update digest aggregator that groups items by topic, scores relevance, deduplicates entries, and renders self-contained bilingual HTML and plain-text email drafts.",
+  "summary_zh": "订阅更新摘要聚合器，支持按主题分组、相关性打分、条目去重，并生成无外链无脚本的双语自包含 HTML 与纯文本邮件草稿。",
+  "homepage": "https://superai.fan/plugins/rss-digest-mailer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/rss-digest-mailer",
+  "zero_trust_verified": true
+}

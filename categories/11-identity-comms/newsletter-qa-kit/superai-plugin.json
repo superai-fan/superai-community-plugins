@@ -1,0 +1,30 @@
+{
+  "id": "superai-newsletter-qa-kit",
+  "slug": "newsletter-qa-kit",
+  "name_en": "HTML Newsletter QA Kit",
+  "name_zh": "HTML 邮件简报预检工具",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "newsletter",
+    "html-email",
+    "deliverability",
+    "accessibility",
+    "qa",
+    "邮件简报",
+    "退订合规",
+    "发前预检"
+  ],
+  "summary_en": "HTML email newsletter pre-flight auditor checking plain-text fallback parity, unsubscribe compliance, link density, image-to-text ratio, missing alt attributes, inline styles, and spam cues.",
+  "summary_zh": "HTML 邮件简报发送前预检工具，校验纯文本兜底一致性、退订合规性、链接密度、图文比例、缺失 alt 属性、内联样式提示及常见反垃圾触发词。",
+  "homepage": "https://superai.fan/plugins/newsletter-qa-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/newsletter-qa-kit",
+  "zero_trust_verified": true
+}

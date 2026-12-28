@@ -1,0 +1,32 @@
+{
+  "id": "superai-invoice-pdf-html",
+  "slug": "invoice-pdf-html",
+  "name_en": "Print-Ready Invoice & Quote HTML Engine",
+  "name_zh": "可打印报价单与对账单排版引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "invoice",
+    "quote",
+    "purchase-order",
+    "print-html",
+    "tax-calculation",
+    "billing-doc",
+    "报价单",
+    "对账单",
+    "税额核算",
+    "打印排版"
+  ],
+  "summary_en": "Compute Decimal-accurate line-item subtotals, discounts, and taxes, audit invoice arithmetic, and render zero-CDN print-ready HTML invoices, quotes, and purchase orders with bilingual headers.",
+  "summary_zh": "使用精确 Decimal 计算行项目小计、折扣与税额，审计账单算术一致性，并渲染支持中英文表头与 A4 打印样式的零外链 HTML 报价单、发票与采购单。",
+  "homepage": "https://superai.fan/plugins/invoice-pdf-html",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/invoice-pdf-html",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-ics-attendee-opt",
+  "slug": "ics-attendee-opt",
+  "name_en": "Meeting Timezone Fairness Optimizer",
+  "name_zh": "跨时区会议公平轮换优化器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "timezone-fairness",
+    "meeting-rotation",
+    "global-team-sync",
+    "off-hours-pain",
+    "recurring-meetings",
+    "attendee-optimizer",
+    "跨时区会议优化",
+    "轮换公平排期"
+  ],
+  "summary_en": "Offline multi-region recurring-meeting timezone fairness optimizer that scores candidate UTC hours, finds lowest-pain slots, builds rotating schedules to prevent chronic late-night burden, and audits pain equity.",
+  "summary_zh": "离线跨时区周期会议公平性优化器，支持候选 UTC 时段痛苦值评分、最优单一时段搜索、避免长期熬夜的轮换排期生成及团队公平度审计。",
+  "homepage": "https://superai.fan/plugins/ics-attendee-opt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/ics-attendee-opt",
+  "zero_trust_verified": true
+}

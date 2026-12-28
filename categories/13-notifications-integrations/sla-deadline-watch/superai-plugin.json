@@ -1,0 +1,32 @@
+{
+  "id": "superai-sla-deadline-watch",
+  "slug": "sla-deadline-watch",
+  "name_en": "SLA Deadline Watch",
+  "name_zh": "SLA 截止期限监控器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla",
+    "deadline",
+    "business-hours",
+    "burn-rate",
+    "escalation-schedule",
+    "截止期限",
+    "工作时间",
+    "燃尽率",
+    "节假日排除",
+    "升级计划"
+  ],
+  "summary_en": "Business-hours aware SLA deadline countdown calculator with holiday exclusions, burn-rate risk classification, and milestone escalation schedule generation.",
+  "summary_zh": "支持工作时间与节假日排除的 SLA 截止期限倒计时计算器，提供燃尽率风险分级与里程碑升级通知计划生成。",
+  "homepage": "https://superai.fan/plugins/sla-deadline-watch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/sla-deadline-watch",
+  "zero_trust_verified": true
+}

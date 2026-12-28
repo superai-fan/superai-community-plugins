@@ -1,0 +1,32 @@
+{
+  "id": "superai-invoice-tax-calc",
+  "slug": "invoice-tax-calc",
+  "name_en": "Multi-Region VAT/GST Invoice Tax Calculator",
+  "name_zh": "多区域增值税与跨币种账单计税器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "vat-gst",
+    "invoice-tax",
+    "multi-currency",
+    "reverse-charge",
+    "tax-rounding",
+    "增值税",
+    "账单计税",
+    "跨币种",
+    "反向征收",
+    "舍入模式"
+  ],
+  "summary_en": "Computes tax-inclusive and tax-exclusive VAT/GST invoices with exact Decimal banker's or half-up rounding, multi-currency FX conversion, and B2B reverse-charge line breakdowns.",
+  "summary_zh": "使用精确 Decimal 计算含税/不含税 VAT/GST 发票，支持银行家与四舍五入模式、多币种汇率换算及 B2B 反向征收明细拆解。",
+  "homepage": "https://superai.fan/plugins/invoice-tax-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/invoice-tax-calc",
+  "zero_trust_verified": true
+}

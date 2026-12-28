@@ -1,0 +1,32 @@
+{
+  "id": "superai-llm-latency-cost",
+  "slug": "llm-latency-cost",
+  "name_en": "Cost-vs-Latency Pareto Frontier Analyzer",
+  "name_zh": "模型成本与延迟帕累托前沿分析器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pareto-frontier",
+    "cost-latency",
+    "ttft-tps",
+    "model-selection",
+    "svg-scatter",
+    "帕累托前沿",
+    "成本延迟",
+    "模型选型",
+    "首字延迟",
+    "散点图"
+  ],
+  "summary_en": "Computes non-dominated Pareto-optimal LLM models across blended price, TTFT, TPS, and quality benchmarks, provides budget-constrained picks, and renders standalone SVG scatter charts.",
+  "summary_zh": "综合单价、首字延迟（TTFT）、吞吐（TPS）与质量基准求解帕累托最优模型集合，支持预算约束选型并输出独立 SVG 散点图。",
+  "homepage": "https://superai.fan/plugins/llm-latency-cost",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/llm-latency-cost",
+  "zero_trust_verified": true
+}

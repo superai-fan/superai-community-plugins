@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-slides-notes",
+  "slug": "md-slides-notes",
+  "name_en": "Presenter Script, Timing & Slide-Note Sync",
+  "name_zh": "演示讲稿提词与幻灯片时长同步器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slides",
+    "speaker-notes",
+    "timing",
+    "teleprompter",
+    "markdown",
+    "演示讲稿",
+    "演讲提词",
+    "幻灯片计时",
+    "超时告警",
+    "演讲者视图"
+  ],
+  "summary_en": "Parses Markdown slide decks and speaker notes to compute per-slide talk time, cumulative cue timestamps, overtime alerts, and zero-CDN printable presenter sheets.",
+  "summary_zh": "解析 Markdown 幻灯片与演讲者备注，计算每页讲稿时长、累计时间轴节点、超时预警，并生成零外部依赖的可打印提词手卡。",
+  "homepage": "https://superai.fan/plugins/md-slides-notes",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-slides-notes",
+  "zero_trust_verified": true
+}

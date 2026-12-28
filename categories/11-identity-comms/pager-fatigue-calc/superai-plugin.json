@@ -1,0 +1,30 @@
+{
+  "id": "superai-pager-fatigue-calc",
+  "slug": "pager-fatigue-calc",
+  "name_en": "Pager Fatigue & Noise Analyzer",
+  "name_zh": "告警噪声与值班疲劳分析器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alerting",
+    "on-call",
+    "fatigue",
+    "flapping",
+    "noise",
+    "值班疲劳",
+    "告警降噪",
+    "抖动规则"
+  ],
+  "summary_en": "Alerting noise and on-call paging-fatigue analyzer computing duplicate-storm ratios, actionable rates, off-hours interrupts, flapping rules, tuning impact simulations, and mute recommendations.",
+  "summary_zh": "告警噪声与值班疲劳分析工具，统计重复风暴比例、可行动率、非工作时段打扰次数与抖动规则，量化降噪调优收益并输出静音/调阈值建议。",
+  "homepage": "https://superai.fan/plugins/pager-fatigue-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/pager-fatigue-calc",
+  "zero_trust_verified": true
+}

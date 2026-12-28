@@ -1,0 +1,31 @@
+{
+  "id": "superai-llm-routing-econ",
+  "slug": "llm-routing-econ",
+  "name_en": "Multi-Model Cascade & Confidence Routing Lab",
+  "name_zh": "多模型级联路由与置信度省费测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cascade-routing",
+    "llm-economics",
+    "confidence-gate",
+    "escalation-cost",
+    "finops",
+    "级联路由",
+    "置信度门控",
+    "升级开销",
+    "模型省费"
+  ],
+  "summary_en": "Models multi-tier LLM cascade routing (flash to standard to flagship) accounting for confidence acceptance rates, double-pay escalation overhead, latency trade-offs, and savings.",
+  "summary_zh": "量化轻量-标准-旗舰多级级联路由的经济性，综合置信度放行率、失败升级二次计费开销与尾延迟变化，求解最优路由阈值与净省费空间。",
+  "homepage": "https://superai.fan/plugins/llm-routing-econ",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/llm-routing-econ",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-finops-idle-audit",
+  "slug": "finops-idle-audit",
+  "name_en": "Idle Environment & Off-Hours Savings Lab",
+  "name_zh": "非工作时段休眠与闲置环境省费审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "idle-environments",
+    "off-hours-shutdown",
+    "compute-savings",
+    "finops-audit",
+    "payback",
+    "闲置环境",
+    "非工作时段休眠",
+    "启停省费",
+    "成本审计"
+  ],
+  "summary_en": "Audits dev, test, and staging environment schedules across nights, weekends, and holidays to quantify off-hours auto-sleep compute savings, payback periods, and rollout order.",
+  "summary_zh": "审计开发、测试与预发环境的夜间、周末与节假日在线排班，量化自动休眠省费空间、实施回本周期与分批落地顺序。",
+  "homepage": "https://superai.fan/plugins/finops-idle-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/finops-idle-audit",
+  "zero_trust_verified": true
+}

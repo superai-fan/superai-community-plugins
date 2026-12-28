@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-contour-grid",
+  "slug": "svg-contour-grid",
+  "name_en": "Scalar Field Contour Map SVG",
+  "name_zh": "二维标量场等高线与高程带 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "contour",
+    "isoline",
+    "marching-squares",
+    "svg",
+    "scalar-field",
+    "等高线",
+    "高程图",
+    "标量场"
+  ],
+  "summary_en": "Pure-Python 2D scalar-field isoline contour map and elevation-band SVG generator using marching-squares-lite interpolation, peak/valley detection, 3x3 smoothing, and accessible legends.",
+  "summary_zh": "纯 Python 二维标量场等高线与高程带 SVG 生成插件（轻量 Marching Squares 插值），支持等值线段提取、极值峰谷检测、平滑滤波与无障碍图例输出。",
+  "homepage": "https://superai.fan/plugins/svg-contour-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-contour-grid",
+  "zero_trust_verified": true
+}

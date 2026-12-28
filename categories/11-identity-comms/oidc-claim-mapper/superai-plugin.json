@@ -1,0 +1,30 @@
+{
+  "id": "superai-oidc-claim-mapper",
+  "slug": "oidc-claim-mapper",
+  "name_en": "OIDC & SAML Claim Mapper",
+  "name_zh": "OIDC/SAML 身份声明映射器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oidc",
+    "saml",
+    "sso",
+    "claims",
+    "identity",
+    "身份映射",
+    "单点登录",
+    "租户鉴权"
+  ],
+  "summary_en": "OIDC and SAML identity claim normalizer and group-to-role mapper validating discovery documents, claim windows, tenant/domain allowlists, and role assignment rules offline.",
+  "summary_zh": "离线 OIDC/SAML 身份声明规范化与组到角色映射工具，支持发现文档校验、声明时间窗检查、租户与域名白名单裁决及 SSO 入网角色分配模拟。",
+  "homepage": "https://superai.fan/plugins/oidc-claim-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oidc-claim-mapper",
+  "zero_trust_verified": true
+}

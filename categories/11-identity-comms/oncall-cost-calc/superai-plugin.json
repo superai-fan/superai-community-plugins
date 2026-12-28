@@ -1,0 +1,30 @@
+{
+  "id": "superai-oncall-cost-calc",
+  "slug": "oncall-cost-calc",
+  "name_en": "On-Call Stipend Calculator",
+  "name_zh": "值班津贴与升级成本计算器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "on-call",
+    "compensation",
+    "stipend",
+    "budget",
+    "equity",
+    "值班津贴",
+    "加班核算",
+    "预算差异"
+  ],
+  "summary_en": "On-call stipend and escalation compensation calculator computing weekday/weekend/holiday multipliers, paging-hour overtime, budget variance, policy comparisons, and team payout equity.",
+  "summary_zh": "值班津贴与告警升级成本核算工具，支持工作日/周末/节假日倍率、响应加班费计算、预算差异分析、方案对比及团队发放公平性统计。",
+  "homepage": "https://superai.fan/plugins/oncall-cost-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oncall-cost-calc",
+  "zero_trust_verified": true
+}

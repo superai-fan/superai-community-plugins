@@ -1,0 +1,30 @@
+{
+  "id": "superai-oauth-jwt-inspector",
+  "slug": "oauth-jwt-inspector",
+  "name_en": "OAuth JWT Inspector",
+  "name_zh": "OAuth JWT 离线审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "jwt",
+    "oauth",
+    "hs256",
+    "claims-audit",
+    "security-linter",
+    "令牌解析",
+    "签名校验",
+    "安全审计"
+  ],
+  "summary_en": "Offline JWT header and payload decoder using base64url, exp/nbf/iat/aud/iss claims auditor, HS256 verifier via stdlib hmac, and security checklist linter.",
+  "summary_zh": "离线 JWT 头部与载荷解析器，支持 base64url 解码、exp/nbf/iat/aud/iss 声明审计、基于标准库 hmac 的 HS256 验签与安全检查清单审查。",
+  "homepage": "https://superai.fan/plugins/oauth-jwt-inspector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oauth-jwt-inspector",
+  "zero_trust_verified": true
+}

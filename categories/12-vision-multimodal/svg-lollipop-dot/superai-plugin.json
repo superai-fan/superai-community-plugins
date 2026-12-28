@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-lollipop-dot",
+  "slug": "svg-lollipop-dot",
+  "name_en": "SVG Lollipop & Cleveland Dot",
+  "name_zh": "SVG 棒棒糖与哑铃差值图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lollipop-chart",
+    "cleveland-dot",
+    "dumbbell-gap",
+    "delta-callouts",
+    "棒棒糖图SVG",
+    "哑铃差值图",
+    "双群组对比",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python Cleveland dot-plot, lollipop ranking, and dual-cohort dumbbell gap chart SVG generator with sorted delta callouts, largest-gap detection, dark/light themes, and tooltip titles.",
+  "summary_zh": "纯 Python 克利夫兰点图、棒棒糖排行与双群组哑铃差值图 SVG 生成插件，支持差值排序标注、最大差距识别、增减统计、明暗主题与无障碍悬停提示。",
+  "homepage": "https://superai.fan/plugins/svg-lollipop-dot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-lollipop-dot",
+  "zero_trust_verified": true
+}

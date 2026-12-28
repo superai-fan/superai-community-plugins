@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-horizon-grid",
+  "slug": "svg-horizon-grid",
+  "name_en": "SVG Executive Spark Panels",
+  "name_zh": "SVG 高管 SLA 迷你面板墙",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spark-panels",
+    "sla-redzone",
+    "executive-header",
+    "anomaly-dots",
+    "迷你面板墙",
+    "SLA红区预警",
+    "异常标记",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python multi-metric executive spark-panel grid SVG generator with SLA red-zone threshold bands, anomaly dots, green/amber/red status pills, executive summary headers, and tooltip titles.",
+  "summary_zh": "纯 Python 多指标高管迷你面板墙 SVG 生成插件，支持 SLA 红区阈值带、异常点标记、健康度状态徽章、顶部汇总抬头与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-horizon-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-horizon-grid",
+  "zero_trust_verified": true
+}

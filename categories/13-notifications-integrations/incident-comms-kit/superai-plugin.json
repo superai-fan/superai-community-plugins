@@ -1,0 +1,30 @@
+{
+  "id": "superai-incident-comms-kit",
+  "slug": "incident-comms-kit",
+  "name_en": "Crisis Comms & Stakeholder Update Composer",
+  "name_zh": "故障对外公告与利益方通告生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "incident-comms",
+    "stakeholder",
+    "crisis",
+    "status-update",
+    "故障公告",
+    "危机公关",
+    "利益方通告",
+    "术语脱敏"
+  ],
+  "summary_en": "Compose audience-tailored incident updates for executive, customer, engineering, and legal stakeholders with severity SLA cadences, internal-jargon stripping, and concise timeline summaries.",
+  "summary_zh": "生成面向管理层、客户、研发与法务四类利益方的分级故障通告，内置严重级别沟通节奏、内部术语脱敏清洗以及事件时间线摘要。",
+  "homepage": "https://superai.fan/plugins/incident-comms-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/incident-comms-kit",
+  "zero_trust_verified": true
+}

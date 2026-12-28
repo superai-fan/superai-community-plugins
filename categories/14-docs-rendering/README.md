@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/14-docs-rendering/`).
 
 - **Official Category ID**: `docs-rendering`
-- **Live Plugins in This Batch**: `30` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `64` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (30)
+## Included Plugins (64)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -40,3 +40,37 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`doc-checklist-md`](./doc-checklist-md/) | Markdown 任务清单进度统计与阻塞追踪器 / Interactive Markdown Task-List Rollup QA | `cloud_mcp` | `MIT` | 解析多章节 Markdown 复选框任务清单，自动计算完成率、逾期项、负责人负载统计与阻塞摘要报告。 |
 | [`doc-freshness-map`](./doc-freshness-map/) | 技术文档评审到期与维护归属看板 / Docs Review-Date & Ownership Decay Map | `cloud_mcp` | `MIT` | 审计技术文档评审元数据（负责人、上次评审日与有效期），按访问权重排序过期页面，汇总团队维护衰减度，制定季度刷新排期并渲染零外链 HTML |
 | [`doc-glossary-diff`](./doc-glossary-diff/) | 双版本项目术语表变更与重命名对比器 / Two-Version Project Glossary Differ | `cloud_mcp` | `MIT` | 对比双版本项目术语表，识别新增、删除、释义修改与疑似重命名/别名迁移术语，并生成结构化 Markdown 变更日志。 |
+| [`doc-glossary-svg`](./doc-glossary-svg/) | 概念关系图谱与术语连线纯 SVG 引擎 / Concept Map & Knowledge Graph SVG Builder | `cloud_mcp` | `MIT` | 校验术语概念节点与关系连线完整性，自动计算清晰的分层图谱布局，并渲染带图例分组与关系标签的零外链纯 SVG 概念图谱（支持明暗主题）与  |
+| [`doc-heading-lint`](./doc-heading-lint/) | Markdown 标题层级编号与风格规范校验器 / Markdown Heading Hierarchy & Style Auditor | `cloud_mcp` | `MIT` | 审计 Markdown 文档标题跳级、重名、末尾标点、过深层级与缺失 H1，并支持安全地自动生成或移除多级章节编号。 |
+| [`doc-readability-qa`](./doc-readability-qa/) | 中英技术文档可读性与风格质检器 / Bilingual Tech-Doc Readability & Style QA | `cloud_mcp` | `MIT` | 评估中英文技术文档的 Flesch/FK 可读性等级、中文句长方差、被动语态与行话密度，检测无语言标记代码块与标题跳级并输出改进建议。 |
+| [`doc-reading-path`](./doc-reading-path/) | 技术文档前置依赖图与学习路径生成器 / Docs Prerequisite DAG & Learning Path Gen | `cloud_mcp` | `MIT` | 根据文档前置依赖、难度等级与预计阅读时长构建有向无环图，检测循环依赖与断链并生成拓扑排序学习路径与 Mermaid 图。 |
+| [`doc-semantic-diff`](./doc-semantic-diff/) | 文档语义差异对比器 / Doc Semantic Diff | `cloud_mcp` | `MIT` | 支持段落/章节/句子级 Markdown 与文本差异对比，输出统一 diff、相似度、移动章节检测和独立 HTML 并排报告。 |
+| [`doc-style-lint`](./doc-style-lint/) | 中英技术写作标点空格与排版风格审计器 / Bilingual Technical Writing Style Linter | `cloud_mcp` | `MIT` | 审计中英文技术文档中的盘古之白间距、全半角标点混用、弯引号、连续空格与行尾空白，并支持自动无损排版修复。 |
+| [`doc-toc-depth-qa`](./doc-toc-depth-qa/) | 长文结构均衡度与章节字数分布审计器 / Long-Form Document Structure & Balance QA | `cloud_mcp` | `MIT` | 分析长篇 Markdown 文档各章节字数分布、标题嵌套深度方差、缺失摘要与超长段落，输出结构均衡度评分与纯 SVG 分布图。 |
+| [`erd-sql-diagram`](./erd-sql-diagram/) | SQL 建表语句转 ER 图渲染器 / SQL DDL to Mermaid & SVG ER Diagrammer | `cloud_mcp` | `MIT` | 解析含主键、外键与唯一约束的 SQL CREATE TABLE 建表语句，校验外键引用完整性，并渲染 Mermaid erDiagram |
+| [`faq-kb-structurer`](./faq-kb-structurer/) | 帮助中心 FAQ 与知识库结构审计器 / Support FAQ & Knowledge-Base Auditor | `cloud_mcp` | `MIT` | 解析 Q&A 知识库 Markdown，聚类检测重复或相似问题，校验内部交叉引用，并生成 FAQPage JSON-LD 结构化数据与零 |
+| [`gantt-timeline-svg`](./gantt-timeline-svg/) | 项目里程碑与甘特图纯 SVG 渲染器 / Milestone & Dependency Gantt SVG Renderer | `cloud_mcp` | `MIT` | 基于关键路径法（CPM）对含依赖任务进行排期并计算浮动时间与环检测，渲染带里程碑菱形、关键路径高亮与进度条的零外链纯 SVG 甘特图及  |
+| [`glossary-term-lint`](./glossary-term-lint/) | 中英文术语表一致性校验器 / Bilingual Glossary & Terminology Auditor | `cloud_mcp` | `MIT` | 对照受控中英文术语表校验双语文档中的禁用术语、不一致译法与未展开缩略语，生成规范化替换建议并导出排序后的 Markdown 术语索引表。 |
+| [`html-email-inline`](./html-email-inline/) | 邮件 CSS 样式内联化与兼容性编译器 / CSS-to-Inline-Style Email HTML Compiler | `cloud_mcp` | `MIT` | 基于纯标准库 html.parser 将邮件模板中的 <style> 样式内联到匹配元素，剔除不兼容属性并输出邮件客户端兼容性警告。 |
+| [`invoice-pdf-html`](./invoice-pdf-html/) | 可打印报价单与对账单排版引擎 / Print-Ready Invoice & Quote HTML Engine | `cloud_mcp` | `MIT` | 使用精确 Decimal 计算行项目小计、折扣与税额，审计账单算术一致性，并渲染支持中英文表头与 A4 打印样式的零外链 HTML 报价 |
+| [`latex-table-forge`](./latex-table-forge/) | 数据转 LaTeX 学术三线表工坊 / Data-to-LaTeX Booktabs Table Forge | `cloud_mcp` | `MIT` | 将 CSV、JSON 或 Markdown 表格转换为符合学术规范的 LaTeX booktabs/longtable/tabularx |
+| [`legal-privacy-map`](./legal-privacy-map/) | 数据流向与隐私声明合规核对套件 / Data Flow & Privacy Notice Checklist Kit | `cloud_mcp` | `MIT` | 审计应用数据收集清单中的收集目的、合法依据、留存期限、加密与删除路径，生成双语隐私声明摘要表（Record of Processing  |
+| [`md-book-assembler`](./md-book-assembler/) | 多章 Markdown 电子书组装器 / Multi-Chapter Markdown Book Assembler | `cloud_mcp` | `MIT` | 按章节清单组装多章 Markdown 电子书，校验跨章链接与锚点完整性，自动关联术语表，并渲染含阅读时长与打印样式的零外链单文件 HTM |
+| [`md-callout-convert`](./md-callout-convert/) | 跨平台 Markdown 提示框语法转换器 / Cross-Platform Markdown Callout Converter | `cloud_mcp` | `MIT` | 在 GitHub Alerts、Obsidian、MkDocs/PyMdown、Docusaurus 指令与语义化 HTML aside |
+| [`md-code-excerpt`](./md-code-excerpt/) | 文档代码摘录与源码行号同步校验器 / Source Snippet Sync & Line-Anchor Sync | `cloud_mcp` | `MIT` | 校验嵌入 Markdown 文档的代码摘录与标准源码块是否一致，精准标记过期漂移片段、生成统一 diff 并支持一键同步刷新。 |
+| [`md-code-tabs-gen`](./md-code-tabs-gen/) | 跨平台多语言代码选项卡生成器 / Multi-Language Tabbed Code Block Forge | `cloud_mcp` | `MIT` | 将多语言代码示例组编译为 MkDocs Material 选项卡、Docusaurus <Tabs> 或零脚本纯 CSS HTML 选项 |
+| [`md-codeblock-lint`](./md-codeblock-lint/) | Markdown 代码块语法与语言标注审计器 / Markdown Code-Fence Syntax & Info Auditor | `cloud_mcp` | `MIT` | 提取 Markdown 中的围栏代码块，离线校验 JSON、Python AST 与 INI 语法，标记缺失语言标识、未闭合围栏与超宽行 |
+| [`md-diff-changelog`](./md-diff-changelog/) | 双版本技术文档结构差异与迁移说明器 / Two-Version Docs Diff & Migration Notes | `cloud_mcp` | `MIT` | 对双版本 Markdown 文档执行章节级结构化对比（标题、表格、代码块），自动生成清晰的迁移说明与变更摘要。 |
+| [`md-doc-outline`](./md-doc-outline/) | Markdown 文档大纲与排版器 / Markdown Doc Outline | `cloud_mcp` | `MIT` | 将 Markdown 转换为带锚点的结构化目录大纲、可直接打印导出 PDF/Word 的独立 HTML，以及按标题拆分的 PPT 幻灯片 |
+| [`md-footnote-tidy`](./md-footnote-tidy/) | Markdown 脚注与引用编号整理器 / Markdown Footnote, Citation & Ref Tidier | `cloud_mcp` | `MIT` | 自动按出现顺序重排 Markdown 脚注编号，将行内链接转换为规范引用式链接，检测孤立或未定义脚注，并生成格式化的参考文献汇总章节。 |
+| [`md-footnotes-to-end`](./md-footnotes-to-end/) | 内联引用尾注与参考文献格式互转器 / Inline Citation, Endnote & Bib Converter | `cloud_mcp` | `MIT` | 在 Markdown 行内脚注、编号尾注及 IEEE/APA 风格参考文献列表之间互转，并审计悬空引用与未定义注脚。 |
+| [`md-front-migrate`](./md-front-migrate/) | 静态站点文档元数据批量迁移器 / Static-Site Frontmatter Schema Migrator | `cloud_mcp` | `MIT` | 在 Hugo、Astro、Docusaurus 与 VitePress 静态站点规范间批量迁移 Markdown 前置元数据，支持字段映 |
+| [`md-gloss-extract`](./md-gloss-extract/) | 技术文档高频专有术语自动提取器 / Candidate Domain Term Extractor for Docs | `cloud_mcp` | `MIT` | 基于 n-gram 与 TF-IDF 打分从 Markdown 文档中自动提取 CamelCase、短横线标识符、缩写与中文专有术语候选 |
+| [`md-gloss-linker`](./md-gloss-linker/) | Markdown 术语缩写解释与标题标注器 / Markdown Abbreviation & Hover-Title Gen | `cloud_mcp` | `MIT` | 在跳过代码块的前提下管理 Markdown 缩写定义（*[ACR]: 全称），支持批量插入、审计未定义或未用缩写以及渲染 HTML <a |
+| [`md-img-alt-audit`](./md-img-alt-audit/) | Markdown 图片替代文本与路径审计器 / Markdown Image Alt, Path & Size Auditor | `cloud_mcp` | `MIT` | 扫描 Markdown 文档中的缺失或文件名式图片替代文本、未优化位图格式、失效相对路径与外链盗链风险。 |
+| [`md-link-doctor`](./md-link-doctor/) | Markdown 站内链接与锚点体检医生 / Markdown Internal Link & Anchor Doctor | `cloud_mcp` | `MIT` | 体检多文件 Markdown 文档集中的相对路径链接、GFM 标题锚点、重复 ID、图片 alt 描述缺失与孤儿页面，并输出可执行的修复 |
+| [`md-link-ref-norm`](./md-link-ref-norm/) | Markdown 内联链接与文末引用互转整理器 / Inline vs Reference Markdown Link Tidier | `cloud_mcp` | `MIT` | 在 Markdown 内联链接与去重后的文末引用式链接之间双向互转（严格跳过代码块），并审计悬空标签、未用定义与重复引用。 |
+| [`md-section-split`](./md-section-split/) | 长篇 Markdown 按章节拆分与索引构建器 / Long Markdown Splitter & Frontmatter Kit | `cloud_mcp` | `MIT` | 按标题层级将超长 Markdown 文档拆分为带 YAML Frontmatter、上下章导航链接与唯一 slug 的章节数组，并生成侧 |
+| [`md-slides-notes`](./md-slides-notes/) | 演示讲稿提词与幻灯片时长同步器 / Presenter Script, Timing & Slide-Note Sync | `cloud_mcp` | `MIT` | 解析 Markdown 幻灯片与演讲者备注，计算每页讲稿时长、累计时间轴节点、超时预警，并生成零外部依赖的可打印提词手卡。 |
+| [`md-table-beautify`](./md-table-beautify/) | Markdown 表格对齐排序与规范整理器 / Markdown Table Formatter, Sorter & Linter | `cloud_mcp` | `MIT` | 解析、校验、对齐并排序 GFM Markdown 表格，精确计算中英文宽字符显示宽度进行补齐，检测参差不齐的行列并支持一键转换为 CSV |
+| [`superai-office-preview`](./superai-office-preview/) | SuperAI Office 文档只读预览器 / SuperAI Office Preview | `local_bridge` | `MIT` | 零依赖纯标准库 Office 文档（DOCX/XLSX/PPTX/CSV）只读解析与 Markdown 预览器，内置 VBA 宏与外链安 |

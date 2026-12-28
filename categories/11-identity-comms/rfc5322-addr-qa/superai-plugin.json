@@ -1,0 +1,30 @@
+{
+  "id": "superai-rfc5322-addr-qa",
+  "slug": "rfc5322-addr-qa",
+  "name_en": "RFC 5322 Address Auditor",
+  "name_zh": "RFC 5322 邮件地址头审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc5322-parser",
+    "rfc6532-unicode",
+    "display-name-spoof",
+    "email-header-lint",
+    "idna-check",
+    "group-syntax",
+    "邮件地址头解析",
+    "仿冒显示名检测"
+  ],
+  "summary_en": "Offline pure-stdlib RFC 5322/6532 email address and display-name list parser and validator supporting groups, quoted locals, Unicode/IDNA checks, display-name spoof detection, and canonical formatting.",
+  "summary_zh": "离线纯标准库 RFC 5322/6532 邮件地址与显示名列表解析校验器，支持群组语法、引号本地名、Unicode/IDNA 检测、显示名仿冒风险识别及规范化格式化。",
+  "homepage": "https://superai.fan/plugins/rfc5322-addr-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/rfc5322-addr-qa",
+  "zero_trust_verified": true
+}

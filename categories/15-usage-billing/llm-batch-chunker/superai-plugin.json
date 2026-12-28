@@ -1,0 +1,32 @@
+{
+  "id": "superai-llm-batch-chunker",
+  "slug": "llm-batch-chunker",
+  "name_en": "Token-Budget Batch Job Slicer & Cost Pack",
+  "name_zh": "大模型批处理任务切片与成本封包器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "batch-chunker",
+    "jsonl-sharding",
+    "token-budget",
+    "batch-api",
+    "retry-manifest",
+    "批处理切片",
+    "任务封包",
+    "Token上限",
+    "折扣估算",
+    "重试清单"
+  ],
+  "summary_en": "Packs large JSONL inference jobs into provider-safe file-size, line-count, and token-limit shards, estimates batch-API cost savings, and builds idempotent retry manifests.",
+  "summary_zh": "将大型 JSONL 批处理推理任务按文件字节、请求数与 Token 上限切分为合规分片，估算批处理折扣收益并生成幂等重试清单。",
+  "homepage": "https://superai.fan/plugins/llm-batch-chunker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/llm-batch-chunker",
+  "zero_trust_verified": true
+}

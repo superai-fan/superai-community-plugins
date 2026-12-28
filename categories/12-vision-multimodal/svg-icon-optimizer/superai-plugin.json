@@ -1,0 +1,29 @@
+{
+  "id": "superai-svg-icon-optimizer",
+  "slug": "svg-icon-optimizer",
+  "name_en": "SVG Icon Optimizer",
+  "name_zh": "SVG 图标优化器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg",
+    "icon",
+    "sanitizer",
+    "optimizer",
+    "minify",
+    "图标优化",
+    "矢量图"
+  ],
+  "summary_en": "Safely sanitizes and optimizes SVG icons by stripping active script elements, event handlers, and external links, rounding coordinates, normalizing viewBox, minifying whitespace, and reporting byte savings.",
+  "summary_zh": "安全清洗并优化 SVG 图标：移除危险脚本节点、事件处理属性与外链引用，坐标舍入、规范化 viewBox、压缩空白字符并输出体积节省报告。",
+  "homepage": "https://superai.fan/plugins/svg-icon-optimizer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-icon-optimizer",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-oidc-frontchan",
+  "slug": "oidc-frontchan",
+  "name_en": "OIDC Dynamic Client Linter",
+  "name_zh": "OIDC 动态客户端注册校验器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oidc-dynamic-reg",
+    "rfc7591-validator",
+    "redirect-uri-audit",
+    "client-auth-method",
+    "grant-response-parity",
+    "jwks-uri-check",
+    "OIDC动态注册",
+    "回调地址校验"
+  ],
+  "summary_en": "Offline RFC 7591 OIDC Dynamic Client Registration metadata validator that audits redirect_uris, client authentication methods, jwks_uri hygiene, and grant/response type parity with hardening scores.",
+  "summary_zh": "离线 RFC 7591 OIDC 动态客户端注册元数据校验器，审计 redirect_uris 回调地址、客户端认证方式、jwks_uri 合规性以及授权与响应类型一致性并输出安全评分。",
+  "homepage": "https://superai.fan/plugins/oidc-frontchan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/oidc-frontchan",
+  "zero_trust_verified": true
+}

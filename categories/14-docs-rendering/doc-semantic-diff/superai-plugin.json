@@ -1,0 +1,30 @@
+{
+  "id": "superai-doc-semantic-diff",
+  "slug": "doc-semantic-diff",
+  "name_en": "Doc Semantic Diff",
+  "name_zh": "文档语义差异对比器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "diff",
+    "markdown",
+    "comparison",
+    "similarity",
+    "html-report",
+    "文档对比",
+    "差异分析",
+    "章节移动"
+  ],
+  "summary_en": "Paragraph, section, and sentence-level Markdown/text diff engine with unified diff, similarity ratio, moved-section detection, and self-contained HTML output.",
+  "summary_zh": "支持段落/章节/句子级 Markdown 与文本差异对比，输出统一 diff、相似度、移动章节检测和独立 HTML 并排报告。",
+  "homepage": "https://superai.fan/plugins/doc-semantic-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-semantic-diff",
+  "zero_trust_verified": true
+}

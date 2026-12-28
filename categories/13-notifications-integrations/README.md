@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/13-notifications-integrations/`).
 
 - **Official Category ID**: `notifications-integrations`
-- **Live Plugins in This Batch**: `25` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (25)
+## Included Plugins (50)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,3 +35,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`ical-conflict-find`](./ical-conflict-find/) | 多日历冲突检测与会议选时器 / Multi-Calendar Busy-Slot & Meeting Finder | `cloud_mcp` | `MIT` | 解析含时区偏移的多人日程，检测时间重叠与连轴开会疲劳，智能排序共同空闲会议时段，并导出标准 RFC 5545 ICS 日历片段。 |
 | [`ics-calendar-kit`](./ics-calendar-kit/) | iCalendar 日程工具包 / ICS Calendar Kit | `cloud_mcp` | `MIT` | 符合 RFC 5545 的 iCalendar（.ics）生成与解析工具，支持 RRULE 重复规则展开、日程冲突检测及带时区议程导出。 |
 | [`ics-rrule-expand`](./ics-rrule-expand/) | RFC 5545 重复日程规则展开与冲突引擎 / RFC 5545 RRULE Recurrence Expander Lab | `cloud_mcp` | `MIT` | 纯标准库 RFC 5545 RRULE 重复日程展开引擎，支持 FREQ、INTERVAL、BYDAY、BYMONTHDAY、COUNT |
+| [`incident-action-qa`](./incident-action-qa/) | 复盘改进项闭环率与逾期追踪审计器 / Postmortem Action-Item Tracking & SLA QA | `cloud_mcp` | `MIT` | 离线审计故障复盘改进项台账，识别无主任务、逾期 P0/P1 整改进展、闭环率指标及跨周期重复故障根因标签。 |
+| [`incident-comms-kit`](./incident-comms-kit/) | 故障对外公告与利益方通告生成器 / Crisis Comms & Stakeholder Update Composer | `cloud_mcp` | `MIT` | 生成面向管理层、客户、研发与法务四类利益方的分级故障通告，内置严重级别沟通节奏、内部术语脱敏清洗以及事件时间线摘要。 |
+| [`incident-role-kit`](./incident-role-kit/) | 故障响应角色矩阵与交接套件 / Incident Command Role Matrix & Handoff Kit | `cloud_mcp` | `MIT` | 离线校验故障响应指挥角色编组（IC、沟通、运维、记录），识别缺失关键角色、一人兼任过载与备份缺口，并生成角色交接简报。 |
+| [`incident-sev-matrix`](./incident-sev-matrix/) | 故障影响面与紧急度定级矩阵分类器 / Impact-Urgency Severity Matrix Classifier | `cloud_mcp` | `MIT` | 基于影响面×紧急度二维矩阵并结合营收、数据丢失、安全风险与绕过方案规则判定 SEV1–SEV4 等级，自动生成 SLA 目标、升级树与  |
+| [`incident-timeline`](./incident-timeline/) | 多源故障时间线关联与里程碑还原器 / Multi-Source Incident Timeline Correlator | `cloud_mcp` | `MIT` | 按时间顺序归并发布、告警、协作与状态页日志，自动提取故障里程碑与响应间隔，并渲染零外部 CDN 的 SVG 与 Markdown 时间线 |
+| [`issue-sync-bridge`](./issue-sync-bridge/) | 跨平台议题同步桥接器 / Issue Sync Bridge | `hybrid` | `MIT` | 离线跨平台议题同步桥接器，支持 GitHub/Linear/Jira 风格 JSON 标准化映射、标签与优先级转换、状态差异规划及幂等同 |
+| [`maintenance-win-pub`](./maintenance-win-pub/) | 计划维护窗口公告与时区通知套件 / Scheduled Maintenance Window & Notice Kit | `cloud_mcp` | `MIT` | 生成支持多时区展示的计划维护公告（横幅、邮件正文与 RFC 5545 ICS 日历），检测服务维护窗口重叠冲突并规划倒计时提醒节点。 |
+| [`newsletter-digest`](./newsletter-digest/) | 多主题通讯简报与邮件排版组装器 / Multi-Topic Newsletter & Digest Assembler | `cloud_mcp` | `MIT` | 将多主题文章去重排序并编排为双语通讯简报，自动计算阅读时长徽章，输出零外部 CDN 内联样式邮件 HTML、Markdown 与纯文本回 |
+| [`note-md-sync`](./note-md-sync/) | Markdown 笔记双向同步规划器 / Note Markdown Sync | `local_bridge` | `MIT` | Markdown 知识库双向同步规划器，支持 Obsidian/Notion 风格前置元数据解析、SHA-256 内容哈希、Wiki 双 |
+| [`notif-channel-sla`](./notif-channel-sla/) | 多渠道通知送达 SLA 与降级链路规划器 / Multi-Channel Delivery SLA & Fallback Map | `cloud_mcp` | `MIT` | 离线评估邮件、群聊、推送与短信等多渠道通知降级链路，测算组合送达可靠性、尾部延迟并检测故障转移环路。 |
+| [`notif-dedup-key`](./notif-dedup-key/) | 告警指纹键与聚合分组规则调优器 / Alert Fingerprinting & Grouping Key Tuner | `cloud_mcp` | `MIT` | 离线评估历史告警流上的候选 group_by 标签组合，在降噪聚合比与跨根因误合并风险之间寻找最优告警指纹键。 |
+| [`notif-i18n-lint`](./notif-i18n-lint/) | 多语种通知模板变量与复数规则审计器 / Multilingual Notification Locale Parity | `cloud_mcp` | `MIT` | 离线审计多语种通知文案目录，检查缺失词条、占位符变量不一致、复数形态缺口以及 RTL/CJK 长度膨胀风险。 |
+| [`notif-pref-matrix`](./notif-pref-matrix/) | 用户多渠道通知偏好与退订矩阵引擎 / User Notification Preference & Channel Matrix | `cloud_mcp` | `MIT` | 评估按事件与渠道二维配置的用户通知偏好矩阵，支持安全类强制透传、免打扰抑制、摘要兜底路由、退订回执生成以及群体触达率统计。 |
+| [`notif-template-qa`](./notif-template-qa/) | 双语通知模板槽位完整性与防截断校验器 / Bilingual Notification Template & Slot QA | `cloud_mcp` | `MIT` | 审计中英文双语通知模板的变量槽位一致性、兜底默认值缺失、危险 HTML 标签与各渠道字数溢出风险，并支持安全转义渲染校验。 |
+| [`oncall-handoff-md`](./oncall-handoff-md/) | 周度值班汇总与升级复盘简报生成器 / Weekly On-Call Summary & Escalation Doc | `cloud_mcp` | `MIT` | 离线汇总周度值班告警日志、升级次数、活跃静默规则及遗留风险，生成双语管理层与工程师交接简报。 |
+| [`oncall-load-bal`](./oncall-load-bal/) | 多团队值班公平性与节假日补偿审计器 / Multi-Team On-Call Equity & Holiday Audit | `cloud_mcp` | `MIT` | 审计多团队值班日志中的周末、夜间与节假日负担公平性，计算基尼不均衡系数与疲劳预警标记，并结算成员间的调班补偿余额。 |
+| [`oncall-rot-builder`](./oncall-rot-builder/) | 公平值班排班与调班冲突规划器 / Fair On-Call Rotation & Override Planner | `cloud_mcp` | `MIT` | 生成公平的按周/按日/跨时区跟随式值班排班表，支持节假日与休假替班覆盖、冲突检测、公平度评分与 RFC 5545 ICS 日历导出。 |
+| [`pager-esc-audit`](./pager-esc-audit/) | 升级策略空窗与单点值守审计器 / Escalation Policy Gap & Single-Owner QA | `cloud_mcp` | `MIT` | 离线审计多层值班升级策略，自动识别缺失备份接收人、循环升级环路、不可达延迟层级以及单点值守瓶颈风险。 |
+| [`pager-handoff-quiz`](./pager-handoff-quiz/) | 值班上岗演练与应急响应评测器 / On-Call Readiness & Incident Drill Scorer | `cloud_mcp` | `MIT` | 提供基于场景的值班上岗应急演练，自动评分故障分级判定、升级联系人回忆、手册查找与止血决策，并生成团队值班就绪度评分卡。 |
+| [`pager-incident-kit`](./pager-incident-kit/) | 故障响应与复盘套件 / Incident Pager & Postmortem Kit | `cloud_mcp` | `MIT` | 支持 SEV1–SEV4 故障分级判定、事件时间线归档、MTTA/MTTR 与 SLA 错误预算消耗计算，并自动生成状态页公告与无指责复 |
+| [`pager-shift-swap`](./pager-shift-swap/) | 值班换班冲突与连续值守合规校验器 / On-Call Shift Swap & Coverage Validator | `cloud_mcp` | `MIT` | 离线校验值班换班申请，拦截连续值守疲劳违规、主备班重叠冲突、跨时区睡眠时段不适配以及排班空窗缺口。 |
+| [`rss-digest-mailer`](./rss-digest-mailer/) | RSS 摘要邮件草稿生成器 / RSS Digest Mailer | `cloud_mcp` | `MIT` | 订阅更新摘要聚合器，支持按主题分组、相关性打分、条目去重，并生成无外链无脚本的双语自包含 HTML 与纯文本邮件草稿。 |
+| [`rss-opml-curator`](./rss-opml-curator/) | OPML 订阅源列表去重分类与合并器 / OPML Feed List Validator, Deduper & Merger | `cloud_mcp` | `MIT` | 基于纯标准库 XML 离线解析、校验、去重并合并多份 OPML 2.0 订阅源列表，检测不安全 HTTP 与缺失标题，并导出整洁的 OP |
+| [`shift-handoff-log`](./shift-handoff-log/) | 跨班次值班交接日志生成器 / Follow-the-Sun On-Call Handoff Builder | `cloud_mcp` | `MIT` | 汇总未关闭故障、待处理告警、生效静默与维护窗口，生成跨班次值班交接包、交接期内到期静默预警、连续性评分及 Markdown 简报。 |
+| [`sla-deadline-watch`](./sla-deadline-watch/) | SLA 截止期限监控器 / SLA Deadline Watch | `cloud_mcp` | `MIT` | 支持工作时间与节假日排除的 SLA 截止期限倒计时计算器，提供燃尽率风险分级与里程碑升级通知计划生成。 |

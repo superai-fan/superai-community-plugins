@@ -1,0 +1,30 @@
+{
+  "id": "superai-incident-action-qa",
+  "slug": "incident-action-qa",
+  "name_en": "Postmortem Action-Item Tracking & SLA QA",
+  "name_zh": "复盘改进项闭环率与逾期追踪审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "postmortem",
+    "action-items",
+    "incident-review",
+    "sla-audit",
+    "复盘改进",
+    "闭环追踪",
+    "逾期审计",
+    "重复故障"
+  ],
+  "summary_en": "Audits postmortem follow-up action ledgers offline for missing owners, overdue P0/P1 remediations, closure-rate KPIs, and repeat-incident root-cause tags across review cycles.",
+  "summary_zh": "离线审计故障复盘改进项台账，识别无主任务、逾期 P0/P1 整改进展、闭环率指标及跨周期重复故障根因标签。",
+  "homepage": "https://superai.fan/plugins/incident-action-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/incident-action-qa",
+  "zero_trust_verified": true
+}

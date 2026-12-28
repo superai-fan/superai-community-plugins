@@ -1,0 +1,30 @@
+{
+  "id": "superai-omni-bot-notifier",
+  "slug": "omni-bot-notifier",
+  "name_en": "Omni Bot Notifier",
+  "name_zh": "多渠道机器人通知构建器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "notification",
+    "webhook",
+    "feishu",
+    "dingtalk",
+    "wecom",
+    "hmac-signing",
+    "机器人通知",
+    "消息签名"
+  ],
+  "summary_en": "Offline notification payload builder for generic Webhook, Feishu, DingTalk, WeCom, and Bot channels with HMAC-SHA256 signing, safe Markdown truncation, and pluggable dry-run transport.",
+  "summary_zh": "离线多渠道机器人通知载荷构建器，支持通用 Webhook、飞书、钉钉、企业微信与 Bot 格式、HMAC-SHA256 签名、安全 Markdown 截断与可插拔模拟发送。",
+  "homepage": "https://superai.fan/plugins/omni-bot-notifier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/omni-bot-notifier",
+  "zero_trust_verified": true
+}

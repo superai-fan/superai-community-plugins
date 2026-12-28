@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-style-lint",
+  "slug": "doc-style-lint",
+  "name_en": "Bilingual Technical Writing Style Linter",
+  "name_zh": "中英技术写作标点空格与排版风格审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "copy-editing",
+    "pangu",
+    "cjk-spacing",
+    "typography",
+    "markdown",
+    "中英混排",
+    "排版规范",
+    "标点审计",
+    "盘古之白",
+    "文档润色"
+  ],
+  "summary_en": "Audits bilingual technical Markdown for CJK/Latin spacing (pangu style), mixed full/half-width punctuation, curly quotes, double spaces, and trailing whitespace.",
+  "summary_zh": "审计中英文技术文档中的盘古之白间距、全半角标点混用、弯引号、连续空格与行尾空白，并支持自动无损排版修复。",
+  "homepage": "https://superai.fan/plugins/doc-style-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-style-lint",
+  "zero_trust_verified": true
+}

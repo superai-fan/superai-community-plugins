@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-diff-changelog",
+  "slug": "md-diff-changelog",
+  "name_en": "Two-Version Docs Diff & Migration Notes",
+  "name_zh": "双版本技术文档结构差异与迁移说明器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "diff",
+    "migration-notes",
+    "changelog",
+    "docs-versioning",
+    "文档差异",
+    "迁移说明",
+    "章节对比",
+    "代码块变更",
+    "版本对比"
+  ],
+  "summary_en": "Performs section-aware Markdown diffs across headings, tables, and code blocks between v1 and v2 docs to generate structured migration notes.",
+  "summary_zh": "对双版本 Markdown 文档执行章节级结构化对比（标题、表格、代码块），自动生成清晰的迁移说明与变更摘要。",
+  "homepage": "https://superai.fan/plugins/md-diff-changelog",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-diff-changelog",
+  "zero_trust_verified": true
+}

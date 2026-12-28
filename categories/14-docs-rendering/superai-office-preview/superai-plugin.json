@@ -1,0 +1,31 @@
+{
+  "id": "superai-office-preview",
+  "slug": "superai-office-preview",
+  "name_en": "SuperAI Office Preview",
+  "name_zh": "SuperAI Office 文档只读预览器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "office",
+    "docx",
+    "xlsx",
+    "pptx",
+    "preview",
+    "readonly",
+    "Office预览",
+    "文档解析",
+    "零宏执行"
+  ],
+  "summary_en": "Zero-dependency pure-stdlib read-only parser for DOCX, XLSX, PPTX, and CSV files with Markdown rendering and VBA macro detection.",
+  "summary_zh": "零依赖纯标准库 Office 文档（DOCX/XLSX/PPTX/CSV）只读解析与 Markdown 预览器，内置 VBA 宏与外链安全检测。",
+  "homepage": "https://superai.fan/plugins/superai-office-preview",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/superai-office-preview",
+  "zero_trust_verified": true
+}

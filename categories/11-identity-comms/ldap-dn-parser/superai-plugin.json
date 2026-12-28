@@ -1,0 +1,30 @@
+{
+  "id": "superai-ldap-dn-parser",
+  "slug": "ldap-dn-parser",
+  "name_en": "LDAP DN & Filter Parser",
+  "name_zh": "LDAP DN 与过滤器解析器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ldap",
+    "rfc4514",
+    "rfc4515",
+    "directory",
+    "groups",
+    "目录服务",
+    "过滤表达式",
+    "组成员"
+  ],
+  "summary_en": "Pure-stdlib RFC 4514 LDAP Distinguished Name and RFC 4515 search filter parser with DN escaping/canonicalization, AST validation, entry matching, and nested group-membership evaluation.",
+  "summary_zh": "纯标准库 RFC 4514 LDAP DN 与 RFC 4515 搜索过滤器解析器，支持 DN 转义规范化、过滤器语法树校验、目录条目匹配及嵌套组成员裁决。",
+  "homepage": "https://superai.fan/plugins/ldap-dn-parser",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/ldap-dn-parser",
+  "zero_trust_verified": true
+}

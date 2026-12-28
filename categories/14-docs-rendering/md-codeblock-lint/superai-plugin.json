@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-codeblock-lint",
+  "slug": "md-codeblock-lint",
+  "name_en": "Markdown Code-Fence Syntax & Info Auditor",
+  "name_zh": "Markdown 代码块语法与语言标注审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "code-fence",
+    "syntax-check",
+    "json-lint",
+    "python-ast",
+    "docs-qa",
+    "代码块校验",
+    "语法检查",
+    "语言标注",
+    "行宽溢出"
+  ],
+  "summary_en": "Extract fenced code blocks from Markdown, validate JSON, Python AST, and INI syntax inside snippets, flag missing language tags and unclosed fences, and audit line-width overflow.",
+  "summary_zh": "提取 Markdown 中的围栏代码块，离线校验 JSON、Python AST 与 INI 语法，标记缺失语言标识、未闭合围栏与超宽行溢出风险，并输出结构化统计报告。",
+  "homepage": "https://superai.fan/plugins/md-codeblock-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-codeblock-lint",
+  "zero_trust_verified": true
+}

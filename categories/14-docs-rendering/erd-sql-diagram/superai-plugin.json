@@ -1,0 +1,32 @@
+{
+  "id": "superai-erd-sql-diagram",
+  "slug": "erd-sql-diagram",
+  "name_en": "SQL DDL to Mermaid & SVG ER Diagrammer",
+  "name_zh": "SQL 建表语句转 ER 图渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "ddl",
+    "erd",
+    "mermaid",
+    "svg",
+    "database-schema",
+    "建表语句",
+    "实体关系图",
+    "外键校验",
+    "架构图"
+  ],
+  "summary_en": "Parse SQL CREATE TABLE DDL with primary, foreign, and unique keys, validate referential integrity, and render Mermaid erDiagram blocks plus zero-CDN pure-SVG entity-relationship diagrams.",
+  "summary_zh": "解析含主键、外键与唯一约束的 SQL CREATE TABLE 建表语句，校验外键引用完整性，并渲染 Mermaid erDiagram 与零外链纯 SVG 实体关系图。",
+  "homepage": "https://superai.fan/plugins/erd-sql-diagram",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/erd-sql-diagram",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-incident-timeline",
+  "slug": "incident-timeline",
+  "name_en": "Multi-Source Incident Timeline Correlator",
+  "name_zh": "多源故障时间线关联与里程碑还原器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "incident",
+    "timeline",
+    "correlation",
+    "svg",
+    "故障时间线",
+    "多源关联",
+    "里程碑",
+    "SVG渲染"
+  ],
+  "summary_en": "Merge deploy, alert, chat, and status-update logs chronologically, extract lifecycle milestones and response gaps, and render zero-CDN SVG and Markdown incident timelines.",
+  "summary_zh": "按时间顺序归并发布、告警、协作与状态页日志，自动提取故障里程碑与响应间隔，并渲染零外部 CDN 的 SVG 与 Markdown 时间线。",
+  "homepage": "https://superai.fan/plugins/incident-timeline",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/incident-timeline",
+  "zero_trust_verified": true
+}

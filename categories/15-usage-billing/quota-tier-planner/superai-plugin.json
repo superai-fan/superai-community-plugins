@@ -1,0 +1,32 @@
+{
+  "id": "superai-quota-tier-planner",
+  "slug": "quota-tier-planner",
+  "name_en": "API Quota & Capacity Tier Planner",
+  "name_zh": "API 配额与容量档位规划器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quota-planning",
+    "rate-limit",
+    "rpm-tpm",
+    "batch-discount",
+    "capacity-tier",
+    "配额规划",
+    "限流仿真",
+    "容量档位",
+    "批处理折扣",
+    "排队延时"
+  ],
+  "summary_en": "Simulates API RPM/TPM/RPD queueing and throttling delays, recommends cost-optimal model tier mixes, and estimates batch-API discount savings with SLA headroom analysis.",
+  "summary_zh": "仿真 API 的 RPM/TPM/RPD 排队与限流延时，优化多档位模型配比，并估算批处理 API 折扣收益与 SLA 余量。",
+  "homepage": "https://superai.fan/plugins/quota-tier-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/quota-tier-planner",
+  "zero_trust_verified": true
+}

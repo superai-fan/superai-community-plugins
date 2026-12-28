@@ -1,0 +1,32 @@
+{
+  "id": "superai-glossary-term-lint",
+  "slug": "glossary-term-lint",
+  "name_en": "Bilingual Glossary & Terminology Auditor",
+  "name_zh": "中英文术语表一致性校验器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "glossary",
+    "terminology",
+    "bilingual",
+    "localization",
+    "acronym",
+    "style-guide",
+    "术语表",
+    "一致性校验",
+    "双语文档",
+    "缩略语"
+  ],
+  "summary_en": "Audit English and Chinese documents against controlled bilingual glossaries for deprecated terms, inconsistent translations, and unexpanded acronyms, and build sorted Markdown glossary indexes.",
+  "summary_zh": "对照受控中英文术语表校验双语文档中的禁用术语、不一致译法与未展开缩略语，生成规范化替换建议并导出排序后的 Markdown 术语索引表。",
+  "homepage": "https://superai.fan/plugins/glossary-term-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/glossary-term-lint",
+  "zero_trust_verified": true
+}

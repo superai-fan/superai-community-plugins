@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/15-usage-billing/`).
 
 - **Official Category ID**: `usage-billing`
-- **Live Plugins in This Batch**: `25` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (25)
+## Included Plugins (50)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,3 +35,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`finops-alloc-qa`](./finops-alloc-qa/) | 未分摊云支出比例与标签覆盖率审计器 / Unallocated Cloud Spend & Tag Coverage | `cloud_mcp` | `MIT` | 审计云账单导出明细，量化按金额加权的标签覆盖率、未分摊支出占比与关键标签缺失分布，并输出按服务排序的补标修复清单。 |
 | [`finops-anomaly-eye`](./finops-anomaly-eye/) | AI 算力消费异常检测器 / AI FinOps Spend Anomaly Detector | `cloud_mcp` | `MIT` | 基于滚动 Z-score、MAD 与 IQR 检测 AI 算力消费异常，诊断重试风暴与模型档位漂移，并预测月末燃烧率与预算超支风险。 |
 | [`finops-budget-var`](./finops-budget-var/) | 月度云账单预算执行偏差与归因器 / Monthly Cloud Forecast vs Actual Variance | `cloud_mcp` | `MIT` | 核算各团队月度云与 AI 预算执行偏差、线性月末预测值、有利/不利变动归因及分级纠偏触发建议。 |
+| [`finops-idle-audit`](./finops-idle-audit/) | 非工作时段休眠与闲置环境省费审计器 / Idle Environment & Off-Hours Savings Lab | `cloud_mcp` | `MIT` | 审计开发、测试与预发环境的夜间、周末与节假日在线排班，量化自动休眠省费空间、实施回本周期与分批落地顺序。 |
+| [`finops-tag-drift`](./finops-tag-drift/) | 云与 AI 资源标签合规与漂移审计器 / Cloud & AI Resource Tag Compliance Auditor | `cloud_mcp` | `MIT` | 依据强制正则、枚举字典与 Owner 规则审计多云与 AI 资源标签，对比基线与当前快照定位标签漂移及未归属支出风险。 |
+| [`finops-unit-kpi`](./finops-unit-kpi/) | 单笔订单与活跃用户云成本度量引擎 / Cloud Cost-Per-Order & Unit Metric Engine | `cloud_mcp` | `MIT` | 关联云与 AI 账单序列和业务驱动指标（DAU、订单数、API 调用），计算单位成本趋势、支出弹性与效率异常波动。 |
+| [`gpu-batch-econ`](./gpu-batch-econ/) | 推理并发批大小与百万 Token 成本曲线 / Inference Concurrency vs Cost-Per-Token | `cloud_mcp` | `MIT` | 综合 GPU 小时单价、动态批大小、显存占用、首字与单字延迟及利用率区间，测算不同并发下的百万 Token 有效成本并求解最优档位。 |
+| [`gpu-cluster-sched`](./gpu-cluster-sched/) | 推理集群副本数与批处理扩缩容建模器 / Inference Batch & Replica Autoscaling Modeler | `cloud_mcp` | `MIT` | 建模推理服务动态批处理吞吐、队列 P95 延时、副本自动扩缩容计划以及全天潮汐流量下的 GPU 集群小时与月度成本。 |
+| [`gpu-finetune-cost`](./gpu-finetune-cost/) | 微调训练与提示工程总拥有成本测算器 / LoRA / Full Fine-Tune vs Prompting TCO | `cloud_mcp` | `MIT` | 对比 LoRA 微调、全参微调及专属部署总拥有成本与提示工程 API 调用账单，综合令牌规模、参数量与重训周期测算盈亏平衡点。 |
+| [`gpu-vram-estimator`](./gpu-vram-estimator/) | 大模型显存与量化成本估算器 / LLM GPU VRAM & Quantization Estimator | `cloud_mcp` | `MIT` | 估算大模型在 FP16/BF16/INT8/INT4 等量化精度下的权重、KV 缓存与激活显存，推荐张量并行 GPU 规格并对比小时级云 |
+| [`infra-rightsize`](./infra-rightsize/) | 计算节点 CPU/内存利用率缩容推荐器 / Compute CPU/RAM Utilization Right-Sizer | `cloud_mcp` | `MIT` | 分析计算节点的 P50/P95/P99 CPU 与内存利用率序列，匹配实例规格表并给出安全缩容/扩容建议与年化节省金额。 |
+| [`invoice-cost-split`](./invoice-cost-split/) | 账单分摊核算器 / Invoice Cost Splitter | `cloud_mcp` | `MIT` | 团队与部门 AI 账单分摊工具：支持按比例、按席位、按用量及阶梯规则分摊，内置税费与折扣调整、分位级对账校验，并导出 CSV 与 Mar |
+| [`invoice-tax-calc`](./invoice-tax-calc/) | 多区域增值税与跨币种账单计税器 / Multi-Region VAT/GST Invoice Tax Calculator | `cloud_mcp` | `MIT` | 使用精确 Decimal 计算含税/不含税 VAT/GST 发票，支持银行家与四舍五入模式、多币种汇率换算及 B2B 反向征收明细拆解。 |
+| [`llm-batch-chunker`](./llm-batch-chunker/) | 大模型批处理任务切片与成本封包器 / Token-Budget Batch Job Slicer & Cost Pack | `cloud_mcp` | `MIT` | 将大型 JSONL 批处理推理任务按文件字节、请求数与 Token 上限切分为合规分片，估算批处理折扣收益并生成幂等重试清单。 |
+| [`llm-context-cost`](./llm-context-cost/) | 多轮长对话二次方 Token 成本建模器 / Multi-Turn Chat Quadratic Token Cost Model | `cloud_mcp` | `MIT` | 仿真多轮长对话在全量历史、滑动窗口、摘要压缩与前缀缓存策略下的累计 Token 膨胀与费用，对比并量化省费空间。 |
+| [`llm-eval-cost-est`](./llm-eval-cost-est/) | 大模型评测集与裁判调用成本预算器 / Offline Benchmark & Judge Run Cost Planner | `cloud_mcp` | `MIT` | 精确测算 N 条用例 × K 个模型 × M 次采样（pass@k）离线评测及 LLM 裁判打分调用的总令牌与费用预算，支持批处理与缓存 |
+| [`llm-latency-cost`](./llm-latency-cost/) | 模型成本与延迟帕累托前沿分析器 / Cost-vs-Latency Pareto Frontier Analyzer | `cloud_mcp` | `MIT` | 综合单价、首字延迟（TTFT）、吞吐（TPS）与质量基准求解帕累托最优模型集合，支持预算约束选型并输出独立 SVG 散点图。 |
+| [`llm-prompt-roi`](./llm-prompt-roi/) | 提示词优化省费与研发回本测算实验室 / Prompt Optimization Savings & Payback Lab | `cloud_mcp` | `MIT` | 综合提示词令牌压缩率、研发投入工时、流量增速与质量回归缓冲，精准测算净节省金额、回本天数与敏感性区间。 |
+| [`llm-routing-econ`](./llm-routing-econ/) | 多模型级联路由与置信度省费测算器 / Multi-Model Cascade & Confidence Routing Lab | `cloud_mcp` | `MIT` | 量化轻量-标准-旗舰多级级联路由的经济性，综合置信度放行率、失败升级二次计费开销与尾延迟变化，求解最优路由阈值与净省费空间。 |
+| [`model-cost-compare`](./model-cost-compare/) | 多模型成本对比器 / Model Cost Comparator | `cloud_mcp` | `MIT` | 多模型成本对比与场景模拟器：支持自定义输入/输出/缓存/推理与批处理折扣价格表、帕累托前沿排序、混合路由省钱估算与敏感度矩阵。 |
+| [`model-mix-optimizer`](./model-mix-optimizer/) | 多模型组合配比成本质量求解器 / Multi-Model Portfolio Cost-Quality Solver | `cloud_mcp` | `MIT` | 在月度预算上限与 P95 延迟约束下求解多任务到多模型的最优路由组合，最大化加权质量并输出相对全旗舰基线的省费报告。 |
+| [`org-chargeback-rpt`](./org-chargeback-rpt/) | 部门级 AI 算力分账与成本报表引擎 / Department AI Chargeback & Showback Engine | `cloud_mcp` | `MIT` | 生成部门级 AI 算力分账与 Showback 报表，支持共享开销比例分摊、预算偏差预警，并导出结构化 Markdown 与 CSV 账 |
+| [`price-page-audit`](./price-page-audit/) | SaaS 定价档位阶梯合理性与毛利审计器 / SaaS Pricing Tier Coherence & Margin QA | `cloud_mcp` | `MIT` | 审计 SaaS 定价表中的单价倒挂、陡峭跃升断层、毛利率底线违例、年付折扣一致性与锚点档位平衡度。 |
+| [`prompt-cost-trimmer`](./prompt-cost-trimmer/) | 提示词压缩与成本优化器 / Prompt Token & Cost Optimizer | `cloud_mcp` | `MIT` | 识别提示词中的冗余空白、重复指令、冗长 JSON 与臃肿工具 Schema，支持无损与有损压缩并输出 Token 与成本节省指标。 |
+| [`quota-burst-audit`](./quota-burst-audit/) | API 超额突发消费与归因审计器 / API Over-Quota Spike & Attribution Auditor | `cloud_mcp` | `MIT` | 检测分钟与小时级 API 配额超额突发事件，按调用方、路由与重试风暴进行根因归因，并生成防护性突发限流阈值建议。 |
+| [`quota-tier-planner`](./quota-tier-planner/) | API 配额与容量档位规划器 / API Quota & Capacity Tier Planner | `cloud_mcp` | `MIT` | 仿真 API 的 RPM/TPM/RPD 排队与限流延时，优化多档位模型配比，并估算批处理 API 折扣收益与 SLA 余量。 |
+| [`rate-burst-model`](./rate-burst-model/) | 令牌桶与漏桶突发限流建模器 / Token-Bucket & Leaky-Bucket Burst Modeler | `cloud_mcp` | `MIT` | 离散时间仿真令牌桶、漏桶与滑动窗口限流器，输出丢弃率、P95 等待延时、队列水位以及安全突发容量配置建议。 |
+| [`rev-rec-schedule`](./rev-rec-schedule/) | 年付订阅递延收入与月度确认排期表 / Annual SaaS Deferred Revenue Schedule Gen | `cloud_mcp` | `MIT` | 基于精确 Decimal 生成年付 SaaS 合同的直线法月度收入确认与递延收入余额排期表，支持月中起算、中途升级与退订冲销。 |

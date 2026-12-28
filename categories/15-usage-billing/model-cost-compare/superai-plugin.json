@@ -1,0 +1,30 @@
+{
+  "id": "superai-model-cost-compare",
+  "slug": "model-cost-compare",
+  "name_en": "Model Cost Comparator",
+  "name_zh": "多模型成本对比器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pricing",
+    "cost",
+    "pareto",
+    "routing",
+    "batch",
+    "comparison",
+    "模型比价",
+    "路由省钱"
+  ],
+  "summary_en": "Multi-model cost comparator and scenario simulator with configurable input, output, cached, reasoning, and batch-discount pricing tables, Pareto frontier ranking, and blended-routing savings estimator.",
+  "summary_zh": "多模型成本对比与场景模拟器：支持自定义输入/输出/缓存/推理与批处理折扣价格表、帕累托前沿排序、混合路由省钱估算与敏感度矩阵。",
+  "homepage": "https://superai.fan/plugins/model-cost-compare",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/model-cost-compare",
+  "zero_trust_verified": true
+}

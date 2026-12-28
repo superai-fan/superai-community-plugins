@@ -1,0 +1,30 @@
+{
+  "id": "superai-i18n-plural-lint",
+  "slug": "i18n-plural-lint",
+  "name_en": "i18n ICU & Plural Linter",
+  "name_zh": "i18n 复数与 ICU 消息校验器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n",
+    "icu",
+    "cldr",
+    "plural",
+    "localization",
+    "国际化",
+    "复数规则",
+    "占位符校验"
+  ],
+  "summary_en": "CLDR-style pluralization and ICU-lite message format validator parsing {var}, plural, and select blocks, detecting missing other branches, placeholder mismatches across locales, and UI expansion risks.",
+  "summary_zh": "CLDR 复数与 ICU-lite 消息格式校验器，支持变量、plural 与 select 分支解析，检测缺失 other 分支、跨语言占位符不一致及翻译长度膨胀截断风险。",
+  "homepage": "https://superai.fan/plugins/i18n-plural-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/i18n-plural-lint",
+  "zero_trust_verified": true
+}

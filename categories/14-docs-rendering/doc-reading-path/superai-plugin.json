@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-reading-path",
+  "slug": "doc-reading-path",
+  "name_en": "Docs Prerequisite DAG & Learning Path Gen",
+  "name_zh": "技术文档前置依赖图与学习路径生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "learning-path",
+    "dag",
+    "curriculum",
+    "docs",
+    "mermaid",
+    "学习路径",
+    "前置依赖",
+    "阅读顺序",
+    "拓扑排序",
+    "知识图谱"
+  ],
+  "summary_en": "Builds directed prerequisite DAGs from doc metadata (requires, level, minutes), detects cycles or missing links, and generates ordered curricula with Mermaid graphs.",
+  "summary_zh": "根据文档前置依赖、难度等级与预计阅读时长构建有向无环图，检测循环依赖与断链并生成拓扑排序学习路径与 Mermaid 图。",
+  "homepage": "https://superai.fan/plugins/doc-reading-path",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-reading-path",
+  "zero_trust_verified": true
+}

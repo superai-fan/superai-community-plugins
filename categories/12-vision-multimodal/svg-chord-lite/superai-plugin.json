@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-chord-lite",
+  "slug": "svg-chord-lite",
+  "name_en": "Sankey-Lite Flow Ribbon SVG Forge",
+  "name_zh": "桑基流向带与比例流图 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sankey",
+    "flow-diagram",
+    "ribbon",
+    "svg",
+    "visualization",
+    "桑基图",
+    "流向带",
+    "比例流图"
+  ],
+  "summary_en": "Pure-Python Sankey-lite flow and proportional ribbon diagram SVG generator with multi-stage layout, smooth cubic-Bezier bands, flow-leak auditing, small-flow grouping, and accessible dark/light SVGs.",
+  "summary_zh": "纯 Python 轻量桑基图与比例流向带 SVG 生成插件，支持多阶段布局、平滑三次贝塞尔流带、节点流量守恒检测、小流量合并及无障碍明暗主题 SVG 输出。",
+  "homepage": "https://superai.fan/plugins/svg-chord-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-chord-lite",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-shift-handoff-log",
+  "slug": "shift-handoff-log",
+  "name_en": "Follow-the-Sun On-Call Handoff Builder",
+  "name_zh": "跨班次值班交接日志生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oncall",
+    "handoff",
+    "shift",
+    "sre",
+    "值班交接",
+    "跨班次",
+    "交接清单",
+    "静默提醒"
+  ],
+  "summary_en": "Compile open incidents, pending alerts, active silences, and maintenance windows into follow-the-sun on-call handoff packets, expiring-silence alerts, continuity scores, and Markdown briefings.",
+  "summary_zh": "汇总未关闭故障、待处理告警、生效静默与维护窗口，生成跨班次值班交接包、交接期内到期静默预警、连续性评分及 Markdown 简报。",
+  "homepage": "https://superai.fan/plugins/shift-handoff-log",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/shift-handoff-log",
+  "zero_trust_verified": true
+}

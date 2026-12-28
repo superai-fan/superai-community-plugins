@@ -1,0 +1,32 @@
+{
+  "id": "superai-doc-toc-depth-qa",
+  "slug": "doc-toc-depth-qa",
+  "name_en": "Long-Form Document Structure & Balance QA",
+  "name_zh": "长文结构均衡度与章节字数分布审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "structure",
+    "word-count",
+    "toc",
+    "readability",
+    "长文审计",
+    "结构均衡度",
+    "字数分布",
+    "大纲深度",
+    "可读性"
+  ],
+  "summary_en": "Measures section word counts, nesting depth variance, missing summaries, and wall-of-text paragraphs across long Markdown documents with balance scores.",
+  "summary_zh": "分析长篇 Markdown 文档各章节字数分布、标题嵌套深度方差、缺失摘要与超长段落，输出结构均衡度评分与纯 SVG 分布图。",
+  "homepage": "https://superai.fan/plugins/doc-toc-depth-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/doc-toc-depth-qa",
+  "zero_trust_verified": true
+}
