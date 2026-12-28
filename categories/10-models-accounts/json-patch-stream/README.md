@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib incremental parser for truncated or streamed LLM JSON to
 - **Schema Completion Ratio**: Measures how many expected top-level/required keys have already materialized during streaming.
   **Schema 完成率**：根据目标 Schema 统计已出现的字段占比。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

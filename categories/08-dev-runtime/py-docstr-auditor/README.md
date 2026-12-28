@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST auditor checking Google, NumPy, and reST docstring a
 - **Skeleton Generator**: Generates ready-to-paste Google-style docstring templates for undocumented functions.
   **模板生成**：按真实函数签名生成 Google 风格文档骨架。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

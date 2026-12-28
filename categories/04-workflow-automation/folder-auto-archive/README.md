@@ -18,7 +18,7 @@
 - 严格路径边界校验，杜绝目录穿越
 - 支持 `rename`、`skip` 冲突策略与可逆回滚
 
-## MCP / DSH / SuperAI Tools
+## MCP / SuperAI Tools
 
 | Tool | Description |
 |------|-------------|

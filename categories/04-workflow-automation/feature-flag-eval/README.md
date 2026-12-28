@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib deterministic feature-flag engine with targeting rules, 
 - **Blast-Radius Audit & Config Diff**: Detects cyclic dependencies, over-allocated mutex groups, and rollout percentage deltas across revisions.
   **爆炸半径审计与配置差异**：识别循环依赖、互斥组超配以及版本间灰度放量差异。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

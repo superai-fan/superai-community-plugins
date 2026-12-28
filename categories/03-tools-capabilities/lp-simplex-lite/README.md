@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib two-phase Simplex linear-programming solver with Bland's
 - **Feasibility & Allocation Presets**: Validates candidate points against constraints and solves resource-allocation / diet-style blending problems concisely.
   **可行性核验与资源分配**：一键校验候选解并支持简洁字典式建模。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

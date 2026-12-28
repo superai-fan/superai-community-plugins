@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib synthesizer turning multi-turn transcripts into structur
 - **Escalation Packets & Rendering**: Emits concise escalation summaries and renders Markdown or JSON handoff documents.
   **升级包与多格式输出**：生成升级摘要并输出 Markdown 或 JSON 文档。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

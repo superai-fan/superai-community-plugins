@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib deterministic replay engine for multi-model routing poli
 - **Policy A/B Comparison**: Compares multiple candidate routing policies on the identical workload trace.
   **策略横向对比**：在同一请求回放集上比较多种路由策略优劣。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

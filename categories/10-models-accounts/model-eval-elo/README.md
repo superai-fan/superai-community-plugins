@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib calculator for pairwise blind-comparison LLM leaderboard
 - **Sample-Size Planner**: Estimates minimum pairwise comparisons needed to detect a given win-rate edge or Elo delta at specified alpha and power.
   **最小样本量估算**：在给定显著性水平与功效下计算区分两模型所需的最小盲测次数。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

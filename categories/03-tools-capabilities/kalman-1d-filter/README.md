@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib 1D signal denoising and forecasting toolkit implementing
 - **Filter Quality Comparison**: Computes RMSE, MAE, roughness reduction, and SNR (dB) comparing raw vs filtered or ground-truth signals.
   **滤波质量评估**：量化均方根误差、平滑度改善与信噪比提升。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

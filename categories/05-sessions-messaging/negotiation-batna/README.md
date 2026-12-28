@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib negotiation thread tracker for offers, concession deltas
 - **Open Terms Summary & Export**: Summarizes agreed vs open terms and renders Markdown or JSON negotiation briefs.
   **未决条款与报告导出**：输出已达成/待议条款清单及 Markdown 或 JSON 简报。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

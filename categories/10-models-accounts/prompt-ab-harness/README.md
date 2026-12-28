@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline harness for rendering parameterized prompt varia
 - **Case Diagnostics**: Surfaces per-case regressions and improvements between baseline and challenger variants.
   **用例级诊断**：输出基线与候选变体在每条用例上的退化与提升明细。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

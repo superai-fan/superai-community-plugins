@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib time-boxed meeting agenda builder, invariant checker, sl
 - **Overrun Simulation & Export**: Simulates deterministic overrun risk and exports Markdown agendas with follow-up stubs.
   **超时模拟与导出**：模拟超时概率与风险议题，并导出含跟进模板的 Markdown 议程。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

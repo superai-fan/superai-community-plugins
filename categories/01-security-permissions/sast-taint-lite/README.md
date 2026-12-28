@@ -15,7 +15,7 @@ Pure-Python 3.12 stdlib intra-procedural source-to-sink taint tracker for static
 - **Sink Categorization & Hotspots**: Flags dynamic code evaluation, shell execution, unsafe deserialization, SQL formatting, and path-join sinks with line numbers and remediation hints.
   **危险汇聚点分级**：按动态代码、命令执行、反序列化、SQL 与路径风险分级汇总。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

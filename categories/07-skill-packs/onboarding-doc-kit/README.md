@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib bilingual developer/user onboarding guide scaffolder, co
 - **Setup Checklists**: Renders local environment self-check Markdown tables.
   **环境自检表**：导出清晰的前置依赖检查清单。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

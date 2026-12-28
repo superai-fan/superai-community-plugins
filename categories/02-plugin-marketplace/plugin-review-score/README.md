@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib marketplace submission scorecard evaluating manifest qua
 - **Batch Submission Triage**: Rank multiple plugin submissions by readiness score and summarize approval pipeline counts.
   **批量评审分流**：按得分排序候选插件并汇总各状态数量。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

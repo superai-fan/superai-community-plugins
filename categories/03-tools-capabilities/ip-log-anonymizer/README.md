@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib IPv4/IPv6 log anonymization, subnet-consistent HMAC pseu
 - **Zero-Leak Verification**: Scans processed logs against source addresses to verify no original IP string remains exposed.
   **零泄漏核验**：自动复核脱敏结果是否残留原始地址。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -11,7 +11,7 @@ Offline, zero-network notification payload builder and HMAC-SHA256 signer for ge
 - **Safe Markdown Truncation**: UTF-8 byte-budget truncation that avoids cutting multibyte characters and auto-closes open fenced code blocks.
 - **Pluggable Transport (Dry-Run Default)**: Zero network imports; dispatches through caller-supplied or in-memory dry-run handlers for auditing and unit testing.
 
-## Tool Specs (MCP / DSH / SuperAI)
+## Tool Specs (MCP / SuperAI)
 
 | Tool Name | Description |
 | --- | --- |

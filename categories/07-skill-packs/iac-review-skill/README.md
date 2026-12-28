@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib Infrastructure-as-Code PR review toolkit covering blast 
 - **Sign-Off Report Export**: Renders a clean Markdown IaC PR sign-off report.
   **签核报告导出**：生成规范 Markdown 文档。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

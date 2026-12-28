@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib GraphQL SDL design-review toolkit covering Relay paginat
 - **Markdown Review Report**: Produces a shareable design-review report.
   **评审报告导出**：输出规范 Markdown 文档。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

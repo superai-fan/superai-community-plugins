@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib evaluator for marketplace plan entitlements, feature gat
 - **Exact Seat Overage & Upgrade Diff**: Compute prorated `Decimal` seat charges and highlight newly unlocked features upon upgrade.
   **席位计费与升级差异**：精确测算按天折算的席位费用并展示升级增量。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

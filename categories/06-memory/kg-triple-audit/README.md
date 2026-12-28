@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib knowledge-graph `(s, p, o)` triple quality and ontology 
 - **Repair Suggestions**: Emits concrete suggested triples to restore inverse, symmetry, and transitivity consistency.
   **修复建议生成**：输出补齐逆关系、对称与传递约束的候选三元组。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib JSON-Schema compatibility checker supporting `backward`,
 - **Sample Payload Validator**: Validates concrete event payloads against JSON-Schema subsets offline.
   **事件载荷校验**：离线验证事件样例是否符合目标 Schema 约束。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

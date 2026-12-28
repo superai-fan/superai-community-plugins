@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib scenario-based LLM FinOps forecaster modeling input/outp
 - **Budget Runway Check**: Finds the exact month where projected spend crosses a monthly budget cap.
   **预算触顶预警**：定位预测费用首次突破月度预算上限的月份。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

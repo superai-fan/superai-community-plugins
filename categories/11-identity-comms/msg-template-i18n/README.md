@@ -11,7 +11,7 @@ Safe multi-language notification and chat template engine featuring strict `{var
 - **Catalog Linter**: Compares every locale against the base locale for missing keys, extra keys, placeholder mismatches, empty templates, and unbalanced braces.
 - **Fallback-Locale Resolver**: Normalizes BCP-47 tags (e.g., `zh_CN` -> `zh-CN` -> `zh` -> `en`) and returns the exact resolution chain.
 
-## Tool Specs (MCP / DSH / SuperAI)
+## Tool Specs (MCP / SuperAI)
 
 | Tool Name | Description |
 | --- | --- |

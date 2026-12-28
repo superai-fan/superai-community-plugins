@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib validator, workload balancer, revision differ, and Markd
 - **Rebalancing & Clean Exports**: Generates actionable rebalancing steps and exports clean Markdown or RFC-4180 CSV tables with optional summary rows.
   **重平衡建议与导出**：输出可执行重平衡建议并导出带汇总行的 Markdown 或 CSV 表格。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

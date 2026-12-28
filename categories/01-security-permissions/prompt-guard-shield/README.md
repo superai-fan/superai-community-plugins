@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline prompt-injection and guardrail-bypass heuristic 
 - **Batch Evaluation Metrics**: Evaluates labeled prompt datasets and outputs precision, recall, FPR, F1, and accuracy.
   **批量评估指标**：支持带标签样本集批量评测，统计精确率、召回率、误报率、F1 与准确率。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

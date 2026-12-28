@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib in-memory merger and override tracer for layered key=val
 - **Override Hygiene Audit**: Detects duplicate keys inside a single layer, redundant no-op overrides, empty values, and missing required keys.
   **覆盖卫生审计**：识别同层重复键、无效覆盖、空值及缺失必填键。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -18,7 +18,7 @@ E-Commerce Copywriting Skill combines an Agent Skill playbook (`SKILL.md`) with 
 - **Title SEO Scorer / 商品标题 SEO 评分**: Scores length, keyword coverage, numeric specs, scenario triggers, and anti-stuffing hygiene (0–100).
 - **Compliance Forbidden-Word Linter / 违禁词合规检测**: Detects absolute superlatives, unsubstantiated health/medical claims, fake urgency, and guaranteed-effect wording with safer replacements.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

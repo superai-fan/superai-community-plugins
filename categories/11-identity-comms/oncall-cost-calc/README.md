@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib `Decimal`-exact calculator for on-call stipends, weekend
 - **Policy Scenario Comparison & Markdown**: Compares multiple stipend policies side-by-side and renders clean payout summary tables.
   **多方案对比与表格导出**：横向对比不同津贴制度并生成 Markdown 汇总表。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

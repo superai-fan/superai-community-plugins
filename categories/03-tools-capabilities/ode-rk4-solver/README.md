@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib numerical ODE integrator implementing Euler, Midpoint, a
 - **Equilibrium & CSV/JSON Export**: Detects steady-state convergence, extrema, and oscillation peaks while emitting sampled trajectories in JSON or CSV.
   **平衡态检测与数据导出**：支持采样轨迹导出 CSV 与 JSON。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

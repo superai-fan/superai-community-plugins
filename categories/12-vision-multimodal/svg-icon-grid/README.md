@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib generator for crisp SVG status badges, SHA-256 symmetric
 - **SVG Snippet Auditor**: Checks XML well-formedness, `viewBox`, ARIA labels, and rejects active script/event-handler elements.
   **SVG 安全审查**：检测 XML 合法性、`viewBox`、ARIA 标签与危险脚本/事件属性。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

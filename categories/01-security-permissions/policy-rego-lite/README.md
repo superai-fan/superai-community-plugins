@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib declarative allow/deny policy engine inspired by OPA/Reg
 - **Conflict & Shadow Detection**: Finds allow/deny rules with identical condition signatures or unreachable lower-priority duplicates.
   **冲突与遮蔽检测**：识别同条件相反效果的冲突规则与冗余条目。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

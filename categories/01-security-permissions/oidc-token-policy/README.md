@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline OIDC and OAuth token-lifecycle policy auditor.
 - **ID Token Claim Checks**: Evaluates OIDC ID token claim dictionaries for `iss`, `sub`, `aud`, `exp`, `iat`, `nonce`, and `azp` compliance.
   **ID Token 声明检查**：校验核心 OIDC 声明完整度与重放防护参数。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

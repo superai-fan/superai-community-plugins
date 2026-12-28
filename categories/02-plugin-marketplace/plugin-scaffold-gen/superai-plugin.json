@@ -9,7 +9,7 @@
   "compat": [
     "superai",
     "mcp",
-    "dsh"
+    "skill_md"
   ],
   "license": "MIT",
   "intent_tags": [
@@ -23,8 +23,8 @@
     "插件初始化",
     "代码生成"
   ],
-  "summary_en": "Clean-room SuperAI/MCP/DSH plugin template generator producing manifest, MIT license, bilingual README, src module, and pytest suite.",
-  "summary_zh": "净室 SuperAI/MCP/DSH 插件脚手架生成器，一键产出合规清单、MIT 许可证、双语文档、源码与 pytest 测试。",
+  "summary_en": "Clean-room SuperAI / MCP plugin template generator producing manifest, MIT license, bilingual README, src module, and pytest suite.",
+  "summary_zh": "净室 SuperAI / MCP 插件脚手架生成器，一键产出合规清单、MIT 许可证、双语文档、源码与 pytest 测试。",
   "homepage": "https://superai.fan/plugins/plugin-scaffold-gen",
   "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-scaffold-gen",
   "zero_trust_verified": true

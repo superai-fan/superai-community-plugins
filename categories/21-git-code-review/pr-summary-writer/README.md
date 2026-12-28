@@ -20,7 +20,7 @@
 - Heuristic risk scoring (`0..100`) and level (`low` / `medium` / `high` / `critical`) with blast-radius layer detection.
 - Full PR description synthesis with Summary, Changes by Module, Changed Symbols, Checklist, and Test Plan.
 
-## MCP / DSH / SuperAI Tools
+## MCP / SuperAI Tools
 
 | Tool Name | Purpose |
 |---|---|

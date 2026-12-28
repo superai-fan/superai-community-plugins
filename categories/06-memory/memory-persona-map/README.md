@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib user-preference and persona attribute reconciler.
 - **Compact Profile Rendering**: Emits a token-budgeted persona profile summary block in Markdown or structured key-value form.
   **紧凑画像渲染**：在 token 预算内生成适用于上下文注入的精简画像摘要。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

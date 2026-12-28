@@ -1,6 +1,6 @@
 # HTTP CORS Policy Simulator (`superai-http-cors-sim`)
 
-Offline browser HTTP CORS simple-request and `OPTIONS` preflight policy simulator for SuperAI, MCP, and DSH workflows.
+Offline browser HTTP CORS simple-request and `OPTIONS` preflight policy simulator for SuperAI and MCP workflows.
 离线模拟浏览器 HTTP CORS 简单请求与 `OPTIONS` 预检机制，输出允许/拦截判定与修复建议。
 
 ## Features / 核心功能

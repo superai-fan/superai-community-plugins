@@ -10,7 +10,7 @@ Normalize heterogeneous chat message threads across channels, detect exact and S
 - **Exact + 64-bit SimHash Dedup**: Groups identical normalized messages and near-duplicates within a configurable Hamming distance threshold.
 - **Chronological Merger**: Orders merged messages deterministically by ISO/epoch timestamp and records all contributing `channels`.
 
-## Tool Specs (MCP / DSH / SuperAI)
+## Tool Specs (MCP / SuperAI)
 
 | Tool Name | Description |
 | --- | --- |

@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib memory lifecycle and forgetting-curve pruning planner.
 - **Merge Candidate Discovery**: Finds overlapping stale memories via EN+CJK token Jaccard similarity to consolidate before pruning.
   **合并候选发现**：基于中英文词元 Jaccard 相似度识别可汇总压缩的冗余记忆。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

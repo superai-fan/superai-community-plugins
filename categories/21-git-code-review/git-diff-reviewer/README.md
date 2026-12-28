@@ -21,7 +21,7 @@
 - Overall PR verdict calculation (`approve`, `comment`, `request_changes`) and severity breakdown.
 - Structured summary and Markdown review comment export grouped by file and severity.
 
-## MCP / DSH / SuperAI Tools
+## MCP / SuperAI Tools
 
 | Tool Name | Purpose |
 |---|---|

@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib transactional outbox and CDC relay simulator with batch 
 - **Lag Budget & Policy Audit**: Computes theoretical relay ceiling and audits checkpoint, DLQ, and polling settings.
   **延迟预算与策略审计**：测算中继理论吞吐上限并体检检查点与死信配置。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

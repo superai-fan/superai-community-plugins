@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib memory ledger compactor with pinned-anchor protection an
 - **Lossless Fact Verification**: Checks compacted output against required key facts/tokens to report retention ratio and missing facts.
   **关键事实保留校验**：核验压缩结果对关键事实列表的覆盖率与缺失项。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

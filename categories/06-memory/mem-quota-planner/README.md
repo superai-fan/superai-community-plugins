@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib tiered memory storage capacity, compression, and cost-vs
 - **Cost vs Recall Trade-Offs**: Compares candidate tier policies on monthly storage cost, effective retention/recall factor, and eviction pressure.
   **成本与召回权衡**：对比不同留存策略下的月度成本、估算召回覆盖率与驱逐压力。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

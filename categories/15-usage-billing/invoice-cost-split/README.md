@@ -21,7 +21,7 @@
 - Largest-remainder cent allocation so team shares always sum exactly to the invoice total.
 - Ready-to-export CSV and Markdown chargeback statements plus rule validation linter.
 
-## MCP / DSH / SuperAI Tools
+## MCP / SuperAI Tools
 
 | Tool Name | Purpose |
 |---|---|

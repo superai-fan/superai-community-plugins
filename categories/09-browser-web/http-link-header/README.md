@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib RFC 8288 HTTP `Link` header parser, validator, filter, a
 - **Relation Filtering**: Quickly extracts links matching specific `rel` values (e.g., pagination `next`/`prev`, `canonical`, `preload`).
   **关系筛选**：按 `rel` 快速提取目标链接集合。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

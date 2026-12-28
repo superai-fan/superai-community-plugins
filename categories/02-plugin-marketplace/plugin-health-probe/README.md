@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline plugin health and marketplace readiness auditor 
 - **Weighted Readiness Score**: Produce a 0–100 marketplace listing readiness score, grade (`A`–`F`), and verdict (`ready` / `needs_work` / `blocked`).
   **就绪评分报告**：输出 0–100 分加权评分、等级与上架裁决。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

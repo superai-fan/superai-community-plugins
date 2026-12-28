@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib validator, locale catalog differ, preview renderer, and 
 - **Preview & Expansion Risk**: Renders concrete sample messages and estimates translation length expansion risks against UI character budgets.
   **预览渲染与膨胀估算**：支持带值渲染预览及目标语言长度膨胀截断告警。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

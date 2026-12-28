@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib NDJSON/JSONL workbench for fault-tolerant parsing, predi
 - **Deduplication & Sharding**: Deduplicates by single or composite keys (`first`/`last`) and partitions records deterministically via round-robin or SHA-256 key hashing.
   **去重与确定性分片**：支持保留首条/末条去重与轮询或哈希分片。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

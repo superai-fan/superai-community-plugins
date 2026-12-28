@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline OAuth 2.0/OIDC scope and grant-flow least-privil
 - **Minimal Scope Recommendation & Revision Diff**: Computes unused granted scopes versus actually required operations and diffs before/after scope revisions.
   **最小权限推荐与变更对比**：对比实际需求与已授权 Scope，并跟踪版本间权限扩张或收紧。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

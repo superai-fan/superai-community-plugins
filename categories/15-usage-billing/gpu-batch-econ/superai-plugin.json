@@ -9,7 +9,7 @@
   "compat": [
     "superai",
     "mcp",
-    "dsh"
+    "skill_md"
   ],
   "license": "MIT",
   "intent_tags": [

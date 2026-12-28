@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib CQRS command, event, and read-model projection validator
 - **Read-Lag Simulation & Architecture Audit**: Estimates p50/p95 write-to-read lag and scores overall CQRS readiness.
   **读延迟评估与架构体检**：测算最终一致性延迟并输出架构评分。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

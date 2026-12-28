@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib `@page` and `@media print` CSS stylesheet auditor and te
 - **Print Stylesheet Generator**: Generates clean, production-ready `@page` + `@media print` CSS templates.
   **打印模板生成**：一键生成完整、易读、兼容主流浏览器 PDF 导出的打印样式表。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

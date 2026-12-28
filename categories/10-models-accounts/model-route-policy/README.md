@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib policy engine for multi-model capability, cost, latency,
 - **Policy Validation**: Checks weights, privacy tiers, region rules, and constraint ranges before deployment.
   **策略合法性校验**：在上线前校验权重、隐私等级、区域列表及数值边界。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

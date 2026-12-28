@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline RFC 7636 PKCE (`S256`) generator/verifier, `stat
 - **Authorization URL Builder & Validator**: Enforces HTTPS, `response_type=code`, exact `redirect_uri`, `state`, and `code_challenge_method=S256`.
   **授权 URL 构建与审计**：校验 HTTPS、授权码模式、重定向地址与 PKCE 参数完整性。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

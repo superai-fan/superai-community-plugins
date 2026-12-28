@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib prompt-caching and KV-prefix reuse optimizer for multi-t
 - **Savings Estimation**: Estimates cache read/write token counts, hit ratios, and cost savings over repeated calls.
   **节省收益估算**：结合缓存写入倍率与命中读取折扣估算总体 Token 与成本节省比例。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

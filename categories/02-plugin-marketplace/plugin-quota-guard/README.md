@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib plugin marketplace resource/quota policy validator, nois
 - **Tier Recommendation & Enforcement**: Recommend the minimal fitting tier and emit batch enforcement verdicts (`allow`, `throttle`, `upgrade_required`, `reject`).
   **层级推荐与批量裁决**：自动推荐匹配套餐并生成批量配额执行报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -19,7 +19,7 @@ Exam & Resume Coach Skill combines an Agent Skill playbook (`SKILL.md`) with a p
 - **Essay Rubric Scorer / 作文与申论评分**: Evaluates drafts on word count, thesis clarity, structure, evidence, and language variety.
 - **Keyword Matcher / 关键词匹配器**: Compares resumes against target JDs or program descriptions to compute coverage and surface missing keywords.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

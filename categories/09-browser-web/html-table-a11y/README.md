@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib HTML `<table>` accessibility and semantic-structure audi
 - **Accessible Table Generator**: Renders clean WCAG-compliant HTML data tables from headers and row matrices.
   **无障碍表格生成**：从表头与数据矩阵生成规范的 HTML 无障碍数据表。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

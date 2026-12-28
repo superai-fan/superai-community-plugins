@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib RFC 9110 HTTP `Range`, `Content-Range`, `Accept-Ranges`,
 - **Chunked Download Planning**: Slices large resource sizes into balanced `Range` header schedules for resumable parallel downloads.
   **断点续传分片规划**：将大文件拆解为均衡的 `Range` 请求计划。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

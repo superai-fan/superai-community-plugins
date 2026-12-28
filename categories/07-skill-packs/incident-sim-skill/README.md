@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib tabletop incident game-day and war-room drill facilitato
 - **Debrief Scorecard Export**: Generates a shareable Markdown tabletop debrief report.
   **复盘评分卡导出**：输出规范 Markdown 演练总结。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

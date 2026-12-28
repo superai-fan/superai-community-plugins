@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline RFC 4514 Distinguished Name (DN) and RFC 4515 se
 - **Nested Group-Membership Evaluation**: Resolves transitive `memberOf` hierarchies with cycle detection and DN subtree checks.
   **嵌套组成员判定**：支持带环检测的间接组成员解析与 OU 子树归属判断。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

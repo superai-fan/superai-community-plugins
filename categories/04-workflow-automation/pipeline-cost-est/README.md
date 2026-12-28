@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib automation workflow FinOps cost calculator covering comp
 - **Scenario Comparison & Budget Gate**: Compares baseline vs candidate plans and checks compliance against budget ceilings.
   **方案对比与预算门控**：量化优化方案降幅并判定预算达标状态。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

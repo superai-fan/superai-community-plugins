@@ -15,7 +15,7 @@ Pure-Python 3.12 stdlib contribution-grid activity calendar heatmap SVG generato
 - **Period Comparison & Peak Weeks**: Compares two date maps and ranks highest-activity ISO weeks.
   **周期对比与高峰周**：支持两期数据对比与活跃高峰周排序。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

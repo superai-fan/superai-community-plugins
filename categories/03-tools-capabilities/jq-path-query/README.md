@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib JSON path and jq-lite query, pipeline, and immutable pat
 - **Immutable Patching & Inspection**: Set/delete values by path on deep-copied data, inspect all leaf paths and types, and validate expressions into structured AST stages.
   **不可变补丁与结构探查**：支持按路径安全写入/删除、枚举叶子路径以及校验查询表达式语法。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib dense matrix linear algebra toolkit with zero external n
 - **Power-Iteration Eigen & Cosine Similarity**: Estimates dominant eigenvalue/eigenvector with residual checks and computes dot products, Euclidean/Manhattan distances, and pairwise cosine similarity matrices.
   **幂迭代特征值与余弦相似度**：估算主特征对并支持批量向量相似度矩阵。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

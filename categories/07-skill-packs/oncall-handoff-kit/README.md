@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib SRE shift-handoff validator, risk-level scorer, noisy-mo
 - **Markdown Handoff Brief**: Produces a clean, rotation-ready Markdown summary document.
   **交接简报导出**：生成规范 Markdown 轮值交接报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

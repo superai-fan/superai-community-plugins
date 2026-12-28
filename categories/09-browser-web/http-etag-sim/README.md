@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib RFC 9110 HTTP conditional-request evaluator and ETag too
 - **Optimistic Concurrency & Timeline Replay**: Simulates sequences of reads and conditional writes (`PUT`/`PATCH`/`DELETE`) to verify lost-update protection.
   **乐观锁回放模拟**：回放读写请求序列，验证防覆盖并发控制效果。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

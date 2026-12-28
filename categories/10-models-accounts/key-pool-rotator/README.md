@@ -19,7 +19,7 @@ Key Pool Rotator orchestrates API credential pools using strictly opaque slot ID
 - **Cooldown & exhaustion / 冷却与耗尽隔离**: Automatically quarantines slots on `rate_limited`, `transient_error`, `auth_error`, or `quota_exhausted` events with configurable recovery windows.
 - **Audit trail / 轮换审计日志**: Appends bounded, timestamped transition events for full observability.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

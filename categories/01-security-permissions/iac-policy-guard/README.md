@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline Terraform/HCL-lite, Kubernetes YAML-lite, and IA
 - **Severity Scoring & Remediation**: Scores multi-file bundles (0-100, verdict pass/warn/block) and returns drop-in hardened snippet suggestions.
   **风险评分与修复建议**：输出综合评分、阻断判定与可直接参考的加固片段。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

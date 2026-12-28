@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib Kubernetes deployment readiness auditor covering health 
 - **Markdown Sign-Off Report**: Exports a clean pre-prod readiness report.
   **签核报告导出**：生成规范 Markdown 评审文档。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

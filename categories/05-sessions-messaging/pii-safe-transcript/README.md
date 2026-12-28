@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib local anonymizer and speaker pseudonymizer for conversat
 - **Residual Leak Audit & Report**: Scans output for missed PII patterns and emits a Markdown/JSON privacy verification report.
   **残留检测与报告**：复核脱敏结果是否仍含敏感模式，输出 Markdown 或 JSON 校验报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

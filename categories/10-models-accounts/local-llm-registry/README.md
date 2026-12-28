@@ -18,7 +18,7 @@ Local LLM Registry manages local model metadata specs (Ollama, GGUF, llama-style
 - **Capability matcher / 能力匹配**: Filters and ranks candidate models by required capabilities (`chat`, `code`, `vision`, `tools`, `reasoning`, `embedding`), minimum context length, format, and available VRAM.
 - **Manifest merger / 清单合并**: Deduplicates multiple Ollama/GGUF/llama manifests, tracks provenance sources, and resolves conflicts cleanly.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

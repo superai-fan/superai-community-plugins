@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST test-suite quality auditor matching public source AP
 - **Priority Recommendations**: Ranks untested public APIs by branching complexity and parameter count so teams test the riskiest paths first.
   **优先级推荐**：按分支复杂度与参数数量排序推荐优先补测的接口。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

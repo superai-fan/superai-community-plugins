@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib HTTP caching header parser, freshness simulator, policy 
 - **Replay Simulation & Profiles**: Simulates HIT / REVALIDATED_304 / MISS / BYPASS timelines and recommends tuned headers per resource profile.
   **请求回放与推荐配置**：模拟命中/协商缓存/回源比例，并按资源类型生成推荐缓存响应头。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

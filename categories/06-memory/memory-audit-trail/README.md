@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib append-only memory mutation ledger with SHA-256 hash cha
 - **Churn Burst Detection**: Identifies actors or keys exhibiting abnormally high mutation bursts within a sliding window.
   **异常抖动突发检测**：识别短时间窗口内变更过频的键或操作者。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

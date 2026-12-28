@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib auditor verifying SemVer bumps match changelog sections,
 - **History & Bilingual Lint**: Detect duplicate/unordered versions, missing dates, vague placeholders (`WIP`/`TODO`/`TBD`), and EN/ZH balance cues.
   **历史与双语质检**：检查版本顺序、重复章节与占位词残留。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

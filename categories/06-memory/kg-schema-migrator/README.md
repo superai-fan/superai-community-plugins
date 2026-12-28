@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib knowledge-graph ontology migration planner with rollback
 - **Migration Dry-Run & Impact Preview**: Quantifies affected triples, new duplicates, and constraint deltas before applying changes.
   **影响预览与干跑**：量化受影响三元组、新增重复及约束变化。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

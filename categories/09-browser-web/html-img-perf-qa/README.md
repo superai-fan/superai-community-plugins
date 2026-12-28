@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib HTML `<img>`, `<picture>`, and `<source>` performance an
 - **Optimized Tag Generator**: Emits clean, CLS-safe `<img>` markup tailored for hero or below-the-fold placement.
   **优化标签生成**：按首屏或非首屏场景生成规范的 `<img>` 标签。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

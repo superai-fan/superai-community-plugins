@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST-aware import classifier, PEP 8 / isort-style sorter,
 - **`__all__` Consistency Verifier**: Verifies that every name in `__all__` is actually defined or imported, flags duplicates, and suggests public exports.
   **导出清单校验**：检查 `__all__` 缺失/重复/未定义符号并给出补全建议。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

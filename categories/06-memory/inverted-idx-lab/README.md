@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib positional inverted search index for boolean, phrase, an
 - **Explainable Scoring**: Returns matched positions, TF-IDF scores, and per-clause boolean match traces.
   **可解释得分**：输出命中位置、TF-IDF 得分与子句匹配拆解。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

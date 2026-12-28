@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST maintainability linter for unnamed magic numbers, re
 - **Refactor Suggestions**: Generates suggested module-level constant definitions ready to copy into code.
   **常量重构建议**：自动生成可复用的模块级常量声明草案。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

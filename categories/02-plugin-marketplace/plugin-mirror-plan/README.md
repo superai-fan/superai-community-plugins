@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline multi-region plugin registry mirror differ, tran
 - **Staged Waves & Rollback Pointers**: Generate canary-first sync waves and deterministic rollback checkpoints.
   **波次编排与回滚指针**：生成灰度优先同步波次与可追溯回滚检查点。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

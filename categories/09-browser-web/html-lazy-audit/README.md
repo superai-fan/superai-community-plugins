@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib HTML critical-rendering-path and lazy-loading auditor po
 - **Before/After CRP Diff**: Compares two HTML snapshots to verify reduced render-blocking counts and score improvement.
   **优化前后对比**：对比两份 HTML 快照，量化阻塞项下降与评分提升。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

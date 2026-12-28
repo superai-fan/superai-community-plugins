@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib SPDX license expression parser, compatibility evaluator,
 - **Attribution & Notice Matrix**: Generates consolidated copyright/notice, source-disclosure, and patent-clause obligations for release review.
   **署名与披露义务矩阵**：汇总版权声明、源码披露、修改标记与专利条款义务。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

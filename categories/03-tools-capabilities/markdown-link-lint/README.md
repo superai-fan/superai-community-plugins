@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib Markdown heading parser, GitHub-style anchor generator, 
 - **Auto-Fix Broken Anchors**: Matches broken internal `#anchor` links to the closest valid heading slug and returns rewritten Markdown with a change diff list.
   **失效锚点修复**：基于模糊匹配自动修正拼写偏差的内部锚点并输出修订记录。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

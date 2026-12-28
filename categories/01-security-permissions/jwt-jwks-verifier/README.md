@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline JWT/JWS (HS256/HS384/HS512) and JWKS key-set ins
 - **JWKS Hygiene & Rotation Audit**: Audits RSA/EC/OKP/oct key sets for duplicate `kid`, weak key sizes, missing `use`/`alg`, exposed private fields, and rotation readiness.
   **JWKS 密钥轮换审计**：检测重复 `kid`、弱密钥长度、私钥字段泄露、缺失 `use`/`alg` 与多密钥轮换状态。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

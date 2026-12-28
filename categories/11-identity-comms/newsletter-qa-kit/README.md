@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib pre-flight auditor for HTML email newsletters covering p
 - **Spam-Trigger Cue Scanning**: Flags aggressive phrases, excessive exclamation marks, and ALL-CAPS subject lines.
   **反垃圾触发词扫描**：识别高频营销触发词、过多感叹号与全大写标题。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

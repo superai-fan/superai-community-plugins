@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib PRD/feature specification scaffolder, Gherkin (`Given`/`
 - **Acceptance Matrix**: Exports a Markdown QA traceability table from Gherkin scenarios.
   **验收矩阵导出**：生成可追踪的测试用例表格。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -10,7 +10,7 @@ Pure-Python 3.12 standard-library SVG sanitizer and optimizer that removes unsaf
 - **Optimization & Normalization**: Removes comments and metadata, rounds numeric coordinates to configurable precision, derives missing `viewBox` from `width`/`height`, and minifies whitespace.
 - **Audit Inspection (`audit_svg`)**: Reports potentially risky elements/attributes without modifying the input SVG.
 
-## Tools / 工具规范 (SuperAI / MCP / DSH)
+## Tools / 工具规范 (SuperAI / MCP)
 
 | Tool | Description |
 |---|---|

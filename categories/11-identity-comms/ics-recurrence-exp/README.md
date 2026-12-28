@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib parser, validator, bilingual describer, and DST-aware ex
 - **Orphan `EXDATE` Detection**: Reports which exclusions suppressed an occurrence vs unmatched dates.
   **无效例外检测**：区分命中的排除日期与未匹配任何日程的孤立 `EXDATE`。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

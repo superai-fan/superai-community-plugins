@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib knowledge-graph link prediction and missing-edge explana
 - **Holdout Evaluation (AUC-lite & Hits@K)**: Evaluates heuristic accuracy by holding out existing edges and comparing scores against negative pairs.
   **留出评估**：通过隐去部分已知边评估各预测指标的 AUC-lite 与 Hits@K。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

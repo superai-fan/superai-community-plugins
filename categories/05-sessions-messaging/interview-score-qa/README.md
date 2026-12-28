@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib structured interview rubric scorer, interviewer question
 - **Weighted Rubric Scoring & Export**: Aggregates weighted competency scores and exports Markdown or JSON interview QA summaries.
   **加权评分与报告导出**：输出加权总分及 Markdown 或 JSON 汇总报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -15,7 +15,7 @@ Pure-Python 3.12 stdlib 2D scalar-field contour map generator using marching-squ
 - **Peak/Valley & Smoothing**: Identifies local extrema and applies optional 3×3 box smoothing passes.
   **峰谷检测与平滑**：识别局部极大/极小点并支持 3×3 邻域平滑滤波。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

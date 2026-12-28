@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib column-level SQL and ETL data-lineage DAG analyzer with 
 - **Change Blast-Radius Report**: Quantifies impact scope before altering source columns and emits Markdown summary.
   **变更影响面报告**：在字段变更前评估波及表/看板数量并导出 Markdown 报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib analyzer for diagnosing long-context "lost-in-the-middle
 - **U-Curve Reordering Plan**: Proposes a bookend layout placing critical rules at the head and task/query/reminders at the tail.
   **U 型曲线重排方案**：自动将高重要性规则置顶、参考资料居中、核心提问与校验提醒置尾。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib defensive QA boundary and edge-case test-vector generato
 - **Resilience Report Grading**: Scores parser test outcomes by pass rate, crash count, timeout count, and category coverage.
   **健壮性评估报告**：统计通过率、崩溃数、超时数与分类覆盖度并给出等级。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

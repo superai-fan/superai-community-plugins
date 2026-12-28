@@ -11,7 +11,7 @@ Pure Python 3.12 stdlib plugin for generating procedural 2D pixel-art sprites, m
 - **Inline Crisp SVG**: Exports standalone `shape-rendering="crispEdges"` SVG without any external dependencies.
 - **Game Loop Spec Builder**: Outputs fixed-timestep FPS config, state transitions, input bindings, and collision layers.
 
-## Tool Specs (MCP / DSH / SuperAI)
+## Tool Specs (MCP / SuperAI)
 
 | Tool Name | Description |
 | --- | --- |

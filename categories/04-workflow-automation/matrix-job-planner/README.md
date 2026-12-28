@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib CI/automation build-matrix expander, LPT shard balancer,
 - **Execution Wave DAG**: Builds topological execution waves via Kahn's algorithm, detects cycles or missing dependencies, and calculates critical path duration.
   **执行波次 DAG**：基于 Kahn 拓扑排序生成并行波次、检测环依赖与关键路径时长。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

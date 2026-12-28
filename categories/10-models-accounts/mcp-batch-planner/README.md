@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib dependency DAG planner for batching MCP tool calls into 
 - **Speedup & Critical Path**: Compares serial total latency vs wave-scheduled makespan and reports estimated speedup ratio.
   **加速比与关键路径估算**：对比串行总耗时与并发波次总耗时。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib monorepo package-boundary, CODEOWNERS, shared-library bl
 - **Markdown Report Export**: Generates a shareable monorepo review report.
   **评审报告导出**：输出规范 Markdown 文档。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

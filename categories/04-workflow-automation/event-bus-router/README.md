@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib topic-based pub/sub event routing, payload filtering, de
 - **Subscription Conflict Audit**: Detects duplicate subscriptions, overlapping/shadowing wildcards, overly broad catch-alls, and invalid patterns.
   **订阅冲突审计**：识别重复规则、重叠/遮蔽通配符、过宽兜底订阅及语法错误。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

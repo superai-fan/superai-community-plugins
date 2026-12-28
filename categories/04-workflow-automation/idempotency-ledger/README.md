@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib workflow idempotency-key ledger, payload-hash conflict d
 - **Ledger Pruning & Policy Audit**: Evicts expired records and audits TTL, lease, key-scope, and failure-retry settings.
   **过期清理与策略体检**：清理过期账本记录并审计 TTL、租约与重试配置风险。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

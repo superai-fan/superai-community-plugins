@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib terminology extractor, variant detector, and glossary co
 - **Canonical Mapping & Export**: Proposes dominant canonical forms and exports Markdown, CSV, or JSON glossary tables.
   **规范映射与导出**：推荐标准词条并导出 Markdown、CSV 或 JSON 术语表。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

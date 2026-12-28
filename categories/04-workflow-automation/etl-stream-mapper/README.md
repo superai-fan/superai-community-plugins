@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib declarative record transformation pipeline with schema v
 - **Data Quality Report**: Emits completeness score, null-rate breakdown, duplicate summary, rejected rows with structured reasons, and remediation notes.
   **数据质量报告**：输出完整度评分、空值率明细、重复项统计、异常行及原因与改进建议。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

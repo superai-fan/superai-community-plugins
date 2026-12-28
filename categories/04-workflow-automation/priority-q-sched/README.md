@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib Weighted Fair Queueing (WFQ) and Deficit Round-Robin (DR
 - **Starvation Detection & Comparator**: Flags starving queues and compares strict priority vs DRR vs WFQ.
   **饥饿检测与算法对比**：识别长期饥饿队列并横向对比严格优先级、DRR 与 WFQ。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

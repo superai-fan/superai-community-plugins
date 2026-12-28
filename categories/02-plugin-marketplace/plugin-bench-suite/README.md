@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline `TOOL_SPEC` contract auditor, edge-case payload 
 - **In-Process Benchmark & Scorecard**: Benchmark `handle_tool` dispatch directly via Python API (`benchmark_handler`) and render JSON/Markdown scorecards (`A`–`F`).
   **进程内基准与评分卡**：支持直接测量 `handle_tool` 调度延迟并生成结构化评分卡。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

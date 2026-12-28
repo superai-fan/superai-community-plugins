@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib knowledge-graph snapshot differ and migration patch gene
 - **Ordered Migration Patch**: Emits deterministic patch ops (`add_node`, `update_node`, `add_edge`, `remove_edge`, `remove_node`) and can apply them to verify round-trip fidelity.
   **有序迁移补丁**：生成确定性变更指令并支持回放验证。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

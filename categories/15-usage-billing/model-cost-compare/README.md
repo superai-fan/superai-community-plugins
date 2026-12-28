@@ -21,7 +21,7 @@
 - Non-dominated Pareto frontier ranking against quality score or latency.
 - Blended traffic routing estimator comparing weighted splits against a single baseline model.
 
-## MCP / DSH / SuperAI Tools
+## MCP / SuperAI Tools
 
 | Tool Name | Purpose |
 |---|---|

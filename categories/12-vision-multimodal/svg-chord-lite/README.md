@@ -15,7 +15,7 @@ Pure-Python 3.12 stdlib Sankey-lite flow and proportional ribbon diagram SVG gen
 - **Accessible SVG Output**: Supports `light` and `dark` themes, ARIA labels, `<title>` tooltips, and safe XML escaping.
   **无障碍 SVG**：内置明暗主题、悬停提示与安全 XML 转义。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

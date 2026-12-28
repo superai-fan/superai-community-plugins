@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib multi-tenant API rate-tier evaluator, max-min fair-share
 - **Fleet Headroom & Upgrade Advisor**: Calculates cluster oversubscription and recommends lowest-cost tier upgrades.
   **集群余量与升级推荐**：评估超售比例并推荐最低成本套餐升级方案。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

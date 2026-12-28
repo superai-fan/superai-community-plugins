@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST auditor for exception-handling hygiene, chaining, or
 - **Wide `try` Blocks (`EX006`)**: Measures statement count inside `try` bodies and flags overly broad blocks obscuring the fault site.
   **过宽 try 块检测**：统计 `try` 主体语句数，建议缩小受保护范围。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

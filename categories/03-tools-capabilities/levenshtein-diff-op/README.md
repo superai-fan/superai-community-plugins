@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib edit-script, LCS alignment, word-level diff, and similar
 - **Pairwise Similarity Matrix**: Builds distance and normalized similarity matrices across string collections highlighting closest and farthest pairs.
   **成对相似度矩阵**：批量对比多条文本并定位最相似/最差异组合。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

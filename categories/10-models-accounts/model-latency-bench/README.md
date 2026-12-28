@@ -20,7 +20,7 @@ Model Latency Bench evaluates LLM endpoints from raw timing samples or a caller-
 - **SLA evaluation / SLA 合规评估**: Checks TTFT p95, total latency p99, minimum TPS, and minimum success rate thresholds.
 - **Pluggable runner / 可插拔运行器**: Use `benchmark_with_runner` in Python without introducing any network dependency.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib bilingual CN/EN PII & sensitive-word redaction gateway w
 - **Read-Only Detect (`detect_pii`)**: Reports entity types, line numbers, offsets, and masked previews without returning raw values.
   **只读检测**：输出实体类型、行列位置、掩码预览及校验位状态。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

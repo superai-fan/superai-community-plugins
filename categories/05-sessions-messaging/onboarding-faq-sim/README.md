@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib FAQ knowledge-base coverage simulator powered by bilingu
 - **Before/After Comparison & Report**: Measures coverage lift after adding draft FAQs and renders Markdown or JSON coverage reports.
   **增补前后对比与报告**：量化新增词条后的命中率提升并导出报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

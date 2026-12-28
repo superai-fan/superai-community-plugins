@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline capability and least-privilege auditor for plugi
 - **Least-Privilege Policy Output**: Emit scoped policy recommendations, execution mode guidance, and remediation actions.
   **最小权限策略建议**：生成收敛后的策略建议与高危项整改措施。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

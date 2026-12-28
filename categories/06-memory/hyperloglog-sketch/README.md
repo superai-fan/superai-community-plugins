@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib HyperLogLog cardinality and Count-Min Sketch heavy-hitte
 - **Exact Memory Comparison**: Contrasts sketch register bytes against Python exact set/counter footprints.
   **精确内存对比**：直观对比概率草图与精确集合/计数器的字节占用。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

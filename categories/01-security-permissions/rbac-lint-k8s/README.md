@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline Kubernetes RBAC Role, ClusterRole, and RoleBindi
 - **Scoped Role Rewrites**: Suggests concrete namespace-scoped, resource-named least-privilege Role templates to replace broad rules.
   **收敛改写建议**：为宽泛授权生成按命名空间与具体资源收紧的 Role 建议。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

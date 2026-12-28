@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline Kubernetes `NetworkPolicy` ingress/egress reacha
 - **Default-Deny & Scoped Generators**: Emits ready-to-apply `default-deny-all` and least-privilege `NetworkPolicy` JSON specifications.
   **最小权限策略生成**：一键生成默认拒绝与精确标签选择器策略 JSON。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

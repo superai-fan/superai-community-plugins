@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib memory/cache eviction policy simulator covering LRU, LFU
 - **Trace Profiling**: Summarizes unique keys, repeat-access ratio, hot keys, and reuse-distance distribution before tuning.
   **轨迹画像分析**：分析独立键数、重访率、热点键与复用距离分布。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

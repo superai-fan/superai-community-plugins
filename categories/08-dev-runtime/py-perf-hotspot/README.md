@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST static analyzer for Python loop, allocation, regex, 
 - **Nested Loops & Comprehensions (`PF004`–`PF006`)**: Flags nested `for` loops (O(n^2) risk), `len(list(...))` / `list(dict.keys())` wasted allocations, and unnecessary `sorted(...)[0]` (suggesting `min`/`max`).
   **嵌套循环与冗余分配**：识别平方级嵌套循环、冗余 `list(...)` 包装与 `sorted(...)[0]`。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

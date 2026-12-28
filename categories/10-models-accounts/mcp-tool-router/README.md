@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline natural-language-to-MCP-tool matcher and disambi
 - **Batch Accuracy Eval**: Scores top-1 and top-K routing accuracy across labeled query test suites.
   **批量准确率评测**：在标注查询集上统计 Top-1 / Top-K 命中率与歧义率。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

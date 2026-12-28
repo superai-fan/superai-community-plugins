@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib pre-flight checker for incoming plugin submissions valid
 - **Pre-Flight Checklist & Reviewer Note**: Run full gate checks (`manifest`, `MIT`, `README`, `SKILL.md`, `tests`, `LOC`, `0 RED`) and produce structured Markdown handoff notes.
   **准入清单与审校备忘**：批量分流为 `fast_track` / `manual_review` / `return_to_author`。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

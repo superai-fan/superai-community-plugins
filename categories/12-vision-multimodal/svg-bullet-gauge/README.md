@@ -13,7 +13,7 @@ Pure-Python 3.12 stdlib Stephen Few KPI bullet-graph and radial-gauge SVG genera
 - **Bullet & Radial Gauge SVGs**: Renders crisp horizontal bullet graphs, stacked KPI strips, and semicircular radial gauges in `light` or `dark` themes with ARIA labels and `<title>` tooltips.
   **子弹图与弧形仪表**：生成明暗主题无障碍子弹图、多行指标带与半圆仪表盘。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

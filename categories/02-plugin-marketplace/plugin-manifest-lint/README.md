@@ -18,7 +18,7 @@ Plugin Manifest Linter validates `superai-plugin.json` manifests against the exa
 - **Bilingual completeness scorer / 双语完整度评分**: Evaluates English and Chinese field balance, CJK script presence, and bilingual `intent_tags` coverage on a 0–100 scale.
 - **SPDX license gate / SPDX 许可证闸门**: Approves permissive licenses (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, etc.) and flags copyleft or unknown identifiers.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib analytical calculator for LLM weight memory, GQA KV-cach
 - **Bandwidth Throughput Ceiling**: Estimates theoretical decode tokens/sec from GPU memory bandwidth, active weights, and efficiency factor.
   **带宽吞吐上限**：依据显存带宽与活跃权重体积估算单流解码 tokens/s 上限。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

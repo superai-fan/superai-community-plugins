@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline GDPR/CCPA data-inventory, retention-schedule, cr
 - **DSR SLA Tracking & Reporting**: Measures GDPR (30-day) / CCPA (45-day) Data Subject Request turnaround compliance and generates concise Markdown privacy reports.
   **DSR 响应 SLA 与报告导出**：统计主体访问/删除请求按期率并输出 Markdown 审计报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

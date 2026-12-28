@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib auditor verifying assistant tone, formality, punctuation
 - **Preset Profiles & Report**: Ships ready-made profiles (`enterprise`, `developer`, `friendly_support`, `concise_ops`) and renders Markdown/JSON audit reports.
   **内置预设与报告导出**：提供四类常见语气预设并输出 Markdown 或 JSON 审核报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib structural HTML DOM tree parser, normalizer, and differ.
 - **Markdown Diff & Equivalence Check**: Computes structural similarity ratio and renders crisp JSON or Markdown diff summaries.
   **相似度与 Markdown 报告**：输出结构相似度评分及可读的 JSON/Markdown 差异报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

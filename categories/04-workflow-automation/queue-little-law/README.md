@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib Little's Law and exact M/M/c Erlang-C queueing capacity 
 - **Cost-vs-Latency Curve & Burst Check**: Sweeps worker counts with hourly cost and tests peak-burst resilience.
   **成本-延迟曲线与突发校验**：扫描不同并发度下的成本与延迟权衡并检测突发饱和风险。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

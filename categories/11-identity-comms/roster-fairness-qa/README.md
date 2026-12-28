@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib auditor for rotation, on-call, and reviewer assignment f
 - **Markdown Report Export**: Generates clean fairness summary tables ready for team retrospectives.
   **Markdown 报告导出**：一键输出适合复盘分享的公平性报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

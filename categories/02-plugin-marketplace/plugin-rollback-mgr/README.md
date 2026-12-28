@@ -19,7 +19,7 @@ Plugin Rollback Manager builds deterministic SHA-256 snapshot manifests for loca
 - **Upgrade planning / 升级规划**: Emits ordered `add`, `update`, `delete`, `keep`, and `blocked` operations honoring `locked_paths`.
 - **Atomic rollback / 原子回滚**: Stages backup files into temporary sibling files, verifies digests before swap, supports `dry_run`, and rejects path traversal.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

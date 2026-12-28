@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST auditor for module-level mutable state, mutable defa
 - **Import-Time Side Effects (`GL005`–`GL006`)**: Detects top-level I/O, printing, logging setup, or arbitrary calls executed on import, plus late-binding closure variables inside loops.
   **导入副作用与闭包陷阱**：检测模块顶层副作用调用与循环内闭包晚绑定问题。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

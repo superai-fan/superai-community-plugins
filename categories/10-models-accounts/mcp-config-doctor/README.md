@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline validator, normalizer, redactor, and troubleshoo
 - **Diagnostic Checklist & Diff**: Compares two configs with redacted field-level diffs and produces prioritized troubleshooting checklists from optional error hints.
   **差异对比与诊断清单**：输出脱敏后的配置差异，并结合错误提示生成按优先级排序的排查清单。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

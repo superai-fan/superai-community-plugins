@@ -18,7 +18,7 @@ Plugin Scaffold Generator builds clean-room, pure-Python 3.12 standard-library p
 - **In-memory planning / 内存级模板预览**: Returns the full `{relative_path: content}` map before writing any file to disk.
 - **Safe materialized output / 安全落盘**: Writes into a contained target directory without overwriting existing files unless `overwrite` is explicitly enabled.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

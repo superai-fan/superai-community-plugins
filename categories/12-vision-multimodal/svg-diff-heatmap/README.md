@@ -15,7 +15,7 @@ Pure-Python 3.12 stdlib 2D numeric heatmap and side-by-side matrix diff SVG gene
 - **Stats, Normalization & Hotspots**: Computes min/max/mean/median/RMSE/MAE, `minmax`/`zscore`/`row_sum` normalization, and top-K hotspot rankings.
   **统计、归一化与热点**：计算矩阵统计与误差指标，支持多种归一化与 Top-K 热点排序。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

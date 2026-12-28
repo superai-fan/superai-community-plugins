@@ -20,7 +20,7 @@ Pure-Python 3.12 stdlib consistent-hashing memory shard router and rebalance pla
 - **Namespace Isolation Checks**: Verifies tenant allow/deny rules, pinned dedicated shards, and cross-tenant collision hygiene.
   **命名空间隔离检查**：校验租户专属分片绑定与跨租户键冲突风险。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

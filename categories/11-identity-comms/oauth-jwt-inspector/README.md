@@ -11,7 +11,7 @@ Offline, pure-Python JWT decoder, claims auditor, HS256 verifier (via stdlib `hm
 - **HS256 Verifier**: Verifies HMAC-SHA256 signatures using constant-time `hmac.compare_digest` and rejects `alg=none` or algorithm mismatches.
 - **Security Checklist Linter**: Flags missing expiration, excessive TTL, risky remote header parameters (`jku`, `x5u`, `jwk`), sensitive claim keys, and weak secret lengths.
 
-## Tool Specs (MCP / DSH / SuperAI)
+## Tool Specs (MCP / SuperAI)
 
 | Tool Name | Description |
 | --- | --- |

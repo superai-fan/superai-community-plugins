@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib lockfile builder, SHA-256 integrity verifier, topologica
 - **Conflict & Blast-Radius Analysis**: Detect diamond dependencies, incompatible SemVer ranges, and transitive dependents affected by upgrades.
   **冲突与影响面分析**：检测菱形依赖、版本约束冲突，并计算锁文件升级的传递影响范围。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

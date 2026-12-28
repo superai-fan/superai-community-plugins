@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib RFC 9110/7235 HTTP `Authorization` and `WWW-Authenticate
 - **Challenge Builder**: Formats clean RFC 9110 `WWW-Authenticate` headers with validated params and proper quote escaping.
   **挑战头构建器**：生成合规且正确转义的 `WWW-Authenticate` 响应头。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

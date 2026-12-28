@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib validator that extracts fenced `python` blocks from Mark
 - **Undocumented API Report**: Lists public module functions never showcased in any doc snippet and computes a sync score.
   **未覆盖接口统计**：汇总尚未在文档示例中出现的公共函数并评分。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

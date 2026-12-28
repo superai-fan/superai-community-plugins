@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib NPS, CSAT, and CES survey analyzer with margin-of-error 
 - **Markdown & JSON Reports**: Formats executive survey scorecards cleanly.
   **报告导出**：输出 Markdown 或 JSON 满意度简报。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

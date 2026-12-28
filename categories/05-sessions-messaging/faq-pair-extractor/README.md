@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib conversation-to-FAQ miner with filler stripping, self-co
 - **Deduplication & Export**: Merges overlapping FAQ questions via Jaccard similarity and exports Markdown or JSON knowledge entries.
   **去重与导出**：按相似度合并重复 FAQ 并导出 Markdown 或 JSON 条目。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

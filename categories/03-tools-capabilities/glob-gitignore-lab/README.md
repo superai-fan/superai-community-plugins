@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib `.gitignore` / pathspec glob compiler, path matcher, tra
 - **Rule Simplification**: Cleans redundant blank lines, duplicates, and shadowed identical entries while preserving evaluation order.
   **规则精简**：去除重复及冗余规则，输出更简洁的忽略配置。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

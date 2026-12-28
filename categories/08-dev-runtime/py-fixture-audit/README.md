@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib multi-file AST auditor for `pytest` fixtures, scopes, sh
 - **Missing Teardown Hint (`FX006`)**: Flags fixtures creating temp/db/client/conn resources via `return` without `yield` cleanup.
   **缺失清理提示**：识别创建资源却未通过 `yield` 释放的 fixture。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

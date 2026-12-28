@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib bounded worker-pool and backpressure queue simulator sup
 - **Pool Config Audit**: Flags unbounded queue OOM risks, missing timeouts, and unsafe worker counts.
   **工作池配置体检**：识别无界队列 OOM 风险、缺失超时与并发度隐患。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

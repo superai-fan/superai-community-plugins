@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib declarative RBAC/ABAC least-privilege policy engine for 
 - **Batch Evaluation (`batch_evaluate`)**: Evaluates multiple requests in one call and summarizes allow/deny counts.
   **批量评估**：一次评估多个请求并统计允许/拒绝数量。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

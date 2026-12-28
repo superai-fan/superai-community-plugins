@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST auditor for logging performance, exception context, 
 - **Leftover `print()` & Level Hygiene (`LG004`–`LG006`)**: Detects non-CLI `print()` calls, root `logging.*` calls bypassing `getLogger(__name__)`, and deprecated `warn()` calls.
   **残留打印与级别规范**：识别残留 `print()`、直接调用根 logger 及废弃的 `warn()`。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

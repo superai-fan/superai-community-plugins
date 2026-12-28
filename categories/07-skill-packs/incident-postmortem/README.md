@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib SRE incident postmortem generator, metrics calculator, a
 - **Markdown Rendering & Scoring**: Scores report completeness (0-100, Grade `A`-`D`) and renders a clean postmortem Markdown report.
   **报告渲染与评分**：评估复盘完整度并生成规范 Markdown 文档。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

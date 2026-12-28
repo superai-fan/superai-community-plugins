@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib HTML5 document outline, landmark, heading-hierarchy, and
 - **Markdown TOC Generation**: Exports the extracted heading outline as a clean nested Markdown table of contents.
   **Markdown 目录生成**：将提取的标题大纲转换为嵌套 Markdown 目录。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

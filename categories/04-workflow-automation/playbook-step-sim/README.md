@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib deterministic operational playbook/runbook simulator wit
 - **Safety Audit & Checklist Export**: Scores runbook safety (gates, verify steps, rollback links) and exports a crisp Markdown checklist.
   **安全审计与清单导出**：评估剧本防护完备度并渲染可读 Markdown 执行清单。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

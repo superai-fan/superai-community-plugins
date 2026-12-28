@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib meeting cost, recurring annual burn, decision-density RO
 - **Calendar Batch Audit & Report**: Ranks an entire meeting portfolio by annual savings opportunity and renders Markdown or JSON reports.
   **日历批量审计与报告**：对会议清单按可节省成本排序并输出 Markdown/JSON 报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

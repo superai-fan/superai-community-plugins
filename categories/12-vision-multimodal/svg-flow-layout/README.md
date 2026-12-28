@@ -15,7 +15,7 @@ Pure-Python 3.12 stdlib Sugiyama-lite layered DAG layout engine and accessible S
 - **Accessible SVG Flowcharts**: Renders `TB` or `LR` dark/light SVGs with box/diamond shapes, directional arrowheads, edge labels, `<title>` tooltips, and safe XML escaping.
   **无障碍 SVG 流程图**：支持横向/纵向布局、矩形/菱形节点、箭头标记与安全转义。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib streaming temporal interval join simulator with watermar
 - **Watermark Tradeoff & Config Audit**: Sweeps lag values to balance completeness against memory and flags unbounded join risks.
   **水位线权衡与配置审计**：对比不同滞后参数下的丢弃率与内存占用。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

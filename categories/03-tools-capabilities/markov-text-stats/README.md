@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib statistical text analyzer computing n-grams, entropy, Zi
 - **Lexical Diversity & Burstiness**: Computes Type-Token Ratio (TTR), root TTR, hapax legomena ratio, MTLD-lite factor, and inter-arrival burstiness per term.
   **词汇多样性与突发性**：衡量用词丰富度与关键术语的聚集程度。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

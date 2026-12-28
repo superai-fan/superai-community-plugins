@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib offline cloud IAM policy least-privilege reducer and pri
 - **Reduction Scorecard**: Reports removed actions, wildcard elimination count, and percentage attack-surface reduction.
   **收敛效果评分**：量化动作削减率、通配符消除数与风险分下降幅度。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib token-budget trimmer for large JSON tool outputs: enforc
 - **Tree Profiling & Skeleton**: Computes depth, node count, heaviest paths, and type skeletons without mutating payloads.
   **结构画像与骨架提取**：统计树深度、节点数、最大字段路径及类型骨架。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

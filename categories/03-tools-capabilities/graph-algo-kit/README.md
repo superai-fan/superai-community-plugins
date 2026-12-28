@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib graph algorithms library for weighted directed and undir
 - **Kruskal MST & Centrality**: Builds Minimum Spanning Tree via Union-Find and calculates degree, closeness, and normalized betweenness centrality rankings.
   **最小生成树与中心性**：支持 Kruskal MST 与度/接近/介数中心性计算。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

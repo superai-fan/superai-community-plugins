@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib exact `decimal.Decimal` financial arithmetic toolkit avo
 - **Loan Amortization Schedules**: Generates exact payment-by-payment principal, interest, and remaining-balance schedules for equal-payment or equal-principal loans.
   **贷款摊还计划**：生成逐期本金、利息、余额明细与总利息汇总。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

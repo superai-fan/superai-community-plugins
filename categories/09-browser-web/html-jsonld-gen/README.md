@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib generator and safe escaper for Schema.org JSON-LD rich-r
 - **Template & Field Inspection**: Returns required/recommended fields and example skeletons for each supported type.
   **模板与必填校验**：内置各类型必填/推荐属性清单与示例骨架。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

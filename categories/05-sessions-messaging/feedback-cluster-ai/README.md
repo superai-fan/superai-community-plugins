@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline user feedback deduplicator, TF-IDF theme cluster
 - **Prioritized Triage Digest**: Ranks clusters by weighted impact score and renders Markdown or JSON triage digests.
   **优先级分诊简报**：按综合影响分排序并输出 Markdown 或 JSON 报告。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -15,7 +15,7 @@ Pure-Python 3.12 stdlib Marimekko/mosaic variable-width stacked bar chart genera
 - **Accessible SVG & Markdown Export**: Generates dark/light SVGs with label-fit suppression, legends, `<title>` tooltips, and GFM Markdown cross-tabs.
   **SVG 与 Markdown 导出**：支持明暗主题 SVG 与交叉表 Markdown 输出。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline validator, normalizer, tenant allowlist gate, an
 - **Tenant Allowlist & Role Mapping**: Applies tenant/domain allowlists, deny rules, and group/claim-to-role mapping with full audit explanations.
   **租户白名单与角色映射**：执行租户/邮箱域名准入与组到角色映射，并输出完整的命中规则解释。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

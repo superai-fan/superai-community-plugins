@@ -19,7 +19,7 @@ Pure-Python 3.12 stdlib cutover playbook builder covering `blue_green`, `dual_wr
 - **Markdown Playbook Export**: Outputs a ready-to-execute cutover runbook.
   **手册导出**：生成规范 Markdown 文档。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

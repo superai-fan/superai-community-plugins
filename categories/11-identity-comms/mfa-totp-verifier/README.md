@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline RFC 4226 HOTP and RFC 6238 TOTP generator, const
 - **Hashed Backup-Code Checker**: Normalizes recovery codes, compares SHA-256 digests in constant time, and enforces single-use redemption.
   **恢复码单次校验**：规范化输入并以 SHA-256 摘要恒定时间比对，防止重复核销。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

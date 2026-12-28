@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST remediation planner that isolates `__init__.py` re-e
 - **Patch Snippet Emitter**: Produces ready-to-review `TYPE_CHECKING` and function-local lazy-import patch previews.
   **补丁建议预览**：输出可直接审阅的 `TYPE_CHECKING` 与延迟导入代码片段。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

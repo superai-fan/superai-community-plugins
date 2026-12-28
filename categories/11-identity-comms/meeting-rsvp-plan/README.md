@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib multi-attendee free/busy overlap solver, timezone slot c
 - **Interval Merging & Local Previews**: Merges overlapping busy blocks and formats candidate slots in every attendee's local timezone.
   **忙时合并与多时区预览**：自动合并重叠忙时并标识各时区是否处于办公时间。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

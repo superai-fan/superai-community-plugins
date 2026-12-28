@@ -20,7 +20,7 @@ Contract Clause Checklist Skill combines an Agent Skill playbook (`SKILL.md`) wi
 - **Redline Risk Highlighter / 红线风险提示**: Highlights high/medium/low risk triggers (unlimited liability, unilateral changes, auto-renewal, broad IP assignment, uncapped penalties) with negotiation prompts.
 - **Bilingual Summary Builder / 中英文双语摘要**: Produces executive checklists in English and 中文 with tailored questions for legal counsel.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib structured 3-way merger for memory objects, profiles, an
 - **Audit Trail & Diff**: Records every auto-merge, conflict, and resolution decision with JSON-path keys.
   **审计与差异追踪**：按字段路径记录每次合并与冲突决策。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

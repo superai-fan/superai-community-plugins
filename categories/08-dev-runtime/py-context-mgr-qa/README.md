@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib AST auditor for resource lifetimes, `with` blocks, lock/
 - **Redundant Nested `with` (`CM006`)**: Suggests combining nested `with` statements using Python's multi-context syntax.
   **嵌套合并建议**：提示合并多余嵌套的 `with` 语句。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

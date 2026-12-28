@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib normalizer, strict-mode converter, complexity auditor, a
 - **Schema Normalization & Diff**: Strips noisy metadata (`$id`, `$schema`, `examples`) and compares loose vs strict schema changes.
   **规范化与变更日志**：清理冗余元字段并记录每一处严格化修改。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

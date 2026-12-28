@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib builder, validator, scorer, and differ for plugin sandbo
 - **Isolation Score & Diff**: Score profiles 0–100 (`A`–`F`), diff privilege widenings across revisions, and suggest tightening steps.
   **隔离评分与差异比对**：评估隔离等级并追踪权限放宽项。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

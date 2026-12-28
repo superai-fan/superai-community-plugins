@@ -17,7 +17,7 @@ Pure-Python 3.12 stdlib accessible SVG chart generator with zero external depend
 - **Themes & Legends**: Built-in `light` and `dark` palettes with automatic multi-series legends.
   **主题与图例**：内置明暗配色方案与多序列图例。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

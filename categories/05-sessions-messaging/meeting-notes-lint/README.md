@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib linter and auto-scaffolder enforcing completeness and hy
 - **Auto-Scaffold Missing Sections**: Appends clean, ready-to-fill Markdown sections for every missing invariant and generates full templates.
   **缺失章节自动补全**：为不合规纪要补齐标准章节或生成全新模板。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

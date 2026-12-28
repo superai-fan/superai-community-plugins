@@ -20,7 +20,7 @@ OpenAI 兼容多网关故障转移路由器是一款纯 Python 3.12 标准库实
 - **Retry & backoff plan / 重试与退避**: Exponential backoff with capped delay and optional deterministic jitter.
 - **Pluggable transport / 可插拔传输层**: Pass your own callable transport in Python or simulate outcomes via MCP JSON input.
 
-## Tool Specs / 工具接口 (MCP / DSH / SuperAI)
+## Tool Specs / 工具接口 (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

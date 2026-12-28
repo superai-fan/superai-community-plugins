@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib SHA-256 tree-manifest generator, tamper detector, manife
 - **Release Receipts**: Issue and verify deterministic SHA-256 sealed release receipts binding `plugin_id`, `version`, and root tree digest.
   **发布回执签发与核验**：生成绑定版本与根摘要的可追溯回执。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

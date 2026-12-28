@@ -16,7 +16,7 @@ Pure-Python 3.12 stdlib shell command tokenizer and policy auditor for agent san
 - **Batch Audit (`audit_command_batch`)**: Audits multiple commands and aggregates verdict counts.
   **批量审计**：一次性审计多条命令并汇总统计。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

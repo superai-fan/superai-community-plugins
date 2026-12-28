@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib offline SAML 2.0 IdP/SP XML metadata parser, security au
 - **Actionable Checklist Export**: Produces prioritized Markdown remediation checklists from audit findings.
   **修复清单导出**：生成按优先级排序的 Markdown 加固清单。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib analyzer for alerting noise, duplicate storms, flapping 
 - **What-If Impact Simulation**: Estimates page-volume reduction after muting selected rules and widening dedupe windows.
   **降噪收益仿真**：量化静音与去重调整后的告警量下降比例。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |

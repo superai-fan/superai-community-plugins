@@ -18,7 +18,7 @@ Pure-Python 3.12 stdlib static analyzer for regex catastrophic backtracking (ReD
 - **Hardening Suggestions**: Outputs safer linear-time or atomic-group / negated-class rewrite hints.
   **加固改写建议**：提供否定字符类、原子组 `(?>...)` 与长度限制改写指引。
 
-## Tools (MCP / DSH / SuperAI)
+## Tools (MCP / SuperAI)
 
 | Tool | Description |
 | --- | --- |
