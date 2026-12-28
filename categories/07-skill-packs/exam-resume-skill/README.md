@@ -3,7 +3,7 @@
 **ID:** `superai-exam-resume-skill`  
 **Category:** 技能包  
 **Execution Mode:** `skill_md`  
-**Compat:** `superai`, `mcp`, `skill_md`, `dsh`  
+**Compat:** `superai`, `mcp`, `skill_md`, `SuperAI`  
 **License:** MIT
 
 ## Overview / 简介

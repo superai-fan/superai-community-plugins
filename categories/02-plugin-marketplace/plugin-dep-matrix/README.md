@@ -35,7 +35,7 @@ python -m src.plugin_dep_matrix --tool inspect_stdlib_imports --args '{"source":
 from src.plugin_dep_matrix import handle_tool
 
 plugins = [
-    {"id": "alpha", "execution_mode": "local_bridge", "compat": ["superai", "mcp", "dsh"], "source": "import ast\nimport json\n"},
+    {"id": "alpha", "execution_mode": "local_bridge", "compat": ["superai", "mcp", "SuperAI"], "source": "import ast\nimport json\n"},
     {"id": "beta", "execution_mode": "cloud_mcp", "compat": ["superai", "mcp"], "source": "import math\nimport json\n"},
 ]
 res = handle_tool("build_capability_matrix", {"plugins": plugins})

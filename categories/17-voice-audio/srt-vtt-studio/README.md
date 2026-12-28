@@ -5,7 +5,7 @@
 - **Plugin ID**: `superai-srt-vtt-studio`
 - **Category**: `语音与音频`
 - **Execution Mode**: `cloud_mcp`
-- **Compatibility**: `superai`, `mcp`, `dsh`
+- **Compatibility**: `superai`, `mcp`, `SuperAI`
 - **Homepage**: [https://superai.fan/plugins/srt-vtt-studio](https://superai.fan/plugins/srt-vtt-studio)
 
 ## Overview / 概述

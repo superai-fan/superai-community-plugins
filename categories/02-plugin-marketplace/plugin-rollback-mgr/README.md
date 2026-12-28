@@ -3,7 +3,7 @@
 **ID:** `superai-plugin-rollback-mgr`  
 **Category:** 插件市场与管理  
 **Execution Mode:** `local_bridge`  
-**Compat:** `superai`, `mcp`, `dsh`  
+**Compat:** `superai`, `mcp`, `SuperAI`  
 **License:** MIT
 
 ## Overview / 简介

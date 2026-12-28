@@ -5,7 +5,7 @@
 - **Plugin ID**: `superai-git-diff-reviewer`
 - **Category**: `Git 与代码评审`
 - **Execution Mode**: `local_bridge`
-- **Compatibility**: `superai`, `mcp`, `dsh`
+- **Compatibility**: `superai`, `mcp`, `SuperAI`
 - **Homepage**: [https://superai.fan/plugins/git-diff-reviewer](https://superai.fan/plugins/git-diff-reviewer)
 
 ## Overview / 概述

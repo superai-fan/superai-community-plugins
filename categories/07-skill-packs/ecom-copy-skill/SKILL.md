@@ -34,7 +34,7 @@ Use this skill when drafting, auditing, or optimizing e-commerce product detail 
 
 ## Input / Output Contract / 输入输出格式
 
-- **Inputs**: Structured JSON arguments via MCP/DSH tool calls (`generate_copy`, `score_title_seo`, `lint_forbidden_words`).
+- **Inputs**: Structured JSON arguments via MCP tool calls (`generate_copy`, `score_title_seo`, `lint_forbidden_words`).
 - **Outputs**: Deterministic envelope `{"ok": true, "result": {...}}` or `{"ok": false, "error": "..."}`.
 
 ## Guardrails / 合规红线

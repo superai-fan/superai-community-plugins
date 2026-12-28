@@ -3,7 +3,7 @@
 **ID:** `superai-plugin-manifest-lint`  
 **Category:** 插件市场与管理  
 **Execution Mode:** `cloud_mcp`  
-**Compat:** `superai`, `mcp`, `dsh`  
+**Compat:** `superai`, `mcp`, `SuperAI`  
 **License:** MIT
 
 ## Overview / 简介

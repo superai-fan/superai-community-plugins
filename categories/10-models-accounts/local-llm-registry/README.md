@@ -3,7 +3,7 @@
 **ID:** `superai-local-llm-registry`  
 **Category:** 模型与账号接入  
 **Execution Mode:** `local_bridge`  
-**Compat:** `superai`, `mcp`, `dsh`  
+**Compat:** `superai`, `mcp`, `SuperAI`  
 **License:** MIT
 
 ## Overview / 简介

@@ -3,7 +3,7 @@
 - **Plugin ID**: `superai-mobile-pwa-monitor`
 - **Category**: `远程与移动端`
 - **Execution Mode**: `local_bridge`
-- **Compatibility**: `superai`, `mcp`, `dsh`
+- **Compatibility**: `superai`, `mcp`, `SuperAI`
 - **Homepage**: [https://superai.fan/plugins/mobile-pwa-monitor](https://superai.fan/plugins/mobile-pwa-monitor)
 
 ## Overview / 概述

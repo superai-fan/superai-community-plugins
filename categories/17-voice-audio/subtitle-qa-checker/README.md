@@ -5,7 +5,7 @@
 - **Plugin ID**: `superai-subtitle-qa-checker`
 - **Category**: `语音与音频`
 - **Execution Mode**: `cloud_mcp`
-- **Compatibility**: `superai`, `mcp`, `dsh`
+- **Compatibility**: `superai`, `mcp`, `SuperAI`
 - **Homepage**: [https://superai.fan/plugins/subtitle-qa-checker](https://superai.fan/plugins/subtitle-qa-checker)
 
 ## Overview / 概述

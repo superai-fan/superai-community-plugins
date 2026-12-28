@@ -5,7 +5,7 @@
 - **Plugin ID**: `superai-invoice-cost-split`
 - **Category**: `用量与计费`
 - **Execution Mode**: `cloud_mcp`
-- **Compatibility**: `superai`, `mcp`, `dsh`
+- **Compatibility**: `superai`, `mcp`, `SuperAI`
 - **Homepage**: [https://superai.fan/plugins/invoice-cost-split](https://superai.fan/plugins/invoice-cost-split)
 
 ## Overview / 概述

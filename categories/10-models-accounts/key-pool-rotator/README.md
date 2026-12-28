@@ -3,7 +3,7 @@
 **ID:** `superai-key-pool-rotator`  
 **Category:** 模型与账号接入  
 **Execution Mode:** `hybrid`  
-**Compat:** `superai`, `mcp`, `dsh`  
+**Compat:** `superai`, `mcp`, `SuperAI`  
 **License:** MIT
 
 ## Overview / 简介

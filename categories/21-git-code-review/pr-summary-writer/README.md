@@ -5,7 +5,7 @@
 - **Plugin ID**: `superai-pr-summary-writer`
 - **Category**: `Git 与代码评审`
 - **Execution Mode**: `cloud_mcp`
-- **Compatibility**: `superai`, `mcp`, `dsh`
+- **Compatibility**: `superai`, `mcp`, `SuperAI`
 - **Homepage**: [https://superai.fan/plugins/pr-summary-writer](https://superai.fan/plugins/pr-summary-writer)
 
 ## Overview / 概述

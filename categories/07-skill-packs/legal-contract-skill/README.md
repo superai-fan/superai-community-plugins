@@ -3,7 +3,7 @@
 **ID:** `superai-legal-contract-skill`  
 **Category:** 技能包  
 **Execution Mode:** `skill_md`  
-**Compat:** `superai`, `mcp`, `skill_md`, `dsh`  
+**Compat:** `superai`, `mcp`, `skill_md`, `SuperAI`  
 **License:** MIT
 
 > **Disclaimer / 免责声明**: Educational checklist aid only — **NOT legal advice / 非正式法律意见**. Always consult qualified legal counsel before signing any binding agreement.

@@ -5,7 +5,7 @@
 - **Plugin ID**: `superai-model-cost-compare`
 - **Category**: `用量与计费`
 - **Execution Mode**: `cloud_mcp`
-- **Compatibility**: `superai`, `mcp`, `dsh`
+- **Compatibility**: `superai`, `mcp`, `SuperAI`
 - **Homepage**: [https://superai.fan/plugins/model-cost-compare](https://superai.fan/plugins/model-cost-compare)
 
 ## Overview / 概述
