@@ -1,0 +1,30 @@
+{
+  "id": "superai-knapsack-dp-solver",
+  "slug": "knapsack-dp-solver",
+  "name_en": "Knapsack DP Solver",
+  "name_zh": "背包动态规划求解器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "knapsack",
+    "dynamic-programming",
+    "subset-sum",
+    "coin-change",
+    "combinatorial-opt",
+    "背包问题",
+    "动态规划",
+    "组合优化"
+  ],
+  "summary_en": "Pure-Python combinatorial DP solver covering 0/1, bounded, and unbounded knapsack, subset-sum, coin-change, and fractional greedy knapsack with full item reconstruction.",
+  "summary_zh": "纯 Python 组合动态规划求解器，支持 0/1 背包、有界与完全背包、子集和、零钱兑换及分数贪心背包，并完整还原所选物品方案。",
+  "homepage": "https://superai.fan/plugins/knapsack-dp-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/knapsack-dp-solver",
+  "zero_trust_verified": true
+}

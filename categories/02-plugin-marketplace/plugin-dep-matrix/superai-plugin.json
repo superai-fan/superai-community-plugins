@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-dep-matrix",
+  "slug": "plugin-dep-matrix",
+  "name_en": "Plugin Dependency Matrix",
+  "name_zh": "插件运行能力矩阵器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dep-matrix",
+    "stdlib-audit",
+    "compat-floor",
+    "execution-mode",
+    "runtime-check",
+    "依赖矩阵",
+    "标准库审计",
+    "兼容下限"
+  ],
+  "summary_en": "Cross-catalog runtime-capability matrix that inspects Python stdlib imports, execution-mode distribution, compat floors, and runtime compatibility conflicts.",
+  "summary_zh": "跨目录插件运行能力矩阵工具，支持检查 Python 标准库导入、执行模式分布、宿主兼容下限与运行时冲突检测。",
+  "homepage": "https://superai.fan/plugins/plugin-dep-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-dep-matrix",
+  "zero_trust_verified": true
+}

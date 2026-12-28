@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-changelog-qa",
+  "slug": "plugin-changelog-qa",
+  "name_en": "SemVer Changelog QA Auditor",
+  "name_zh": "语义化版本与变更日志质检器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog-qa",
+    "semver",
+    "version-sync",
+    "breaking",
+    "bilingual",
+    "日志质检",
+    "版本一致",
+    "双语格式"
+  ],
+  "summary_en": "SemVer-vs-changelog consistency auditor verifying every version bump has a matching changelog section, catching breaking keywords missing a major bump, and linting bilingual entries.",
+  "summary_zh": "语义化版本与变更日志一致性审计器，核验每次版本递增均有对应日志章节、识别缺少主版本升级的破坏性变更并检查双语格式。",
+  "homepage": "https://superai.fan/plugins/plugin-changelog-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-changelog-qa",
+  "zero_trust_verified": true
+}

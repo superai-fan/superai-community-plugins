@@ -1,0 +1,30 @@
+{
+  "id": "superai-feedback-nps-calc",
+  "slug": "feedback-nps-calc",
+  "name_en": "Feedback NPS Calculator",
+  "name_zh": "NPS/CSAT 满意度分析器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "nps",
+    "csat",
+    "ces",
+    "survey",
+    "drivers",
+    "满意度分析",
+    "推荐值计算",
+    "驱动因子"
+  ],
+  "summary_en": "Analyze NPS, CSAT, and CES survey ratings alongside verbatim comments: compute score breakdowns, confidence margins of error, driver-theme clusters, and promoter-vs-detractor delta insights.",
+  "summary_zh": "分析 NPS、CSAT 与 CES 调查评分及原始反馈文本，计算指标分布、置信误差幅度、驱动主题聚类，并对比推荐者与贬损者的关键差异洞察。",
+  "homepage": "https://superai.fan/plugins/feedback-nps-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/feedback-nps-calc",
+  "zero_trust_verified": true
+}

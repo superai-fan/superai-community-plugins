@@ -1,0 +1,30 @@
+{
+  "id": "superai-iac-policy-guard",
+  "slug": "iac-policy-guard",
+  "name_en": "IaC Security Policy Guard",
+  "name_zh": "基础设施即代码安全守卫",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "iac",
+    "terraform",
+    "kubernetes",
+    "iam-policy",
+    "devsecops",
+    "云原生安全",
+    "配置审计",
+    "权限策略"
+  ],
+  "summary_en": "Offline Terraform/HCL-lite, Kubernetes YAML-lite, and IAM JSON policy linter detecting public ingress, privileged containers, host mounts, missing resource limits, wildcard IAM grants, and unencrypted storage with remediation snippets.",
+  "summary_zh": "离线 Terraform/HCL、Kubernetes YAML 与 IAM 策略安全审计插件，检测公网暴露入口、特权容器、宿主机挂载、缺失资源限制、通配符权限与未加密存储，并提供修复代码建议。",
+  "homepage": "https://superai.fan/plugins/iac-policy-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/iac-policy-guard",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-queue-little-law",
+  "slug": "queue-little-law",
+  "name_en": "Queueing & Little's Law Simulator",
+  "name_zh": "排队论与利特尔法则容量模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "queueing-theory",
+    "littles-law",
+    "erlang-c",
+    "worker-sizing",
+    "capacity",
+    "排队论",
+    "利特尔法则",
+    "并发容量",
+    "工作流自动化"
+  ],
+  "summary_en": "Queueing theory (Little's Law and M/M/c Erlang-C) capacity simulator computing utilization, average and p95 wait times, SLA-driven worker-pool sizing, saturation warnings, and cost-versus-latency curves.",
+  "summary_zh": "排队论（利特尔法则与 M/M/c Erlang-C）容量模拟器，计算利用率、平均与 P95 等待时长、满足 SLA 的最小工作池规模、饱和告警及成本-延迟权衡曲线。",
+  "homepage": "https://superai.fan/plugins/queue-little-law",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/queue-little-law",
+  "zero_trust_verified": true
+}

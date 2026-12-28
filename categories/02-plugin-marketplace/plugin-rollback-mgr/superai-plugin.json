@@ -1,0 +1,31 @@
+{
+  "id": "superai-plugin-rollback-mgr",
+  "slug": "plugin-rollback-mgr",
+  "name_en": "Plugin Rollback Manager",
+  "name_zh": "插件快照与回滚管理器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rollback",
+    "snapshot",
+    "sha256",
+    "integrity",
+    "upgrade-plan",
+    "回滚",
+    "快照",
+    "完整性校验",
+    "升级规划"
+  ],
+  "summary_en": "Snapshot manifest builder, SHA-256 integrity verifier, upgrade planner, and atomic rollback engine for local plugin directories.",
+  "summary_zh": "面向本地插件目录的快照清单构建、SHA-256 完整性校验、升级规划与原子回滚引擎。",
+  "homepage": "https://superai.fan/plugins/plugin-rollback-mgr",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-rollback-mgr",
+  "zero_trust_verified": true
+}

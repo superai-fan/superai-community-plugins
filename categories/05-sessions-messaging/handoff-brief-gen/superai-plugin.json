@@ -1,0 +1,30 @@
+{
+  "id": "superai-handoff-brief-gen",
+  "slug": "handoff-brief-gen",
+  "name_en": "Handoff Brief Generator",
+  "name_zh": "会话交接简报生成器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "handoff",
+    "shift-brief",
+    "escalation",
+    "summary",
+    "decisions",
+    "会话交接",
+    "交接简报",
+    "值班摘要"
+  ],
+  "summary_en": "Synthesize conversation transcripts into structured shift-handoff and escalation briefs covering goals, decisions, current state, constraints, open questions, next actions, and risks with completeness scoring.",
+  "summary_zh": "将双语会话记录提炼为结构化交接与升级简报，覆盖目标、已定决策、当前状态、约束条件、待确认问题、下一步行动与风险项，并提供完整度评分与差异对比。",
+  "homepage": "https://superai.fan/plugins/handoff-brief-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/handoff-brief-gen",
+  "zero_trust_verified": true
+}

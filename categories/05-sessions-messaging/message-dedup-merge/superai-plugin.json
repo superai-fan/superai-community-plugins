@@ -1,0 +1,30 @@
+{
+  "id": "superai-message-dedup-merge",
+  "slug": "message-dedup-merge",
+  "name_en": "Message Dedup Merge",
+  "name_zh": "多渠道消息去重合并",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "message-dedup",
+    "simhash",
+    "thread-merge",
+    "multi-channel",
+    "消息去重",
+    "相似指纹",
+    "多渠道合并",
+    "时间线排序"
+  ],
+  "summary_en": "Multi-channel message thread normalizer, exact and 64-bit SimHash near-duplicate detector, and chronological merger with provenance tracking.",
+  "summary_zh": "多渠道消息线程归一化、精确哈希与 64 位 SimHash 近似去重及带来源追踪的时间线合并工具。",
+  "homepage": "https://superai.fan/plugins/message-dedup-merge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/message-dedup-merge",
+  "zero_trust_verified": true
+}

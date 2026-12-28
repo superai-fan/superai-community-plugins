@@ -1,0 +1,30 @@
+{
+  "id": "superai-kalman-1d-filter",
+  "slug": "kalman-1d-filter",
+  "name_en": "1D Kalman & Signal Smoothing Kit",
+  "name_zh": "一维卡尔曼与信号平滑工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kalman",
+    "smoothing",
+    "holt-winters",
+    "hampel",
+    "denoising",
+    "信号平滑",
+    "卡尔曼滤波",
+    "去噪指标"
+  ],
+  "summary_en": "Pure-Python 1D signal smoothing and denoising toolkit featuring discrete Kalman filtering, Holt double exponential smoothing, Hampel outlier despiking, and RMSE/MAE/SNR quality metrics.",
+  "summary_zh": "纯 Python 一维信号平滑与去噪工具包，支持离散卡尔曼滤波、Holt 双指数平滑、Hampel 异常毛刺消除以及 RMSE/MAE/SNR 质量评估指标。",
+  "homepage": "https://superai.fan/plugins/kalman-1d-filter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/kalman-1d-filter",
+  "zero_trust_verified": true
+}

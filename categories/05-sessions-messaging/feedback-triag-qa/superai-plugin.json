@@ -1,0 +1,30 @@
+{
+  "id": "superai-feedback-triag-qa",
+  "slug": "feedback-triag-qa",
+  "name_en": "Feedback Triage QA",
+  "name_zh": "缺陷反馈完备度评分",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bug-triage",
+    "repro-steps",
+    "completeness-qa",
+    "severity-check",
+    "clarifying-qs",
+    "缺陷分诊",
+    "复现步骤",
+    "完备度评分"
+  ],
+  "summary_en": "Grade bug reports and support feedback for triage completeness: verify repro steps, expected vs actual behavior, version/environment details, severity calibration, and draft clarifying questions.",
+  "summary_zh": "评估缺陷反馈与客服工单的分诊完备度，校验复现步骤、预期与实际结果、版本环境信息、严重级别匹配度并生成追问草稿。",
+  "homepage": "https://superai.fan/plugins/feedback-triag-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/feedback-triag-qa",
+  "zero_trust_verified": true
+}

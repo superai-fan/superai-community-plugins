@@ -1,0 +1,31 @@
+{
+  "id": "superai-pipeline-cost-est",
+  "slug": "pipeline-cost-est",
+  "name_en": "Pipeline Cost Forecaster",
+  "name_zh": "工作流成本预测与优化分析器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "finops",
+    "pipeline-cost",
+    "forecast",
+    "hotspot-analysis",
+    "budget-gate",
+    "成本预测",
+    "算力预算",
+    "热点分析",
+    "工作流自动化"
+  ],
+  "summary_en": "Automation workflow compute, concurrency, retry, and storage cost forecaster calculating expected vs p95 run cost, monthly budgets, Pareto cost hotspots, scenario comparisons, and budget-gate checks.",
+  "summary_zh": "自动化工作流算力、并发、重试与存储成本预测器，计算单次期望与 P95 成本、月度预算外推、帕累托成本热点排序、优化方案对比及预算门控判定。",
+  "homepage": "https://superai.fan/plugins/pipeline-cost-est",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/pipeline-cost-est",
+  "zero_trust_verified": true
+}

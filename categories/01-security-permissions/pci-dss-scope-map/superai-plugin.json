@@ -1,0 +1,30 @@
+{
+  "id": "superai-pci-dss-scope-map",
+  "slug": "pci-dss-scope-map",
+  "name_en": "PCI-DSS v4.0 CDE Segmentation & Scope Mapper",
+  "name_zh": "PCI-DSS v4.0 CDE 分段与范围映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pci-dss",
+    "cde-scope",
+    "segmentation",
+    "saq-readiness",
+    "compensating-control",
+    "支付合规",
+    "网段隔离",
+    "范围收敛"
+  ],
+  "summary_en": "PCI-DSS v4.0 Cardholder Data Environment (CDE) segmentation and scope-reduction auditor checking data-flow boundaries, compensating controls, and SAQ readiness score.",
+  "summary_zh": "PCI-DSS v4.0 持卡人数据环境（CDE）分段与范围收敛审计器：核验数据流边界、补偿性控制有效性并输出 SAQ 就绪度评分。",
+  "homepage": "https://superai.fan/plugins/pci-dss-scope-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/pci-dss-scope-map",
+  "zero_trust_verified": true
+}

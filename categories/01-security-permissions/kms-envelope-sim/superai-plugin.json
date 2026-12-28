@@ -1,0 +1,30 @@
+{
+  "id": "superai-kms-envelope-sim",
+  "slug": "kms-envelope-sim",
+  "name_en": "KMS Envelope Encryption & Rotation Simulator",
+  "name_zh": "KMS 信封加密与轮换模拟器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kms",
+    "envelope-encryption",
+    "dek-kek",
+    "key-rotation",
+    "blast-radius",
+    "信封加密",
+    "密钥轮换",
+    "加密策略"
+  ],
+  "summary_en": "Pure metadata simulator for KMS envelope encryption and DEK/KEK rotation policies: models data-key cache TTL, re-wrap blast radius, key-state transitions, and algorithm checks.",
+  "summary_zh": "纯元数据 KMS 信封加密与 DEK/KEK 轮换策略模拟器：建模数据密钥缓存 TTL、重封装爆炸半径、密钥状态机转换与算法合规性。",
+  "homepage": "https://superai.fan/plugins/kms-envelope-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/kms-envelope-sim",
+  "zero_trust_verified": true
+}

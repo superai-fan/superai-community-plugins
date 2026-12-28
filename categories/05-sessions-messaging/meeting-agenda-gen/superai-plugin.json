@@ -1,0 +1,30 @@
+{
+  "id": "superai-meeting-agenda-gen",
+  "slug": "meeting-agenda-gen",
+  "name_en": "Meeting Agenda Generator",
+  "name_zh": "会议议程与超时模拟器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting-agenda",
+    "timeboxing",
+    "overrun",
+    "facilitation",
+    "rebalance",
+    "会议议程",
+    "时间盒",
+    "超时模拟"
+  ],
+  "summary_en": "Build time-boxed meeting agendas with clock schedules, validate owner/goal/pre-read invariants, rebalance overloaded slots by priority, simulate overrun risk, and export Markdown agendas with follow-up stubs.",
+  "summary_zh": "生成带时间盒排期的会议议程，校验负责人、目标与预读材料约束，按优先级重平衡超时议题，模拟超时风险并导出含纪要占位的 Markdown 议程。",
+  "homepage": "https://superai.fan/plugins/meeting-agenda-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/meeting-agenda-gen",
+  "zero_trust_verified": true
+}

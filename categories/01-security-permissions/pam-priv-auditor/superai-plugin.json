@@ -1,0 +1,30 @@
+{
+  "id": "superai-pam-priv-auditor",
+  "slug": "pam-priv-auditor",
+  "name_en": "PAM Break-Glass & JIT Elevation Auditor",
+  "name_zh": "PAM 应急与即时提权审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pam",
+    "jit-access",
+    "break-glass",
+    "least-privilege",
+    "dual-custody",
+    "特权访问",
+    "即时提权",
+    "应急审批"
+  ],
+  "summary_en": "Privileged Access Management (PAM) break-glass and JIT elevation auditor flagging standing-admin accounts, missing tickets, excessive TTLs, dual-custody gaps, and approval hygiene.",
+  "summary_zh": "特权访问管理（PAM）应急与即时提权审计器：识别常驻管理员账号、缺失工单引用、超长会话 TTL、双人复核缺口并计算审批卫生分。",
+  "homepage": "https://superai.fan/plugins/pam-priv-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/pam-priv-auditor",
+  "zero_trust_verified": true
+}

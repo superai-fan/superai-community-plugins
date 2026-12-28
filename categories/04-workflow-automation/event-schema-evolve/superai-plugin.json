@@ -1,0 +1,31 @@
+{
+  "id": "superai-event-schema-evolve",
+  "slug": "event-schema-evolve",
+  "name_en": "Event Schema Evolution Checker",
+  "name_zh": "事件 Schema 演化兼容性检查器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "schema-evolution",
+    "compatibility",
+    "json-schema",
+    "event-driven",
+    "migration",
+    "Schema演化",
+    "兼容性校验",
+    "破坏性变更",
+    "工作流自动化"
+  ],
+  "summary_en": "Event-driven JSON-Schema compatibility checker evaluating backward, forward, full, and transitive evolution rules across versioned schemas, pinpointing breaking field/type/enum/required mutations and suggesting safe migrations.",
+  "summary_zh": "事件驱动 JSON-Schema 演化兼容性检查器，支持 backward/forward/full 与传递性兼容性评估，精确定位字段、类型、枚举与必填破坏性变更并提供平滑迁移建议。",
+  "homepage": "https://superai.fan/plugins/event-schema-evolve",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/event-schema-evolve",
+  "zero_trust_verified": true
+}

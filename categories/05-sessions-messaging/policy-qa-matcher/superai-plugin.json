@@ -1,0 +1,30 @@
+{
+  "id": "superai-policy-qa-matcher",
+  "slug": "policy-qa-matcher",
+  "name_en": "Policy QA Matcher",
+  "name_zh": "制度问答与版本匹配器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "policy-qa",
+    "version-precedence",
+    "effective-date",
+    "exception-clause",
+    "citation-locked",
+    "制度问答",
+    "版本优先",
+    "例外条款"
+  ],
+  "summary_en": "Match questions against internal policy snippets with effective-date filtering, version precedence, exception-clause highlighting, and citation-locked draft answers.",
+  "summary_zh": "基于生效日期过滤与版本优先级匹配内部制度条款，高亮例外条款并生成严格带引用锁定的答复草稿。",
+  "homepage": "https://superai.fan/plugins/policy-qa-matcher",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/policy-qa-matcher",
+  "zero_trust_verified": true
+}

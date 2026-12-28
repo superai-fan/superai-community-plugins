@@ -1,0 +1,30 @@
+{
+  "id": "superai-oidc-backchannel",
+  "slug": "oidc-backchannel",
+  "name_en": "OIDC Back-Channel & Front-Channel Logout Auditor",
+  "name_zh": "OIDC 后台与前台登出协议审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oidc",
+    "backchannel-logout",
+    "logout-token",
+    "frontchannel",
+    "sso-fanout",
+    "单点登出",
+    "令牌校验",
+    "会话注销"
+  ],
+  "summary_en": "OIDC Back-Channel and Front-Channel Logout (logout_token) validator checking claims, events URI, sid/sub rules, nonce prohibition, and multi-RP fanout simulation.",
+  "summary_zh": "OIDC 后台与前台单点登出（logout_token）审计器：校验声明完整性、events URI、sid/sub 规则、nonce 禁用约束并模拟多 RP 扇出注销。",
+  "homepage": "https://superai.fan/plugins/oidc-backchannel",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/oidc-backchannel",
+  "zero_trust_verified": true
+}

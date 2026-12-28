@@ -1,0 +1,30 @@
+{
+  "id": "superai-genetic-tsp-opt",
+  "slug": "genetic-tsp-opt",
+  "name_en": "Genetic TSP & VRP Opt",
+  "name_zh": "遗传算法 TSP 与路径优化器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tsp",
+    "vrp",
+    "genetic-algorithm",
+    "simulated-annealing",
+    "two-opt",
+    "旅行商问题",
+    "遗传算法",
+    "路径优化"
+  ],
+  "summary_en": "Pure-Python TSP and VRP route optimizer: nearest-neighbor, 2-opt local search, simulated annealing, seeded Order-Crossover genetic algorithm, solver comparison, and Clarke-Wright capacitated VRP.",
+  "summary_zh": "纯 Python 旅行商（TSP）与车辆路径（VRP）优化器：实现最近邻、2-opt 局部优化、模拟退火、顺序交叉遗传算法、多求解器对比以及 Clarke-Wright 容量约束 VRP。",
+  "homepage": "https://superai.fan/plugins/genetic-tsp-opt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/genetic-tsp-opt",
+  "zero_trust_verified": true
+}

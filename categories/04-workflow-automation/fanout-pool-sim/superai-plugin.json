@@ -1,0 +1,31 @@
+{
+  "id": "superai-fanout-pool-sim",
+  "slug": "fanout-pool-sim",
+  "name_en": "Bounded Fanout Pool Simulator",
+  "name_zh": "有界工作池与背压模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "worker-pool",
+    "backpressure",
+    "load-shedding",
+    "fanout",
+    "queue-sim",
+    "有界队列",
+    "背压控制",
+    "丢弃策略",
+    "工作流自动化"
+  ],
+  "summary_en": "Bounded worker-pool and backpressure simulator modeling producer/consumer queues with block, drop_oldest, drop_newest, and shed_load policies, reporting throughput, drop rate, high-water depth, and tail latency percentiles.",
+  "summary_zh": "有界工作池与背压模拟器，支持 block/drop_oldest/drop_newest/shed_load 四种背压策略，输出吞吐量、丢弃率、队列高水位与尾延迟分位数对比。",
+  "homepage": "https://superai.fan/plugins/fanout-pool-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/fanout-pool-sim",
+  "zero_trust_verified": true
+}

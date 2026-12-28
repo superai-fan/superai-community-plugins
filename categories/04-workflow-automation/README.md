@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/04-workflow-automation/`).
 
 - **Official Category ID**: `workflow-automation`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `53` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (53)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,30 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`dag-pipeline-runner`](./dag-pipeline-runner/) | DAG 流水线引擎 / DAG Pipeline Runner | `hybrid` | `MIT` | 多步骤 DAG 工作流引擎，支持拓扑排序、循环检测、声明式条件分支、重试策略、结构化追踪导出与 Mermaid 流程图生成。 |
 | [`dag-resource-opt`](./dag-resource-opt/) | 资源受限DAG调度优化器 / RCPSP Workflow Resource Planner | `cloud_mcp` | `MIT` | 纯标准库资源受限项目调度（RCPSP-lite）工作流规划器，在 GPU/DB/槽位等独占资源池约束下编排 DAG 任务、对比优先级规则 |
 | [`deadletter-triage`](./deadletter-triage/) | 死信队列归类与安全重放规划器 / DLQ Failure Triage & Replay Planner | `local_bridge` | `MIT` | 死信队列（DLQ）故障聚类与选择性重放规划器，归一化错误指纹、区分瞬态故障与毒丸消息、统计滞留时间分布并输出有序安全重放批次。 |
+| [`etl-cdc-merger`](./etl-cdc-merger/) | CDC快照与日志合并仿真器 / CDC Snapshot & Binlog Merger | `local_bridge` | `MIT` | 纯标准库 CDC 快照与增量日志合并仿真器，支持按 LSN 顺序应用插入、更新与墓碑删除，检测乱序回放与模式漂移，并审计同步流水线配置。 |
+| [`etl-dq-expect`](./etl-dq-expect/) | ETL数据质量断言评估器 / ETL Data-Quality Expectations | `local_bridge` | `MIT` | 纯标准库表格数据质量断言套件评估器，支持唯一性、空值率、数值范围、正则格式、枚举集合与新鲜度 SLA 校验，并输出加权数据质量评分卡。 |
+| [`etl-lineage-graph`](./etl-lineage-graph/) | 字段级数据血缘图分析器 / ETL Column Lineage Analyzer | `cloud_mcp` | `MIT` | 字段级 SQL/ETL 数据血缘 DAG 分析器，追踪上游源字段与下游受影响表/看板，识别孤立转换与循环依赖并生成变更影响面报告。 |
+| [`etl-stream-mapper`](./etl-stream-mapper/) | 声明式数据流转换器 / ETL Stream Mapper | `local_bridge` | `MIT` | 声明式记录转换管道插件，支持字段筛选/重命名/类型转换/默认值/合并/拆分/拼接/字典映射/过滤/去重/聚合，提供 Schema 与空值 |
+| [`event-bus-router`](./event-bus-router/) | 事件总线路由模拟器 / Event Bus Router Simulator | `hybrid` | `MIT` | 基于主题的发布/订阅事件路由与过滤模拟器，支持 MQTT/AMQP 通配符订阅（*/+/#）、载荷谓词过滤、死信队列路由、扇出追踪与订阅 |
+| [`event-order-audit`](./event-order-audit/) | 事件序与分区倾斜审计器 / Event Order & Skew Auditor | `local_bridge` | `MIT` | 纯标准库分布式事件流顺序与分区键倾斜分析器，支持因果倒置检测、热点分区基尼系数倾斜度分析、水位线延迟估算、重排缓冲大小计算与流策略审计。 |
+| [`event-schema-evolve`](./event-schema-evolve/) | 事件 Schema 演化兼容性检查器 / Event Schema Evolution Checker | `local_bridge` | `MIT` | 事件驱动 JSON-Schema 演化兼容性检查器，支持 backward/forward/full 与传递性兼容性评估，精确定位字段、 |
+| [`event-sourcing-cqrs`](./event-sourcing-cqrs/) | CQRS 读写分离与投影校验器 / CQRS & Projection Validator | `cloud_mcp` | `MIT` | CQRS 命令、事件与读模型投影校验器，验证命令幂等性、事件版本连续性、确定性投影重建一致性以及最终一致性读延迟边界。 |
+| [`event-window-join`](./event-window-join/) | 流式时间窗口连接模拟器 / Stream Window Join Simulator | `cloud_mcp` | `MIT` | 流式时间区间连接模拟器，支持带水位线滞后的 inner/left 窗口连接仿真、迟到事件丢弃统计、水位线阈值推荐以及内存状态容量估算。 |
+| [`fanout-pool-sim`](./fanout-pool-sim/) | 有界工作池与背压模拟器 / Bounded Fanout Pool Simulator | `hybrid` | `MIT` | 有界工作池与背压模拟器，支持 block/drop_oldest/drop_newest/shed_load 四种背压策略，输出吞吐量、 |
+| [`feature-flag-eval`](./feature-flag-eval/) | 特性开关与灰度发布评估器 / Feature Flag Rollout Evaluator | `hybrid` | `MIT` | 确定性特性开关与渐进灰度发布评估器，支持定向规则、SHA-256 稳定百分比分桶、互斥实验组、前置依赖开关校验以及发布爆炸半径审计。 |
+| [`folder-auto-archive`](./folder-auto-archive/) | 目录自动归档器 / Folder Auto Archive | `local_bridge` | `MIT` | 规则驱动的目录自动归档工具，按扩展名、账龄、大小与正则筛选文件，支持防越界演练计划、冲突处理、执行模式及 SHA-256 回滚日志。 |
+| [`gossip-rumor-sim`](./gossip-rumor-sim/) | Gossip谣言传播仿真器 / Epidemic Gossip Simulator | `cloud_mcp` | `MIT` | 纯标准库 Epidemic 与 SWIM Gossip 收敛仿真器，对比 push/pull/push-pull 扇出策略、感染轮次、分 |
+| [`idempotency-ledger`](./idempotency-ledger/) | 幂等键账本与重放模拟器 / Idempotency Key Ledger | `local_bridge` | `MIT` | 工作流幂等键去重与重放模拟器，追踪 in_flight/succeeded/failed 状态、TTL 过期、SHA-256 载荷哈希冲 |
+| [`lamport-vec-clock`](./lamport-vec-clock/) | 逻辑时钟与因果关系分析器 / Lamport & Vector Clock Analyzer | `cloud_mcp` | `MIT` | 纯标准库分布式 Lamport 与向量时钟因果分析器，追踪事件偏序、构建 happens-before DAG、比较向量时间戳、识别并发 |
+| [`matrix-job-planner`](./matrix-job-planner/) | 构建矩阵与分片调度规划器 / Matrix Job & Shard Planner | `cloud_mcp` | `MIT` | CI/自动化构建矩阵展开与分片优化器，支持笛卡尔积与 include/exclude 规则、fail-fast 与最大并发仿真、基于 L |
+| [`outbox-relay-sim`](./outbox-relay-sim/) | 事务外箱与 CDC 中继模拟器 / Outbox & CDC Relay Simulator | `local_bridge` | `MIT` | 事务外箱（Outbox）与 CDC 中继模拟器，建模批量轮询、游标检查点、分区保序、重试退避与消费延迟分位数，识别吞吐瓶颈并推荐最优批大 |
+| [`paxos-quorum-sim`](./paxos-quorum-sim/) | Paxos与灵活法定人数仿真器 / Paxos & Flexible Quorum Simulator | `hybrid` | `MIT` | 纯标准库单法令 Paxos 与灵活法定人数（R+W>N）共识仿真器，模拟 prepare/promise/accept 阶段、双提议者活 |
+| [`pipeline-backpress`](./pipeline-backpress/) | 响应式背压信用仿真器 / Reactive Backpressure Simulator | `cloud_mcp` | `MIT` | 纯标准库响应式流需求与背压信用仿真器，模拟 request(n) 拉取协议、慢消费者缓冲、溢出丢弃/落盘/阻塞策略、峰值内存占用与配置审 |
+| [`pipeline-cost-est`](./pipeline-cost-est/) | 工作流成本预测与优化分析器 / Pipeline Cost Forecaster | `cloud_mcp` | `MIT` | 自动化工作流算力、并发、重试与存储成本预测器，计算单次期望与 P95 成本、月度预算外推、帕累托成本热点排序、优化方案对比及预算门控判定 |
+| [`playbook-step-sim`](./playbook-step-sim/) | 运维剧本分支推演模拟器 / Playbook Step Simulator | `cloud_mcp` | `MIT` | 确定性运维剧本与操作手册推演模拟器，支持 command/verify/manual_gate/rollback 分支步骤、前置条件变量 |
+| [`priority-q-sched`](./priority-q-sched/) | 加权公平队列与 DRR 调度模拟器 / WFQ & DRR Queue Scheduler | `cloud_mcp` | `MIT` | 加权公平队列（WFQ）与差额轮询（DRR）调度模拟器，重放多租户任务队列、识别饥饿与垄断行为、计算 Jain 公平指数及分等级等待延迟分 |
+| [`queue-little-law`](./queue-little-law/) | 排队论与利特尔法则容量模拟器 / Queueing & Little's Law Simulator | `cloud_mcp` | `MIT` | 排队论（利特尔法则与 M/M/c Erlang-C）容量模拟器，计算利用率、平均与 P95 等待时长、满足 SLA 的最小工作池规模、饱 |
+| [`raft-term-sim`](./raft-term-sim/) | Raft共识任期仿真器 / Raft Consensus Term Simulator | `hybrid` | `MIT` | 纯标准库 Raft 风格分布式共识仿真器，模拟领导者选举、任期递增、多数派投票、日志复制、网络分区与愈合时间线，并审计法定人数安全性。 |
+| [`rate-adaptive-aimd`](./rate-adaptive-aimd/) | 自适应AIMD并发限流仿真器 / Adaptive AIMD Rate Controller | `hybrid` | `MIT` | 纯标准库 AIMD 与 Vegas-lite 自适应并发限流控制器仿真器，支持回放延迟与错误轨迹、跟踪窗口探测与退避、对比吞吐量与 p9 |
+| [`rate-plan-packer`](./rate-plan-packer/) | 多租户限流与配额容量规划器 / Multi-Tenant Rate Plan Packer | `cloud_mcp` | `MIT` | 多租户 API 速率套餐与配额容量规划器，支持突发与持续 QPS 评估、滑动积分池模拟、最大最小公平调度防吵闹邻居、集群余量计算及套餐升 |
+| [`superai-desktop-control`](./superai-desktop-control/) | SuperAI 桌面自动化操控编排器 / SuperAI Desktop Control | `local_bridge` | `MIT` | 净室声明式桌面自动化宏编译器，内置高分屏 DPI 坐标映射、敏感窗口/高危快捷键二次确认护栏及零副作用干跑模拟。 |

@@ -1,0 +1,30 @@
+{
+  "id": "superai-rbac-lint-k8s",
+  "slug": "rbac-lint-k8s",
+  "name_en": "Kubernetes RBAC Least-Privilege Linter",
+  "name_zh": "Kubernetes RBAC 最小权限审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kubernetes",
+    "rbac",
+    "least-privilege",
+    "clusterrole",
+    "k8s-security",
+    "RBAC审计",
+    "云原生权限",
+    "最小权限"
+  ],
+  "summary_en": "Offline Kubernetes RBAC Role, ClusterRole, and RoleBinding least-privilege auditor flagging wildcard verbs/resources, cluster-admin grants, pod exec/escalate/impersonate permissions, and suggesting scoped Role rewrites.",
+  "summary_zh": "离线 Kubernetes RBAC 角色与绑定最小权限审计插件，识别通配符动作/资源、cluster-admin 授权、容器进入/提权/冒充等高危权限，并推荐收敛后的 Role 规则。",
+  "homepage": "https://superai.fan/plugins/rbac-lint-k8s",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/rbac-lint-k8s",
+  "zero_trust_verified": true
+}

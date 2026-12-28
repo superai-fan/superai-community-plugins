@@ -1,0 +1,31 @@
+{
+  "id": "superai-idempotency-ledger",
+  "slug": "idempotency-ledger",
+  "name_en": "Idempotency Key Ledger",
+  "name_zh": "幂等键账本与重放模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "idempotency",
+    "deduplication",
+    "replay-safety",
+    "ledger",
+    "workflow",
+    "幂等键",
+    "防重放",
+    "冲突检测",
+    "工作流自动化"
+  ],
+  "summary_en": "Workflow idempotency-key deduplication and replay simulator tracking in_flight, succeeded, and failed key states with TTL expiration, SHA-256 payload-hash conflict detection, concurrent duplicate handling, and replay safety metrics.",
+  "summary_zh": "工作流幂等键去重与重放模拟器，追踪 in_flight/succeeded/failed 状态、TTL 过期、SHA-256 载荷哈希冲突检测、并发重复请求仿真及重放安全指标统计。",
+  "homepage": "https://superai.fan/plugins/idempotency-ledger",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/idempotency-ledger",
+  "zero_trust_verified": true
+}

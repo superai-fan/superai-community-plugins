@@ -1,0 +1,31 @@
+{
+  "id": "superai-pii-redact-gateway",
+  "slug": "pii-redact-gateway",
+  "name_en": "PII Redact Gateway",
+  "name_zh": "中英 PII 脱敏网关",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "privacy",
+    "pii",
+    "redaction",
+    "vault",
+    "compliance",
+    "bilingual",
+    "隐私保护",
+    "脱敏",
+    "敏感词"
+  ],
+  "summary_en": "Bilingual CN/EN PII and sensitive-word redaction gateway with a reversible token vault covering phones, checksum-verified ID cards and bank cards, emails, and IPv4.",
+  "summary_zh": "中英双语 PII 与敏感词脱敏网关，内置可逆令牌保险库，支持手机号、校验和验证的身份证与银行卡号、邮箱、IPv4 及自定义词表。",
+  "homepage": "https://superai.fan/plugins/pii-redact-gateway",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/pii-redact-gateway",
+  "zero_trust_verified": true
+}

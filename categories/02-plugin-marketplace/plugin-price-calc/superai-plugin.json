@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-price-calc",
+  "slug": "plugin-price-calc",
+  "name_en": "Plugin Price Calculator",
+  "name_zh": "插件定价与分成模拟器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pricing-model",
+    "revenue-share",
+    "bundle-margin",
+    "creator-payout",
+    "tier-sim",
+    "定价模型",
+    "分成计算",
+    "套装毛利"
+  ],
+  "summary_en": "Marketplace revenue-share, seat and usage bundle pricing, tier margin, and creator-payout scenario simulator with discount optimization.",
+  "summary_zh": "插件市场分成结算、席位与用量套装定价、档位毛利与创作者收益分配模拟工具，支持折扣优化与盈亏平衡测算。",
+  "homepage": "https://superai.fan/plugins/plugin-price-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-price-calc",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-sast-taint-lite",
+  "slug": "sast-taint-lite",
+  "name_en": "Python AST Taint-Flow Scanner",
+  "name_zh": "Python AST 污点流分析器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sast",
+    "taint-analysis",
+    "ast-scanner",
+    "appsec",
+    "dataflow",
+    "污点分析",
+    "静态审计",
+    "代码安全"
+  ],
+  "summary_en": "Pure-Python AST intra-procedural source-to-sink taint tracker tracing untrusted parameters through assignments, f-strings, and string ops into high-risk code, command, deserialization, and path sinks with sanitizer guidance.",
+  "summary_zh": "纯 Python AST 过程内污点追踪插件，跟踪不可信参数经赋值、f-string 与字符串拼接流入高危执行、命令、反序列化与路径接口的路径，并给出净化修复建议。",
+  "homepage": "https://superai.fan/plugins/sast-taint-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/sast-taint-lite",
+  "zero_trust_verified": true
+}

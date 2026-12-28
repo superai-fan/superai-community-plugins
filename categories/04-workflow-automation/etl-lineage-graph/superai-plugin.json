@@ -1,0 +1,31 @@
+{
+  "id": "superai-etl-lineage-graph",
+  "slug": "etl-lineage-graph",
+  "name_en": "ETL Column Lineage Analyzer",
+  "name_zh": "字段级数据血缘图分析器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-lineage",
+    "etl",
+    "column-impact",
+    "blast-radius",
+    "orphan-detection",
+    "数据血缘",
+    "字段影响面",
+    "孤立转换",
+    "工作流自动化"
+  ],
+  "summary_en": "Column-level SQL and ETL data-lineage DAG analyzer tracing upstream origin columns, downstream impacted tables and dashboards, detecting orphan transforms and cycles, and emitting change blast-radius reports.",
+  "summary_zh": "字段级 SQL/ETL 数据血缘 DAG 分析器，追踪上游源字段与下游受影响表/看板，识别孤立转换与循环依赖并生成变更影响面报告。",
+  "homepage": "https://superai.fan/plugins/etl-lineage-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/etl-lineage-graph",
+  "zero_trust_verified": true
+}

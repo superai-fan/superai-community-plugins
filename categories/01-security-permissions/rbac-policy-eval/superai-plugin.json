@@ -1,0 +1,30 @@
+{
+  "id": "superai-rbac-policy-eval",
+  "slug": "rbac-policy-eval",
+  "name_en": "RBAC/ABAC Policy Evaluator",
+  "name_zh": "RBAC/ABAC 策略评估器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "security",
+    "rbac",
+    "abac",
+    "policy-engine",
+    "least-privilege",
+    "权限评估",
+    "最小权限",
+    "访问控制"
+  ],
+  "summary_en": "Declarative RBAC and ABAC least-privilege policy engine for Agent and MCP tool calls with role inheritance, condition matching, policy linting, and decision traces.",
+  "summary_zh": "面向智能体与 MCP 工具调用的声明式 RBAC/ABAC 最小权限策略引擎，支持角色继承、条件匹配、策略体检与完整决策链路。",
+  "homepage": "https://superai.fan/plugins/rbac-policy-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/rbac-policy-eval",
+  "zero_trust_verified": true
+}

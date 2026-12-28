@@ -1,0 +1,30 @@
+{
+  "id": "superai-lz77-deflate-lab",
+  "slug": "lz77-deflate-lab",
+  "name_en": "LZ77 Deflate Lab",
+  "name_zh": "LZ77 滑窗压缩实验工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lz77",
+    "compression",
+    "sliding-window",
+    "deflate",
+    "back-reference",
+    "滑窗压缩",
+    "无损压缩",
+    "回溯引用"
+  ],
+  "summary_en": "Pure-Python LZ77 sliding-window token compressor and decompressor: inspect (offset, length, next_char) tuples, match-length histograms, ratio vs window size sweeps, and exact round-trip verification.",
+  "summary_zh": "纯 Python LZ77 滑动窗口压缩与解压实验工具：查看 (偏移, 长度, 下一字符) 三元组、匹配长度直方图、窗口大小压缩比对比及精确往返校验。",
+  "homepage": "https://superai.fan/plugins/lz77-deflate-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/lz77-deflate-lab",
+  "zero_trust_verified": true
+}

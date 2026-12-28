@@ -1,0 +1,30 @@
+{
+  "id": "superai-faq-pair-extractor",
+  "slug": "faq-pair-extractor",
+  "name_en": "FAQ Pair Extractor",
+  "name_zh": "会话问答对提取器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "faq",
+    "qa-mining",
+    "knowledge-base",
+    "transcript",
+    "deduplication",
+    "问答提取",
+    "知识库",
+    "常见问题"
+  ],
+  "summary_en": "Mine well-formed question-answer pairs from support and team conversations, strip conversational filler, score self-containment, deduplicate overlapping FAQs, and export Markdown or JSON knowledge entries.",
+  "summary_zh": "从客服或团队对话中提取高质量问答对，自动剥离寒暄填充语、评估独立可读性得分、合并重复 FAQ，并导出 Markdown 或 JSON 知识条目。",
+  "homepage": "https://superai.fan/plugins/faq-pair-extractor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/faq-pair-extractor",
+  "zero_trust_verified": true
+}

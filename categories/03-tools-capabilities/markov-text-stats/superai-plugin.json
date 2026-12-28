@@ -1,0 +1,30 @@
+{
+  "id": "superai-markov-text-stats",
+  "slug": "markov-text-stats",
+  "name_en": "Statistical Text Profiler",
+  "name_zh": "文本统计与可读性分析器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "text-stats",
+    "readability",
+    "zipf",
+    "ngram",
+    "entropy",
+    "文本统计",
+    "可读性评估",
+    "词频分布"
+  ],
+  "summary_en": "Statistical text profiler computing n-gram frequencies, Shannon entropy, Zipf power-law slope, Flesch/ARI/Coleman-Liau readability scores, TTR/MTLD lexical diversity, and token burstiness.",
+  "summary_zh": "文本统计画像分析器，支持 N-gram 词频分布、香农熵、齐普夫定律斜率、Flesch/ARI/Coleman-Liau 可读性评分、TTR/MTLD 词汇多样性及突发性指标。",
+  "homepage": "https://superai.fan/plugins/markov-text-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/markov-text-stats",
+  "zero_trust_verified": true
+}

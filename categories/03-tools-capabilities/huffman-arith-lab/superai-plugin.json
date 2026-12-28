@@ -1,0 +1,30 @@
+{
+  "id": "superai-huffman-arith-lab",
+  "slug": "huffman-arith-lab",
+  "name_en": "Arithmetic & rANS Lab",
+  "name_zh": "算术编码与 rANS 熵编码工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "arithmetic-coding",
+    "rans",
+    "entropy-coding",
+    "shannon-entropy",
+    "lossless-codec",
+    "算术编码",
+    "熵编码",
+    "香农熵"
+  ],
+  "summary_en": "Pure-Python integer arithmetic coding and rANS-lite entropy coder: encode/decode symbol sequences, compare bits per symbol against Shannon entropy, and inspect frequency model statistics.",
+  "summary_zh": "纯 Python 整数算术编码与轻量 rANS 熵编码实验工具：支持符号序列无损编解码、对比每符号比特数与香农熵极限，并分析概率模型统计信息。",
+  "homepage": "https://superai.fan/plugins/huffman-arith-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/huffman-arith-lab",
+  "zero_trust_verified": true
+}

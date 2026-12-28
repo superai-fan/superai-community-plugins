@@ -1,0 +1,31 @@
+{
+  "id": "superai-rate-plan-packer",
+  "slug": "rate-plan-packer",
+  "name_en": "Multi-Tenant Rate Plan Packer",
+  "name_zh": "多租户限流与配额容量规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rate-limit",
+    "multi-tenant",
+    "fair-share",
+    "quota-planning",
+    "capacity",
+    "多租户配额",
+    "公平调度",
+    "容量规划",
+    "工作流自动化"
+  ],
+  "summary_en": "Multi-tenant API rate-tier and quota capacity packer evaluating burst and sustained QPS, sliding credit pools, max-min fair-share noisy-neighbor caps, fleet headroom, and cost-optimal tier upgrade recommendations.",
+  "summary_zh": "多租户 API 速率套餐与配额容量规划器，支持突发与持续 QPS 评估、滑动积分池模拟、最大最小公平调度防吵闹邻居、集群余量计算及套餐升级推荐。",
+  "homepage": "https://superai.fan/plugins/rate-plan-packer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/rate-plan-packer",
+  "zero_trust_verified": true
+}

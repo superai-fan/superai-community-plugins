@@ -1,0 +1,30 @@
+{
+  "id": "superai-nist-csf-mapper",
+  "slug": "nist-csf-mapper",
+  "name_en": "NIST CSF 2.0 Maturity & Gap Mapper",
+  "name_zh": "NIST CSF 2.0 成熟度与差距映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "nist-csf",
+    "csf-2-0",
+    "maturity-model",
+    "gap-roadmap",
+    "cyber-governance",
+    "安全框架",
+    "成熟度评估",
+    "差距分析"
+  ],
+  "summary_en": "NIST Cybersecurity Framework 2.0 mapper across Govern, Identify, Protect, Detect, Respond, and Recover functions with maturity tiers, evidence tracking, and prioritized gap roadmaps.",
+  "summary_zh": "NIST CSF 2.0 六大职能（治理/识别/保护/检测/响应/恢复）成熟度分级映射器：支持证据追踪、目标画像对比与优先级差距路线图生成。",
+  "homepage": "https://superai.fan/plugins/nist-csf-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/nist-csf-mapper",
+  "zero_trust_verified": true
+}

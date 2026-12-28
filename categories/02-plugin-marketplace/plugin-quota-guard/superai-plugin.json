@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-quota-guard",
+  "slug": "plugin-quota-guard",
+  "name_en": "Plugin Quota Guard",
+  "name_zh": "插件资源配额守卫",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quota",
+    "rate-limit",
+    "capacity",
+    "noisy-neighbor",
+    "marketplace",
+    "配额策略",
+    "容量规划",
+    "限流治理"
+  ],
+  "summary_en": "Plugin marketplace resource and quota policy engine validating CPU, memory, timeout, tool-count, LOC, and RPM budgets, detecting noisy neighbors, and simulating fleet capacity.",
+  "summary_zh": "插件市场资源与配额策略引擎，校验 CPU、内存、超时、工具数、代码量与速率预算，识别嘈杂邻居并模拟集群容量与分级执行报告。",
+  "homepage": "https://superai.fan/plugins/plugin-quota-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-quota-guard",
+  "zero_trust_verified": true
+}

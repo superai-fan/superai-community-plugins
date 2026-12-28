@@ -1,0 +1,30 @@
+{
+  "id": "superai-faq-drift-watch",
+  "slug": "faq-drift-watch",
+  "name_en": "FAQ Drift Watch",
+  "name_zh": "FAQ知识漂移监测",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "faq-drift",
+    "knowledge-gap",
+    "uncovered-intents",
+    "stale-terms",
+    "doc-refresh",
+    "知识漂移",
+    "未覆盖意图",
+    "FAQ更新"
+  ],
+  "summary_en": "Monitor live question streams against an existing FAQ knowledge base to surface rising uncovered intents, stale terminology, declining match confidence, and article update hints.",
+  "summary_zh": "监测真实用户提问与现有 FAQ 知识库的漂移情况，识别新增未覆盖意图、过时术语、匹配度下滑并生成词条更新建议。",
+  "homepage": "https://superai.fan/plugins/faq-drift-watch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/faq-drift-watch",
+  "zero_trust_verified": true
+}

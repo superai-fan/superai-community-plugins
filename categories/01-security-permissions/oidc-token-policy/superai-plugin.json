@@ -1,0 +1,30 @@
+{
+  "id": "superai-oidc-token-policy",
+  "slug": "oidc-token-policy",
+  "name_en": "OIDC Token Policy Auditor",
+  "name_zh": "OIDC 令牌策略合规审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oidc",
+    "token-policy",
+    "refresh-rotation",
+    "pkce",
+    "revocation",
+    "令牌策略",
+    "OIDC审计",
+    "身份安全"
+  ],
+  "summary_en": "Offline OIDC and OAuth token-policy auditor validating access/ID/refresh token lifetimes, refresh-token rotation, PKCE enforcement, audience binding, clock-skew caps, and revocation readiness with tiered baselines.",
+  "summary_zh": "离线 OIDC 与 OAuth 令牌策略审计插件，核验访问/身份/刷新令牌有效期、刷新轮换、PKCE 强制策略、受众绑定、时钟偏移上限与吊销就绪度并输出分级基线。",
+  "homepage": "https://superai.fan/plugins/oidc-token-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/oidc-token-policy",
+  "zero_trust_verified": true
+}

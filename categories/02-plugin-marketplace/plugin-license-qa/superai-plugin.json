@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-license-qa",
+  "slug": "plugin-license-qa",
+  "name_en": "Plugin License QA",
+  "name_zh": "插件协议文本一致性核查器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "license-qa",
+    "spdx-verify",
+    "copyright-check",
+    "license-compat",
+    "text-similarity",
+    "协议核查",
+    "版权校验",
+    "兼容矩阵"
+  ],
+  "summary_en": "Cross-plugin license compatibility and LICENSE-text similarity verifier confirming that declared SPDX identifiers match actual license file contents.",
+  "summary_zh": "跨插件开源协议兼容性与 LICENSE 文本相似度核查工具，验证清单声明的 SPDX 标识与实际协议文本完全一致。",
+  "homepage": "https://superai.fan/plugins/plugin-license-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-license-qa",
+  "zero_trust_verified": true
+}

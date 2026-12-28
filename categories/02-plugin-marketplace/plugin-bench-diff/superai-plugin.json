@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-bench-diff",
+  "slug": "plugin-bench-diff",
+  "name_en": "Plugin Benchmark Differ",
+  "name_zh": "插件性能基准对比器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bench-diff",
+    "welch-ttest",
+    "percentile-delta",
+    "regression-gate",
+    "outlier-scan",
+    "性能对比",
+    "回归门禁",
+    "分位差异"
+  ],
+  "summary_en": "Compare two plugin latency or memory benchmark snapshots across releases using Welch's t-test, percentile deltas, outlier checks, and regression gates.",
+  "summary_zh": "跨版本插件延迟与内存性能基准快照对比工具，提供 Welch t 检验、分位数变化、离群采样检测与回归门禁判定。",
+  "homepage": "https://superai.fan/plugins/plugin-bench-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-bench-diff",
+  "zero_trust_verified": true
+}

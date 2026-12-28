@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-sig-policy",
+  "slug": "plugin-sig-policy",
+  "name_en": "Plugin Signing Policy",
+  "name_zh": "插件签名门禁评估器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sig-policy",
+    "m-of-n",
+    "key-rotation",
+    "provenance",
+    "quorum-gate",
+    "签名策略",
+    "密钥轮换",
+    "来源仲裁"
+  ],
+  "summary_en": "Registry M-of-N maintainer signing-threshold policy evaluator that checks key rotation, revoked signers, and provenance quorum using pure metadata.",
+  "summary_zh": "注册表 M-of-N 维护者签名阈值策略评估工具，基于纯元数据检查密钥轮换期限、吊销签名者与构建来源仲裁。",
+  "homepage": "https://superai.fan/plugins/plugin-sig-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-sig-policy",
+  "zero_trust_verified": true
+}

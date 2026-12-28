@@ -1,0 +1,30 @@
+{
+  "id": "superai-sandbox-cmd-auditor",
+  "slug": "sandbox-cmd-auditor",
+  "name_en": "Sandbox Command Auditor",
+  "name_zh": "沙箱命令审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "security",
+    "shell-audit",
+    "sandbox",
+    "allowlist",
+    "policy",
+    "命令审计",
+    "沙箱",
+    "白名单"
+  ],
+  "summary_en": "Pure-stdlib shell command tokenizer and policy auditor returning safe, warn, or block verdicts with allowlist rules and risk explanations.",
+  "summary_zh": "纯标准库 Shell 命令分词与策略审计器，支持白名单规则并输出 safe/warn/block 判定与风险详情。",
+  "homepage": "https://superai.fan/plugins/sandbox-cmd-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/sandbox-cmd-auditor",
+  "zero_trust_verified": true
+}

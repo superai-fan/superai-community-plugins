@@ -1,0 +1,30 @@
+{
+  "id": "superai-kms-key-policy",
+  "slug": "kms-key-policy",
+  "name_en": "Cloud KMS Key-Policy & Grant Auditor",
+  "name_zh": "云 KMS 密钥策略与授权审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kms-policy",
+    "least-privilege",
+    "iam-grants",
+    "cross-account",
+    "key-governance",
+    "密钥策略",
+    "最小权限",
+    "跨账号授权"
+  ],
+  "summary_en": "Cloud KMS key-policy and grant least-privilege auditor detecting wildcard principals, cross-account decrypt or schedule-deletion grants, missing rotation, and break-glass gaps.",
+  "summary_zh": "云 KMS 密钥策略与授权最小权限审计器：检测通配符主体、跨账号解密或计划删除授权、缺失轮换及应急管理路径缺口。",
+  "homepage": "https://superai.fan/plugins/kms-key-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/kms-key-policy",
+  "zero_trust_verified": true
+}

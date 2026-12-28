@@ -1,0 +1,31 @@
+{
+  "id": "superai-event-sourcing-cqrs",
+  "slug": "event-sourcing-cqrs",
+  "name_en": "CQRS & Projection Validator",
+  "name_zh": "CQRS 读写分离与投影校验器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cqrs",
+    "event-sourcing",
+    "projections",
+    "read-lag",
+    "idempotency",
+    "读写分离",
+    "投影重建",
+    "最终一致性",
+    "工作流自动化"
+  ],
+  "summary_en": "CQRS command, event, and read-model projection validator verifying command idempotency, event schema versioning, deterministic projection rebuilds, and simulated eventual-consistency read-lag bounds.",
+  "summary_zh": "CQRS 命令、事件与读模型投影校验器，验证命令幂等性、事件版本连续性、确定性投影重建一致性以及最终一致性读延迟边界。",
+  "homepage": "https://superai.fan/plugins/event-sourcing-cqrs",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/event-sourcing-cqrs",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-markov-chain-sim",
+  "slug": "markov-chain-sim",
+  "name_en": "Markov Chain Sim",
+  "name_zh": "马尔可夫链仿真分析器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markov-chain",
+    "stochastic-matrix",
+    "stationary-dist",
+    "absorbing-chain",
+    "simulation",
+    "马尔可夫链",
+    "随机矩阵",
+    "平稳分布"
+  ],
+  "summary_en": "Discrete-time Markov chain analyzer in pure Python: validate row-stochastic matrices, compute n-step distributions, stationary distributions, absorbing hitting probabilities, and seeded Monte Carlo trajectories.",
+  "summary_zh": "纯 Python 离散时间马尔可夫链分析工具：校验行随机矩阵，计算 n 步转移分布、平稳分布、吸收态命中概率与期望步数，并支持可复现随机轨迹仿真。",
+  "homepage": "https://superai.fan/plugins/markov-chain-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/markov-chain-sim",
+  "zero_trust_verified": true
+}

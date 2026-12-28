@@ -1,0 +1,30 @@
+{
+  "id": "superai-oauth-scope-auditor",
+  "slug": "oauth-scope-auditor",
+  "name_en": "OAuth Scope & Flow Auditor",
+  "name_zh": "OAuth 权限范围与授权流审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oauth2",
+    "oidc",
+    "scopes",
+    "pkce",
+    "least-privilege",
+    "授权审计",
+    "最小权限",
+    "身份安全"
+  ],
+  "summary_en": "Offline OAuth 2.0/OIDC scope and grant-flow least-privilege auditor checking client configs, wildcard/over-broad/conflicting scopes, deprecated implicit/password grants, missing PKCE, and scope revision drift.",
+  "summary_zh": "离线 OAuth 2.0/OIDC 权限范围与授权流最小权限审计插件，检查客户端配置、通配符/过度/冲突权限、废弃隐式与密码模式、缺失 PKCE 及最小授权方案对比。",
+  "homepage": "https://superai.fan/plugins/oauth-scope-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/oauth-scope-auditor",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-hipaa-rule-audit",
+  "slug": "hipaa-rule-audit",
+  "name_en": "HIPAA Security & Privacy Rule Auditor",
+  "name_zh": "HIPAA 安全与隐私规则审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hipaa",
+    "ephi",
+    "baa-checklist",
+    "safeguards",
+    "healthcare-compliance",
+    "医疗合规",
+    "隐私保护",
+    "安全保障"
+  ],
+  "summary_en": "HIPAA Security and Privacy Rule safeguard mapper evaluating administrative, physical, and technical controls, Business Associate Agreement (BAA) checklists, and risk-analysis gaps.",
+  "summary_zh": "HIPAA 安全与隐私规则保障措施映射器：评估管理、物理与技术三类控制项、BAA 商业伙伴协议清单与风险分析缺口。",
+  "homepage": "https://superai.fan/plugins/hipaa-rule-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/hipaa-rule-audit",
+  "zero_trust_verified": true
+}

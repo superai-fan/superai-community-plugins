@@ -1,0 +1,31 @@
+{
+  "id": "superai-plugin-manifest-lint",
+  "slug": "plugin-manifest-lint",
+  "name_en": "Plugin Manifest Linter",
+  "name_zh": "插件清单规范校验器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "manifest-lint",
+    "schema-validation",
+    "spdx",
+    "bilingual",
+    "license-gate",
+    "清单校验",
+    "规范检查",
+    "双语评分",
+    "许可证审查"
+  ],
+  "summary_en": "Strict SuperAI plugin manifest schema linter, bilingual English/Chinese completeness scorer, and SPDX permissive license gate.",
+  "summary_zh": "严格的 SuperAI 插件清单 Schema 校验器、中英文双语完整度评分器与 SPDX 许可证合规闸门。",
+  "homepage": "https://superai.fan/plugins/plugin-manifest-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-manifest-lint",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-interview-guide",
+  "slug": "interview-guide",
+  "name_en": "Interview Guide",
+  "name_zh": "结构化面试提纲规划",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "interview-guide",
+    "question-bank",
+    "rubric-balance",
+    "time-budget",
+    "anti-bias",
+    "面试提纲",
+    "题库规划",
+    "反偏见检查"
+  ],
+  "summary_en": "Plan structured competency interview guides: allocate time budgets, verify signal and rubric coverage across competencies, and screen questions for bias or compliance risks.",
+  "summary_zh": "规划结构化胜任力面试提纲：合理分配各环节时间预算、校验能力维度与评分标准覆盖度，并筛查带有偏见或违规风险的提问。",
+  "homepage": "https://superai.fan/plugins/interview-guide",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/interview-guide",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-perm-auditor",
+  "slug": "plugin-perm-auditor",
+  "name_en": "Plugin Permission Auditor",
+  "name_zh": "插件最小权限审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "permissions",
+    "security-audit",
+    "least-privilege",
+    "ast",
+    "trust-tier",
+    "权限审计",
+    "最小权限",
+    "风险矩阵"
+  ],
+  "summary_en": "Offline AST capability and least-privilege auditor for plugin manifests and Python sources computing risk matrices, permission drift, trust tiers, and policy recommendations.",
+  "summary_zh": "离线插件权限与最小权限审计器，解析清单声明与 Python AST 调用，输出能力风险矩阵、未声明或过度授权检测、信任评级及策略建议。",
+  "homepage": "https://superai.fan/plugins/plugin-perm-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-perm-auditor",
+  "zero_trust_verified": true
+}

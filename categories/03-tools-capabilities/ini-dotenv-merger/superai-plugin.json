@@ -1,0 +1,30 @@
+{
+  "id": "superai-ini-dotenv-merger",
+  "slug": "ini-dotenv-merger",
+  "name_en": "Layered Config Precedence Merger",
+  "name_zh": "分层配置优先级合并与追踪器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "config",
+    "ini",
+    "key-value",
+    "precedence",
+    "override-trace",
+    "配置合并",
+    "优先级追踪",
+    "脱敏对比"
+  ],
+  "summary_en": "Layered key=value, INI, and JSON configuration precedence merger and override tracer operating strictly on in-memory text blobs with origin tracking, redundant-override audits, and redacted diffs.",
+  "summary_zh": "分层键值对、INI 与 JSON 配置优先级合并与追踪工具，纯内存处理文本片段，支持键来源追踪、冗余覆盖审计、脱敏差异对比与多格式导出。",
+  "homepage": "https://superai.fan/plugins/ini-dotenv-merger",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/ini-dotenv-merger",
+  "zero_trust_verified": true
+}

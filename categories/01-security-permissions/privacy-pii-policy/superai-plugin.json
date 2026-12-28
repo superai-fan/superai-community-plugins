@@ -1,0 +1,30 @@
+{
+  "id": "superai-privacy-pii-policy",
+  "slug": "privacy-pii-policy",
+  "name_en": "Privacy & PII Retention Auditor",
+  "name_zh": "隐私数据与保留策略审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gdpr",
+    "ccpa",
+    "privacy",
+    "pii-retention",
+    "dsr-sla",
+    "隐私合规",
+    "数据保留",
+    "跨境传输"
+  ],
+  "summary_en": "Offline GDPR/CCPA data-inventory and retention-policy auditor evaluating field classifications, lawful bases, retention windows, cross-border transfer mechanisms, and DSR deletion SLA compliance with audit reports.",
+  "summary_zh": "离线 GDPR/CCPA 数据清单与保留策略审计插件，评估字段分级、合法性基础、保留期限、跨境传输机制与 DSR 删除 SLA 合规性并生成审计报告。",
+  "homepage": "https://superai.fan/plugins/privacy-pii-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/privacy-pii-policy",
+  "zero_trust_verified": true
+}

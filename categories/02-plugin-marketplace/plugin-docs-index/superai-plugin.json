@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-docs-index",
+  "slug": "plugin-docs-index",
+  "name_en": "Plugin Docs Index",
+  "name_zh": "插件文档全文索引器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docs-index",
+    "full-text-search",
+    "snippet-highlight",
+    "sitemap",
+    "doc-coverage",
+    "文档索引",
+    "全文检索",
+    "覆盖率审计"
+  ],
+  "summary_en": "Multi-plugin README and SKILL cross-catalog full-text indexer that builds inverted search indexes, returns highlighted snippets, checks section coverage, and generates sitemaps.",
+  "summary_zh": "跨目录多插件 README 与 SKILL 文档全文索引工具，支持构建倒排索引、高亮片段检索、章节覆盖率审计与统一文档站点地图生成。",
+  "homepage": "https://superai.fan/plugins/plugin-docs-index",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-docs-index",
+  "zero_trust_verified": true
+}

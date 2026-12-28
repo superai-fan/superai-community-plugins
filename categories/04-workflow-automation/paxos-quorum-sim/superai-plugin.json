@@ -1,0 +1,30 @@
+{
+  "id": "superai-paxos-quorum-sim",
+  "slug": "paxos-quorum-sim",
+  "name_en": "Paxos & Flexible Quorum Simulator",
+  "name_zh": "Paxos与灵活法定人数仿真器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "paxos",
+    "flexible-quorum",
+    "consensus",
+    "dueling-proposers",
+    "availability",
+    "Paxos共识",
+    "灵活法定人数",
+    "读写仲裁"
+  ],
+  "summary_en": "Pure-stdlib single-decree Paxos and Flexible-Quorum (R + W > N) consensus simulator. Model prepare/promise/accept phases, dueling proposers, quorum intersection validity, and availability math.",
+  "summary_zh": "纯标准库单法令 Paxos 与灵活法定人数（R+W>N）共识仿真器，模拟 prepare/promise/accept 阶段、双提议者活锁、仲裁交集校验与可用性概率计算。",
+  "homepage": "https://superai.fan/plugins/paxos-quorum-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/paxos-quorum-sim",
+  "zero_trust_verified": true
+}

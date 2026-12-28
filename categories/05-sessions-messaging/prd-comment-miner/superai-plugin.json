@@ -1,0 +1,30 @@
+{
+  "id": "superai-prd-comment-miner",
+  "slug": "prd-comment-miner",
+  "name_en": "PRD Comment Miner",
+  "name_zh": "PRD评审评论汇总器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prd-review",
+    "comment-miner",
+    "blocking-items",
+    "stale-threads",
+    "ship-readiness",
+    "PRD评审",
+    "阻塞评论",
+    "发布就绪"
+  ],
+  "summary_en": "Synthesize PRD and design review comments: classify resolved, open, and blocking items, group feedback by document section, flag stale threads, and score ship readiness.",
+  "summary_zh": "汇总 PRD 与设计评审评论，区分已解决、待处理与阻塞项，按章节聚合反馈、识别陈旧未决讨论并评估发布就绪度。",
+  "homepage": "https://superai.fan/plugins/prd-comment-miner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/prd-comment-miner",
+  "zero_trust_verified": true
+}

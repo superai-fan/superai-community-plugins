@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-lock-graph",
+  "slug": "plugin-lock-graph",
+  "name_en": "Plugin Lockfile & Graph Resolver",
+  "name_zh": "插件依赖锁与拓扑解析器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lockfile",
+    "dependency-graph",
+    "sha256",
+    "toposort",
+    "integrity",
+    "依赖图",
+    "锁文件",
+    "哈希校验"
+  ],
+  "summary_en": "Offline plugin dependency lockfile builder, SHA-256 integrity verifier, topological install-order resolver, version conflict detector, and upgrade blast-radius differ.",
+  "summary_zh": "离线插件依赖锁文件构建与校验器，支持 SHA-256 完整性校验、分层拓扑安装顺序解析、菱形与版本冲突检测以及升级影响面差异分析。",
+  "homepage": "https://superai.fan/plugins/plugin-lock-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-lock-graph",
+  "zero_trust_verified": true
+}

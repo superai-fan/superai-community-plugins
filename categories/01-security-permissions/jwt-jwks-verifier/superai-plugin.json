@@ -1,0 +1,30 @@
+{
+  "id": "superai-jwt-jwks-verifier",
+  "slug": "jwt-jwks-verifier",
+  "name_en": "JWT & JWKS Offline Verifier",
+  "name_zh": "JWT 与 JWKS 离线验证审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "jwt",
+    "jws",
+    "jwks",
+    "token-security",
+    "auth-audit",
+    "令牌验证",
+    "签名校验",
+    "认证安全"
+  ],
+  "summary_en": "Offline pure-stdlib JWT/JWS (HS256/384/512) and JWKS key-set inspector/verifier that decodes headers and claims, performs constant-time HMAC verification, validates exp/nbf/iat/iss/aud and alg=none downgrades, and audits key rotation hygiene.",
+  "summary_zh": "离线纯标准库 JWT/JWS（HS256/384/512）与 JWKS 密钥集检查验证插件，支持头与载荷解码、恒定时间 HMAC 验签、过期与签发方声明校验、alg=none 降级拦截及密钥轮换审计。",
+  "homepage": "https://superai.fan/plugins/jwt-jwks-verifier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/jwt-jwks-verifier",
+  "zero_trust_verified": true
+}

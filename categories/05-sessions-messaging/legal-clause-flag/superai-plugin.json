@@ -1,0 +1,30 @@
+{
+  "id": "superai-legal-clause-flag",
+  "slug": "legal-clause-flag",
+  "name_en": "Legal Clause Flag",
+  "name_zh": "合同条款风险提示器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "clause-flags",
+    "contract-review",
+    "auto-renewal",
+    "liability-cap",
+    "indemnity-sla",
+    "合同条款",
+    "自动续约",
+    "责任上限"
+  ],
+  "summary_en": "Informational contract and TOS thread highlighter (not legal advice): flag auto-renewal, indemnity, liability-cap, IP ownership, arbitration, and SLA cues with review checklists.",
+  "summary_zh": "面向合同与服务条款讨论的辅助提示工具（非法律意见）：识别自动续约、赔偿责任、责任上限、知识产权、仲裁与 SLA 提示并生成核查清单。",
+  "homepage": "https://superai.fan/plugins/legal-clause-flag",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/legal-clause-flag",
+  "zero_trust_verified": true
+}

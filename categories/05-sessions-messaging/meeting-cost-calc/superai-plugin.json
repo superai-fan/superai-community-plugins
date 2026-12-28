@@ -1,0 +1,30 @@
+{
+  "id": "superai-meeting-cost-calc",
+  "slug": "meeting-cost-calc",
+  "name_en": "Meeting Cost Calculator",
+  "name_zh": "会议成本与异步ROI计算器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting-cost",
+    "roi",
+    "async-first",
+    "annual-burn",
+    "efficiency",
+    "会议成本",
+    "异步替代",
+    "投入产出"
+  ],
+  "summary_en": "Calculate meeting attendee-hour costs using blended or tiered hourly rates, annualize recurring burn with prep overhead, measure decision density, and recommend async-first replacements and savings.",
+  "summary_zh": "按综合或分档时薪核算会议人力成本与准备开销，折算周期性会议年度消耗，评估决策密度与 ROI，并给出异步协作替代建议与节省估算。",
+  "homepage": "https://superai.fan/plugins/meeting-cost-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/meeting-cost-calc",
+  "zero_trust_verified": true
+}

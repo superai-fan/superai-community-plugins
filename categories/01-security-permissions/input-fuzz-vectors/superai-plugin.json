@@ -1,0 +1,30 @@
+{
+  "id": "superai-input-fuzz-vectors",
+  "slug": "input-fuzz-vectors",
+  "name_en": "Defensive Boundary Fuzz Vectors",
+  "name_zh": "防御性边界测试向量生成器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "boundary-testing",
+    "fuzz-vectors",
+    "qa-security",
+    "edge-cases",
+    "resilience",
+    "边界测试",
+    "健壮性测试",
+    "输入校验"
+  ],
+  "summary_en": "Defensive QA boundary and edge-case test-vector generator producing safe inputs for Unicode strings, INT32/INT64 numeric limits, JSON nesting/keys, leap/DST dates, and emails/URLs, plus parser resilience evaluation.",
+  "summary_zh": "防御性边界与极端场景测试向量生成插件，产出安全的 Unicode 字符串、整型极限、JSON 嵌套、闰年/夏令时日期及邮箱 URL 测试样本，并支持解析器健壮性报告评估。",
+  "homepage": "https://superai.fan/plugins/input-fuzz-vectors",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/input-fuzz-vectors",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-sbom-merge",
+  "slug": "plugin-sbom-merge",
+  "name_en": "Plugin SBOM Merger",
+  "name_zh": "插件目录SBOM聚合器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sbom-merge",
+    "cyclonedx",
+    "inventory",
+    "license-mix",
+    "stdlib-bom",
+    "物料清单",
+    "依赖聚合",
+    "协议分布"
+  ],
+  "summary_en": "Cross-plugin registry CycloneDX-lite inventory aggregator that merges plugin manifests and stdlib-module usage into a unified catalog SBOM with diffs and license summaries.",
+  "summary_zh": "跨插件注册表 CycloneDX 精简版物料清单聚合工具，合并插件清单与标准库依赖形成统一目录 SBOM 并支持快照差异与协议统计。",
+  "homepage": "https://superai.fan/plugins/plugin-sbom-merge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-sbom-merge",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-review-score",
+  "slug": "plugin-review-score",
+  "name_en": "Plugin Review Scorecard",
+  "name_zh": "插件上架评审评分卡",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "review",
+    "scorecard",
+    "submission",
+    "approval",
+    "quality-gate",
+    "审核评分",
+    "上架评审",
+    "质量门禁"
+  ],
+  "summary_en": "Weighted marketplace submission review scorecard evaluating manifest quality, bilingual docs, tool specs, safety signals, and test metrics with approve/revise/hold recommendations.",
+  "summary_zh": "插件市场上架评审加权评分卡，综合评估清单规范、双语文档、工具契约、安全审计信号与测试指标并输出 approve/revise/hold 裁决。",
+  "homepage": "https://superai.fan/plugins/plugin-review-score",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-review-score",
+  "zero_trust_verified": true
+}

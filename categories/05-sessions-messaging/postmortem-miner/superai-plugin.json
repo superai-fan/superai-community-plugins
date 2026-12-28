@@ -1,0 +1,30 @@
+{
+  "id": "superai-postmortem-miner",
+  "slug": "postmortem-miner",
+  "name_en": "Postmortem Miner",
+  "name_zh": "事故复盘语料分析器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "postmortem-miner",
+    "root-cause-tags",
+    "repeat-failures",
+    "mttr-trends",
+    "systemic-risk",
+    "事故复盘",
+    "根因统计",
+    "MTTR趋势"
+  ],
+  "summary_en": "Analyze multi-incident postmortem corpora: tag recurring root causes, find repeat-failure service pairs, track MTTR trends, and rank systemic reliability risks.",
+  "summary_zh": "分析多起事故复盘语料库，自动标记高频根因标签、识别反复故障的服务组合、追踪 MTTR 恢复时长趋势并对系统性风险排序。",
+  "homepage": "https://superai.fan/plugins/postmortem-miner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/postmortem-miner",
+  "zero_trust_verified": true
+}

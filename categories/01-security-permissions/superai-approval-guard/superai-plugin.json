@@ -1,0 +1,30 @@
+{
+  "id": "superai-approval-guard",
+  "slug": "superai-approval-guard",
+  "name_en": "SuperAI Approval Guard",
+  "name_zh": "SuperAI 自动授权与风险审查引擎",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "security",
+    "permissions",
+    "approval",
+    "sandbox",
+    "policy",
+    "自动授权",
+    "权限审查",
+    "沙盒边界"
+  ],
+  "summary_en": "Clean-room least-privilege authorization policy engine classifying tool calls into ALLOW, PROMPT, or DENY with workspace path-boundary enforcement.",
+  "summary_zh": "净室最小权限自动授权审查引擎，基于工作区路径沙盒与高危规则将工具调用分为放行、确认与硬阻断三档。",
+  "homepage": "https://superai.fan/plugins/superai-approval-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/superai-approval-guard",
+  "zero_trust_verified": true
+}

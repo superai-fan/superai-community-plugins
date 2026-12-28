@@ -1,0 +1,30 @@
+{
+  "id": "superai-network-policy-k8s",
+  "slug": "network-policy-k8s",
+  "name_en": "Kubernetes NetworkPolicy Simulator",
+  "name_zh": "Kubernetes 网络策略模拟器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "networkpolicy",
+    "kubernetes",
+    "microsegmentation",
+    "dns-egress",
+    "reachability",
+    "网络策略",
+    "微隔离",
+    "流量模拟"
+  ],
+  "summary_en": "Offline Kubernetes NetworkPolicy ingress and egress reachability simulator evaluating pod label selectors, flagging default-allow gaps and broken DNS egress, and generating least-privilege policy specs.",
+  "summary_zh": "离线 Kubernetes NetworkPolicy 入站与出站可达性模拟插件，评估 Pod 标签选择器、识别默认放行盲区与 DNS 出站阻断风险，并生成最小权限隔离策略。",
+  "homepage": "https://superai.fan/plugins/network-policy-k8s",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/network-policy-k8s",
+  "zero_trust_verified": true
+}

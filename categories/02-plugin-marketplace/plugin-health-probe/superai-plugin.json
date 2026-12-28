@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-health-probe",
+  "slug": "plugin-health-probe",
+  "name_en": "Plugin Health Probe",
+  "name_zh": "插件健康与上架就绪检查器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "health-check",
+    "readiness",
+    "manifest",
+    "doc-drift",
+    "marketplace",
+    "健康检查",
+    "上架就绪",
+    "文档漂移"
+  ],
+  "summary_en": "Offline plugin package health and readiness checker validating manifests, required artifacts, README-vs-TOOL_SPEC tool-name drift, and weighted marketplace listing scores.",
+  "summary_zh": "离线插件包健康与上架就绪检查器，校验清单规范、必备文件完整性、文档与工具声明漂移并计算加权市场就绪分值（0-100）。",
+  "homepage": "https://superai.fan/plugins/plugin-health-probe",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-health-probe",
+  "zero_trust_verified": true
+}

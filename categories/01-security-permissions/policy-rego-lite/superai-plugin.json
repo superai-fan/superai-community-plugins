@@ -1,0 +1,30 @@
+{
+  "id": "superai-policy-rego-lite",
+  "slug": "policy-rego-lite",
+  "name_en": "Declarative Policy Engine (Rego-Lite)",
+  "name_zh": "声明式策略决策引擎",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "policy-engine",
+    "opa",
+    "rego",
+    "authorization",
+    "policy-as-code",
+    "策略引擎",
+    "访问控制",
+    "规则断言"
+  ],
+  "summary_en": "Pure-Python declarative allow/deny policy engine inspired by OPA/Rego evaluating facts and structured conditions with default-deny semantics, full firing traces, unit test assertions, and conflict detection.",
+  "summary_zh": "纯 Python 声明式允许/拒绝策略引擎（类 OPA/Rego），支持事实与结构化条件求值、默认拒绝语义、规则命中轨迹、单元测试断言与冲突规则检测。",
+  "homepage": "https://superai.fan/plugins/policy-rego-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/policy-rego-lite",
+  "zero_trust_verified": true
+}

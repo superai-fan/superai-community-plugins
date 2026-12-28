@@ -1,0 +1,30 @@
+{
+  "id": "superai-glossary-extract",
+  "slug": "glossary-extract",
+  "name_en": "Glossary Extract",
+  "name_zh": "双语领域术语提取器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "glossary-extract",
+    "term-mining",
+    "acronym-finder",
+    "pmi-cvalue",
+    "definition-pairing",
+    "术语提取",
+    "缩略词",
+    "词表草案"
+  ],
+  "summary_en": "Extract bilingual EN/ZH domain terms and acronyms from multi-document transcripts using PMI, C-value, and TF-IDF scoring; pair candidate definitions and render glossary drafts.",
+  "summary_zh": "从多文档对话与逐字稿中提取中英文领域术语与缩略词，融合 PMI、C-value 与 TF-IDF 打分，配对候选释义并输出术语表草案。",
+  "homepage": "https://superai.fan/plugins/glossary-extract",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/glossary-extract",
+  "zero_trust_verified": true
+}

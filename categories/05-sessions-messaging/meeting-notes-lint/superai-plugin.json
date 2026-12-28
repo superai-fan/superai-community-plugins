@@ -1,0 +1,30 @@
+{
+  "id": "superai-meeting-notes-lint",
+  "slug": "meeting-notes-lint",
+  "name_en": "Meeting Notes Linter",
+  "name_zh": "会议纪要规范检查器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting-notes",
+    "linter",
+    "hygiene",
+    "completeness",
+    "scaffold",
+    "会议纪要",
+    "规范检查",
+    "模板补全"
+  ],
+  "summary_en": "Lint Markdown meeting notes for date, attendees, context, decisions, action-item owners and due dates, and parking-lot invariants; score completeness; detect placeholder leftovers; and scaffold missing sections.",
+  "summary_zh": "校验 Markdown 会议纪要的日期、参会人、背景、决策、行动项负责人与截止日期及待议清单规范，评估完整度、排查残留占位符并自动补全缺失章节。",
+  "homepage": "https://superai.fan/plugins/meeting-notes-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/meeting-notes-lint",
+  "zero_trust_verified": true
+}

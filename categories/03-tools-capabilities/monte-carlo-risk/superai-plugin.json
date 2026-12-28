@@ -1,0 +1,30 @@
+{
+  "id": "superai-monte-carlo-risk",
+  "slug": "monte-carlo-risk",
+  "name_en": "Monte Carlo Risk",
+  "name_zh": "蒙特卡洛风险仿真引擎",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "monte-carlo",
+    "var-cvar",
+    "pert-simulation",
+    "tornado-chart",
+    "risk-analysis",
+    "蒙特卡洛",
+    "风险价值",
+    "敏感性分析"
+  ],
+  "summary_en": "Deterministic seeded Monte Carlo risk simulation engine: normal/lognormal/triangular/PERT/Poisson sampling, VaR/CVaR tail risk, percentile fans, tornado sensitivity ranking, and PERT schedule estimation.",
+  "summary_zh": "可复现种子驱动的蒙特卡洛风险仿真引擎：支持正态/对数正态/三角/PERT/泊松分布采样，计算 VaR/CVaR 尾部风险、分位扇形曲线、龙卷风敏感性排序及 PERT 工期仿真。",
+  "homepage": "https://superai.fan/plugins/monte-carlo-risk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/monte-carlo-risk",
+  "zero_trust_verified": true
+}

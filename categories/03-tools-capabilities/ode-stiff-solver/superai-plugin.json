@@ -1,0 +1,30 @@
+{
+  "id": "superai-ode-stiff-solver",
+  "slug": "ode-stiff-solver",
+  "name_en": "Stiff ODE Solver",
+  "name_zh": "刚性常微分方程隐式求解器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "stiff-ode",
+    "backward-euler",
+    "crank-nicolson",
+    "jacobian-eigen",
+    "newton-iteration",
+    "刚性方程",
+    "隐式积分",
+    "稳定性分析"
+  ],
+  "summary_en": "Pure-Python stiff linear ODE integrator implementing Backward Euler, Trapezoidal (Crank-Nicolson), and implicit comparison vs Forward Euler, plus Jacobian eigenvalue stability and stiffness ratio checks.",
+  "summary_zh": "纯 Python 刚性线性 ODE 隐式求解器：实现后向欧拉、梯形法（Crank-Nicolson）与显式欧拉对比，并分析雅可比特征值、刚性比及平衡点稳定性。",
+  "homepage": "https://superai.fan/plugins/ode-stiff-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/ode-stiff-solver",
+  "zero_trust_verified": true
+}

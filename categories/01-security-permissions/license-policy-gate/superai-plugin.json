@@ -1,0 +1,30 @@
+{
+  "id": "superai-license-policy-gate",
+  "slug": "license-policy-gate",
+  "name_en": "SPDX License Policy Gate",
+  "name_zh": "SPDX 许可证兼容性门禁器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spdx",
+    "license-policy",
+    "copyleft",
+    "compliance",
+    "attribution",
+    "许可证兼容",
+    "开源合规",
+    "双许可评估"
+  ],
+  "summary_en": "Offline SPDX license expression parser and compatibility evaluator supporting AND/OR/WITH expressions, copyleft classification, distribution-model compatibility checks, policy gates, and attribution matrices.",
+  "summary_zh": "离线 SPDX 许可证表达式解析与兼容性评估插件，支持 AND/OR/WITH 复合及双许可解析、传染性分级、分发模式合规检查、策略门禁及署名义务矩阵生成。",
+  "homepage": "https://superai.fan/plugins/license-policy-gate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/license-policy-gate",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-jq-path-query",
+  "slug": "jq-path-query",
+  "name_en": "JQ Path Query Engine",
+  "name_zh": "JSON 路径与 jq 查询引擎",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json",
+    "jq",
+    "jsonpath",
+    "query",
+    "pipeline",
+    "JSON查询",
+    "路径提取",
+    "数据过滤"
+  ],
+  "summary_en": "Pure-Python JSON path and jq-lite query engine supporting dot/bracket paths, slices, wildcards, recursive descent, filter predicates, pipeline projections, and immutable path patching.",
+  "summary_zh": "纯 Python JSON 路径与 jq-lite 查询引擎，支持点号/方括号路径、切片、通配符、递归下降、条件过滤、管道投影及不可变路径补丁。",
+  "homepage": "https://superai.fan/plugins/jq-path-query",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/jq-path-query",
+  "zero_trust_verified": true
+}

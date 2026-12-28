@@ -1,0 +1,30 @@
+{
+  "id": "superai-markdown-link-lint",
+  "slug": "markdown-link-lint",
+  "name_en": "Markdown Link & TOC Linter",
+  "name_zh": "Markdown 链接与目录审查器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "links",
+    "anchors",
+    "toc",
+    "linter",
+    "链接检查",
+    "目录生成",
+    "锚点修复"
+  ],
+  "summary_en": "Offline Markdown heading-slug, link, anchor, and TOC engine parsing ATX/setext headings, validating internal anchors and relative links, flagging orphan refs, building nested TOCs, and fixing broken anchors.",
+  "summary_zh": "离线 Markdown 标题锚点、链接与目录审查工具，支持 ATX/Setext 标题解析、内部锚点与相对链接校验、孤立引用检测、嵌套目录生成以及失效锚点自动修复。",
+  "homepage": "https://superai.fan/plugins/markdown-link-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/markdown-link-lint",
+  "zero_trust_verified": true
+}

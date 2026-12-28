@@ -1,0 +1,30 @@
+{
+  "id": "superai-meeting-rhythm-qa",
+  "slug": "meeting-rhythm-qa",
+  "name_en": "Meeting Rhythm QA",
+  "name_zh": "团队会议负荷体检",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting-load",
+    "maker-schedule",
+    "role-density",
+    "streak-check",
+    "rebalance-tips",
+    "会议负荷",
+    "专注块",
+    "排期优化"
+  ],
+  "summary_en": "Audit team calendar and meeting-load health: compute longest uninterrupted maker blocks, fragmented-hour ratios, meeting density by role, back-to-back streaks, and rebalance tips.",
+  "summary_zh": "体检团队日历与会议负荷健康度，计算创造者最长连续专注块、碎片化时间比例、分角色会议密度、背靠背连轴转风险与调优建议。",
+  "homepage": "https://superai.fan/plugins/meeting-rhythm-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/meeting-rhythm-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-kalman-ekf-2d",
+  "slug": "kalman-ekf-2d",
+  "name_en": "Kalman Tracker 2D",
+  "name_zh": "二维卡尔曼目标跟踪器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kalman-filter",
+    "mahalanobis-gate",
+    "object-tracking",
+    "nis-consistency",
+    "covariance",
+    "卡尔曼滤波",
+    "目标跟踪",
+    "马氏距离"
+  ],
+  "summary_en": "Pure-Python 2D constant-velocity Kalman tracker: predict/update 4x4 state covariance, Mahalanobis chi-square outlier gating, NIS consistency check, horizon uncertainty projection, and RMSE vs raw sensors.",
+  "summary_zh": "纯 Python 二维恒速卡尔曼跟踪器：维护 4×4 状态协方差矩阵进行预测与量测更新，支持马氏距离野值门控、NIS 一致性检验、前向不确定性预测及与原始传感器的 RMSE 对比。",
+  "homepage": "https://superai.fan/plugins/kalman-ekf-2d",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/kalman-ekf-2d",
+  "zero_trust_verified": true
+}

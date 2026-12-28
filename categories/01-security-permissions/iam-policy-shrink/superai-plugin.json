@@ -1,0 +1,30 @@
+{
+  "id": "superai-iam-policy-shrink",
+  "slug": "iam-policy-shrink",
+  "name_en": "IAM Policy Least-Privilege Reducer",
+  "name_zh": "IAM 权限最小化收敛器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "iam",
+    "least-privilege",
+    "policy-shrink",
+    "privilege-escalation",
+    "cloud-security",
+    "IAM收敛",
+    "最小权限",
+    "云权限治理"
+  ],
+  "summary_en": "Offline cloud IAM policy least-privilege reducer comparing granted statements against observed usage logs, flagging wildcards/NotAction/escalation actions, merging statements, and emitting shrunk policy JSON.",
+  "summary_zh": "离线云 IAM 权限最小化收敛插件，对比已授权策略与实际调用日志，识别通配符/NotAction/提权动作，合并同类声明并输出收敛后的最小权限策略 JSON。",
+  "homepage": "https://superai.fan/plugins/iam-policy-shrink",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/iam-policy-shrink",
+  "zero_trust_verified": true
+}

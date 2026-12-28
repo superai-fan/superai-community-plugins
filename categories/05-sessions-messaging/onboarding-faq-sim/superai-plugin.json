@@ -1,0 +1,30 @@
+{
+  "id": "superai-onboarding-faq-sim",
+  "slug": "onboarding-faq-sim",
+  "name_en": "Onboarding FAQ Simulator",
+  "name_zh": "FAQ 知识库覆盖率模拟器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "faq-coverage",
+    "bm25",
+    "knowledge-gaps",
+    "onboarding",
+    "blind-spots",
+    "知识库覆盖",
+    "盲区检测",
+    "FAQ模拟"
+  ],
+  "summary_en": "Simulate FAQ knowledge-base coverage against sample user questions using bilingual BM25 scoring, classify hit/partial/miss rates, cluster uncovered blind spots, and rank new FAQ topics to author.",
+  "summary_zh": "使用双语 BM25 评分模拟 FAQ 知识库对样本提问的覆盖情况，统计命中/部分命中/未命中比例，聚类未覆盖盲区并排序建议新增的词条主题。",
+  "homepage": "https://superai.fan/plugins/onboarding-faq-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/onboarding-faq-sim",
+  "zero_trust_verified": true
+}

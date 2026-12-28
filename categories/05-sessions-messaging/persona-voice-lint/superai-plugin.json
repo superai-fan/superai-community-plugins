@@ -1,0 +1,30 @@
+{
+  "id": "superai-persona-voice-lint",
+  "slug": "persona-voice-lint",
+  "name_en": "Persona Voice Linter",
+  "name_zh": "人设与品牌语气一致性检查器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "persona",
+    "brand-voice",
+    "style-lint",
+    "formality",
+    "register",
+    "人设一致性",
+    "品牌语气",
+    "表达规范"
+  ],
+  "summary_en": "Audit assistant responses against persona and brand-voice profiles: enforce tone bounds, prohibited phrase rules, formality ratio, punctuation limits, and bilingual register consistency across multi-turn replies.",
+  "summary_zh": "对照人设与品牌语气规范审核助手回复，校验正式度区间、禁用词规则、标点习惯、长度边界以及多轮回复的双语语体一致性。",
+  "homepage": "https://superai.fan/plugins/persona-voice-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/persona-voice-lint",
+  "zero_trust_verified": true
+}

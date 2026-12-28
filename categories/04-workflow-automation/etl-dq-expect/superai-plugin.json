@@ -1,0 +1,30 @@
+{
+  "id": "superai-etl-dq-expect",
+  "slug": "etl-dq-expect",
+  "name_en": "ETL Data-Quality Expectations",
+  "name_zh": "ETL数据质量断言评估器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-quality",
+    "expectations",
+    "etl-validation",
+    "schema-checks",
+    "freshness",
+    "数据质量",
+    "质量断言",
+    "新鲜度检查"
+  ],
+  "summary_en": "Pure-stdlib Great-Expectations-style tabular data-quality suite evaluator. Verify uniqueness, null rates, numeric ranges, regex formats, enum sets, freshness SLAs, and compute weighted quality scorecards.",
+  "summary_zh": "纯标准库表格数据质量断言套件评估器，支持唯一性、空值率、数值范围、正则格式、枚举集合与新鲜度 SLA 校验，并输出加权数据质量评分卡。",
+  "homepage": "https://superai.fan/plugins/etl-dq-expect",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/etl-dq-expect",
+  "zero_trust_verified": true
+}

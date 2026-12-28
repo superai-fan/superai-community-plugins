@@ -1,0 +1,30 @@
+{
+  "id": "superai-matrix-svd-pca",
+  "slug": "matrix-svd-pca",
+  "name_en": "Matrix SVD & PCA",
+  "name_zh": "矩阵特征分解与 PCA 工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pca",
+    "svd",
+    "jacobi-eigen",
+    "covariance",
+    "dimensionality-reduction",
+    "主成分分析",
+    "特征分解",
+    "降维投影"
+  ],
+  "summary_en": "Pure-Python PCA and symmetric Jacobi eigendecomposition toolkit: center or standardize feature matrices, compute eigenvalues/loadings, explained-variance scree summaries, low-rank projections, and thin SVD.",
+  "summary_zh": "纯 Python PCA 主成分分析与对称 Jacobi 特征分解工具箱：支持中心化/标准化、特征值与载荷计算、方差解释率碎石表、低维投影重构以及薄奇异值分解。",
+  "homepage": "https://superai.fan/plugins/matrix-svd-pca",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/matrix-svd-pca",
+  "zero_trust_verified": true
+}

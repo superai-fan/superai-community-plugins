@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-onboard-lint",
+  "slug": "plugin-onboard-lint",
+  "name_en": "Plugin Onboarding Pre-Flight Lint",
+  "name_zh": "新插件准入预检清单器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "onboarding",
+    "preflight",
+    "checklist",
+    "submission",
+    "review-note",
+    "准入检查",
+    "提交预检",
+    "审校备忘"
+  ],
+  "summary_en": "New-plugin submission pre-flight checklist auditing slug conventions, category fit, bilingual copy, license/README/SKILL/test signals, and generating reviewer handoff notes.",
+  "summary_zh": "新插件提交准入预检清单器，校验标识命名规范、分类契合度、双语质量、协议与测试信号，并自动生成审校人员交接备忘。",
+  "homepage": "https://superai.fan/plugins/plugin-onboard-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-onboard-lint",
+  "zero_trust_verified": true
+}

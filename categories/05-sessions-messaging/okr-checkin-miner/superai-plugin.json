@@ -1,0 +1,30 @@
+{
+  "id": "superai-okr-checkin-miner",
+  "slug": "okr-checkin-miner",
+  "name_en": "OKR Check-in Miner",
+  "name_zh": "OKR周报进展提取器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "okr-checkin",
+    "kr-progress",
+    "confidence-score",
+    "rag-rollup",
+    "blocker-asks",
+    "OKR周报",
+    "信心指数",
+    "红黄绿汇总"
+  ],
+  "summary_en": "Extract OKR weekly check-in confidence scores (0-1), KR progress deltas, blockers, and asks from team chat updates; roll up Red/Yellow/Green health summaries.",
+  "summary_zh": "从团队周报与对话更新中提取 OKR 信心指数（0-1）、关键结果进度增量、阻塞项与求助事项，并汇总红黄绿健康度报告。",
+  "homepage": "https://superai.fan/plugins/okr-checkin-miner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/okr-checkin-miner",
+  "zero_trust_verified": true
+}

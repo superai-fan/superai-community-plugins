@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-sat-solver",
+  "slug": "plugin-sat-solver",
+  "name_en": "Plugin SAT Solver",
+  "name_zh": "插件安装约束求解器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sat-solver",
+    "dpll",
+    "dependency-resolve",
+    "conflict-core",
+    "install-plan",
+    "约束求解",
+    "依赖解析",
+    "冲突定位"
+  ],
+  "summary_en": "Pure-Python DPLL SAT and constraint solver for plugin feature, platform, and mutual-exclusion installation resolution with conflict explanations and minimal change sets.",
+  "summary_zh": "纯 Python DPLL SAT 插件安装约束求解器，支持功能开关、平台限制与互斥冲突解析、不可满足核心定位与最小变更集计算。",
+  "homepage": "https://superai.fan/plugins/plugin-sat-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-sat-solver",
+  "zero_trust_verified": true
+}

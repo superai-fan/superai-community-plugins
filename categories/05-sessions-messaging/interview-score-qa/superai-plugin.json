@@ -1,0 +1,30 @@
+{
+  "id": "superai-interview-score-qa",
+  "slug": "interview-score-qa",
+  "name_en": "Interview Score QA",
+  "name_zh": "访谈与面试评分质检器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "interview",
+    "rubric",
+    "bias-check",
+    "calibration",
+    "evidence",
+    "访谈质检",
+    "面试评分",
+    "偏见检测"
+  ],
+  "summary_en": "Evaluate structured candidate and user-interview transcripts: map quotes to competency criteria, flag leading, double-barreled, or biased interviewer questions, compute panel calibration variance, and emit QA reports.",
+  "summary_zh": "对结构化候选人或用户访谈进行质检评分，将原话证据映射到胜任力维度，检测诱导性、复合型或带偏见的提问，计算评委校准方差并输出质检报告。",
+  "homepage": "https://superai.fan/plugins/interview-score-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/interview-score-qa",
+  "zero_trust_verified": true
+}

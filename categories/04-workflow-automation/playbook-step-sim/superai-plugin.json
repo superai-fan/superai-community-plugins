@@ -1,0 +1,31 @@
+{
+  "id": "superai-playbook-step-sim",
+  "slug": "playbook-step-sim",
+  "name_en": "Playbook Step Simulator",
+  "name_zh": "运维剧本分支推演模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "playbook",
+    "runbook",
+    "branching-sim",
+    "rollback",
+    "manual-gate",
+    "运维剧本",
+    "分支推演",
+    "应急清单",
+    "工作流自动化"
+  ],
+  "summary_en": "Deterministic operational playbook and runbook step simulator supporting branching command/verify/manual_gate/rollback steps, precondition variable checks, failure-path tracing, safety audits, and Markdown checklist generation.",
+  "summary_zh": "确定性运维剧本与操作手册推演模拟器，支持 command/verify/manual_gate/rollback 分支步骤、前置条件变量求值、故障路径遍历、安全性审计及 Markdown 检查清单生成。",
+  "homepage": "https://superai.fan/plugins/playbook-step-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/playbook-step-sim",
+  "zero_trust_verified": true
+}

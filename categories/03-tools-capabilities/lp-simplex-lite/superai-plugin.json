@@ -1,0 +1,30 @@
+{
+  "id": "superai-lp-simplex-lite",
+  "slug": "lp-simplex-lite",
+  "name_en": "Two-Phase Simplex LP Solver",
+  "name_zh": "两阶段单纯形线性规划求解器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "linear-programming",
+    "simplex",
+    "optimization",
+    "shadow-price",
+    "operations-research",
+    "线性规划",
+    "运筹优化",
+    "单纯形法"
+  ],
+  "summary_en": "Pure-Python two-phase Simplex linear-programming solver optimizing max/min objectives under <=, >=, and = constraints with slack, shadow prices, and infeasible/unbounded diagnostics.",
+  "summary_zh": "纯 Python 两阶段单纯形线性规划求解器，支持 <=/>=/= 约束下的最大化与最小化优化，输出最优解、松弛量、影子价格及不可行/无界诊断。",
+  "homepage": "https://superai.fan/plugins/lp-simplex-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/lp-simplex-lite",
+  "zero_trust_verified": true
+}

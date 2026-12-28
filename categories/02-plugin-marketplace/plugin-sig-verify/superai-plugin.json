@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-sig-verify",
+  "slug": "plugin-sig-verify",
+  "name_en": "Plugin Tree Digest Verifier",
+  "name_zh": "插件树摘要与防篡改校验器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "integrity",
+    "sha256",
+    "tree-manifest",
+    "tamper",
+    "receipt",
+    "签名校验",
+    "树摘要",
+    "防篡改"
+  ],
+  "summary_en": "Offline plugin package SHA-256 tree-manifest generator and tamper verifier hashing normalized relative paths, detecting modified/missing/extra files, and issuing release receipts.",
+  "summary_zh": "离线插件包 SHA-256 树清单生成与防篡改校验器，对归一化相对路径逐文件计算摘要、识别增删改文件并签发确定性发布回执。",
+  "homepage": "https://superai.fan/plugins/plugin-sig-verify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-sig-verify",
+  "zero_trust_verified": true
+}

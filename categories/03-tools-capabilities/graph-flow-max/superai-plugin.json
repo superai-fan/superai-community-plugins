@@ -1,0 +1,30 @@
+{
+  "id": "superai-graph-flow-max",
+  "slug": "graph-flow-max",
+  "name_en": "Graph Flow Max",
+  "name_zh": "网络最大流与最小割求解器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "max-flow",
+    "min-cut",
+    "min-cost-flow",
+    "edmonds-karp",
+    "dinic",
+    "最大流",
+    "最小割",
+    "费用流"
+  ],
+  "summary_en": "Pure-Python network flow optimizer: Edmonds-Karp/Dinic maximum flow with augmenting paths, min-cut bottleneck edge extraction, multi-source/sink flow, and min-cost max-flow solver.",
+  "summary_zh": "纯 Python 网络流优化器：支持 Edmonds-Karp/Dinic 最大流求解、增广路径记录、最小割瓶颈边提取、多源多汇建模与最小费用最大流。",
+  "homepage": "https://superai.fan/plugins/graph-flow-max",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/graph-flow-max",
+  "zero_trust_verified": true
+}

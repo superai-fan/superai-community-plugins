@@ -1,0 +1,30 @@
+{
+  "id": "superai-pod-sec-profiles",
+  "slug": "pod-sec-profiles",
+  "name_en": "Kubernetes Pod Security Standards Auditor",
+  "name_zh": "Kubernetes Pod 安全标准评估器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kubernetes",
+    "pod-security",
+    "pss",
+    "restricted-profile",
+    "container-hardening",
+    "容器安全",
+    "Pod基线",
+    "加固补丁"
+  ],
+  "summary_en": "Kubernetes Pod Security Standards (privileged, baseline, restricted) evaluator flagging violations across containers and initContainers and emitting hardened pod patches.",
+  "summary_zh": "Kubernetes Pod 安全标准（privileged/baseline/restricted）评估器：检测容器与初始化容器违规项并生成加固补丁。",
+  "homepage": "https://superai.fan/plugins/pod-sec-profiles",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/pod-sec-profiles",
+  "zero_trust_verified": true
+}

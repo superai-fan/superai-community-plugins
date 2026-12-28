@@ -1,0 +1,30 @@
+{
+  "id": "superai-glob-gitignore-lab",
+  "slug": "glob-gitignore-lab",
+  "name_en": "Glob & Gitignore Lab",
+  "name_zh": "Glob 与 Gitignore 规则调试器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gitignore",
+    "glob",
+    "pathspec",
+    "ignore-rules",
+    "matcher",
+    "忽略规则",
+    "通配符匹配",
+    "规则审计"
+  ],
+  "summary_en": "Gitignore and pathspec glob matcher, explainer, and auditor supporting negation (!), double-star (**), directory-only (/), anchored patterns, rule conflict auditing, and simplification.",
+  "summary_zh": "Gitignore 与 pathspec 通配符匹配、解释与审计工具，支持取反 (!)、双星 (**)、目录限定 (/)、根锚定规则、冲突/死规则检测以及规则精简。",
+  "homepage": "https://superai.fan/plugins/glob-gitignore-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/glob-gitignore-lab",
+  "zero_trust_verified": true
+}

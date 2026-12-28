@@ -1,0 +1,30 @@
+{
+  "id": "superai-ip-log-anonymizer",
+  "slug": "ip-log-anonymizer",
+  "name_en": "Privacy IP Log Anonymizer",
+  "name_zh": "日志 IP 隐私脱敏与分桶器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ip-anonymize",
+    "privacy",
+    "logs",
+    "hmac",
+    "cidr-bucket",
+    "日志脱敏",
+    "隐私保护",
+    "网段统计"
+  ],
+  "summary_en": "Privacy-preserving IPv4 and IPv6 log anonymizer using stdlib ipaddress for prefix truncation, keyed subnet-consistent HMAC pseudonymization, CIDR analytics bucketing, and zero-leak checks.",
+  "summary_zh": "基于标准库 ipaddress 的 IPv4/IPv6 日志隐私脱敏工具，支持前缀截断、带密钥子网一致 HMAC 伪匿名化、CIDR 聚合分桶与零泄漏复核。",
+  "homepage": "https://superai.fan/plugins/ip-log-anonymizer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/ip-log-anonymizer",
+  "zero_trust_verified": true
+}

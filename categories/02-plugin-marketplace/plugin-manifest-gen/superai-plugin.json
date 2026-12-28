@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-manifest-gen",
+  "slug": "plugin-manifest-gen",
+  "name_en": "Plugin Manifest Generator",
+  "name_zh": "插件清单脚手架生成器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "manifest-gen",
+    "ast-scaffolder",
+    "superai-v2",
+    "schema-validate",
+    "mode-infer",
+    "清单生成",
+    "语法树解析",
+    "规范校验"
+  ],
+  "summary_en": "Python AST-to-SuperAI-v2 manifest scaffolder that extracts TOOL_SPEC, infers execution_mode, drafts bilingual summaries and tags, and validates exact 14-key compliance.",
+  "summary_zh": "基于 Python AST 的 SuperAI v2 插件清单脚手架工具，可自动提取工具声明、推断执行模式、生成双语简介标签并校验 14 字段规范。",
+  "homepage": "https://superai.fan/plugins/plugin-manifest-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-manifest-gen",
+  "zero_trust_verified": true
+}

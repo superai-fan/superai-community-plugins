@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/05-sessions-messaging/`).
 
 - **Official Category ID**: `sessions-messaging`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `53` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (53)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,30 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`email-reply-guard`](./email-reply-guard/) | 外发回复防错守卫 / Email Reply Guard | `cloud_mcp` | `MIT` | 外发邮件与消息发送前防错检查器，识别漏带附件提示、残留模板占位符、过激或高压语气、全员回复风险与长度超限。 |
 | [`escalation-trig-kit`](./escalation-trig-kit/) | 会话升级触发与分诊器 / Escalation Trigger Kit | `cloud_mcp` | `MIT` | 从紧急度、情绪挫败、法务合规、流失风险与重复报障信号中评估会话升级触发分值，路由 P1-P4 优先级，批量排序队列并生成热交接摘要。 |
 | [`exec-brief-gen`](./exec-brief-gen/) | 高管一页纸BLUF简报 / Exec Brief Gen | `cloud_mcp` | `MIT` | 将长讨论串提炼为结论前置（BLUF）的高管一页纸简报，包含关键指标、决策、求助项、风险、附录出处并严格执行字数上限。 |
+| [`faq-drift-watch`](./faq-drift-watch/) | FAQ知识漂移监测 / FAQ Drift Watch | `cloud_mcp` | `MIT` | 监测真实用户提问与现有 FAQ 知识库的漂移情况，识别新增未覆盖意图、过时术语、匹配度下滑并生成词条更新建议。 |
+| [`faq-pair-extractor`](./faq-pair-extractor/) | 会话问答对提取器 / FAQ Pair Extractor | `cloud_mcp` | `MIT` | 从客服或团队对话中提取高质量问答对，自动剥离寒暄填充语、评估独立可读性得分、合并重复 FAQ，并导出 Markdown 或 JSON 知 |
+| [`feedback-cluster-ai`](./feedback-cluster-ai/) | 用户反馈聚类分诊器 / Feedback Cluster AI | `cloud_mcp` | `MIT` | 离线对用户反馈与工单进行去重、TF-IDF 主题聚类、严重度与情感极性分类，识别上升趋势痛点并输出优先级分诊简报。 |
+| [`feedback-nps-calc`](./feedback-nps-calc/) | NPS/CSAT 满意度分析器 / Feedback NPS Calculator | `cloud_mcp` | `MIT` | 分析 NPS、CSAT 与 CES 调查评分及原始反馈文本，计算指标分布、置信误差幅度、驱动主题聚类，并对比推荐者与贬损者的关键差异洞察 |
+| [`feedback-triag-qa`](./feedback-triag-qa/) | 缺陷反馈完备度评分 / Feedback Triage QA | `cloud_mcp` | `MIT` | 评估缺陷反馈与客服工单的分诊完备度，校验复现步骤、预期与实际结果、版本环境信息、严重级别匹配度并生成追问草稿。 |
+| [`glossary-extract`](./glossary-extract/) | 双语领域术语提取器 / Glossary Extract | `cloud_mcp` | `MIT` | 从多文档对话与逐字稿中提取中英文领域术语与缩略词，融合 PMI、C-value 与 TF-IDF 打分，配对候选释义并输出术语表草案。 |
+| [`glossary-term-sync`](./glossary-term-sync/) | 术语表一致性检查器 / Glossary Term Sync | `cloud_mcp` | `MIT` | 从会话与文档中提取缩写和核心术语，识别大小写、连接符及双语别名变体，检测术语使用不一致项，推荐规范映射并导出术语表。 |
+| [`handoff-brief-gen`](./handoff-brief-gen/) | 会话交接简报生成器 / Handoff Brief Generator | `cloud_mcp` | `MIT` | 将双语会话记录提炼为结构化交接与升级简报，覆盖目标、已定决策、当前状态、约束条件、待确认问题、下一步行动与风险项，并提供完整度评分与差异 |
+| [`interview-guide`](./interview-guide/) | 结构化面试提纲规划 / Interview Guide | `cloud_mcp` | `MIT` | 规划结构化胜任力面试提纲：合理分配各环节时间预算、校验能力维度与评分标准覆盖度，并筛查带有偏见或违规风险的提问。 |
+| [`interview-score-qa`](./interview-score-qa/) | 访谈与面试评分质检器 / Interview Score QA | `cloud_mcp` | `MIT` | 对结构化候选人或用户访谈进行质检评分，将原话证据映射到胜任力维度，检测诱导性、复合型或带偏见的提问，计算评委校准方差并输出质检报告。 |
+| [`legal-clause-flag`](./legal-clause-flag/) | 合同条款风险提示器 / Legal Clause Flag | `cloud_mcp` | `MIT` | 面向合同与服务条款讨论的辅助提示工具（非法律意见）：识别自动续约、赔偿责任、责任上限、知识产权、仲裁与 SLA 提示并生成核查清单。 |
+| [`meeting-agenda-gen`](./meeting-agenda-gen/) | 会议议程与超时模拟器 / Meeting Agenda Generator | `cloud_mcp` | `MIT` | 生成带时间盒排期的会议议程，校验负责人、目标与预读材料约束，按优先级重平衡超时议题，模拟超时风险并导出含纪要占位的 Markdown 议 |
+| [`meeting-agenda-opt`](./meeting-agenda-opt/) | 周期会议合并优化器 / Meeting Agenda Opt | `cloud_mcp` | `MIT` | 分析周期性会议系列的议题与参会人重叠度，评估日程碎片化指标，识别适合转异步的例会并测算合并节省的参会工时。 |
+| [`meeting-cost-calc`](./meeting-cost-calc/) | 会议成本与异步ROI计算器 / Meeting Cost Calculator | `cloud_mcp` | `MIT` | 按综合或分档时薪核算会议人力成本与准备开销，折算周期性会议年度消耗，评估决策密度与 ROI，并给出异步协作替代建议与节省估算。 |
+| [`meeting-notes-lint`](./meeting-notes-lint/) | 会议纪要规范检查器 / Meeting Notes Linter | `cloud_mcp` | `MIT` | 校验 Markdown 会议纪要的日期、参会人、背景、决策、行动项负责人与截止日期及待议清单规范，评估完整度、排查残留占位符并自动补全缺 |
+| [`meeting-rhythm-qa`](./meeting-rhythm-qa/) | 团队会议负荷体检 / Meeting Rhythm QA | `cloud_mcp` | `MIT` | 体检团队日历与会议负荷健康度，计算创造者最长连续专注块、碎片化时间比例、分角色会议密度、背靠背连轴转风险与调优建议。 |
+| [`message-dedup-merge`](./message-dedup-merge/) | 多渠道消息去重合并 / Message Dedup Merge | `cloud_mcp` | `MIT` | 多渠道消息线程归一化、精确哈希与 64 位 SimHash 近似去重及带来源追踪的时间线合并工具。 |
+| [`negotiation-batna`](./negotiation-batna/) | 谈判让步与筹码追踪器 / Negotiation BATNA Tracker | `cloud_mcp` | `MIT` | 追踪谈判会话中的立场、报价、交换条件与让步动作，计算让步差额与可能达成协议区间（ZOPA），标记单边让步并汇总未决条款。 |
+| [`okr-checkin-miner`](./okr-checkin-miner/) | OKR周报进展提取器 / OKR Check-in Miner | `cloud_mcp` | `MIT` | 从团队周报与对话更新中提取 OKR 信心指数（0-1）、关键结果进度增量、阻塞项与求助事项，并汇总红黄绿健康度报告。 |
+| [`onboarding-faq-sim`](./onboarding-faq-sim/) | FAQ 知识库覆盖率模拟器 / Onboarding FAQ Simulator | `cloud_mcp` | `MIT` | 使用双语 BM25 评分模拟 FAQ 知识库对样本提问的覆盖情况，统计命中/部分命中/未命中比例，聚类未覆盖盲区并排序建议新增的词条主题 |
+| [`persona-voice-lint`](./persona-voice-lint/) | 人设与品牌语气一致性检查器 / Persona Voice Linter | `cloud_mcp` | `MIT` | 对照人设与品牌语气规范审核助手回复，校验正式度区间、禁用词规则、标点习惯、长度边界以及多轮回复的双语语体一致性。 |
+| [`pii-safe-transcript`](./pii-safe-transcript/) | 会话隐私脱敏器 / PII-Safe Transcript | `local_bridge` | `MIT` | 对会话记录进行本地一致性脱敏与角色假名化，自动替换说话人、邮箱、URL、电话、令牌、IP 与证件编号，保留指代关系并生成仅存内存的可逆映 |
+| [`policy-qa-matcher`](./policy-qa-matcher/) | 制度问答与版本匹配器 / Policy QA Matcher | `cloud_mcp` | `MIT` | 基于生效日期过滤与版本优先级匹配内部制度条款，高亮例外条款并生成严格带引用锁定的答复草稿。 |
+| [`postmortem-miner`](./postmortem-miner/) | 事故复盘语料分析器 / Postmortem Miner | `cloud_mcp` | `MIT` | 分析多起事故复盘语料库，自动标记高频根因标签、识别反复故障的服务组合、追踪 MTTR 恢复时长趋势并对系统性风险排序。 |
+| [`prd-comment-miner`](./prd-comment-miner/) | PRD评审评论汇总器 / PRD Comment Miner | `cloud_mcp` | `MIT` | 汇总 PRD 与设计评审评论，区分已解决、待处理与阻塞项，按章节聚合反馈、识别陈旧未决讨论并评估发布就绪度。 |
+| [`press-copy-lint`](./press-copy-lint/) | 发布通稿清晰度审计 / Press Copy Lint | `cloud_mcp` | `MIT` | 审计版本发布公告与公关通稿的清晰度与可信度，检测空洞热词密度、无依据最高级用语、被动语态及缺少佐证的数字声明。 |
+| [`superai-timeline-rewind`](./superai-timeline-rewind/) | SuperAI 会话时间线回溯引擎 / SuperAI Timeline Rewind | `local_bridge` | `MIT` | 净室多分支对话时间线与检查点回溯引擎，支持不可变轮次摘要、工作区文件哈希比对与安全分支回滚规划。 |

@@ -1,0 +1,31 @@
+{
+  "id": "superai-event-bus-router",
+  "slug": "event-bus-router",
+  "name_en": "Event Bus Router Simulator",
+  "name_zh": "事件总线路由模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "event-bus",
+    "pub-sub",
+    "topic-routing",
+    "dead-letter-queue",
+    "workflow",
+    "事件总线",
+    "主题路由",
+    "死信队列",
+    "工作流自动化"
+  ],
+  "summary_en": "Topic-based pub/sub event routing and filter simulator supporting MQTT/AMQP wildcard subscriptions (*, +, #), payload predicate filters, dead-letter queue routing, fan-out traces, and subscription conflict audits.",
+  "summary_zh": "基于主题的发布/订阅事件路由与过滤模拟器，支持 MQTT/AMQP 通配符订阅（*/+/#）、载荷谓词过滤、死信队列路由、扇出追踪与订阅冲突审计。",
+  "homepage": "https://superai.fan/plugins/event-bus-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/event-bus-router",
+  "zero_trust_verified": true
+}

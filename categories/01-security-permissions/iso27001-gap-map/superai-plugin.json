@@ -1,0 +1,30 @@
+{
+  "id": "superai-iso27001-gap-map",
+  "slug": "iso27001-gap-map",
+  "name_en": "ISO 27001:2022 Annex A & SoA Mapper",
+  "name_zh": "ISO 27001:2022 附录 A 与适用性声明映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "iso27001",
+    "annex-a",
+    "soa",
+    "isms",
+    "gap-assessment",
+    "信息安全管理",
+    "适用性声明",
+    "合规评估"
+  ],
+  "summary_en": "ISO/IEC 27001:2022 Annex A control-to-evidence mapper that generates a Statement of Applicability (SoA), flags unjustified exclusions and evidence gaps, and computes audit readiness.",
+  "summary_zh": "ISO/IEC 27001:2022 附录 A 控制项与证据映射器：生成适用性声明（SoA）、识别缺乏依据的排除项与证据缺口，并计算审计就绪度评分。",
+  "homepage": "https://superai.fan/plugins/iso27001-gap-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/iso27001-gap-map",
+  "zero_trust_verified": true
+}

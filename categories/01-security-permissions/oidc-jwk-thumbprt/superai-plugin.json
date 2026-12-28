@@ -1,0 +1,30 @@
+{
+  "id": "superai-oidc-jwk-thumbprt",
+  "slug": "oidc-jwk-thumbprt",
+  "name_en": "RFC 7638 JWK Thumbprint & JWKS Auditor",
+  "name_zh": "RFC 7638 JWK 指纹与 JWKS 审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "jwk",
+    "jwks",
+    "rfc7638",
+    "oidc",
+    "thumbprint",
+    "公钥指纹",
+    "密钥集校验",
+    "轮换对比"
+  ],
+  "summary_en": "Pure-stdlib RFC 7638 JWK Thumbprint (S256) calculator and RFC 7517 JWKS validator for RSA, EC, and OKP public keys, detecting duplicate kids, weak params, and rotation diffs.",
+  "summary_zh": "纯标准库 RFC 7638 JWK 指纹（S256）计算器与 RFC 7517 JWKS 校验器：支持 RSA/EC/OKP 公钥规范化、重复 kid 检测、弱参数告警与轮换差异对比。",
+  "homepage": "https://superai.fan/plugins/oidc-jwk-thumbprt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/oidc-jwk-thumbprt",
+  "zero_trust_verified": true
+}

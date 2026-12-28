@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-mirror-plan",
+  "slug": "plugin-mirror-plan",
+  "name_en": "Plugin Mirror Sync Planner",
+  "name_zh": "多区插件镜像同步规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mirror",
+    "sync-plan",
+    "multi-region",
+    "sha256",
+    "rollback",
+    "镜像同步",
+    "多区规划",
+    "回滚指针"
+  ],
+  "summary_en": "Offline multi-region registry mirror sync planner comparing primary vs mirror manifests, estimating delta transfer bytes, checking SHA-256 digests, ordering waves, and building rollback pointers.",
+  "summary_zh": "离线多区域注册表镜像同步规划器，比对主备清单、估算增量传输字节、校验 SHA-256 摘要、编排分层同步波次并生成回滚指针。",
+  "homepage": "https://superai.fan/plugins/plugin-mirror-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-mirror-plan",
+  "zero_trust_verified": true
+}

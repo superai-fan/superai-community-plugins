@@ -1,0 +1,30 @@
+{
+  "id": "superai-etl-cdc-merger",
+  "slug": "etl-cdc-merger",
+  "name_en": "CDC Snapshot & Binlog Merger",
+  "name_zh": "CDC快照与日志合并仿真器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cdc",
+    "binlog",
+    "lsn-ordering",
+    "upsert-merge",
+    "tombstone",
+    "增量同步",
+    "变更捕获",
+    "模式漂移"
+  ],
+  "summary_en": "Pure-stdlib Change Data Capture (CDC) snapshot and binlog merge simulator. Apply LSN-ordered inserts, updates, and tombstones, detect out-of-order replays, track schema drift, and audit pipelines.",
+  "summary_zh": "纯标准库 CDC 快照与增量日志合并仿真器，支持按 LSN 顺序应用插入、更新与墓碑删除，检测乱序回放与模式漂移，并审计同步流水线配置。",
+  "homepage": "https://superai.fan/plugins/etl-cdc-merger",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/etl-cdc-merger",
+  "zero_trust_verified": true
+}

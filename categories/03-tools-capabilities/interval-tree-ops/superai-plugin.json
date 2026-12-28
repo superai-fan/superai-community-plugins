@@ -1,0 +1,30 @@
+{
+  "id": "superai-interval-tree-ops",
+  "slug": "interval-tree-ops",
+  "name_en": "Interval Tree Ops",
+  "name_zh": "区间树集合运算工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "intervals",
+    "sweep-line",
+    "calendar-gaps",
+    "set-algebra",
+    "concurrency",
+    "区间合并",
+    "扫描线算法",
+    "空闲时段"
+  ],
+  "summary_en": "Pure-Python interval algebra toolkit: merge, intersect, subtract, and complement numeric intervals, compute sweep-line peak concurrency windows, and discover calendar free gaps.",
+  "summary_zh": "纯 Python 区间集合代数工具箱：支持数值区间的合并、交集、差集与补集运算，利用扫描线计算并发峰值窗口并发现日程空闲时段。",
+  "homepage": "https://superai.fan/plugins/interval-tree-ops",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/interval-tree-ops",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-ode-rk4-solver",
+  "slug": "ode-rk4-solver",
+  "name_en": "RK4 Numerical ODE Integrator",
+  "name_zh": "RK4 常微分方程数值积分器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ode",
+    "rk4",
+    "runge-kutta",
+    "simulation",
+    "dynamical-systems",
+    "微分方程",
+    "数值积分",
+    "动力系统"
+  ],
+  "summary_en": "Pure-Python numerical ODE integrator implementing Euler, Midpoint, and RK4 for classic coupled systems and linear matrix ODEs with conservation drift, equilibrium detection, and CSV/JSON export.",
+  "summary_zh": "纯 Python 常微分方程数值积分器，实现 Euler、中点法与 RK4 求解经典耦合动力系统及线性矩阵 ODE，支持守恒漂移评估、平衡态检测与 CSV/JSON 导出。",
+  "homepage": "https://superai.fan/plugins/ode-rk4-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/ode-rk4-solver",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-glossary-term-sync",
+  "slug": "glossary-term-sync",
+  "name_en": "Glossary Term Sync",
+  "name_zh": "术语表一致性检查器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "glossary",
+    "terminology",
+    "consistency",
+    "acronyms",
+    "aliases",
+    "术语表",
+    "一致性检查",
+    "缩写提取"
+  ],
+  "summary_en": "Extract project acronyms and glossary terms from transcripts and docs, detect camelCase/snake_case/kebab-case and bilingual alias variants, flag inconsistent terminology, suggest canonical mappings, and export glossary tables.",
+  "summary_zh": "从会话与文档中提取缩写和核心术语，识别大小写、连接符及双语别名变体，检测术语使用不一致项，推荐规范映射并导出术语表。",
+  "homepage": "https://superai.fan/plugins/glossary-term-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/glossary-term-sync",
+  "zero_trust_verified": true
+}

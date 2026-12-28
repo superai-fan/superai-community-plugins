@@ -1,0 +1,30 @@
+{
+  "id": "superai-press-copy-lint",
+  "slug": "press-copy-lint",
+  "name_en": "Press Copy Lint",
+  "name_zh": "发布通稿清晰度审计",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "press-copy",
+    "hype-audit",
+    "buzzword-lint",
+    "passive-voice",
+    "claim-citations",
+    "发布通稿",
+    "浮夸词检测",
+    "数据佐证"
+  ],
+  "summary_en": "Audit release announcements and PR copy for clarity and credibility: measure buzzword hype density, flag unsupported superlatives, passive voice, and claim-citation gaps.",
+  "summary_zh": "审计版本发布公告与公关通稿的清晰度与可信度，检测空洞热词密度、无依据最高级用语、被动语态及缺少佐证的数字声明。",
+  "homepage": "https://superai.fan/plugins/press-copy-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/press-copy-lint",
+  "zero_trust_verified": true
+}

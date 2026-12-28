@@ -1,0 +1,30 @@
+{
+  "id": "superai-desktop-control",
+  "slug": "superai-desktop-control",
+  "name_en": "SuperAI Desktop Control",
+  "name_zh": "SuperAI 桌面自动化操控编排器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "desktop",
+    "gui-automation",
+    "rpa",
+    "macro",
+    "dpi",
+    "桌面操控",
+    "界面自动化",
+    "安全编排"
+  ],
+  "summary_en": "Clean-room declarative GUI macro compiler with HiDPI coordinate mapping, sensitive-window safety guardrails, and dry-run audit simulation.",
+  "summary_zh": "净室声明式桌面自动化宏编译器，内置高分屏 DPI 坐标映射、敏感窗口/高危快捷键二次确认护栏及零副作用干跑模拟。",
+  "homepage": "https://superai.fan/plugins/superai-desktop-control",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/superai-desktop-control",
+  "zero_trust_verified": true
+}

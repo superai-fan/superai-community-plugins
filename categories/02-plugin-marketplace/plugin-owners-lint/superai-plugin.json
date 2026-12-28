@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-owners-lint",
+  "slug": "plugin-owners-lint",
+  "name_en": "Plugin Owners Lint",
+  "name_zh": "插件维护者归属审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "codeowners",
+    "ownership-audit",
+    "bus-factor",
+    "review-routing",
+    "maintainer",
+    "归属审计",
+    "评审路由",
+    "巴士因子"
+  ],
+  "summary_en": "Multi-plugin CODEOWNERS and maintainer coverage auditor that detects unowned plugins, single-maintainer bus-factor bottlenecks, and review-routing rules.",
+  "summary_zh": "多插件 CODEOWNERS 与维护者覆盖率审计工具，用于识别无主插件、单人维护巴士因子瓶颈并计算变更评审路由。",
+  "homepage": "https://superai.fan/plugins/plugin-owners-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-owners-lint",
+  "zero_trust_verified": true
+}

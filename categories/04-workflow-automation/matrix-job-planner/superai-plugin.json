@@ -1,0 +1,31 @@
+{
+  "id": "superai-matrix-job-planner",
+  "slug": "matrix-job-planner",
+  "name_en": "Matrix Job & Shard Planner",
+  "name_zh": "构建矩阵与分片调度规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ci-cd",
+    "build-matrix",
+    "sharding",
+    "dag-waves",
+    "fail-fast",
+    "构建矩阵",
+    "分片均衡",
+    "并发调度",
+    "工作流自动化"
+  ],
+  "summary_en": "CI/automation build-matrix expander and sharding optimizer featuring Cartesian product expansion with include/exclude rules, fail-fast and max-parallel concurrency simulation, duration-balanced LPT shard packing, and execution wave DAG generation.",
+  "summary_zh": "CI/自动化构建矩阵展开与分片优化器，支持笛卡尔积与 include/exclude 规则、fail-fast 与最大并发仿真、基于 LPT 的时长均衡分片以及拓扑执行波次 DAG 生成。",
+  "homepage": "https://superai.fan/plugins/matrix-job-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/matrix-job-planner",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-graph-algo-kit",
+  "slug": "graph-algo-kit",
+  "name_en": "Graph Algorithms Toolkit",
+  "name_zh": "图算法与拓扑分析工具包",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "graph",
+    "dijkstra",
+    "toposort",
+    "mst",
+    "centrality",
+    "图算法",
+    "最短路径",
+    "拓扑排序"
+  ],
+  "summary_en": "Pure-Python graph algorithms toolkit supporting BFS/DFS traversal, Dijkstra shortest paths, topological sort with cycle detection, connected components, bridges, Kruskal MST, and node centrality metrics.",
+  "summary_zh": "纯 Python 图算法工具包，支持 BFS/DFS 遍历、Dijkstra 最短路径、拓扑排序与环检测、连通分量与桥识别、Kruskal 最小生成树以及节点中心性指标计算。",
+  "homepage": "https://superai.fan/plugins/graph-algo-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/graph-algo-kit",
+  "zero_trust_verified": true
+}

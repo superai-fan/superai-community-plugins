@@ -1,0 +1,31 @@
+{
+  "id": "superai-priority-q-sched",
+  "slug": "priority-q-sched",
+  "name_en": "WFQ & DRR Queue Scheduler",
+  "name_zh": "加权公平队列与 DRR 调度模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wfq",
+    "drr",
+    "fair-queueing",
+    "starvation",
+    "scheduler",
+    "公平调度",
+    "权重队列",
+    "饥饿检测",
+    "工作流自动化"
+  ],
+  "summary_en": "Weighted Fair Queueing (WFQ) and Deficit Round-Robin (DRR) scheduler simulator replaying multi-tenant job queues, detecting starvation and hoarding, computing Jain's fairness index, and reporting per-class wait percentiles.",
+  "summary_zh": "加权公平队列（WFQ）与差额轮询（DRR）调度模拟器，重放多租户任务队列、识别饥饿与垄断行为、计算 Jain 公平指数及分等级等待延迟分位数。",
+  "homepage": "https://superai.fan/plugins/priority-q-sched",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/priority-q-sched",
+  "zero_trust_verified": true
+}

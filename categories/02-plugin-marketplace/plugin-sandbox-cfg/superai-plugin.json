@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-sandbox-cfg",
+  "slug": "plugin-sandbox-cfg",
+  "name_en": "Plugin Sandbox Config Builder",
+  "name_zh": "插件沙箱隔离配置器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sandbox",
+    "isolation",
+    "profile",
+    "guardrails",
+    "least-privilege",
+    "沙箱配置",
+    "隔离策略",
+    "最小权限"
+  ],
+  "summary_en": "Plugin isolation and sandbox capability profile builder and validator declaring FS scopes, env allowlists, CPU/RAM/timeout ceilings, and zero-network guardrails.",
+  "summary_zh": "插件隔离与沙箱能力配置构建校验器，声明文件读写范围、环境变量白名单、资源与超时上限及零联网护栏，识别过度授权配置。",
+  "homepage": "https://superai.fan/plugins/plugin-sandbox-cfg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-sandbox-cfg",
+  "zero_trust_verified": true
+}

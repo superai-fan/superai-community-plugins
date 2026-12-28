@@ -1,0 +1,30 @@
+{
+  "id": "superai-meeting-agenda-opt",
+  "slug": "meeting-agenda-opt",
+  "name_en": "Meeting Agenda Opt",
+  "name_zh": "周期会议合并优化器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting-series",
+    "calendar-fragmentation",
+    "meeting-merge",
+    "async-candidates",
+    "attendee-hours",
+    "会议合并",
+    "日程碎片化",
+    "工时节省"
+  ],
+  "summary_en": "Consolidate recurring meeting series by detecting topic and attendee overlap, measuring calendar fragmentation, flagging async candidates, and estimating attendee-hour savings.",
+  "summary_zh": "分析周期性会议系列的议题与参会人重叠度，评估日程碎片化指标，识别适合转异步的例会并测算合并节省的参会工时。",
+  "homepage": "https://superai.fan/plugins/meeting-agenda-opt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/meeting-agenda-opt",
+  "zero_trust_verified": true
+}

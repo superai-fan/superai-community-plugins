@@ -1,0 +1,30 @@
+{
+  "id": "superai-raft-term-sim",
+  "slug": "raft-term-sim",
+  "name_en": "Raft Consensus Term Simulator",
+  "name_zh": "Raft共识任期仿真器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "raft",
+    "consensus",
+    "leader-election",
+    "quorum",
+    "split-brain",
+    "Raft共识",
+    "领导者选举",
+    "脑裂防护"
+  ],
+  "summary_en": "Pure-stdlib Raft-inspired distributed consensus simulator. Model leader elections, term increments, vote quorums, log replication, network partitions, healing timelines, and quorum safety audits.",
+  "summary_zh": "纯标准库 Raft 风格分布式共识仿真器，模拟领导者选举、任期递增、多数派投票、日志复制、网络分区与愈合时间线，并审计法定人数安全性。",
+  "homepage": "https://superai.fan/plugins/raft-term-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/raft-term-sim",
+  "zero_trust_verified": true
+}

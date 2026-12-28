@@ -1,0 +1,30 @@
+{
+  "id": "superai-pii-safe-transcript",
+  "slug": "pii-safe-transcript",
+  "name_en": "PII-Safe Transcript",
+  "name_zh": "会话隐私脱敏器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pii-redaction",
+    "anonymizer",
+    "pseudonymization",
+    "privacy",
+    "transcript",
+    "隐私脱敏",
+    "匿名化",
+    "说话人代号"
+  ],
+  "summary_en": "Anonymize conversation transcripts consistently by replacing speaker names, emails, URLs, phones, tokens, IPv4 addresses, cards, and IDs with deterministic pseudonyms while preserving coreference and producing in-memory reversible maps.",
+  "summary_zh": "对会话记录进行本地一致性脱敏与角色假名化，自动替换说话人、邮箱、URL、电话、令牌、IP 与证件编号，保留指代关系并生成仅存内存的可逆映射表。",
+  "homepage": "https://superai.fan/plugins/pii-safe-transcript",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/pii-safe-transcript",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-etl-stream-mapper",
+  "slug": "etl-stream-mapper",
+  "name_en": "ETL Stream Mapper",
+  "name_zh": "声明式数据流转换器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "etl",
+    "pipeline",
+    "data-transform",
+    "schema-validation",
+    "lineage",
+    "数据管道",
+    "字段映射",
+    "质量报告",
+    "工作流自动化"
+  ],
+  "summary_en": "Declarative pure-Python record transformation pipeline supporting select, rename, cast, default, coalesce, split, join, map_lookup, filter, dedupe, and aggregate transforms with schema validation, null-rate checks, lineage diffing, and data quality reports.",
+  "summary_zh": "声明式记录转换管道插件，支持字段筛选/重命名/类型转换/默认值/合并/拆分/拼接/字典映射/过滤/去重/聚合，提供 Schema 与空值率校验、逐步血缘差异与数据质量报告。",
+  "homepage": "https://superai.fan/plugins/etl-stream-mapper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/etl-stream-mapper",
+  "zero_trust_verified": true
+}

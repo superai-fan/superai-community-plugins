@@ -1,0 +1,30 @@
+{
+  "id": "superai-negotiation-batna",
+  "slug": "negotiation-batna",
+  "name_en": "Negotiation BATNA Tracker",
+  "name_zh": "谈判让步与筹码追踪器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "negotiation",
+    "batna",
+    "offers",
+    "concessions",
+    "trade-offs",
+    "谈判追踪",
+    "让步差额",
+    "开放条款"
+  ],
+  "summary_en": "Track positions, offers, trade-offs, and concessions across negotiation threads; compute concession deltas and ZOPA overlap; flag unreciprocated gives; and summarize open terms.",
+  "summary_zh": "追踪谈判会话中的立场、报价、交换条件与让步动作，计算让步差额与可能达成协议区间（ZOPA），标记单边让步并汇总未决条款。",
+  "homepage": "https://superai.fan/plugins/negotiation-batna",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/negotiation-batna",
+  "zero_trust_verified": true
+}

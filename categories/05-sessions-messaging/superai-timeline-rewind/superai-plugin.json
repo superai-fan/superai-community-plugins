@@ -1,0 +1,30 @@
+{
+  "id": "superai-timeline-rewind",
+  "slug": "superai-timeline-rewind",
+  "name_en": "SuperAI Timeline Rewind",
+  "name_zh": "SuperAI 会话时间线回溯引擎",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "timeline",
+    "rewind",
+    "checkpoint",
+    "branching",
+    "rollback",
+    "时间线回溯",
+    "检查点",
+    "分支回滚"
+  ],
+  "summary_en": "Clean-room branching turn checkpoint engine supporting immutable state digests, file-digest diffs, and safe timeline rewind planning.",
+  "summary_zh": "净室多分支对话时间线与检查点回溯引擎，支持不可变轮次摘要、工作区文件哈希比对与安全分支回滚规划。",
+  "homepage": "https://superai.fan/plugins/superai-timeline-rewind",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/superai-timeline-rewind",
+  "zero_trust_verified": true
+}

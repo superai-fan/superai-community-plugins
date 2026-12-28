@@ -1,0 +1,30 @@
+{
+  "id": "superai-levenshtein-diff-op",
+  "slug": "levenshtein-diff-op",
+  "name_en": "Edit Script & Sequence Alignment",
+  "name_zh": "编辑脚本与序列对齐工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "levenshtein",
+    "edit-script",
+    "lcs",
+    "word-diff",
+    "alignment",
+    "编辑距离",
+    "最长公共子序列",
+    "词级对比"
+  ],
+  "summary_en": "Sequence alignment and edit-script toolkit computing Wagner-Fischer and Damerau edit operations, replayable patches, LCS alignment, word-level diffs, and pairwise similarity matrices.",
+  "summary_zh": "序列对齐与编辑脚本工具，支持 Wagner-Fischer 与 Damerau 编辑距离、完整增删改换位操作脚本回放、LCS 对齐、词级差异标注及相似度矩阵。",
+  "homepage": "https://superai.fan/plugins/levenshtein-diff-op",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/levenshtein-diff-op",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-release-cal",
+  "slug": "plugin-release-cal",
+  "name_en": "Plugin Release Calendar",
+  "name_zh": "插件发版日历规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-calendar",
+    "freeze-window",
+    "train-schedule",
+    "semver-velocity",
+    "backlog-balance",
+    "发版日历",
+    "封板窗口",
+    "版本节奏"
+  ],
+  "summary_en": "Plugin release-cadence and freeze-window calendar planner that schedules batch train slots, checks blackout dates, measures SemVer velocity, and balances maintenance backlog.",
+  "summary_zh": "插件发版节奏与封板窗口日历规划工具，支持批次火车排期、禁发日期冲突校验、SemVer 迭代速率分析与维护积压均衡分配。",
+  "homepage": "https://superai.fan/plugins/plugin-release-cal",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-release-cal",
+  "zero_trust_verified": true
+}

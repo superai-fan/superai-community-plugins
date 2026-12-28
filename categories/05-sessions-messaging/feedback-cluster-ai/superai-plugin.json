@@ -1,0 +1,30 @@
+{
+  "id": "superai-feedback-cluster-ai",
+  "slug": "feedback-cluster-ai",
+  "name_en": "Feedback Cluster AI",
+  "name_zh": "用户反馈聚类分诊器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "feedback",
+    "ticket-triage",
+    "clustering",
+    "sentiment",
+    "deduplication",
+    "反馈聚类",
+    "工单分诊",
+    "情感极性"
+  ],
+  "summary_en": "Deduplicate user feedback and support tickets offline, cluster by TF-IDF theme, classify severity and sentiment polarity, spot rising pain-point frequencies, and render prioritized triage digests.",
+  "summary_zh": "离线对用户反馈与工单进行去重、TF-IDF 主题聚类、严重度与情感极性分类，识别上升趋势痛点并输出优先级分诊简报。",
+  "homepage": "https://superai.fan/plugins/feedback-cluster-ai",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/feedback-cluster-ai",
+  "zero_trust_verified": true
+}

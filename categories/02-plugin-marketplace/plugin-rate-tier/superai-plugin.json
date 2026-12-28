@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-rate-tier",
+  "slug": "plugin-rate-tier",
+  "name_en": "Plugin Rate Tier Entitlement",
+  "name_zh": "插件套餐权益与门禁评估器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "entitlement",
+    "pricing-tier",
+    "feature-gate",
+    "grandfathering",
+    "seats",
+    "套餐权益",
+    "特性门禁",
+    "席位计费"
+  ],
+  "summary_en": "Marketplace tier and plan entitlement validator evaluating free, pro, and enterprise feature gates, monotonicity, grandfathering exemptions, upgrade deltas, and exact seat overage math.",
+  "summary_zh": "插件市场套餐与权益矩阵校验器，评估 free/pro/enterprise 特性门禁、单调性约束、历史豁免到期、升级差异与精确席位超额费用。",
+  "homepage": "https://superai.fan/plugins/plugin-rate-tier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-rate-tier",
+  "zero_trust_verified": true
+}

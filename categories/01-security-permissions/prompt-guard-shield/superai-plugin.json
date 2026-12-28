@@ -1,0 +1,30 @@
+{
+  "id": "superai-prompt-guard-shield",
+  "slug": "prompt-guard-shield",
+  "name_en": "Prompt Guard & Injection Shield",
+  "name_zh": "提示注入防护与净化盾",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-injection",
+    "guardrail-bypass",
+    "llm-security",
+    "sanitizer",
+    "guardrail",
+    "提示注入",
+    "越狱检测",
+    "大模型安全"
+  ],
+  "summary_en": "Offline prompt-injection and guardrail-bypass heuristic scanner and sanitizer detecting instruction overrides, role spoofing, delimiter breakouts, encoded smuggling, tool-call coercion, and invisible Unicode/bidi characters.",
+  "summary_zh": "离线提示注入与越狱启发式检测及净化插件，支持指令覆盖、角色伪造、分隔符逃逸、编码走私、工具调用胁迫及不可见 Unicode/双向控制字符识别与批量评估。",
+  "homepage": "https://superai.fan/plugins/prompt-guard-shield",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/prompt-guard-shield",
+  "zero_trust_verified": true
+}

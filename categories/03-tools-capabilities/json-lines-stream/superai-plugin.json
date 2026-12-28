@@ -1,0 +1,30 @@
+{
+  "id": "superai-json-lines-stream",
+  "slug": "json-lines-stream",
+  "name_en": "JSON Lines Stream Processor",
+  "name_zh": "JSONL 流式处理与分析器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "jsonl",
+    "ndjson",
+    "streaming",
+    "schema",
+    "sharding",
+    "流式解析",
+    "去重分片",
+    "模式推断"
+  ],
+  "summary_en": "Streaming-style NDJSON/JSONL processor with line-level error recovery, dotted-path predicate filtering, projection/flattening, unified schema inference, deduplication, and deterministic sharding.",
+  "summary_zh": "流式风格 NDJSON/JSONL 处理工具，支持逐行容错解析、点号路径条件过滤、字段投影与扁平化、统一 Schema 推断、按键去重以及确定性分片。",
+  "homepage": "https://superai.fan/plugins/json-lines-stream",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/json-lines-stream",
+  "zero_trust_verified": true
+}

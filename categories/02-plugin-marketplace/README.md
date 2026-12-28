@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/02-plugin-marketplace/`).
 
 - **Official Category ID**: `plugin-marketplace`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (52)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`mcp-schema-bridge`](./mcp-schema-bridge/) | MCP 工具契约桥接器 / MCP Schema Bridge | `cloud_mcp` | `MIT` | 在 MCP 工具规范、OpenAI/Anthropic 函数调用 schema 与 DSH 工具描述符之间进行双向转换、JSON Sch |
 | [`multi-registry-hub`](./multi-registry-hub/) | 多源插件索引聚合中心 / Multi-Registry Hub | `cloud_mcp` | `MIT` | 多源插件索引合并、语义版本去重、中英文意图检索、排序打分与索引差异比对工具。 |
 | [`plugin-abi-checker`](./plugin-abi-checker/) | 插件契约 ABI 兼容性检查器 / Plugin ABI Compatibility Checker | `local_bridge` | `MIT` | 插件 TOOL_SPEC 与处理函数契约兼容性检查器，对比新旧版本工具规范、检测移除工具与参数收紧、核对返回信封漂移并计算 SemVer |
+| [`plugin-bench-diff`](./plugin-bench-diff/) | 插件性能基准对比器 / Plugin Benchmark Differ | `local_bridge` | `MIT` | 跨版本插件延迟与内存性能基准快照对比工具，提供 Welch t 检验、分位数变化、离群采样检测与回归门禁判定。 |
+| [`plugin-bench-suite`](./plugin-bench-suite/) | 插件契约与性能基准套件 / Plugin Benchmark Suite | `local_bridge` | `MIT` | 离线插件工具契约与性能基准套件，校验 TOOL_SPEC 完整性、生成边界测试载荷、统计进程内调用延迟分位（p50/p95/p99）并输 |
+| [`plugin-changelog-qa`](./plugin-changelog-qa/) | 语义化版本与变更日志质检器 / SemVer Changelog QA Auditor | `local_bridge` | `MIT` | 语义化版本与变更日志一致性审计器，核验每次版本递增均有对应日志章节、识别缺少主版本升级的破坏性变更并检查双语格式。 |
+| [`plugin-dep-matrix`](./plugin-dep-matrix/) | 插件运行能力矩阵器 / Plugin Dependency Matrix | `local_bridge` | `MIT` | 跨目录插件运行能力矩阵工具，支持检查 Python 标准库导入、执行模式分布、宿主兼容下限与运行时冲突检测。 |
+| [`plugin-docs-index`](./plugin-docs-index/) | 插件文档全文索引器 / Plugin Docs Index | `local_bridge` | `MIT` | 跨目录多插件 README 与 SKILL 文档全文索引工具，支持构建倒排索引、高亮片段检索、章节覆盖率审计与统一文档站点地图生成。 |
+| [`plugin-health-probe`](./plugin-health-probe/) | 插件健康与上架就绪检查器 / Plugin Health Probe | `local_bridge` | `MIT` | 离线插件包健康与上架就绪检查器，校验清单规范、必备文件完整性、文档与工具声明漂移并计算加权市场就绪分值（0-100）。 |
+| [`plugin-license-qa`](./plugin-license-qa/) | 插件协议文本一致性核查器 / Plugin License QA | `local_bridge` | `MIT` | 跨插件开源协议兼容性与 LICENSE 文本相似度核查工具，验证清单声明的 SPDX 标识与实际协议文本完全一致。 |
+| [`plugin-lock-graph`](./plugin-lock-graph/) | 插件依赖锁与拓扑解析器 / Plugin Lockfile & Graph Resolver | `local_bridge` | `MIT` | 离线插件依赖锁文件构建与校验器，支持 SHA-256 完整性校验、分层拓扑安装顺序解析、菱形与版本冲突检测以及升级影响面差异分析。 |
+| [`plugin-manifest-gen`](./plugin-manifest-gen/) | 插件清单脚手架生成器 / Plugin Manifest Generator | `local_bridge` | `MIT` | 基于 Python AST 的 SuperAI v2 插件清单脚手架工具，可自动提取工具声明、推断执行模式、生成双语简介标签并校验 14 |
+| [`plugin-manifest-lint`](./plugin-manifest-lint/) | 插件清单规范校验器 / Plugin Manifest Linter | `cloud_mcp` | `MIT` | 严格的 SuperAI 插件清单 Schema 校验器、中英文双语完整度评分器与 SPDX 许可证合规闸门。 |
+| [`plugin-mirror-plan`](./plugin-mirror-plan/) | 多区插件镜像同步规划器 / Plugin Mirror Sync Planner | `local_bridge` | `MIT` | 离线多区域注册表镜像同步规划器，比对主备清单、估算增量传输字节、校验 SHA-256 摘要、编排分层同步波次并生成回滚指针。 |
+| [`plugin-onboard-lint`](./plugin-onboard-lint/) | 新插件准入预检清单器 / Plugin Onboarding Pre-Flight Lint | `local_bridge` | `MIT` | 新插件提交准入预检清单器，校验标识命名规范、分类契合度、双语质量、协议与测试信号，并自动生成审校人员交接备忘。 |
+| [`plugin-owners-lint`](./plugin-owners-lint/) | 插件维护者归属审计器 / Plugin Owners Lint | `local_bridge` | `MIT` | 多插件 CODEOWNERS 与维护者覆盖率审计工具，用于识别无主插件、单人维护巴士因子瓶颈并计算变更评审路由。 |
+| [`plugin-perm-auditor`](./plugin-perm-auditor/) | 插件最小权限审计器 / Plugin Permission Auditor | `local_bridge` | `MIT` | 离线插件权限与最小权限审计器，解析清单声明与 Python AST 调用，输出能力风险矩阵、未声明或过度授权检测、信任评级及策略建议。 |
+| [`plugin-price-calc`](./plugin-price-calc/) | 插件定价与分成模拟器 / Plugin Price Calculator | `cloud_mcp` | `MIT` | 插件市场分成结算、席位与用量套装定价、档位毛利与创作者收益分配模拟工具，支持折扣优化与盈亏平衡测算。 |
+| [`plugin-quota-guard`](./plugin-quota-guard/) | 插件资源配额守卫 / Plugin Quota Guard | `hybrid` | `MIT` | 插件市场资源与配额策略引擎，校验 CPU、内存、超时、工具数、代码量与速率预算，识别嘈杂邻居并模拟集群容量与分级执行报告。 |
+| [`plugin-rate-tier`](./plugin-rate-tier/) | 插件套餐权益与门禁评估器 / Plugin Rate Tier Entitlement | `cloud_mcp` | `MIT` | 插件市场套餐与权益矩阵校验器，评估 free/pro/enterprise 特性门禁、单调性约束、历史豁免到期、升级差异与精确席位超额费 |
+| [`plugin-release-cal`](./plugin-release-cal/) | 插件发版日历规划器 / Plugin Release Calendar | `cloud_mcp` | `MIT` | 插件发版节奏与封板窗口日历规划工具，支持批次火车排期、禁发日期冲突校验、SemVer 迭代速率分析与维护积压均衡分配。 |
+| [`plugin-review-score`](./plugin-review-score/) | 插件上架评审评分卡 / Plugin Review Scorecard | `local_bridge` | `MIT` | 插件市场上架评审加权评分卡，综合评估清单规范、双语文档、工具契约、安全审计信号与测试指标并输出 approve/revise/hold  |
+| [`plugin-rollback-mgr`](./plugin-rollback-mgr/) | 插件快照与回滚管理器 / Plugin Rollback Manager | `local_bridge` | `MIT` | 面向本地插件目录的快照清单构建、SHA-256 完整性校验、升级规划与原子回滚引擎。 |
+| [`plugin-sandbox-cfg`](./plugin-sandbox-cfg/) | 插件沙箱隔离配置器 / Plugin Sandbox Config Builder | `local_bridge` | `MIT` | 插件隔离与沙箱能力配置构建校验器，声明文件读写范围、环境变量白名单、资源与超时上限及零联网护栏，识别过度授权配置。 |
+| [`plugin-sat-solver`](./plugin-sat-solver/) | 插件安装约束求解器 / Plugin SAT Solver | `cloud_mcp` | `MIT` | 纯 Python DPLL SAT 插件安装约束求解器，支持功能开关、平台限制与互斥冲突解析、不可满足核心定位与最小变更集计算。 |
+| [`plugin-sbom-merge`](./plugin-sbom-merge/) | 插件目录SBOM聚合器 / Plugin SBOM Merger | `local_bridge` | `MIT` | 跨插件注册表 CycloneDX 精简版物料清单聚合工具，合并插件清单与标准库依赖形成统一目录 SBOM 并支持快照差异与协议统计。 |
+| [`plugin-scaffold-gen`](./plugin-scaffold-gen/) | 插件脚手架生成器 / Plugin Scaffold Generator | `local_bridge` | `MIT` | 净室 SuperAI/MCP/DSH 插件脚手架生成器，一键产出合规清单、MIT 许可证、双语文档、源码与 pytest 测试。 |
+| [`plugin-sig-policy`](./plugin-sig-policy/) | 插件签名门禁评估器 / Plugin Signing Policy | `local_bridge` | `MIT` | 注册表 M-of-N 维护者签名阈值策略评估工具，基于纯元数据检查密钥轮换期限、吊销签名者与构建来源仲裁。 |
+| [`plugin-sig-verify`](./plugin-sig-verify/) | 插件树摘要与防篡改校验器 / Plugin Tree Digest Verifier | `local_bridge` | `MIT` | 离线插件包 SHA-256 树清单生成与防篡改校验器，对归一化相对路径逐文件计算摘要、识别增删改文件并签发确定性发布回执。 |

@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-bench-suite",
+  "slug": "plugin-bench-suite",
+  "name_en": "Plugin Benchmark Suite",
+  "name_zh": "插件契约与性能基准套件",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "benchmark",
+    "contract-test",
+    "latency",
+    "fuzzing",
+    "scorecard",
+    "基准测试",
+    "契约校验",
+    "延迟分位"
+  ],
+  "summary_en": "Offline plugin TOOL_SPEC validator, schema edge-case generator, in-process dispatch latency analyzer (p50/p95/p99), and JSON/Markdown scorecard builder.",
+  "summary_zh": "离线插件工具契约与性能基准套件，校验 TOOL_SPEC 完整性、生成边界测试载荷、统计进程内调用延迟分位（p50/p95/p99）并输出评分卡。",
+  "homepage": "https://superai.fan/plugins/plugin-bench-suite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-bench-suite",
+  "zero_trust_verified": true
+}

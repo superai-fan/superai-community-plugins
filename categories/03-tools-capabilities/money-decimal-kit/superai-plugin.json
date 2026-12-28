@@ -1,0 +1,30 @@
+{
+  "id": "superai-money-decimal-kit",
+  "slug": "money-decimal-kit",
+  "name_en": "Exact Decimal Money Kit",
+  "name_zh": "高精度财务 Decimal 计算器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "money",
+    "decimal",
+    "currency",
+    "vat",
+    "amortization",
+    "财务计算",
+    "货币分账",
+    "汇率换算"
+  ],
+  "summary_en": "Exact Decimal financial arithmetic toolkit with ISO-4217 currency rounding, largest-remainder revenue/bill splitting, FX conversion tables, inclusive/exclusive VAT tax math, and loan amortization schedules.",
+  "summary_zh": "基于 Decimal 的高精度财务计算工具包，支持 ISO-4217 货币舍入、最大余额法分账、多币种汇率换算、含税/未税 VAT 计算与等额本息/等额本金还款计划。",
+  "homepage": "https://superai.fan/plugins/money-decimal-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/money-decimal-kit",
+  "zero_trust_verified": true
+}

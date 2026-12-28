@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/03-tools-capabilities/`).
 
 - **Official Category ID**: `tools-capabilities`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (52)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`fft-spectrogram`](./fft-spectrogram/) | 短时傅里叶频谱图分析工具 / FFT Spectrogram Kit | `cloud_mcp` | `MIT` | 纯 Python 短时傅里叶（STFT）频谱图与频域特征分析工具：支持 Hann/Hamming/Blackman 加窗分帧、频谱质心/ |
 | [`fourier-epicycle`](./fourier-epicycle/) | 二维轮廓傅里叶描述子工具 / Fourier Epicycle Lab | `cloud_mcp` | `MIT` | 纯 Python 二维闭合轮廓傅里叶描述子工具箱：提取本轮谐波系数，实现平移/缩放/旋转归一化不变性，支持低阶谐波轮廓重构与形状相似度距 |
 | [`fuzzy-match-kit`](./fuzzy-match-kit/) | 多算法模糊匹配与排序器 / Fuzzy String Match & Ranker | `cloud_mcp` | `MIT` | 多算法模糊字符串匹配与自动补全排序工具，支持 Jaro-Winkler、Damerau-Levenshtein、Trigram Jacc |
+| [`genetic-tsp-opt`](./genetic-tsp-opt/) | 遗传算法 TSP 与路径优化器 / Genetic TSP & VRP Opt | `cloud_mcp` | `MIT` | 纯 Python 旅行商（TSP）与车辆路径（VRP）优化器：实现最近邻、2-opt 局部优化、模拟退火、顺序交叉遗传算法、多求解器对比 |
+| [`glob-gitignore-lab`](./glob-gitignore-lab/) | Glob 与 Gitignore 规则调试器 / Glob & Gitignore Lab | `local_bridge` | `MIT` | Gitignore 与 pathspec 通配符匹配、解释与审计工具，支持取反 (!)、双星 (**)、目录限定 (/)、根锚定规则、冲 |
+| [`graph-algo-kit`](./graph-algo-kit/) | 图算法与拓扑分析工具包 / Graph Algorithms Toolkit | `cloud_mcp` | `MIT` | 纯 Python 图算法工具包，支持 BFS/DFS 遍历、Dijkstra 最短路径、拓扑排序与环检测、连通分量与桥识别、Kruska |
+| [`graph-flow-max`](./graph-flow-max/) | 网络最大流与最小割求解器 / Graph Flow Max | `cloud_mcp` | `MIT` | 纯 Python 网络流优化器：支持 Edmonds-Karp/Dinic 最大流求解、增广路径记录、最小割瓶颈边提取、多源多汇建模与最 |
+| [`huffman-arith-lab`](./huffman-arith-lab/) | 算术编码与 rANS 熵编码工具 / Arithmetic & rANS Lab | `cloud_mcp` | `MIT` | 纯 Python 整数算术编码与轻量 rANS 熵编码实验工具：支持符号序列无损编解码、对比每符号比特数与香农熵极限，并分析概率模型统计 |
+| [`ini-dotenv-merger`](./ini-dotenv-merger/) | 分层配置优先级合并与追踪器 / Layered Config Precedence Merger | `local_bridge` | `MIT` | 分层键值对、INI 与 JSON 配置优先级合并与追踪工具，纯内存处理文本片段，支持键来源追踪、冗余覆盖审计、脱敏差异对比与多格式导出。 |
+| [`interval-tree-ops`](./interval-tree-ops/) | 区间树集合运算工具 / Interval Tree Ops | `cloud_mcp` | `MIT` | 纯 Python 区间集合代数工具箱：支持数值区间的合并、交集、差集与补集运算，利用扫描线计算并发峰值窗口并发现日程空闲时段。 |
+| [`ip-log-anonymizer`](./ip-log-anonymizer/) | 日志 IP 隐私脱敏与分桶器 / Privacy IP Log Anonymizer | `local_bridge` | `MIT` | 基于标准库 ipaddress 的 IPv4/IPv6 日志隐私脱敏工具，支持前缀截断、带密钥子网一致 HMAC 伪匿名化、CIDR 聚 |
+| [`jq-path-query`](./jq-path-query/) | JSON 路径与 jq 查询引擎 / JQ Path Query Engine | `cloud_mcp` | `MIT` | 纯 Python JSON 路径与 jq-lite 查询引擎，支持点号/方括号路径、切片、通配符、递归下降、条件过滤、管道投影及不可变路 |
+| [`json-lines-stream`](./json-lines-stream/) | JSONL 流式处理与分析器 / JSON Lines Stream Processor | `local_bridge` | `MIT` | 流式风格 NDJSON/JSONL 处理工具，支持逐行容错解析、点号路径条件过滤、字段投影与扁平化、统一 Schema 推断、按键去重以 |
+| [`kalman-1d-filter`](./kalman-1d-filter/) | 一维卡尔曼与信号平滑工具 / 1D Kalman & Signal Smoothing Kit | `cloud_mcp` | `MIT` | 纯 Python 一维信号平滑与去噪工具包，支持离散卡尔曼滤波、Holt 双指数平滑、Hampel 异常毛刺消除以及 RMSE/MAE/ |
+| [`kalman-ekf-2d`](./kalman-ekf-2d/) | 二维卡尔曼目标跟踪器 / Kalman Tracker 2D | `cloud_mcp` | `MIT` | 纯 Python 二维恒速卡尔曼跟踪器：维护 4×4 状态协方差矩阵进行预测与量测更新，支持马氏距离野值门控、NIS 一致性检验、前向不 |
+| [`kmeans-dbscan-kit`](./kmeans-dbscan-kit/) | K-Means 与 DBSCAN 聚类工具 / K-Means & DBSCAN Kit | `cloud_mcp` | `MIT` | 纯 Python 聚类分析工具箱：支持可复现 k-means++ 聚类、DBSCAN 密度聚类与噪声点识别、轮廓系数（Silhouett |
+| [`knapsack-dp-solver`](./knapsack-dp-solver/) | 背包动态规划求解器 / Knapsack DP Solver | `cloud_mcp` | `MIT` | 纯 Python 组合动态规划求解器，支持 0/1 背包、有界与完全背包、子集和、零钱兑换及分数贪心背包，并完整还原所选物品方案。 |
+| [`levenshtein-diff-op`](./levenshtein-diff-op/) | 编辑脚本与序列对齐工具 / Edit Script & Sequence Alignment | `cloud_mcp` | `MIT` | 序列对齐与编辑脚本工具，支持 Wagner-Fischer 与 Damerau 编辑距离、完整增删改换位操作脚本回放、LCS 对齐、词级 |
+| [`lp-simplex-lite`](./lp-simplex-lite/) | 两阶段单纯形线性规划求解器 / Two-Phase Simplex LP Solver | `cloud_mcp` | `MIT` | 纯 Python 两阶段单纯形线性规划求解器，支持 <=/>=/= 约束下的最大化与最小化优化，输出最优解、松弛量、影子价格及不可行/无 |
+| [`lz77-deflate-lab`](./lz77-deflate-lab/) | LZ77 滑窗压缩实验工具 / LZ77 Deflate Lab | `cloud_mcp` | `MIT` | 纯 Python LZ77 滑动窗口压缩与解压实验工具：查看 (偏移, 长度, 下一字符) 三元组、匹配长度直方图、窗口大小压缩比对比及 |
+| [`markdown-link-lint`](./markdown-link-lint/) | Markdown 链接与目录审查器 / Markdown Link & TOC Linter | `local_bridge` | `MIT` | 离线 Markdown 标题锚点、链接与目录审查工具，支持 ATX/Setext 标题解析、内部锚点与相对链接校验、孤立引用检测、嵌套目 |
+| [`markov-chain-sim`](./markov-chain-sim/) | 马尔可夫链仿真分析器 / Markov Chain Sim | `cloud_mcp` | `MIT` | 纯 Python 离散时间马尔可夫链分析工具：校验行随机矩阵，计算 n 步转移分布、平稳分布、吸收态命中概率与期望步数，并支持可复现随机 |
+| [`markov-text-stats`](./markov-text-stats/) | 文本统计与可读性分析器 / Statistical Text Profiler | `cloud_mcp` | `MIT` | 文本统计画像分析器，支持 N-gram 词频分布、香农熵、齐普夫定律斜率、Flesch/ARI/Coleman-Liau 可读性评分、T |
+| [`matrix-linalg-kit`](./matrix-linalg-kit/) | 矩阵线性代数计算工具包 / Matrix Linear Algebra Kit | `cloud_mcp` | `MIT` | 纯 Python 稠密矩阵线性代数工具包，支持矩阵基础运算、列主元 LU 分解/求逆/行列式/条件数、Gram-Schmidt QR 分 |
+| [`matrix-svd-pca`](./matrix-svd-pca/) | 矩阵特征分解与 PCA 工具 / Matrix SVD & PCA | `cloud_mcp` | `MIT` | 纯 Python PCA 主成分分析与对称 Jacobi 特征分解工具箱：支持中心化/标准化、特征值与载荷计算、方差解释率碎石表、低维投 |
+| [`money-decimal-kit`](./money-decimal-kit/) | 高精度财务 Decimal 计算器 / Exact Decimal Money Kit | `cloud_mcp` | `MIT` | 基于 Decimal 的高精度财务计算工具包，支持 ISO-4217 货币舍入、最大余额法分账、多币种汇率换算、含税/未税 VAT 计算 |
+| [`monte-carlo-risk`](./monte-carlo-risk/) | 蒙特卡洛风险仿真引擎 / Monte Carlo Risk | `cloud_mcp` | `MIT` | 可复现种子驱动的蒙特卡洛风险仿真引擎：支持正态/对数正态/三角/PERT/泊松分布采样，计算 VaR/CVaR 尾部风险、分位扇形曲线、 |
+| [`ode-rk4-solver`](./ode-rk4-solver/) | RK4 常微分方程数值积分器 / RK4 Numerical ODE Integrator | `cloud_mcp` | `MIT` | 纯 Python 常微分方程数值积分器，实现 Euler、中点法与 RK4 求解经典耦合动力系统及线性矩阵 ODE，支持守恒漂移评估、平 |
+| [`ode-stiff-solver`](./ode-stiff-solver/) | 刚性常微分方程隐式求解器 / Stiff ODE Solver | `cloud_mcp` | `MIT` | 纯 Python 刚性线性 ODE 隐式求解器：实现后向欧拉、梯形法（Crank-Nicolson）与显式欧拉对比，并分析雅可比特征值、 |

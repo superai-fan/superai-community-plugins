@@ -1,0 +1,30 @@
+{
+  "id": "superai-kmeans-dbscan-kit",
+  "slug": "kmeans-dbscan-kit",
+  "name_en": "K-Means & DBSCAN Kit",
+  "name_zh": "K-Means 与 DBSCAN 聚类工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kmeans-plus-plus",
+    "dbscan",
+    "silhouette-score",
+    "davies-bouldin",
+    "clustering",
+    "聚类分析",
+    "轮廓系数",
+    "密度聚类"
+  ],
+  "summary_en": "Pure-Python clustering suite: seeded k-means++ with Lloyd iterations, density-based DBSCAN with noise detection, Silhouette and Davies-Bouldin cluster quality metrics, and elbow WCSS sweeps.",
+  "summary_zh": "纯 Python 聚类分析工具箱：支持可复现 k-means++ 聚类、DBSCAN 密度聚类与噪声点识别、轮廓系数（Silhouette）、Davies-Bouldin 指数及肘部法则 WCSS 评估。",
+  "homepage": "https://superai.fan/plugins/kmeans-dbscan-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/kmeans-dbscan-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-matrix-linalg-kit",
+  "slug": "matrix-linalg-kit",
+  "name_en": "Matrix Linear Algebra Kit",
+  "name_zh": "矩阵线性代数计算工具包",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "matrix",
+    "linear-algebra",
+    "lu-decomposition",
+    "qr",
+    "cosine-similarity",
+    "矩阵运算",
+    "线性方程组",
+    "特征值"
+  ],
+  "summary_en": "Pure-Python dense matrix linear algebra toolkit for basic ops, partial-pivot LU solve/inverse/determinant/condition number, Gram-Schmidt QR decomposition, power-iteration eigen, and cosine similarity.",
+  "summary_zh": "纯 Python 稠密矩阵线性代数工具包，支持矩阵基础运算、列主元 LU 分解/求逆/行列式/条件数、Gram-Schmidt QR 分解、幂迭代主特征值与向量余弦相似度。",
+  "homepage": "https://superai.fan/plugins/matrix-linalg-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/matrix-linalg-kit",
+  "zero_trust_verified": true
+}
