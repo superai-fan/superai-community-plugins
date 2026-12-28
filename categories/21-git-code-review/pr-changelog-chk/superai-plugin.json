@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-changelog-chk",
+  "slug": "pr-changelog-chk",
+  "name_en": "PR Conventional Title vs Changelog Gate",
+  "name_zh": "PR 规范标题与变更日志条目对齐门禁",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "changelog",
+    "conventional-title",
+    "pr-gate",
+    "release-hygiene",
+    "变更日志",
+    "规范标题",
+    "PR门禁",
+    "对齐校验"
+  ],
+  "summary_en": "Verifies PR Conventional Commit titles align with changelog labels and flags user-facing feat, fix, perf, or breaking PRs missing CHANGELOG entries unless exempted.",
+  "summary_zh": "校验 PR 约定式标题类型与变更日志标签是否一致，并拦截遗漏 CHANGELOG 条目的用户可见 feat/fix/perf/breaking 变更。",
+  "homepage": "https://superai.fan/plugins/pr-changelog-chk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-changelog-chk",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-multi-agent-sla",
+  "slug": "multi-agent-sla",
+  "name_en": "Swarm Concurrency, Fan-Out & Turn Budgeter",
+  "name_zh": "蜂群并发扇出与轮次预算模拟器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "swarm-budget",
+    "fanout-simulator",
+    "concurrency-sla",
+    "rework-loop",
+    "turn-budget",
+    "蜂群模拟",
+    "并发扇出",
+    "返工循环",
+    "轮次预算",
+    "时延估算"
+  ],
+  "summary_en": "Simulates coordinator-plus-N-worker swarm execution waves, queue bottlenecks, verifier rework loops, and total wall-clock and token budgets against SLA ceilings.",
+  "summary_zh": "模拟协调者加多工作节点蜂群的执行波次、并发队列瓶颈、校验返工循环以及总耗时与 Token 预算是否满足 SLA 上限。",
+  "homepage": "https://superai.fan/plugins/multi-agent-sla",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/multi-agent-sla",
+  "zero_trust_verified": true
+}

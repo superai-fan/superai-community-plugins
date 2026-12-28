@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-reviewer-fair",
+  "slug": "pr-reviewer-fair",
+  "name_en": "Code Review Load Equity & Bus-Factor QA",
+  "name_zh": "代码评审负载公平性与核心瓶颈审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "code-review",
+    "review-equity",
+    "gini-index",
+    "bus-factor",
+    "评审公平性",
+    "基尼系数",
+    "核心瓶颈",
+    "轮值建议"
+  ],
+  "summary_en": "Analyzes PR review history to compute reviewer Gini inequality, response-time spread, rubber-stamp ratios, and bus-factor concentration with actionable rotation plans.",
+  "summary_zh": "分析 PR 评审历史计算负载基尼系数、响应耗时分布、秒批橡皮章比例与核心瓶颈集中度，并输出评审轮值均衡建议。",
+  "homepage": "https://superai.fan/plugins/pr-reviewer-fair",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-reviewer-fair",
+  "zero_trust_verified": true
+}

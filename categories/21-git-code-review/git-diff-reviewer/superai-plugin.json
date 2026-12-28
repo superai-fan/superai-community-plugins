@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-diff-reviewer",
+  "slug": "git-diff-reviewer",
+  "name_en": "Git Diff Reviewer",
+  "name_zh": "Git Diff 自动评审器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git",
+    "diff",
+    "code-review",
+    "pr",
+    "lint",
+    "代码评审",
+    "差异分析",
+    "自动审查"
+  ],
+  "summary_en": "Offline unified Git diff parser and automated PR reviewer that flags risky patterns, missing docstrings or tests, large hunks, debug prints, and TODO markers with line-level comments.",
+  "summary_zh": "离线 Unified Git Diff 解析与自动 PR 评审工具，识别风险代码模式、缺失文档字符串/测试、过大代码段、调试输出与 TODO 标记并生成行级评审意见。",
+  "homepage": "https://superai.fan/plugins/git-diff-reviewer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-diff-reviewer",
+  "zero_trust_verified": true
+}

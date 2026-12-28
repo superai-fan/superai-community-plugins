@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-alias-qa",
+  "slug": "win-wsl-alias-qa",
+  "name_en": "Shell Alias Collision & Shadowing Auditor",
+  "name_zh": "终端别名冲突与内置命令遮蔽审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "shell-aliases",
+    "alias-collision",
+    "command-shadowing",
+    "wsl-interop",
+    "safety-audit",
+    "终端别名审计",
+    "命令遮蔽检测",
+    "循环别名",
+    "危险参数检查",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits declarative shell alias maps for circular alias loops, shadowed core utilities (ls, cd, git, grep), unsafe destructive flags, duplicate definitions, and DrvFs targets.",
+  "summary_zh": "审计声明式终端别名映射表中的循环别名、核心命令遮蔽（ls、cd、git、grep）、危险破坏性参数、重复定义与 DrvFs 目标路径。",
+  "homepage": "https://superai.fan/plugins/win-wsl-alias-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-alias-qa",
+  "zero_trust_verified": true
+}

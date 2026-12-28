@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-perf-qa",
+  "slug": "win-wsl-perf-qa",
+  "name_en": "Cross-OS Build & Watcher Bottleneck Audit",
+  "name_zh": "跨系统构建与文件监听瓶颈诊断器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "performance",
+    "file-watcher",
+    "build-bottleneck",
+    "inotify",
+    "构建性能",
+    "文件监听",
+    "瓶颈诊断",
+    "跨系统优化"
+  ],
+  "summary_en": "Analyzes build and watcher path manifests offline to flag /mnt high-churn directories, estimate inotify watch exhaustion, model speedup gains, and suggest watcher ignores.",
+  "summary_zh": "离线分析构建与文件监听清单，识别 /mnt 高频变更目录、评估 inotify 监听耗尽风险、测算迁往原生 Linux FS 的加速收益并推荐忽略规则。",
+  "homepage": "https://superai.fan/plugins/win-wsl-perf-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-perf-qa",
+  "zero_trust_verified": true
+}

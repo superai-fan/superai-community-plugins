@@ -1,0 +1,32 @@
+{
+  "id": "superai-input-mask-format",
+  "slug": "input-mask-format",
+  "name_en": "Localized Input Mask & Validation Pattern Lab",
+  "name_zh": "本地化输入掩码与格式校验模式工坊",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "input-mask",
+    "form-formatting",
+    "validation-regex",
+    "localization",
+    "currency-format",
+    "accessibility",
+    "输入掩码",
+    "格式校验",
+    "本地化货币",
+    "表单提示"
+  ],
+  "summary_en": "Compile declarative input masks into regexes, inputmode hints, and bilingual accessibility copy; format and validate dates, postal codes, license keys, and localized currencies.",
+  "summary_zh": "将声明式输入掩码编译为正则、inputmode 与双语无障碍提示文案，支持日期、邮编、授权密钥等格式化校验以及多币种本地化金额排版。",
+  "homepage": "https://superai.fan/plugins/input-mask-format",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/input-mask-format",
+  "zero_trust_verified": true
+}

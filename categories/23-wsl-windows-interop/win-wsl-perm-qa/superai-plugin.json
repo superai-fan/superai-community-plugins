@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-perm-qa",
+  "slug": "win-wsl-perm-qa",
+  "name_en": "Cross-OS File Mode & DrvFs Metadata Auditor",
+  "name_zh": "跨系统文件权限位与 DrvFs 元数据审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "file-permissions",
+    "drvfs-metadata",
+    "wsl-conf",
+    "umask-audit",
+    "wsl-interop",
+    "文件权限审计",
+    "DrvFs元数据",
+    "权限位检查",
+    "掩码计算",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits octal file and directory permission manifests alongside WSL automount options (metadata, umask, fmask, dmask) to catch world-writable 0777 defaults, missing exec bits, and DrvFs mode drift.",
+  "summary_zh": "审计八进制文件与目录权限清单及 WSL 自动挂载参数（metadata、umask、fmask、dmask），识别 0777 过宽默认权限、缺失执行位与 DrvFs 权限漂移。",
+  "homepage": "https://superai.fan/plugins/win-wsl-perm-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-perm-qa",
+  "zero_trust_verified": true
+}

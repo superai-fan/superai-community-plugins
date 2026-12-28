@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-release-cad",
+  "slug": "git-release-cad",
+  "name_en": "Release Frequency, Lead-Time & DORA KPI",
+  "name_zh": "发版频率交付前置时间 DORA 指标引擎",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dora-metrics",
+    "release-cadence",
+    "lead-time",
+    "mttr",
+    "发版频率",
+    "交付周期",
+    "变更失败率",
+    "工程效能"
+  ],
+  "summary_en": "Computes DORA software delivery KPIs (deployment frequency, p50/p90 lead time, change failure rate, and MTTR) from release and incident records with performance tier grading.",
+  "summary_zh": "基于发版与故障记录计算 DORA 四大核心效能指标（部署频率、p50/p90 交付前置时间、变更失败率、MTTR）并输出精英/高/中/低效能评级。",
+  "homepage": "https://superai.fan/plugins/git-release-cad",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-release-cad",
+  "zero_trust_verified": true
+}

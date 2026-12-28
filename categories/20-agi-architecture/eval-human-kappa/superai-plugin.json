@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-human-kappa",
+  "slug": "eval-human-kappa",
+  "name_en": "Multi-Annotator Agreement & Golden-Set QA",
+  "name_zh": "多标注员一致性与金标准集质量审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "inter-annotator",
+    "cohens-kappa",
+    "fleiss-kappa",
+    "golden-dataset",
+    "confusion-matrix",
+    "标注一致性",
+    "金标准集",
+    "混淆矩阵",
+    "分歧分流",
+    "评测基准"
+  ],
+  "summary_en": "Audit multi-annotator labeling quality with pairwise Cohen's kappa, Fleiss' kappa, percent agreement, confusion matrices, and disagreement triage lists.",
+  "summary_zh": "计算多标注员成对 Cohen Kappa、Fleiss Kappa、一致率、混淆矩阵与分歧样本分流清单，保障金标准集质量。",
+  "homepage": "https://superai.fan/plugins/eval-human-kappa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-human-kappa",
+  "zero_trust_verified": true
+}

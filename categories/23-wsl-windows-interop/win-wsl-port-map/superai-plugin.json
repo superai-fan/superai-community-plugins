@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-port-map",
+  "slug": "win-wsl-port-map",
+  "name_en": "Multi-Project Port Allocation & Env Spec",
+  "name_zh": "多项目端口分配表与服务发现映射器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "port-allocation",
+    "wsl-interop",
+    "service-discovery",
+    "local loopback-map",
+    "conflict-audit",
+    "端口分配表",
+    "服务发现映射",
+    "多项目端口",
+    "冲突检测",
+    "WSL互操作"
+  ],
+  "summary_en": "Allocates deterministic non-overlapping port ranges across multi-project WSL distros and exports clean local loopback service-discovery maps and configuration snippets without collisions.",
+  "summary_zh": "为多项目与多 WSL 发行版分配确定性、无重叠的端口区间，检测端口冲突并导出整洁的 本地回环 服务发现映射表与配置片段。",
+  "homepage": "https://superai.fan/plugins/win-wsl-port-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-port-map",
+  "zero_trust_verified": true
+}

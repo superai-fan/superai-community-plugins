@@ -1,0 +1,32 @@
+{
+  "id": "superai-html-clean-print",
+  "slug": "html-clean-print",
+  "name_en": "Article HTML to Clean Print-Reader View",
+  "name_zh": "网页正文 HTML 转清爽阅读打印版编译器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "reader-mode",
+    "print-css",
+    "html-sanitizer",
+    "zero-cdn",
+    "article-extractor",
+    "html-parser",
+    "清爽阅读模式",
+    "打印排版",
+    "正文提取",
+    "HTML清洗"
+  ],
+  "summary_en": "Sanitizes messy article HTML with pure stdlib html.parser, stripping scripts, navs, asides, ads, and inline styles, and wraps content into clean zero-CDN print-ready reader HTML.",
+  "summary_zh": "使用纯标准库 html.parser 清洗冗杂网页 HTML，剔除脚本、导航、侧栏与内联样式干扰，封装为零外部 CDN 的清爽阅读与打印版 HTML/CSS。",
+  "homepage": "https://superai.fan/plugins/html-clean-print",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/html-clean-print",
+  "zero_trust_verified": true
+}

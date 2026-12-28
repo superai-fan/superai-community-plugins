@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-rubric-calib",
+  "slug": "eval-rubric-calib",
+  "name_en": "LLM-as-a-Judge Rubric & Bias Calibrator",
+  "name_zh": "大模型裁判量表与偏置校准分析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "llm-judge",
+    "position-bias",
+    "verbosity-bias",
+    "score-calibration",
+    "golden-labels",
+    "裁判校准",
+    "位置偏置",
+    "长度偏置",
+    "人机对齐",
+    "量表诊断"
+  ],
+  "summary_en": "Measures LLM-as-a-Judge position bias (A/B swap consistency), verbosity bias correlation, score drift, and calibration error against human golden labels.",
+  "summary_zh": "量化大模型裁判（LLM-as-a-Judge）的位置偏置（A/B 交换一致性）、长度偏置相关性、分数漂移以及与人类金标准的一致性与校准误差。",
+  "homepage": "https://superai.fan/plugins/eval-rubric-calib",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-rubric-calib",
+  "zero_trust_verified": true
+}

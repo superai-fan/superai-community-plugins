@@ -1,0 +1,32 @@
+{
+  "id": "superai-html-outline-toc",
+  "slug": "html-outline-toc",
+  "name_en": "HTML Heading Tree & Skip-Link Injector",
+  "name_zh": "HTML 标题大纲提取与跳过导航注入器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-outline",
+    "heading-hierarchy",
+    "toc-generator",
+    "skip-link",
+    "wcag-1.3.1",
+    "html-parser",
+    "标题大纲提取",
+    "目录导航生成",
+    "跳过导航注入",
+    "层级跳级检测"
+  ],
+  "summary_en": "Extracts nested heading outlines from HTML with stdlib html.parser, flags skipped levels and missing H1 tags, generates accessible nav TOC markup, and injects skip-to-main anchors.",
+  "summary_zh": "使用标准库 html.parser 提取 HTML 嵌套标题大纲，检测跳级与缺失 H1 问题，自动生成无障碍目录导航（nav TOC）并注入跳过导航主内容锚点。",
+  "homepage": "https://superai.fan/plugins/html-outline-toc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/html-outline-toc",
+  "zero_trust_verified": true
+}

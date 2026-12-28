@@ -1,0 +1,32 @@
+{
+  "id": "superai-json-repair-guard",
+  "slug": "json-repair-guard",
+  "name_en": "Malformed LLM JSON Repair & Validator",
+  "name_zh": "大模型残缺 JSON 修复与契约校验器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-repair",
+    "structured-output",
+    "schema-coercion",
+    "llm-guardrail",
+    "audit-log",
+    "JSON修复",
+    "结构化输出",
+    "契约校验",
+    "类型强转",
+    "修复日志"
+  ],
+  "summary_en": "Deterministically repairs malformed LLM JSON outputs (markdown fences, prose wrappers, trailing commas, single quotes, unquoted keys, truncation) with schema coercion and audit logs.",
+  "summary_zh": "确定性修复大模型输出中的残缺 JSON（代码块围栏、冗余前缀、尾随逗号、单引号、未加引号键名与截断括号），并提供 Schema 类型强转与修复审计日志。",
+  "homepage": "https://superai.fan/plugins/json-repair-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/json-repair-guard",
+  "zero_trust_verified": true
+}

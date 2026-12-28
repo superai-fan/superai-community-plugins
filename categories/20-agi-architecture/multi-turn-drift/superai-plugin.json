@@ -1,0 +1,32 @@
+{
+  "id": "superai-multi-turn-drift",
+  "slug": "multi-turn-drift",
+  "name_en": "Multi-Turn Persona & Constraint Drift QA",
+  "name_zh": "多轮对话人设与约束遵循漂移审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multi-turn-qa",
+    "persona-drift",
+    "constraint-check",
+    "adherence-score",
+    "conversation-audit",
+    "多轮对话",
+    "人设漂移",
+    "约束遵循",
+    "衰减曲线",
+    "对话质检"
+  ],
+  "summary_en": "Audits multi-turn chat transcripts against explicit system constraints (language, format, tone, forbidden phrases, length), scoring turn-by-turn adherence and detecting drift onset.",
+  "summary_zh": "对照系统约束（语言、格式、语气、禁用词与长度）审计多轮对话记录，逐轮计算遵循率并定位约束漂移起始轮次。",
+  "homepage": "https://superai.fan/plugins/multi-turn-drift",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/multi-turn-drift",
+  "zero_trust_verified": true
+}

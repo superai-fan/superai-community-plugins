@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-compress-qa",
+  "slug": "prompt-compress-qa",
+  "name_en": "Prompt Compression Fidelity & Info-Loss QA",
+  "name_zh": "提示词压缩保真度与信息损失质检器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-compression",
+    "fidelity-check",
+    "info-loss",
+    "negation-guard",
+    "constraint-parity",
+    "提示词压缩",
+    "保真度质检",
+    "信息损失",
+    "否定词核验",
+    "精简审计"
+  ],
+  "summary_en": "Compares original and compressed prompts to verify preservation of constraints, numbers, negation words, template variables, JSON keys, and format rules with a compression fidelity score.",
+  "summary_zh": "对比原始与压缩后的提示词，核验约束词、数值、否定词、模板变量、JSON 键名与格式规则是否完整保留，并输出压缩率与保真度评分。",
+  "homepage": "https://superai.fan/plugins/prompt-compress-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-compress-qa",
+  "zero_trust_verified": true
+}

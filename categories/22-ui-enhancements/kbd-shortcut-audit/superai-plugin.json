@@ -1,0 +1,32 @@
+{
+  "id": "superai-kbd-shortcut-audit",
+  "slug": "kbd-shortcut-audit",
+  "name_en": "Keyboard Shortcut & Chord Conflict Auditor",
+  "name_zh": "键盘快捷键与组合键冲突审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "keyboard-shortcuts",
+    "keybinding-audit",
+    "chord-conflicts",
+    "cross-platform",
+    "cheatsheet-export",
+    "ui-ux",
+    "快捷键审计",
+    "组合键冲突",
+    "跨平台映射",
+    "速查表导出"
+  ],
+  "summary_en": "Normalize cross-OS keyboard shortcuts and multi-step chords, detect exact, prefix, OS, and browser conflicts, translate Mac and Win/Linux bindings, and export Markdown/HTML cheat sheets.",
+  "summary_zh": "规范化跨操作系统快捷键与多段组合键，检测精确冲突、前缀遮蔽、系统与浏览器保留键冲突，支持 Mac 与 Win/Linux 互转及 Markdown/HTML 速查表导出。",
+  "homepage": "https://superai.fan/plugins/kbd-shortcut-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/kbd-shortcut-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-git-cfg",
+  "slug": "win-wsl-git-cfg",
+  "name_en": "Cross-OS Git Config Portability Auditor",
+  "name_zh": "跨系统 Git 全局配置一致性与性能审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-config",
+    "wsl-interop",
+    "line-endings",
+    "cross-os-performance",
+    "ini-audit",
+    "Git配置审计",
+    "跨系统一致性",
+    "换行符配置",
+    "WSL性能调优",
+    "Git互操作"
+  ],
+  "summary_en": "Audits declarative INI gitconfig snapshots across Windows and WSL environments for autocrlf, filemode, symlinks, longpaths, fscache, untrackedCache, and credential helper harmony.",
+  "summary_zh": "审计 Windows 与 WSL 环境下的声明式 INI gitconfig 快照，检查 autocrlf、filemode、symlinks、longpaths、fscache 与 untrackedCache 等跨系统一致性与性能配置。",
+  "homepage": "https://superai.fan/plugins/win-wsl-git-cfg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-git-cfg",
+  "zero_trust_verified": true
+}

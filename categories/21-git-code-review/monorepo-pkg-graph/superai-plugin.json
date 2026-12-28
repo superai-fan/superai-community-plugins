@@ -1,0 +1,32 @@
+{
+  "id": "superai-monorepo-pkg-graph",
+  "slug": "monorepo-pkg-graph",
+  "name_en": "Workspace Package Dependency & Build Orderer",
+  "name_zh": "Monorepo 子包依赖图与拓扑构建器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "monorepo",
+    "workspace-graph",
+    "topological-sort",
+    "version-skew",
+    "build-order",
+    "多包仓库",
+    "拓扑构建",
+    "版本偏移",
+    "下游影响",
+    "依赖图"
+  ],
+  "summary_en": "Build topological parallel build and test waves from monorepo workspace manifests, detect dependency version skew, and trace impacted downstream packages.",
+  "summary_zh": "基于 Monorepo 工作区清单生成可并行的拓扑构建与测试层级，检测依赖版本偏移并追踪受影响的下游子包。",
+  "homepage": "https://superai.fan/plugins/monorepo-pkg-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/monorepo-pkg-graph",
+  "zero_trust_verified": true
+}

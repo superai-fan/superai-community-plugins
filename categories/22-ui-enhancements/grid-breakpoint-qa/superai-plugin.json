@@ -1,0 +1,32 @@
+{
+  "id": "superai-grid-breakpoint-qa",
+  "slug": "grid-breakpoint-qa",
+  "name_en": "Responsive Layout Overflow & Reflow QA",
+  "name_zh": "响应式断点溢出与 320px 重排审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "responsive",
+    "breakpoint",
+    "reflow",
+    "wcag-1.4.10",
+    "css-overflow",
+    "grid-qa",
+    "响应式布局",
+    "断点审计",
+    "320px重排",
+    "横向溢出检测"
+  ],
+  "summary_en": "Checks declarative CSS and component width specs across 320px to 1920px viewports for horizontal-scroll overflow risks, fixed-width traps, and WCAG 1.4.10 Reflow compliance with zero-CDN SVG diagnostics.",
+  "summary_zh": "检测声明式 CSS 与组件宽度规格在 320px 至 1920px 视口下的横向滚动溢出风险、固定宽度陷阱及 WCAG 1.4.10 重排合规性，并输出零外部 CDN 的 SVG 诊断报告。",
+  "homepage": "https://superai.fan/plugins/grid-breakpoint-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/grid-breakpoint-qa",
+  "zero_trust_verified": true
+}

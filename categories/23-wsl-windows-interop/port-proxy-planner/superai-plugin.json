@@ -1,0 +1,32 @@
+{
+  "id": "superai-port-proxy-planner",
+  "slug": "port-proxy-planner",
+  "name_en": "WSL-Host Port Forwarding & Conflict Planner",
+  "name_zh": "WSL 与宿主机端口映射规划器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "port-forwarding",
+    "port-conflict",
+    "dual-stack",
+    "firewall",
+    "networking",
+    "端口映射",
+    "冲突检测",
+    "防火墙规则",
+    "双栈规划"
+  ],
+  "summary_en": "Audits multi-distro WSL-to-host port mappings for collisions, privileged ports, dual-stack mismatches, and firewall exposure, and emits declarative JSON forwarding plans.",
+  "summary_zh": "审计多发行版 WSL 与宿主机之间的端口映射冲突、特权端口、双栈不一致与防火墙暴露风险，并输出声明式 JSON 转发规划。",
+  "homepage": "https://superai.fan/plugins/port-proxy-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/port-proxy-planner",
+  "zero_trust_verified": true
+}

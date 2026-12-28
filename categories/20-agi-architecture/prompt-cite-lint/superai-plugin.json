@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-cite-lint",
+  "slug": "prompt-cite-lint",
+  "name_en": "Prompt Citation & Abstention Policy Linter",
+  "name_zh": "提示词引用格式与拒答策略审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "citation-policy",
+    "abstention-qa",
+    "rag-prompt",
+    "grounding-rules",
+    "hallucination-guard",
+    "引用格式",
+    "拒答策略",
+    "溯源规则",
+    "防幻觉",
+    "提示词审计"
+  ],
+  "summary_en": "Audit RAG prompts for explicit citation format specs, source-attribution mandates, abstention fallback clauses, and conflicting no-guess instructions.",
+  "summary_zh": "审计 RAG 提示词中的引用格式规范、强制溯源要求、不确定拒答兜底条款以及与防幻觉规则冲突的指令。",
+  "homepage": "https://superai.fan/plugins/prompt-cite-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-cite-lint",
+  "zero_trust_verified": true
+}

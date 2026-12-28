@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-pairwise-elo",
+  "slug": "eval-pairwise-elo",
+  "name_en": "Pairwise Arena Elo & Bradley-Terry Lab",
+  "name_zh": "模型两两对战 Elo 与 Bradley-Terry 排位器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "elo-rating",
+    "bradley-terry",
+    "pairwise-arena",
+    "llm-leaderboard",
+    "bootstrap-ci",
+    "Elo排位",
+    "成对比较",
+    "胜率拟合",
+    "冷门检测",
+    "评测榜单"
+  ],
+  "summary_en": "Rank models from pairwise arena match logs using online Elo updates, iterative Bradley-Terry MLE, bootstrap rank intervals, and upset detection.",
+  "summary_zh": "基于两两对战日志运行在线 Elo、迭代 Bradley-Terry 极大似然拟合、自助法置信区间与爆冷对局检测。",
+  "homepage": "https://superai.fan/plugins/eval-pairwise-elo",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-pairwise-elo",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-hook-composer",
+  "slug": "git-hook-composer",
+  "name_en": "Declarative Git Hook Pipeline Composer",
+  "name_zh": "声明式 Git Hook 流水线编排器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-hooks",
+    "pre-commit",
+    "hook-pipeline",
+    "ci-hygiene",
+    "glob-scoping",
+    "Git钩子",
+    "提交前检查",
+    "流水线编排",
+    "绕过审计",
+    "安全门禁"
+  ],
+  "summary_en": "Compile declarative hook specs into safe POSIX Git hook scripts and pre-commit YAML configs with stage timing estimates, glob scoping, and bypass auditing.",
+  "summary_zh": "将声明式钩子配置编译为安全的 POSIX Git Hook 脚本与 pre-commit 矩阵配置，提供阶段耗时估算、文件范围过滤与绕过风险审计。",
+  "homepage": "https://superai.fan/plugins/git-hook-composer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-hook-composer",
+  "zero_trust_verified": true
+}

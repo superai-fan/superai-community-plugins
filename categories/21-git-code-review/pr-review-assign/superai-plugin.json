@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-review-assign",
+  "slug": "pr-review-assign",
+  "name_en": "Workload & Expertise Reviewer Assigner",
+  "name_zh": "负载与专长感知 PR 评审自动指派器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "reviewer-assign",
+    "pr-routing",
+    "load-balancing",
+    "code-review",
+    "评审指派",
+    "负载均衡",
+    "专长匹配",
+    "休假规避"
+  ],
+  "summary_en": "Assigns PR reviewers by balancing expertise match, active queue load, OOO availability, capacity caps, and optional cross-team shadow reviewer pairing with full audit trails.",
+  "summary_zh": "综合模块专长匹配度、当前待审队列负载、休假状态与容量上限自动指派 PR 评审人，并支持跨组见习评审配对与决策依据输出。",
+  "homepage": "https://superai.fan/plugins/pr-review-assign",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-review-assign",
+  "zero_trust_verified": true
+}

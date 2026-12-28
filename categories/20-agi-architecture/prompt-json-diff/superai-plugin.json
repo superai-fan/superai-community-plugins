@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-json-diff",
+  "slug": "prompt-json-diff",
+  "name_en": "Structured Output Schema Evolution QA",
+  "name_zh": "大模型结构化输出 Schema 演进兼容审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "schema-evolution",
+    "breaking-change",
+    "json-diff",
+    "parser-compat",
+    "semver-advice",
+    "Schema演进",
+    "破坏性变更",
+    "结构化输出",
+    "解析兼容",
+    "版本建议"
+  ],
+  "summary_en": "Compare two structured-output JSON Schemas to classify breaking vs non-breaking changes, prompt-complexity deltas, SemVer bump advice, and consumer migration steps.",
+  "summary_zh": "对比新旧两版结构化输出 JSON Schema，识别破坏性与非破坏性变更、提示词复杂度增量、SemVer 升级建议及消费方迁移清单。",
+  "homepage": "https://superai.fan/plugins/prompt-json-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-json-diff",
+  "zero_trust_verified": true
+}

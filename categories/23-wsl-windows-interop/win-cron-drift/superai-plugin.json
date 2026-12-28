@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-cron-drift",
+  "slug": "win-cron-drift",
+  "name_en": "Clock Skew, Timezone & DST Sync Auditor",
+  "name_zh": "跨系统时钟漂移与时区一致审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "clock-drift",
+    "timezone",
+    "dst",
+    "tls-window",
+    "时钟漂移",
+    "时区同步",
+    "夏令时",
+    "时间戳审计"
+  ],
+  "summary_en": "Compares host and WSL UTC, timezone offset, and monotonic timestamp snapshots offline to diagnose clock drift, DST mismatches, and token/TLS validity-window risks.",
+  "summary_zh": "离线对比宿主机与 WSL 的 UTC、时区偏移与单调时钟快照，诊断时钟漂移、夏令时不一致及令牌或 TLS 有效期窗口风险。",
+  "homepage": "https://superai.fan/plugins/win-cron-drift",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-cron-drift",
+  "zero_trust_verified": true
+}

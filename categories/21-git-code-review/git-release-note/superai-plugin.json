@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-release-note",
+  "slug": "git-release-note",
+  "name_en": "PR-Metadata to Categorized Release Notes",
+  "name_zh": "PR 元数据自动归类与发版说明生成器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-notes",
+    "changelog",
+    "pr-metadata",
+    "contributors",
+    "发版说明",
+    "变更日志",
+    "贡献者鸣谢",
+    "标签归类"
+  ],
+  "summary_en": "Groups merged PR metadata by label or Conventional Commit prefix into bilingual categorized release notes with breaking-change highlights and contributor credits.",
+  "summary_zh": "基于 PR 标签或约定式标题前缀自动归类已合入 PR，生成带破坏性变更提醒、亮点徽章与贡献者鸣谢的双语发版说明。",
+  "homepage": "https://superai.fan/plugins/git-release-note",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-release-note",
+  "zero_trust_verified": true
+}

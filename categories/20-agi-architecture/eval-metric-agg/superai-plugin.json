@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-metric-agg",
+  "slug": "eval-metric-agg",
+  "name_en": "Multi-Benchmark Weighted Leaderboard Eng",
+  "name_zh": "多基准加权榜单与归一化聚合引擎",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "leaderboard-agg",
+    "benchmark-fusion",
+    "zscore-normalize",
+    "borda-rank",
+    "bootstrap-ci",
+    "榜单聚合",
+    "多基准归一化",
+    "加权评分",
+    "排名融合",
+    "评测引擎"
+  ],
+  "summary_en": "Aggregate heterogeneous model benchmarks (accuracy, F1, pass@1, Elo, latency) with min-max, z-score, or rank normalization, weights, and bootstrap CIs.",
+  "summary_zh": "通过 Min-Max、Z-Score 或排名归一化聚合准确率、F1、pass@1、Elo 与延迟等异构评测基准，生成加权榜单与自助法置信区间。",
+  "homepage": "https://superai.fan/plugins/eval-metric-agg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-metric-agg",
+  "zero_trust_verified": true
+}

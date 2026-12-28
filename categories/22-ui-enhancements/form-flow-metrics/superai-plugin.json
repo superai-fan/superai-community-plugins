@@ -1,0 +1,32 @@
+{
+  "id": "superai-form-flow-metrics",
+  "slug": "form-flow-metrics",
+  "name_en": "Form Friction, Field Count & Abandonment Auditor",
+  "name_zh": "表单摩擦力字段负荷与流失风险审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "form-ux",
+    "friction-score",
+    "abandonment-risk",
+    "conversion-optimization",
+    "input-types",
+    "cognitive-load",
+    "表单摩擦力",
+    "流失风险",
+    "字段负荷",
+    "转化率优化"
+  ],
+  "summary_en": "Score form schemas on cognitive load, required ratio, and estimated completion time; flag abandonment risks, suggest semantic input upgrades, and compare form variants.",
+  "summary_zh": "评估表单 Schema 的认知负荷、必填比例、完成耗时与流失风险，自动推荐更佳语义输入控件、分组策略并对比优化前后方案差异。",
+  "homepage": "https://superai.fan/plugins/form-flow-metrics",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/form-flow-metrics",
+  "zero_trust_verified": true
+}

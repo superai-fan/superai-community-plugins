@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-line-bom-fix",
+  "slug": "win-line-bom-fix",
+  "name_en": "UTF-8 BOM, CRLF & Trailing-Space Doctor",
+  "name_zh": "UTF-8 BOM 换行符与行尾空白体检修复器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "utf8-bom",
+    "line-endings",
+    "crlf-lf",
+    "trailing-space",
+    "wsl-interop",
+    "BOM检测修复",
+    "换行符规范化",
+    "行尾空白清理",
+    "文本卫生检查",
+    "WSL互操作"
+  ],
+  "summary_en": "Inspects and normalizes text buffers for UTF-8 BOM headers, mixed CRLF/LF/CR line endings, trailing whitespace, tab-indent anomalies, and missing final newlines with exact diff stats.",
+  "summary_zh": "检测并规范化文本中的 UTF-8 BOM 头、混用 CRLF/LF/CR 换行符、行尾空白、制表符缩进与缺失末尾换行，并输出精确的变更统计。",
+  "homepage": "https://superai.fan/plugins/win-line-bom-fix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-line-bom-fix",
+  "zero_trust_verified": true
+}

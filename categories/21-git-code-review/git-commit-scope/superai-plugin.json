@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-commit-scope",
+  "slug": "git-commit-scope",
+  "name_en": "Monorepo Commit Scope & Module Taxonomy",
+  "name_zh": "单仓提交 Scope 规范与模块归类审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "conventional-commits",
+    "commit-scope",
+    "monorepo",
+    "taxonomy",
+    "提交规范",
+    "单仓作用域",
+    "模块归类",
+    "拼写纠偏"
+  ],
+  "summary_en": "Validates Conventional Commit scopes against active monorepo package directories, catches typos with close-match suggestions, flags retired scopes, and summarizes module churn.",
+  "summary_zh": "对照单仓活跃子包目录校验约定式提交 Scope，自动给出拼写纠偏建议、标记已废弃 Scope 并统计各模块提交分布与未标注比例。",
+  "homepage": "https://superai.fan/plugins/git-commit-scope",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-commit-scope",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-monorepo-own",
+  "slug": "git-monorepo-own",
+  "name_en": "Directory-Level Ownership & SLA Matrix",
+  "name_zh": "多目录代码归属与响应 SLA 矩阵器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "monorepo",
+    "ownership",
+    "sla-matrix",
+    "escalation",
+    "orphan-dirs",
+    "代码归属",
+    "多目录矩阵",
+    "响应SLA",
+    "升级路径",
+    "孤儿目录"
+  ],
+  "summary_en": "Map monorepo directories to team owners, review SLAs, and backup escalation paths, flagging orphaned, overloaded, or missing-backup directories.",
+  "summary_zh": "将 Monorepo 多目录映射到负责团队、评审 SLA 与备用升级人，标记无主孤儿目录、过载团队与缺失备援路径。",
+  "homepage": "https://superai.fan/plugins/git-monorepo-own",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-monorepo-own",
+  "zero_trust_verified": true
+}

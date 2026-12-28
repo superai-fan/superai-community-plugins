@@ -1,0 +1,30 @@
+{
+  "id": "superai-quick-app-launcher",
+  "slug": "quick-app-launcher",
+  "name_en": "Quick App Launcher",
+  "name_zh": "跨系统应用快捷启动清单器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "launcher",
+    "shortcuts",
+    "allowlist",
+    "fuzzy-search",
+    "wsl",
+    "windows",
+    "快捷启动",
+    "安全清单"
+  ],
+  "summary_en": "Allowlist-only workspace and app shortcut catalog manager that validates URIs and app aliases, blocks unsafe shells, builds safe launcher manifests, and indexes fuzzy search.",
+  "summary_zh": "基于白名单的跨系统工作区与应用快捷方式管理器，校验 URI 与应用别名并拦截危险命令，生成安全启动清单与模糊搜索索引。",
+  "homepage": "https://superai.fan/plugins/quick-app-launcher",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/quick-app-launcher",
+  "zero_trust_verified": true
+}

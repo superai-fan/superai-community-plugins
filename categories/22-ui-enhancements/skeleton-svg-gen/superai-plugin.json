@@ -1,0 +1,32 @@
+{
+  "id": "superai-skeleton-svg-gen",
+  "slug": "skeleton-svg-gen",
+  "name_en": "Zero-JS Animated SVG Skeleton Loader Forge",
+  "name_zh": "零脚本 SVG 骨架屏占位符工坊",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "skeleton-loader",
+    "svg-animation",
+    "zero-js",
+    "reduced-motion",
+    "loading-ui",
+    "css-shimmer",
+    "骨架屏",
+    "占位符动画",
+    "零脚本SVG",
+    "加载动效"
+  ],
+  "summary_en": "Forge zero-JS animated SVG shimmer skeleton loaders for card, table, feed, profile, and article layouts honoring prefers-reduced-motion with copy-ready CSS.",
+  "summary_zh": "生成零 JavaScript 的 SVG 流光骨架屏占位符（卡片、表格、信息流、个人主页与文章），默认兼容 prefers-reduced-motion 并输出即贴即用 CSS。",
+  "homepage": "https://superai.fan/plugins/skeleton-svg-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/skeleton-svg-gen",
+  "zero_trust_verified": true
+}

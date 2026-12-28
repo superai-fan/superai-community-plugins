@@ -1,0 +1,32 @@
+{
+  "id": "superai-memory-decay-sim",
+  "slug": "memory-decay-sim",
+  "name_en": "Cognitive Memory Consolidation & Decay Engine",
+  "name_zh": "认知记忆衰减与巩固引擎",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory-decay",
+    "ebbinghaus",
+    "sm2-scheduler",
+    "bm25-retrieval",
+    "memory-consolidation",
+    "记忆衰减",
+    "间隔重复",
+    "记忆巩固",
+    "预算裁剪",
+    "混合检索"
+  ],
+  "summary_en": "Simulates cognitive memory using Ebbinghaus forgetting curves and SM-2 spaced repetition, hybrid BM25/TF-IDF retrieval, episodic-to-semantic consolidation, and token-budget pruning.",
+  "summary_zh": "实现艾宾浩斯遗忘曲线与 SM-2 间隔重复调度、BM25/TF-IDF 混合检索评分、情景到语义记忆巩固以及上下文 Token 预算裁剪。",
+  "homepage": "https://superai.fan/plugins/memory-decay-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/memory-decay-sim",
+  "zero_trust_verified": true
+}

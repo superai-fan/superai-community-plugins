@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/21-git-code-review/`).
 
 - **Official Category ID**: `git-code-review`
-- **Live Plugins in This Batch**: `30` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `65` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (30)
+## Included Plugins (65)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -40,3 +40,38 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`env-example-sync`](./env-example-sync/) | 代码配置键与环境变量模板对齐质检器 / Code Config Keys vs Env-Template Sync QA | `cloud_mcp` | `MIT` | 扫描 Python 与 JS/TS 源码中的环境变量读取键，与 env.example 模板对齐比对，检出缺失、冗余或缺少说明的配置项。 |
 | [`git-author-stats`](./git-author-stats/) | 仓库贡献者时区协作图与评审配对统计 / Bus-Factor, Timezone & Review-Pair Graph | `cloud_mcp` | `MIT` | 分析提交与评审元数据计算模块巴士因子、贡献者 UTC 时区重叠窗口、评审配对图谱及导师带教/轮换建议。 |
 | [`git-bisect-score`](./git-bisect-score/) | 多信号故障提交嫌疑排序与排查助手 / Multi-Signal Failure Commit Suspect Rank | `cloud_mcp` | `MIT` | 融合堆栈命中、失败测试关联、改动体量、缺测试信号与高危模块权重对候选回归提交打分排序，并推荐最优二分排查枢轴提交。 |
+| [`git-blame-hotfix`](./git-blame-hotfix/) | 故障堆栈归因与热修复路由引擎 / Incident-to-Commit Ownership & Hotfix Router | `cloud_mcp` | `MIT` | 将线上故障堆栈与 blame 行区间映射到近期提交与作者，排序热修复责任候选人并评估提交回滚安全性。 |
+| [`git-branch-clean`](./git-branch-clean/) | 陈旧与已合入分支清理策略审计器 / Stale, Merged & Orphan Branch Cleanup QA | `cloud_mcp` | `MIT` | 基于分支年龄、合入状态、开放 PR 与保护规则审计分支元数据，自动分类安全可删/需保留/受保护分支并生成分阶段清理计划与 Markdow |
+| [`git-cherry-track`](./git-cherry-track/) | 发版分支回溯补丁与 Cherry-Pick 追踪器 / Release-Branch Backport & Cherry-Pick QA | `cloud_mcp` | `MIT` | 通过 patch_id 或标题归一化在 main 与 release 发版分支间追踪热修复与回溯补丁，自动识别漏回溯提交与补丁内容分叉。 |
+| [`git-commit-graph`](./git-commit-graph/) | 提交拓扑 DAG 与最近公共祖先分析器 / Commit DAG Topology & Merge-Base Lab | `cloud_mcp` | `MIT` | 分析 Git 提交 DAG 拓扑结构，精确查找分支最近公共祖先 merge-base、计算领先/落后分叉数、识别孤立根节点并导出 Mer |
+| [`git-commit-scope`](./git-commit-scope/) | 单仓提交 Scope 规范与模块归类审计器 / Monorepo Commit Scope & Module Taxonomy | `cloud_mcp` | `MIT` | 对照单仓活跃子包目录校验约定式提交 Scope，自动给出拼写纠偏建议、标记已废弃 Scope 并统计各模块提交分布与未标注比例。 |
+| [`git-commit-split`](./git-commit-split/) | 混合职责 Diff 代码块拆分建议器 / Mixed-Concern Diff Hunk Split Advisor | `cloud_mcp` | `MIT` | 按子系统、文件角色与源码/测试职责聚类统一 diff 代码块，生成原子提交拆分方案与建议 Conventional Commit 标题。 |
+| [`git-commit-stats`](./git-commit-stats/) | 仓库提交速率评审轮次与活跃度统计器 / Repo Velocity, Review-Turn & Author Stats | `cloud_mcp` | `MIT` | 分析提交与 PR 时间线 JSON 日志，统计周度交付速率、工作日/时段活跃分布、PR 体量趋势、平均评审轮次与维护者集中度。 |
+| [`git-diff-reviewer`](./git-diff-reviewer/) | Git Diff 自动评审器 / Git Diff Reviewer | `local_bridge` | `MIT` | 离线 Unified Git Diff 解析与自动 PR 评审工具，识别风险代码模式、缺失文档字符串/测试、过大代码段、调试输出与 TO |
+| [`git-hook-composer`](./git-hook-composer/) | 声明式 Git Hook 流水线编排器 / Declarative Git Hook Pipeline Composer | `cloud_mcp` | `MIT` | 将声明式钩子配置编译为安全的 POSIX Git Hook 脚本与 pre-commit 矩阵配置，提供阶段耗时估算、文件范围过滤与绕过 |
+| [`git-hooks-matrix`](./git-hooks-matrix/) | 本地钩子与 CI 门禁一致性矩阵审计器 / Local vs CI Check Parity Matrix Auditor | `cloud_mcp` | `MIT` | 对比声明式本地 pre-commit 钩子与 CI 流水线任务，识别缺失的本地快检、未受保护的 CI 缺口、重复慢检查与门禁一致性漂移。 |
+| [`git-mailmap-lint`](./git-mailmap-lint/) | 仓库贡献者名录与 Mailmap 归一审计器 / Contributors, Authors & Mailmap Hygiene QA | `cloud_mcp` | `MIT` | 聚合同仓库贡献者日志中的重复姓名与邮箱别名，生成标准 .mailmap 归一规则并导出 AUTHORS.md 贡献者名录。 |
+| [`git-monorepo-own`](./git-monorepo-own/) | 多目录代码归属与响应 SLA 矩阵器 / Directory-Level Ownership & SLA Matrix | `cloud_mcp` | `MIT` | 将 Monorepo 多目录映射到负责团队、评审 SLA 与备用升级人，标记无主孤儿目录、过载团队与缺失备援路径。 |
+| [`git-release-cad`](./git-release-cad/) | 发版频率交付前置时间 DORA 指标引擎 / Release Frequency, Lead-Time & DORA KPI | `cloud_mcp` | `MIT` | 基于发版与故障记录计算 DORA 四大核心效能指标（部署频率、p50/p90 交付前置时间、变更失败率、MTTR）并输出精英/高/中/低 |
+| [`git-release-note`](./git-release-note/) | PR 元数据自动归类与发版说明生成器 / PR-Metadata to Categorized Release Notes | `cloud_mcp` | `MIT` | 基于 PR 标签或约定式标题前缀自动归类已合入 PR，生成带破坏性变更提醒、亮点徽章与贡献者鸣谢的双语发版说明。 |
+| [`git-revert-plan`](./git-revert-plan/) | 多提交安全回滚与依赖次序规划器 / Safe Multi-Commit Revert & Rollback Planner | `cloud_mcp` | `MIT` | 基于提交 DAG 与文件重叠分析规划无冲突的多提交回滚顺序，标记下游依赖提交并生成回滚执行检查清单。 |
+| [`git-submodule-qa`](./git-submodule-qa/) | Git 子模块版本锁定与结构审计器 / Git Submodule & Pinning Hygiene Auditor | `cloud_mcp` | `MIT` | 解析 gitmodules 配置，审计子模块提交锁定状态、HTTPS 传输协议合规、分支追踪漂移、重复路径与嵌套深度风险。 |
+| [`git-tag-policy-qa`](./git-tag-policy-qa/) | 发版标签命名与 SemVer 规范审计器 / Release Tag, Signing & SemVer Hygiene QA | `cloud_mcp` | `MIT` | 审计 Git 标签历史的 SemVer 命名合规性、版本单调递增性、附注与签名要求、缺失发版说明与异常预发布标签。 |
+| [`import-layer-guard`](./import-layer-guard/) | 分层架构导入边界静态守卫 / Clean-Architecture Layer Import Boundary Guard | `cloud_mcp` | `MIT` | 基于 Python AST 强制校验分层架构导入边界规则（如 domain 禁止依赖 infra），输出越界矩阵与 Mermaid 架构 |
+| [`license-header-chk`](./license-header-chk/) | 开源协议头与合规声明审计器 / SPDX License Header & Notice Auditor | `cloud_mcp` | `MIT` | 检查并为 Python/JS/TS/Go/Rust/Shell 源码插入 SPDX 协议头，识别混合或不兼容许可证，并生成 THIRD_ |
+| [`monorepo-pkg-graph`](./monorepo-pkg-graph/) | Monorepo 子包依赖图与拓扑构建器 / Workspace Package Dependency & Build Orderer | `cloud_mcp` | `MIT` | 基于 Monorepo 工作区清单生成可并行的拓扑构建与测试层级，检测依赖版本偏移并追踪受影响的下游子包。 |
+| [`patch-conflict-sim`](./patch-conflict-sim/) | 三路合并与补丁冲突预测分析器 / Three-Way Text & Patch Conflict Analyzer | `cloud_mcp` | `MIT` | 执行纯标准库三路文本行级合并并生成冲突标记，预测多分支统一补丁的 hunk 重叠区间，评估分支集成冲突风险。 |
+| [`pr-binary-guard`](./pr-binary-guard/) | PR 二进制大文件与压缩产物拦截门禁 / Diff Binary, Minified & Oversized Gate | `cloud_mcp` | `MIT` | 审查 PR 变更文件清单，自动拦截误提交的二进制文件、sourcemap、压缩混淆包、归档包与超大测试固件，支持白名单豁免规则。 |
+| [`pr-bot-summary`](./pr-bot-summary/) | PR 变更文件导览与重点评审路径生成器 / Diff-to-Reviewer File-Tour & Risk Guide | `cloud_mcp` | `MIT` | 解析 Unified Diff 或文件变更清单，按架构阅读顺序（schema -> core -> adapters -> tests  |
+| [`pr-changelog-chk`](./pr-changelog-chk/) | PR 规范标题与变更日志条目对齐门禁 / PR Conventional Title vs Changelog Gate | `cloud_mcp` | `MIT` | 校验 PR 约定式标题类型与变更日志标签是否一致，并拦截遗漏 CHANGELOG 条目的用户可见 feat/fix/perf/break |
+| [`pr-checklist-gate`](./pr-checklist-gate/) | PR 合入检查清单与门禁引擎 / PR Review Gate & Policy Checklist Engine | `cloud_mcp` | `MIT` | 依据自定义合入策略评估 PR 元数据（变更体量、测试占比、标签、关联单号、审批与 CI 状态），生成可审计的放行或阻塞门禁回执。 |
+| [`pr-doc-sync-gate`](./pr-doc-sync-gate/) | 代码接口改动与文档同步更新门禁检查器 / Code-Change to Docs-Update Sync Gate | `cloud_mcp` | `MIT` | 将 PR 变更的源码与接口模块映射至必更新的文档与变更日志目标，拦截修改公共接口却遗漏文档同步的变更并生成检查报告。 |
+| [`pr-file-hotspot`](./pr-file-hotspot/) | 高频震荡与缺陷密集文件风险雷达 / High-Churn & High-Bug Risk File Radar | `cloud_mcp` | `MIT` | 综合提交震荡频率、缺陷修复占比、代码行变动与协作人数计算文件风险分，定位高危热点文件以辅助重点评审与重构排期。 |
+| [`pr-label-router`](./pr-label-router/) | 变更路径自动打标与分流规则引擎 / Diff-Path to PR Auto-Label & Triage Router | `cloud_mcp` | `MIT` | 按声明式规则评估变更文件路径与差异行数，自动输出命中标签、体量分级、建议评审人并诊断重叠或冲突规则。 |
+| [`pr-review-assign`](./pr-review-assign/) | 负载与专长感知 PR 评审自动指派器 / Workload & Expertise Reviewer Assigner | `cloud_mcp` | `MIT` | 综合模块专长匹配度、当前待审队列负载、休假状态与容量上限自动指派 PR 评审人，并支持跨组见习评审配对与决策依据输出。 |
+| [`pr-reviewer-fair`](./pr-reviewer-fair/) | 代码评审负载公平性与核心瓶颈审计器 / Code Review Load Equity & Bus-Factor QA | `cloud_mcp` | `MIT` | 分析 PR 评审历史计算负载基尼系数、响应耗时分布、秒批橡皮章比例与核心瓶颈集中度，并输出评审轮值均衡建议。 |
+| [`pr-size-metrics`](./pr-size-metrics/) | PR 可评审度认知负荷与代码震荡评分 / PR Reviewability, Cognitive Load & Churn | `cloud_mcp` | `MIT` | 综合 hunk 分散度、嵌套深度增量、文件数与震荡比率计算 PR 可评审度分（0–100）及预计评审耗时，并给出拆分建议。 |
+| [`pr-size-splitter`](./pr-size-splitter/) | 超大 PR 拆分与堆叠评审规划器 / Oversized PR Slicer & Stack Planner | `cloud_mcp` | `MIT` | 解析统一 diff 补丁，评估评审体积与风险热点，按目录与依赖关系聚类文件，并规划有序可评审的堆叠 PR 拆分方案。 |
+| [`pr-stale-triage`](./pr-stale-triage/) | 积压 PR 老化冲突与催审分流看板 / Open PR Aging, Conflict & Stale Triage | `cloud_mcp` | `MIT` | 综合评估开放 PR 的老化天数、评审停滞、合并冲突、CI 状态与优先级标签，自动分流催审、变基或关闭建议并生成 Markdown 治理看 |
+| [`pr-summary-writer`](./pr-summary-writer/) | PR 摘要生成器 / PR Summary Writer | `cloud_mcp` | `MIT` | Diff 到 PR 描述自动合成工具，汇总变更模块与符号、评估风险等级和影响半径，并生成评审检查清单与测试计划 Markdown。 |
+| [`superai-git-worktree`](./superai-git-worktree/) | SuperAI 代码变更工作树隔离管理器 / SuperAI Git Worktree | `local_bridge` | `MIT` | 净室 Git 工作树隔离管理器，支持安全创建并行特性分支工作树、汇总变更状态及清理回收集群目录。 |

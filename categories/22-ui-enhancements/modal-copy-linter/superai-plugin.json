@@ -1,0 +1,32 @@
+{
+  "id": "superai-modal-copy-linter",
+  "slug": "modal-copy-linter",
+  "name_en": "Destructive Action Dialog & Confirmation QA",
+  "name_zh": "高危操作确认弹窗文案与防误触质检器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "confirmation-dialog",
+    "destructive-action",
+    "ux-writing",
+    "safety-ux",
+    "alertdialog",
+    "microcopy",
+    "确认弹窗",
+    "高危操作",
+    "防误触",
+    "文案质检"
+  ],
+  "summary_en": "Audit destructive-action confirmation dialogs for vague button labels, missing consequences, double negatives, and unsafe default focus; generate safe bilingual copy and HTML previews.",
+  "summary_zh": "审计高危操作确认弹窗中的模糊按钮文案、缺失后果说明、双重否定与默认聚焦风险，自动生成安全的双语确认文案与零 CDN HTML 预览。",
+  "homepage": "https://superai.fan/plugins/modal-copy-linter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/modal-copy-linter",
+  "zero_trust_verified": true
+}

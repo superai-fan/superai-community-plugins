@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-ab-power",
+  "slug": "prompt-ab-power",
+  "name_en": "Eval Sample-Size & Statistical Power Lab",
+  "name_zh": "大模型评测样本量与统计功效计算器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sample-size",
+    "statistical-power",
+    "ab-testing",
+    "mde-calculator",
+    "binomial-test",
+    "样本量计算",
+    "统计功效",
+    "最小可检测效应",
+    "显著性检验",
+    "评测实验"
+  ],
+  "summary_en": "Compute required LLM eval sample sizes, minimum detectable effects (MDE), achieved statistical power, and paired McNemar/binomial confidence bands.",
+  "summary_zh": "计算大模型 A/B 评测所需样本量、最小可检测效应（MDE）、实际统计功效以及成对显著性检验与置信区间。",
+  "homepage": "https://superai.fan/plugins/prompt-ab-power",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-ab-power",
+  "zero_trust_verified": true
+}

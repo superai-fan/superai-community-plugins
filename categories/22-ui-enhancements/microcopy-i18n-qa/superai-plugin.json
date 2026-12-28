@@ -1,0 +1,32 @@
+{
+  "id": "superai-microcopy-i18n-qa",
+  "slug": "microcopy-i18n-qa",
+  "name_en": "UI i18n Key Parity & Expansion QA Auditor",
+  "name_zh": "界面多语言文案键对齐与膨胀率审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n",
+    "localization",
+    "key-parity",
+    "placeholders",
+    "pluralization",
+    "layout-expansion",
+    "多语言审计",
+    "文案键对齐",
+    "占位符校验",
+    "文本膨胀率"
+  ],
+  "summary_en": "Diff nested UI locale JSON trees for missing or orphan keys, placeholder and inline-tag mismatches, CLDR pluralization gaps, and EN-to-ZH/DE/JA layout expansion risk.",
+  "summary_zh": "比对嵌套多语言 JSON 资源树，检测缺失/孤儿键、占位符与内联标签不一致、复数规则缺口以及英文到中/德/日文等语言的界面膨胀截断风险。",
+  "homepage": "https://superai.fan/plugins/microcopy-i18n-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/microcopy-i18n-qa",
+  "zero_trust_verified": true
+}

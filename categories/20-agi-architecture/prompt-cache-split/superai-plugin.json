@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-cache-split",
+  "slug": "prompt-cache-split",
+  "name_en": "Prompt Prefix/Suffix Cache Layout Optimizer",
+  "name_zh": "提示词静态前缀与动态后缀缓存拆分器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-caching",
+    "prefix-cache",
+    "cache-hit-ratio",
+    "cost-optimization",
+    "layout-optimizer",
+    "前缀缓存",
+    "提示词拆分",
+    "缓存命中率",
+    "成本优化",
+    "模板重排"
+  ],
+  "summary_en": "Separates invariant prompt prefix blocks from volatile suffix variables across prompt templates and traces to maximize prefix-cache hit ratios and estimate token cost savings.",
+  "summary_zh": "识别并拆分提示词模板与调用中的静态不变前缀和动态易变后缀，重排提示词结构以最大化前缀缓存命中率并估算省费收益。",
+  "homepage": "https://superai.fan/plugins/prompt-cache-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-cache-split",
+  "zero_trust_verified": true
+}

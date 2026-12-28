@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-shortcut-plan",
+  "slug": "win-shortcut-plan",
+  "name_en": "Cross-OS Launcher & Alias Config Planner",
+  "name_zh": "跨系统启动器与别名配置规划器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "shortcut",
+    "launcher",
+    "alias",
+    "desktop-entry",
+    "启动器",
+    "别名配置",
+    "快捷方式",
+    "跨系统"
+  ],
+  "summary_en": "Validates declarative cross-OS launcher and alias specs and emits POSIX shell aliases, XDG desktop-entry templates, and forward-slash Windows shortcut metadata JSON.",
+  "summary_zh": "校验声明式跨系统启动器与别名配置，并生成 POSIX Shell 别名、XDG Desktop 模板及正斜杠 Windows 快捷方式元数据 JSON。",
+  "homepage": "https://superai.fan/plugins/win-shortcut-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-shortcut-plan",
+  "zero_trust_verified": true
+}

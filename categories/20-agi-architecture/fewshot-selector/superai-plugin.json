@@ -1,0 +1,32 @@
+{
+  "id": "superai-fewshot-selector",
+  "slug": "fewshot-selector",
+  "name_en": "Diverse Few-Shot Example Selector & Pruner",
+  "name_zh": "多样化少样本示例筛选与去重器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "few-shot",
+    "mmr-selection",
+    "example-pruning",
+    "class-balance",
+    "tfidf-diversity",
+    "少样本筛选",
+    "示例去重",
+    "多样性优化",
+    "类别平衡",
+    "提示词裁剪"
+  ],
+  "summary_en": "Selects diverse, relevant, class-balanced few-shot exemplars using pure-stdlib TF-IDF Maximal Marginal Relevance (MMR) under strict token budgets and removes near-duplicates.",
+  "summary_zh": "基于纯标准库 TF-IDF 最大边际相关性（MMR）与类别平衡约束，在严格 Token 预算内筛选相关且多样化的少样本示例并去除近重复条目。",
+  "homepage": "https://superai.fan/plugins/fewshot-selector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/fewshot-selector",
+  "zero_trust_verified": true
+}

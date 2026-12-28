@@ -1,0 +1,29 @@
+{
+  "id": "superai-prompt-eval-scorer",
+  "slug": "prompt-eval-scorer",
+  "name_en": "Prompt Eval Scorer",
+  "name_zh": "提示词离线评测打分器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-eval",
+    "ab-test",
+    "pass-at-k",
+    "json-schema",
+    "grader",
+    "提示词评测",
+    "AB矩阵"
+  ],
+  "summary_en": "Offline prompt and output evaluation harness featuring exact, regex, JSON-schema, keyword, rubric, length, and toxicity-keyword graders, A/B prompt matrix comparison, and pass@k statistics.",
+  "summary_zh": "离线提示词与输出评测工具，内置精确匹配、正则、JSON Schema、关键词、量规、长度与敏感词打分器，支持 A/B 提示词矩阵对比及 pass@k 统计。",
+  "homepage": "https://superai.fan/plugins/prompt-eval-scorer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-eval-scorer",
+  "zero_trust_verified": true
+}

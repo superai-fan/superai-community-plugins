@@ -1,0 +1,32 @@
+{
+  "id": "superai-mcp-replay-assert",
+  "slug": "mcp-replay-assert",
+  "name_en": "MCP Tool Call Transcript & Contract Assert",
+  "name_zh": "MCP 工具调用轨迹契约回放断言器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp-replay",
+    "transcript-audit",
+    "contract-assert",
+    "schema-check",
+    "agent-testing",
+    "轨迹回放",
+    "契约断言",
+    "Schema校验",
+    "工具测试",
+    "智能体调试"
+  ],
+  "summary_en": "Validate recorded multi-step MCP tool-call transcripts against declared JSON Schemas and run deterministic sequence, error, and output assertions.",
+  "summary_zh": "对照工具 JSON Schema 校验多步 MCP 调用轨迹，并执行顺序、错误码与返回字段的确定性回放断言。",
+  "homepage": "https://superai.fan/plugins/mcp-replay-assert",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/mcp-replay-assert",
+  "zero_trust_verified": true
+}

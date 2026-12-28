@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-lang-check",
+  "slug": "prompt-lang-check",
+  "name_en": "Multilingual Prompt Parity & Alignment QA",
+  "name_zh": "多语言提示词指令对齐与语义漂移检查器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multilingual-prompt",
+    "prompt-parity",
+    "alignment-qa",
+    "placeholder-check",
+    "i18n-prompts",
+    "多语言提示词",
+    "指令对齐",
+    "占位符校验",
+    "语义漂移",
+    "提示工程"
+  ],
+  "summary_en": "Audit EN/ZH/JA prompt translations for placeholder, number, JSON-key, bullet-count, constraint-cue parity, and length expansion ratios.",
+  "summary_zh": "对比中英日等多语言提示词变体的占位符、数值、JSON 键名、条目数、约束词对齐与长度膨胀率。",
+  "homepage": "https://superai.fan/plugins/prompt-lang-check",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-lang-check",
+  "zero_trust_verified": true
+}

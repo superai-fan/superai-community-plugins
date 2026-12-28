@@ -1,0 +1,30 @@
+{
+  "id": "superai-win-proc-gpu-board",
+  "slug": "win-proc-gpu-board",
+  "name_en": "Win Proc & GPU Board",
+  "name_zh": "进程与 GPU 显存看板",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gpu",
+    "vram",
+    "process",
+    "memory",
+    "monitoring",
+    "svg-board",
+    "显存看板",
+    "进程分析"
+  ],
+  "summary_en": "Offline analyzer for structured JSON/CSV process and GPU memory snapshots with top consumers, idle/zombie detection, alerts, diffs, and Markdown/SVG boards.",
+  "summary_zh": "离线解析 JSON/CSV 进程与 GPU 显存快照，输出高占用排行、空闲/僵尸候选、阈值告警、快照对比以及 Markdown/SVG 利用率看板。",
+  "homepage": "https://superai.fan/plugins/win-proc-gpu-board",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-proc-gpu-board",
+  "zero_trust_verified": true
+}

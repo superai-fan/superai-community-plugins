@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-stale-triage",
+  "slug": "pr-stale-triage",
+  "name_en": "Open PR Aging, Conflict & Stale Triage",
+  "name_zh": "积压 PR 老化冲突与催审分流看板",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pr-triage",
+    "stale-pr",
+    "review-queue",
+    "merge-conflict",
+    "PR分流",
+    "积压治理",
+    "催审提醒",
+    "冲突排查"
+  ],
+  "summary_en": "Scores open pull requests by aging, review stall, merge conflicts, CI state, and priority labels, routes ping/rebase/close actions, and renders Markdown triage boards.",
+  "summary_zh": "综合评估开放 PR 的老化天数、评审停滞、合并冲突、CI 状态与优先级标签，自动分流催审、变基或关闭建议并生成 Markdown 治理看板。",
+  "homepage": "https://superai.fan/plugins/pr-stale-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-stale-triage",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-worktree",
+  "slug": "superai-git-worktree",
+  "name_en": "SuperAI Git Worktree",
+  "name_zh": "SuperAI 代码变更工作树隔离管理器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git",
+    "worktree",
+    "branch",
+    "isolation",
+    "code-review",
+    "工作树隔离",
+    "代码变更",
+    "并行分支"
+  ],
+  "summary_en": "Clean-room Git worktree lifecycle manager for creating isolated parallel change branches, summarizing file status, and pruning clean worktrees.",
+  "summary_zh": "净室 Git 工作树隔离管理器，支持安全创建并行特性分支工作树、汇总变更状态及清理回收集群目录。",
+  "homepage": "https://superai.fan/plugins/superai-git-worktree",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/superai-git-worktree",
+  "zero_trust_verified": true
+}

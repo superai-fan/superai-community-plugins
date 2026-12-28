@@ -1,0 +1,32 @@
+{
+  "id": "superai-pr-size-metrics",
+  "slug": "pr-size-metrics",
+  "name_en": "PR Reviewability, Cognitive Load & Churn",
+  "name_zh": "PR 可评审度认知负荷与代码震荡评分",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pr-metrics",
+    "reviewability",
+    "cognitive-load",
+    "code-churn",
+    "hunk-scatter",
+    "可评审度",
+    "认知负荷",
+    "代码震荡",
+    "评审耗时",
+    "PR评分"
+  ],
+  "summary_en": "Compute PR reviewability scores (0-100) from hunk scatter, nesting delta, file count, churn ratio, and estimated reviewer minutes with split advice.",
+  "summary_zh": "综合 hunk 分散度、嵌套深度增量、文件数与震荡比率计算 PR 可评审度分（0–100）及预计评审耗时，并给出拆分建议。",
+  "homepage": "https://superai.fan/plugins/pr-size-metrics",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-size-metrics",
+  "zero_trust_verified": true
+}

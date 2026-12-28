@@ -1,0 +1,30 @@
+{
+  "id": "superai-win-wsl-path-bridge",
+  "slug": "win-wsl-path-bridge",
+  "name_en": "Win-WSL Path Bridge",
+  "name_zh": "Win-WSL 路径桥接器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "path-converter",
+    "unc",
+    "interop",
+    "shell-escape",
+    "路径转换",
+    "互操作"
+  ],
+  "summary_en": "Bidirectional pure-Python converter between Windows, WSL mount, and UNC WSL paths with shell escaping, batch translation, and interop path linting.",
+  "summary_zh": "纯 Python 双向转换 Windows、WSL 挂载路径与 UNC WSL 路径，支持 Shell 转义、批量转换与跨系统命名冲突检查。",
+  "homepage": "https://superai.fan/plugins/win-wsl-path-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-path-bridge",
+  "zero_trust_verified": true
+}

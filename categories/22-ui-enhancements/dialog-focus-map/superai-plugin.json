@@ -1,0 +1,32 @@
+{
+  "id": "superai-dialog-focus-map",
+  "slug": "dialog-focus-map",
+  "name_en": "ARIA Landmark & Heading Outline Visualizer",
+  "name_zh": "页面地标与标题大纲结构可视化器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "aria-landmarks",
+    "heading-outline",
+    "accessibility",
+    "html-audit",
+    "mermaid",
+    "document-structure",
+    "地标结构",
+    "标题大纲",
+    "无障碍审查",
+    "流程图导出"
+  ],
+  "summary_en": "Parse HTML with stdlib html.parser to build nested ARIA landmark and heading outline trees, flag skipped levels and duplicate unlabeled regions, and export Mermaid structure graphs.",
+  "summary_zh": "基于标准库 html.parser 解析 HTML 页面地标与标题层级大纲树，检查跳级标题、重复未命名地标与孤儿区块，并导出 Mermaid 结构图。",
+  "homepage": "https://superai.fan/plugins/dialog-focus-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/dialog-focus-map",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-json-schema",
+  "slug": "prompt-json-schema",
+  "name_en": "Prompt-to-JSON-Schema Output Contract QA",
+  "name_zh": "提示词输出指令与 JSON Schema 对齐器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-schema",
+    "structured-output",
+    "contract-qa",
+    "prompt-drift",
+    "enum-parity",
+    "结构化输出",
+    "契约校验",
+    "字段对齐",
+    "提示词审计",
+    "枚举一致性"
+  ],
+  "summary_en": "Verify natural-language prompt output instructions align 1:1 with attached JSON Schemas across field names, required keys, enums, and constraints.",
+  "summary_zh": "校验提示词自然语言输出指令与附带的 JSON Schema 在字段名、必填项、枚举值与类型约束上是否一一对齐。",
+  "homepage": "https://superai.fan/plugins/prompt-json-schema",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-json-schema",
+  "zero_trust_verified": true
+}

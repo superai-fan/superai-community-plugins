@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-guard-set",
+  "slug": "prompt-guard-set",
+  "name_en": "Defensive Red-Team Prompt Test-Suite Spec",
+  "name_zh": "防御性提示词安全边界评测集构建器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "guard-suite",
+    "boundary-tests",
+    "defensive-eval",
+    "refusal-checks",
+    "ci-safety",
+    "安全边界",
+    "防御评测",
+    "测试套件",
+    "格式校验",
+    "拒绝断言"
+  ],
+  "summary_en": "Builds and audits structured defensive boundary test-case catalogs (refusal, framing, grounding, and format-integrity assertions) for automated CI prompt-safety evaluations.",
+  "summary_zh": "构建并审计结构化的防御性提示词安全边界评测集（覆盖拒绝、边界包装、证据对齐与格式完整性断言），用于自动化 CI 验收。",
+  "homepage": "https://superai.fan/plugins/prompt-guard-set",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-guard-set",
+  "zero_trust_verified": true
+}

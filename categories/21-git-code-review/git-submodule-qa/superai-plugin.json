@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-submodule-qa",
+  "slug": "git-submodule-qa",
+  "name_en": "Git Submodule & Pinning Hygiene Auditor",
+  "name_zh": "Git 子模块版本锁定与结构审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-submodules",
+    "gitmodules",
+    "pinning",
+    "https-policy",
+    "supply-chain",
+    "子模块审计",
+    "版本锁定",
+    "协议规范",
+    "嵌套深度",
+    "依赖治理"
+  ],
+  "summary_en": "Parse gitmodules-style specs to audit submodule commit pinning, HTTPS transport enforcement, branch-tracking drift, duplicate paths, and nesting depth limits.",
+  "summary_zh": "解析 gitmodules 配置，审计子模块提交锁定状态、HTTPS 传输协议合规、分支追踪漂移、重复路径与嵌套深度风险。",
+  "homepage": "https://superai.fan/plugins/git-submodule-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-submodule-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-license-header-chk",
+  "slug": "license-header-chk",
+  "name_en": "SPDX License Header & Notice Auditor",
+  "name_zh": "开源协议头与合规声明审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spdx",
+    "license-header",
+    "compliance",
+    "third-party-notices",
+    "open-source",
+    "开源协议",
+    "协议头检查",
+    "合规审计",
+    "第三方声明",
+    "许可证兼容"
+  ],
+  "summary_en": "Audit and insert SPDX license headers across Python, JS, TS, Go, Rust, and Shell files, detect incompatible license mixes, and generate THIRD_PARTY_NOTICES.md.",
+  "summary_zh": "检查并为 Python/JS/TS/Go/Rust/Shell 源码插入 SPDX 协议头，识别混合或不兼容许可证，并生成 THIRD_PARTY_NOTICES.md 合规声明文件。",
+  "homepage": "https://superai.fan/plugins/license-header-chk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/license-header-chk",
+  "zero_trust_verified": true
+}

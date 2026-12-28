@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/20-agi-architecture/`).
 
 - **Official Category ID**: `agi-architecture`
-- **Live Plugins in This Batch**: `30` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `62` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (30)
+## Included Plugins (62)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -40,3 +40,35 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`eval-bootstrap-ci`](./eval-bootstrap-ci/) | 成对自助法与置换检验评测显著性实验室 / Paired Bootstrap & Permutation Eval Lab | `cloud_mcp` | `MIT` | 在两组模型成对评测分数向量上执行确定性自助法置信区间、符号置换显著性检验、Cohen's d 效应量与胜平负统计。 |
 | [`eval-ci-gatekeeper`](./eval-ci-gatekeeper/) | 大模型评测回归拦截与发版门禁 / LLM Eval Regression & Release Gatekeeper | `cloud_mcp` | `MIT` | 按指标与数据切片对比基线与候选大模型评测结果，依据容忍阈值拦截回归退化并生成 CI Markdown/JSON 发版门禁报告。 |
 | [`eval-conf-matrix`](./eval-conf-matrix/) | 多分类混淆矩阵宏微 F1 与校准分析器 / Multi-Class Classification & Calibration QA | `cloud_mcp` | `MIT` | 计算多分类混淆矩阵、宏/微/加权 F1、MCC 相关系数、Brier 分数与 ECE 概率校准度，以及二分类阈值扫描曲线。 |
+| [`eval-error-bucket`](./eval-error-bucket/) | 评测失败样本归类与错误模式聚类分析器 / Failure-Mode Taxonomy & Error Cluster Lab | `cloud_mcp` | `MIT` | 将评测失败样本归类到错误模式分类体系，通过 n-gram Jaccard 聚类未分类错误并输出帕累托根因修复优先级。 |
+| [`eval-golden-diff`](./eval-golden-diff/) | 评测金标准集版本变更与基线漂移审计器 / Golden Reference Version Diff & Drift QA | `cloud_mcp` | `MIT` | 对比新旧两版评测金标准集，追踪样本增删、改标与题面编辑、类别分布漂移并计算跨版本成绩可比性评分。 |
+| [`eval-human-kappa`](./eval-human-kappa/) | 多标注员一致性与金标准集质量审计器 / Multi-Annotator Agreement & Golden-Set QA | `cloud_mcp` | `MIT` | 计算多标注员成对 Cohen Kappa、Fleiss Kappa、一致率、混淆矩阵与分歧样本分流清单，保障金标准集质量。 |
+| [`eval-metric-agg`](./eval-metric-agg/) | 多基准加权榜单与归一化聚合引擎 / Multi-Benchmark Weighted Leaderboard Eng | `cloud_mcp` | `MIT` | 通过 Min-Max、Z-Score 或排名归一化聚合准确率、F1、pass@1、Elo 与延迟等异构评测基准，生成加权榜单与自助法置信 |
+| [`eval-pairwise-elo`](./eval-pairwise-elo/) | 模型两两对战 Elo 与 Bradley-Terry 排位器 / Pairwise Arena Elo & Bradley-Terry Lab | `cloud_mcp` | `MIT` | 基于两两对战日志运行在线 Elo、迭代 Bradley-Terry 极大似然拟合、自助法置信区间与爆冷对局检测。 |
+| [`eval-rubric-calib`](./eval-rubric-calib/) | 大模型裁判量表与偏置校准分析器 / LLM-as-a-Judge Rubric & Bias Calibrator | `cloud_mcp` | `MIT` | 量化大模型裁判（LLM-as-a-Judge）的位置偏置（A/B 交换一致性）、长度偏置相关性、分数漂移以及与人类金标准的一致性与校准误 |
+| [`eval-rubric-diff`](./eval-rubric-diff/) | 评测评分量表版本差异与权重对齐审计器 / Eval Rubric Version Diff & Weight Parity | `cloud_mcp` | `MIT` | 对比两版大模型评分量表，追踪维度增删、权重漂移与归一化偏差、分值量纲变化、锚点描述修改及总分换算影响。 |
+| [`eval-slice-report`](./eval-slice-report/) | 分层子集评测与长尾短板剖析器 / Subgroup & Stratified Eval Breakdown Lab | `cloud_mcp` | `MIT` | 按类别、语言、难度或长度对离线评测结果分层切片，计算 Wilson 置信区间、最差子集短板与辛普森悖论反转预警。 |
+| [`fewshot-selector`](./fewshot-selector/) | 多样化少样本示例筛选与去重器 / Diverse Few-Shot Example Selector & Pruner | `cloud_mcp` | `MIT` | 基于纯标准库 TF-IDF 最大边际相关性（MMR）与类别平衡约束，在严格 Token 预算内筛选相关且多样化的少样本示例并去除近重复条 |
+| [`guardrail-rule-sim`](./guardrail-rule-sim/) | 输入输出护栏策略规则与延迟模拟器 / Input/Output Policy Rule & Latency Simulator | `cloud_mcp` | `MIT` | 模拟评估声明式防御性允许/拒绝/脱敏/升级护栏规则流水线，支持短路顺序执行、规则冲突与遮蔽检测以及 P95 延迟预算核算。 |
+| [`halluc-cite-check`](./halluc-cite-check/) | RAG 引用溯源与幻觉核验器 / RAG Citation Grounding & Attribution Auditor | `cloud_mcp` | `MIT` | 通过词法与数值重叠核验回答中的行内 [1] 与 [doc-id] 引用，标记缺少支撑的断言、悬空引用 ID、未引用段落与归因偏移。 |
+| [`json-repair-guard`](./json-repair-guard/) | 大模型残缺 JSON 修复与契约校验器 / Malformed LLM JSON Repair & Validator | `cloud_mcp` | `MIT` | 确定性修复大模型输出中的残缺 JSON（代码块围栏、冗余前缀、尾随逗号、单引号、未加引号键名与截断括号），并提供 Schema 类型强转 |
+| [`mcp-contract-diff`](./mcp-contract-diff/) | MCP 工具契约差异与兼容性审计器 / MCP Tool Contract Diff & Compatibility QA | `cloud_mcp` | `MIT` | 对比两版 MCP 工具目录快照，检测工具删除、入参 Schema 破坏性变更、边界收紧与 SemVer 兼容性判定。 |
+| [`mcp-replay-assert`](./mcp-replay-assert/) | MCP 工具调用轨迹契约回放断言器 / MCP Tool Call Transcript & Contract Assert | `cloud_mcp` | `MIT` | 对照工具 JSON Schema 校验多步 MCP 调用轨迹，并执行顺序、错误码与返回字段的确定性回放断言。 |
+| [`mcp-schema-fuzzer`](./mcp-schema-fuzzer/) | MCP 工具 Schema 契约与边界测试生成器 / MCP Tool Schema Contract & Edge-Case Tester | `cloud_mcp` | `MIT` | 校验 MCP 工具 inputSchema 契约质量，确定性生成边界与异常测试用例，识别模糊描述并评估工具定义带来的上下文 Token  |
+| [`memory-decay-sim`](./memory-decay-sim/) | 认知记忆衰减与巩固引擎 / Cognitive Memory Consolidation & Decay Engine | `cloud_mcp` | `MIT` | 实现艾宾浩斯遗忘曲线与 SM-2 间隔重复调度、BM25/TF-IDF 混合检索评分、情景到语义记忆巩固以及上下文 Token 预算裁剪 |
+| [`multi-agent-debate`](./multi-agent-debate/) | 多智能体辩论裁决 / Multi-Agent Debate | `cloud_mcp` | `MIT` | 结构化多智能体辩论与裁决框架，编排正方、反方与评审多轮交锋，构建论点关系图谱，执行加权量规评分并生成裁决结论。 |
+| [`multi-agent-sla`](./multi-agent-sla/) | 蜂群并发扇出与轮次预算模拟器 / Swarm Concurrency, Fan-Out & Turn Budgeter | `cloud_mcp` | `MIT` | 模拟协调者加多工作节点蜂群的执行波次、并发队列瓶颈、校验返工循环以及总耗时与 Token 预算是否满足 SLA 上限。 |
+| [`multi-turn-drift`](./multi-turn-drift/) | 多轮对话人设与约束遵循漂移审计器 / Multi-Turn Persona & Constraint Drift QA | `cloud_mcp` | `MIT` | 对照系统约束（语言、格式、语气、禁用词与长度）审计多轮对话记录，逐轮计算遵循率并定位约束漂移起始轮次。 |
+| [`prompt-ab-power`](./prompt-ab-power/) | 大模型评测样本量与统计功效计算器 / Eval Sample-Size & Statistical Power Lab | `cloud_mcp` | `MIT` | 计算大模型 A/B 评测所需样本量、最小可检测效应（MDE）、实际统计功效以及成对显著性检验与置信区间。 |
+| [`prompt-ab-router`](./prompt-ab-router/) | 提示词确定性分流与多臂老虎机路由器 / Deterministic Traffic Split & Bandit Router | `cloud_mcp` | `MIT` | 使用确定性一致性哈希分桶对多变体提示词执行灰度分流，并离线仿真 UCB1 与 Thompson Sampling 多臂老虎机动态流量分配 |
+| [`prompt-cache-split`](./prompt-cache-split/) | 提示词静态前缀与动态后缀缓存拆分器 / Prompt Prefix/Suffix Cache Layout Optimizer | `cloud_mcp` | `MIT` | 识别并拆分提示词模板与调用中的静态不变前缀和动态易变后缀，重排提示词结构以最大化前缀缓存命中率并估算省费收益。 |
+| [`prompt-cite-lint`](./prompt-cite-lint/) | 提示词引用格式与拒答策略审计器 / Prompt Citation & Abstention Policy Linter | `cloud_mcp` | `MIT` | 审计 RAG 提示词中的引用格式规范、强制溯源要求、不确定拒答兜底条款以及与防幻觉规则冲突的指令。 |
+| [`prompt-compress-qa`](./prompt-compress-qa/) | 提示词压缩保真度与信息损失质检器 / Prompt Compression Fidelity & Info-Loss QA | `cloud_mcp` | `MIT` | 对比原始与压缩后的提示词，核验约束词、数值、否定词、模板变量、JSON 键名与格式规则是否完整保留，并输出压缩率与保真度评分。 |
+| [`prompt-diff-abtest`](./prompt-diff-abtest/) | 提示词版本差异与 A/B 统计分析器 / Prompt Variant A/B Diff & Stat Analyzer | `cloud_mcp` | `MIT` | 对提示词模板变体执行结构化差异分析（变量、段落与 Token 变化），并基于离线评测结果运行配对 Bootstrap、McNemar 与 |
+| [`prompt-eval-scorer`](./prompt-eval-scorer/) | 提示词离线评测打分器 / Prompt Eval Scorer | `cloud_mcp` | `MIT` | 离线提示词与输出评测工具，内置精确匹配、正则、JSON Schema、关键词、量规、长度与敏感词打分器，支持 A/B 提示词矩阵对比及  |
+| [`prompt-fewshot-qa`](./prompt-fewshot-qa/) | 少样本示例格式一致性与类别偏置审计器 / Few-Shot Format Consistency & Bias QA | `cloud_mcp` | `MIT` | 检查少样本提示词示例中的标签分布偏斜、结尾近因偏置、输出格式漂移、重复示例与 Token 长度失衡。 |
+| [`prompt-guard-set`](./prompt-guard-set/) | 防御性提示词安全边界评测集构建器 / Defensive Red-Team Prompt Test-Suite Spec | `cloud_mcp` | `MIT` | 构建并审计结构化的防御性提示词安全边界评测集（覆盖拒绝、边界包装、证据对齐与格式完整性断言），用于自动化 CI 验收。 |
+| [`prompt-inject-lint`](./prompt-inject-lint/) | 提示词注入风险与边界卫生审计器 / Prompt Injection & Boundary Hygiene Linter | `cloud_mcp` | `MIT` | 防御性提示词模板审计工具，检查分隔符隔离、不可信数据包装、指令覆盖风险模式、输出契约护栏，并提供具体加固建议与安全改写模板。 |
+| [`prompt-json-diff`](./prompt-json-diff/) | 大模型结构化输出 Schema 演进兼容审计器 / Structured Output Schema Evolution QA | `cloud_mcp` | `MIT` | 对比新旧两版结构化输出 JSON Schema，识别破坏性与非破坏性变更、提示词复杂度增量、SemVer 升级建议及消费方迁移清单。 |
+| [`prompt-json-schema`](./prompt-json-schema/) | 提示词输出指令与 JSON Schema 对齐器 / Prompt-to-JSON-Schema Output Contract QA | `cloud_mcp` | `MIT` | 校验提示词自然语言输出指令与附带的 JSON Schema 在字段名、必填项、枚举值与类型约束上是否一一对齐。 |
+| [`prompt-lang-check`](./prompt-lang-check/) | 多语言提示词指令对齐与语义漂移检查器 / Multilingual Prompt Parity & Alignment QA | `cloud_mcp` | `MIT` | 对比中英日等多语言提示词变体的占位符、数值、JSON 键名、条目数、约束词对齐与长度膨胀率。 |

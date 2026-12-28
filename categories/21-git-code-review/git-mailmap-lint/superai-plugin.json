@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-mailmap-lint",
+  "slug": "git-mailmap-lint",
+  "name_en": "Contributors, Authors & Mailmap Hygiene QA",
+  "name_zh": "仓库贡献者名录与 Mailmap 归一审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mailmap",
+    "contributors",
+    "authors",
+    "git-log",
+    "identity-dedup",
+    "贡献者名录",
+    "邮件映射",
+    "身份去重",
+    "作者归一",
+    "仓库卫生"
+  ],
+  "summary_en": "Cluster duplicate contributor names and emails from git-log metadata, generate canonical .mailmap deduplication rules, and render an AUTHORS.md directory.",
+  "summary_zh": "聚合同仓库贡献者日志中的重复姓名与邮箱别名，生成标准 .mailmap 归一规则并导出 AUTHORS.md 贡献者名录。",
+  "homepage": "https://superai.fan/plugins/git-mailmap-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-mailmap-lint",
+  "zero_trust_verified": true
+}

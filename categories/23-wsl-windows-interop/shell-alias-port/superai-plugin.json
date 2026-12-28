@@ -1,0 +1,32 @@
+{
+  "id": "superai-shell-alias-port",
+  "slug": "shell-alias-port",
+  "name_en": "Cross-Shell Alias & Function Portability Kit",
+  "name_zh": "跨终端别名与快捷函数移植转换器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "shell",
+    "alias",
+    "bash",
+    "zsh",
+    "fish",
+    "别名移植",
+    "跨终端",
+    "快捷函数",
+    "脚本转换"
+  ],
+  "summary_en": "Translates declarative dev aliases and short functions across Bash, Zsh, Fish, and Nu-style configs offline, with quoting checks, builtin-collision audits, and parity diffs.",
+  "summary_zh": "离线在 Bash、Zsh、Fish 与 Nu 风格配置之间转换声明式开发别名与快捷函数，执行引号检查、内置命令冲突审计与一致性对比。",
+  "homepage": "https://superai.fan/plugins/shell-alias-port",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/shell-alias-port",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-commit-stats",
+  "slug": "git-commit-stats",
+  "name_en": "Repo Velocity, Review-Turn & Author Stats",
+  "name_zh": "仓库提交速率评审轮次与活跃度统计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "repo-velocity",
+    "commit-stats",
+    "activity-heatmap",
+    "review-turns",
+    "maintainer-stats",
+    "提交速率",
+    "活跃度统计",
+    "评审轮次",
+    "贡献集中度",
+    "研发效能"
+  ],
+  "summary_en": "Analyze commit and PR timeline JSON logs to compute weekly velocity, weekday and hour activity histograms, PR size trends, review-turn averages, and maintainer concentration.",
+  "summary_zh": "分析提交与 PR 时间线 JSON 日志，统计周度交付速率、工作日/时段活跃分布、PR 体量趋势、平均评审轮次与维护者集中度。",
+  "homepage": "https://superai.fan/plugins/git-commit-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-commit-stats",
+  "zero_trust_verified": true
+}

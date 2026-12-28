@@ -1,0 +1,32 @@
+{
+  "id": "superai-focus-order-audit",
+  "slug": "focus-order-audit",
+  "name_en": "DOM Tab-Order & Keyboard Focus Trap Auditor",
+  "name_zh": "DOM 焦点顺序与键盘导航陷阱审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "keyboard-navigation",
+    "tab-order",
+    "focus-trap",
+    "accessibility",
+    "skip-link",
+    "wcag",
+    "焦点顺序",
+    "键盘导航",
+    "焦点陷阱",
+    "跳转链接"
+  ],
+  "summary_en": "Parse HTML with stdlib html.parser to reconstruct exact browser Tab focus order, detect positive tabindex, clickable non-buttons, missing skip-links, and render SVG focus maps.",
+  "summary_zh": "基于标准库 html.parser 重建浏览器真实 Tab 焦点顺序，审计正数 tabindex、可点击非按钮元素、跳转链接缺失与 aria-hidden 焦点陷阱，并导出零 CDN SVG 焦点图。",
+  "homepage": "https://superai.fan/plugins/focus-order-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/focus-order-audit",
+  "zero_trust_verified": true
+}

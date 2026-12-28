@@ -1,0 +1,30 @@
+{
+  "id": "superai-split-diff-viewer",
+  "slug": "split-diff-viewer",
+  "name_en": "Side-by-Side Split Diff Viewer",
+  "name_zh": "双栏分屏 Diff 对比视图",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "diff",
+    "split-view",
+    "side-by-side",
+    "intraline",
+    "code-review",
+    "差异对比",
+    "双栏视图",
+    "行内高亮"
+  ],
+  "summary_en": "Side-by-side HTML split-diff view generator with intraline change highlighting, context folding, line-number gutters, dark/light theme variables, and inline CSS.",
+  "summary_zh": "双栏分屏 HTML 差异对比视图生成器，支持行内字符级高亮、上下文折叠、行号槽、深浅主题变量与纯内联 CSS。",
+  "homepage": "https://superai.fan/plugins/split-diff-viewer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/split-diff-viewer",
+  "zero_trust_verified": true
+}

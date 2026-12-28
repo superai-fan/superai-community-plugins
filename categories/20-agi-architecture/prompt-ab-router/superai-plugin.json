@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-ab-router",
+  "slug": "prompt-ab-router",
+  "name_en": "Deterministic Traffic Split & Bandit Router",
+  "name_zh": "提示词确定性分流与多臂老虎机路由器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ab-router",
+    "traffic-split",
+    "consistent-hash",
+    "ucb1-bandit",
+    "thompson-sampling",
+    "提示词分流",
+    "灰度路由",
+    "多臂老虎机",
+    "一致性哈希",
+    "探索利用"
+  ],
+  "summary_en": "Routes multi-variant prompt rollouts using deterministic consistent-hash bucketing and simulates UCB1 and Thompson Sampling multi-armed bandit traffic allocation offline.",
+  "summary_zh": "使用确定性一致性哈希分桶对多变体提示词执行灰度分流，并离线仿真 UCB1 与 Thompson Sampling 多臂老虎机动态流量分配。",
+  "homepage": "https://superai.fan/plugins/prompt-ab-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-ab-router",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-responsive-img-set",
+  "slug": "responsive-img-set",
+  "name_en": "Responsive srcset & Picture Tag Compiler",
+  "name_zh": "响应式 srcset 与多分辨率图片标签编译器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "responsive-images",
+    "srcset",
+    "picture-tag",
+    "cls-prevention",
+    "webp-avif",
+    "performance",
+    "响应式图片",
+    "多分辨率",
+    "防布局偏移",
+    "图片优化"
+  ],
+  "summary_en": "Compute optimal responsive image width ladders from size budgets, compile semantic <picture>/srcset HTML with width/height CLS guards, audit img tags, and estimate bandwidth savings.",
+  "summary_zh": "按体积预算计算响应式图片宽度阶梯，编译带宽高比 CLS 保护的 <picture>/srcset 标签，审计现有 img 标记并估算流量节省。",
+  "homepage": "https://superai.fan/plugins/responsive-img-set",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/responsive-img-set",
+  "zero_trust_verified": true
+}

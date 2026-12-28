@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-inject-lint",
+  "slug": "prompt-inject-lint",
+  "name_en": "Prompt Injection & Boundary Hygiene Linter",
+  "name_zh": "提示词注入风险与边界卫生审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-security",
+    "injection-lint",
+    "delimiter-isolation",
+    "boundary-hygiene",
+    "defensive-ai",
+    "提示词安全",
+    "注入审计",
+    "边界隔离",
+    "防御加固",
+    "输入卫生"
+  ],
+  "summary_en": "Defensive linter for LLM prompt templates checking delimiter isolation, untrusted-data framing, instruction-override patterns, output-contract guards, and concrete hardening recommendations.",
+  "summary_zh": "防御性提示词模板审计工具，检查分隔符隔离、不可信数据包装、指令覆盖风险模式、输出契约护栏，并提供具体加固建议与安全改写模板。",
+  "homepage": "https://superai.fan/plugins/prompt-inject-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-inject-lint",
+  "zero_trust_verified": true
+}

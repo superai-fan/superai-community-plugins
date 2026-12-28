@@ -1,0 +1,32 @@
+{
+  "id": "superai-ipc-pipe-schema",
+  "slug": "ipc-pipe-schema",
+  "name_en": "Cross-OS JSON-RPC & Stdio Framing Validator",
+  "name_zh": "跨系统 Stdio JSON-RPC 帧协议校验器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "json-rpc",
+    "stdio",
+    "mcp",
+    "lsp",
+    "framing",
+    "帧协议校验",
+    "管道通信",
+    "字节漂移",
+    "跨系统协议"
+  ],
+  "summary_en": "Validates newline-delimited and Content-Length framed JSON-RPC 2.0 stdio transcripts (MCP/LSP), catching CRLF byte-length drift, duplicate IDs, and malformed envelopes.",
+  "summary_zh": "校验换行分隔与 Content-Length 帧格式的 JSON-RPC 2.0 Stdio 通信日志（MCP/LSP），检测 CRLF 字节漂移、重复 ID 与非法信封。",
+  "homepage": "https://superai.fan/plugins/ipc-pipe-schema",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/ipc-pipe-schema",
+  "zero_trust_verified": true
+}

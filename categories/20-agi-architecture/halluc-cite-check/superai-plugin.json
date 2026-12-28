@@ -1,0 +1,32 @@
+{
+  "id": "superai-halluc-cite-check",
+  "slug": "halluc-cite-check",
+  "name_en": "RAG Citation Grounding & Attribution Auditor",
+  "name_zh": "RAG 引用溯源与幻觉核验器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag-citation",
+    "attribution-audit",
+    "hallucination-check",
+    "grounding-score",
+    "source-verification",
+    "引用溯源",
+    "幻觉核验",
+    "事实对齐",
+    "归因审计",
+    "证据核查"
+  ],
+  "summary_en": "Verifies inline [1] and [doc-id] RAG citations against source chunks using lexical and numeric overlap, flagging unsupported claims, dangling citation IDs, and attribution drift.",
+  "summary_zh": "通过词法与数值重叠核验回答中的行内 [1] 与 [doc-id] 引用，标记缺少支撑的断言、悬空引用 ID、未引用段落与归因偏移。",
+  "homepage": "https://superai.fan/plugins/halluc-cite-check",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/halluc-cite-check",
+  "zero_trust_verified": true
+}

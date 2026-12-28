@@ -1,0 +1,32 @@
+{
+  "id": "superai-layout-cls-audit",
+  "slug": "layout-cls-audit",
+  "name_en": "Static HTML Cumulative Layout Shift QA",
+  "name_zh": "静态 HTML 布局偏移 CLS 风险审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cls-audit",
+    "layout-shift",
+    "core-web-vitals",
+    "html-parser",
+    "aspect-ratio",
+    "media-dimensions",
+    "布局偏移审计",
+    "CLS检测",
+    "媒体尺寸校验",
+    "动态插槽预留"
+  ],
+  "summary_en": "Scans static HTML with stdlib html.parser to flag images, videos, and iframes missing explicit dimensions, unreserved dynamic slots, font preload gaps, and late-injected banner risks.",
+  "summary_zh": "使用标准库 html.parser 扫描静态 HTML，识别缺少显式宽高的 img/video/iframe 元素、未预留高度的动态插槽、字体预加载缺失及晚注入横幅等 CLS 布局偏移风险。",
+  "homepage": "https://superai.fan/plugins/layout-cls-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/layout-cls-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-commit-graph",
+  "slug": "git-commit-graph",
+  "name_en": "Commit DAG Topology & Merge-Base Lab",
+  "name_zh": "提交拓扑 DAG 与最近公共祖先分析器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "commit-dag",
+    "merge-base",
+    "git-topology",
+    "branch-fork",
+    "提交图谱",
+    "公共祖先",
+    "分叉分析",
+    "拓扑排序"
+  ],
+  "summary_en": "Analyzes Git commit DAG topology to find lowest common merge-bases, count ahead/behind divergence between refs, detect orphan roots and cycles, and render ASCII/Mermaid graphs.",
+  "summary_zh": "分析 Git 提交 DAG 拓扑结构，精确查找分支最近公共祖先 merge-base、计算领先/落后分叉数、识别孤立根节点并导出 Mermaid 图谱。",
+  "homepage": "https://superai.fan/plugins/git-commit-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-commit-graph",
+  "zero_trust_verified": true
+}

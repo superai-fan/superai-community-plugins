@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-diff-abtest",
+  "slug": "prompt-diff-abtest",
+  "name_en": "Prompt Variant A/B Diff & Stat Analyzer",
+  "name_zh": "提示词版本差异与 A/B 统计分析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-diff",
+    "ab-testing",
+    "bootstrap-test",
+    "mcnemar-test",
+    "welch-ttest",
+    "提示词对比",
+    "AB测试",
+    "显著性分析",
+    "版本差异",
+    "统计检验"
+  ],
+  "summary_en": "Compares prompt template variants structurally (variables, sections, token delta) and runs paired bootstrap, McNemar, and Welch t-test significance checks on offline evaluation outcomes.",
+  "summary_zh": "对提示词模板变体执行结构化差异分析（变量、段落与 Token 变化），并基于离线评测结果运行配对 Bootstrap、McNemar 与 Welch t 检验显著性分析。",
+  "homepage": "https://superai.fan/plugins/prompt-diff-abtest",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-diff-abtest",
+  "zero_trust_verified": true
+}

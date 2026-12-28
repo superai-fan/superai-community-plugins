@@ -1,0 +1,32 @@
+{
+  "id": "superai-json-tree-inspector",
+  "slug": "json-tree-inspector",
+  "name_en": "Interactive JSON/YAML Schema Tree Inspector",
+  "name_zh": "结构化数据树与路径检视器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-inspector",
+    "yaml-parser",
+    "jsonpath",
+    "schema-inference",
+    "tree-diff",
+    "svg-explorer",
+    "JSON检视",
+    "结构化数据树",
+    "路径查询",
+    "差异对比"
+  ],
+  "summary_en": "Infer JSON schemas and field cardinality, query payloads with JSONPath, compute structural tree diffs, and export a self-contained zero-CDN HTML/SVG tree explorer.",
+  "summary_zh": "纯标准库实现 JSON/YAML 结构化数据模式与基数推断、JSONPath 路径查询、结构差异对比，并导出零外部依赖的自包含 HTML/SVG 可视化树检视器。",
+  "homepage": "https://superai.fan/plugins/json-tree-inspector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/json-tree-inspector",
+  "zero_trust_verified": true
+}

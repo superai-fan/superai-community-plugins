@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-rubric-diff",
+  "slug": "eval-rubric-diff",
+  "name_en": "Eval Rubric Version Diff & Weight Parity",
+  "name_zh": "评测评分量表版本差异与权重对齐审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rubric-diff",
+    "grading-scale",
+    "weight-parity",
+    "judge-audit",
+    "benchmark-qa",
+    "量表差异",
+    "权重对齐",
+    "评分准则",
+    "锚点校验",
+    "评测治理"
+  ],
+  "summary_en": "Diff two LLM grading rubric versions tracking added/removed criteria, weight normalization drift, scale changes, anchor edits, and score rescaling impact.",
+  "summary_zh": "对比两版大模型评分量表，追踪维度增删、权重漂移与归一化偏差、分值量纲变化、锚点描述修改及总分换算影响。",
+  "homepage": "https://superai.fan/plugins/eval-rubric-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-rubric-diff",
+  "zero_trust_verified": true
+}

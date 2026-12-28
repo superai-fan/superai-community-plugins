@@ -1,0 +1,32 @@
+{
+  "id": "superai-repo-relpath-qa",
+  "slug": "repo-relpath-qa",
+  "name_en": "Repo Relative-Path & Broken-Ref Checker",
+  "name_zh": "仓库相对路径引用与断链跨平台校验器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "relative-paths",
+    "broken-refs",
+    "case-drift",
+    "wsl-interop",
+    "repo-tree-audit",
+    "相对路径校验",
+    "断链检测",
+    "大小写漂移",
+    "仓库引用审计",
+    "WSL互操作"
+  ],
+  "summary_en": "Validates relative path references inside declarative config and doc manifests against repository tree snapshots to catch broken links, OS case drift, traversal escapes, and backslash separators.",
+  "summary_zh": "基于仓库文件树快照校验配置与文档清单中的相对路径引用，检测失效断链、跨系统大小写漂移、越界穿越与反斜杠分隔符问题。",
+  "homepage": "https://superai.fan/plugins/repo-relpath-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/repo-relpath-qa",
+  "zero_trust_verified": true
+}

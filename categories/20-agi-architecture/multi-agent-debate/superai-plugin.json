@@ -1,0 +1,29 @@
+{
+  "id": "superai-multi-agent-debate",
+  "slug": "multi-agent-debate",
+  "name_en": "Multi-Agent Debate",
+  "name_zh": "多智能体辩论裁决",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "debate",
+    "multi-agent",
+    "judge",
+    "claim-graph",
+    "rubric",
+    "多智能体辩论",
+    "论证图谱"
+  ],
+  "summary_en": "Structured multi-agent debate and judge framework that orchestrates proponent, opponent, and critic rounds, tracks a claim graph, scores weighted rubrics, and synthesizes a verdict.",
+  "summary_zh": "结构化多智能体辩论与裁决框架，编排正方、反方与评审多轮交锋，构建论点关系图谱，执行加权量规评分并生成裁决结论。",
+  "homepage": "https://superai.fan/plugins/multi-agent-debate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/multi-agent-debate",
+  "zero_trust_verified": true
+}

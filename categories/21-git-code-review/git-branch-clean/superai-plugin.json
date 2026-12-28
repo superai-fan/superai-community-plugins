@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-branch-clean",
+  "slug": "git-branch-clean",
+  "name_en": "Stale, Merged & Orphan Branch Cleanup QA",
+  "name_zh": "陈旧与已合入分支清理策略审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-branch",
+    "branch-cleanup",
+    "stale-branch",
+    "repo-hygiene",
+    "分支清理",
+    "陈旧分支",
+    "已合入分支",
+    "仓库治理"
+  ],
+  "summary_en": "Audits branch metadata across age, merge state, open PRs, and protection globs, classifies safe/deferred/protected branches, and builds phased pruning plans with Markdown reports.",
+  "summary_zh": "基于分支年龄、合入状态、开放 PR 与保护规则审计分支元数据，自动分类安全可删/需保留/受保护分支并生成分阶段清理计划与 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/git-branch-clean",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-branch-clean",
+  "zero_trust_verified": true
+}

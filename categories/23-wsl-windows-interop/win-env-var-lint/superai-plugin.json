@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-env-var-lint",
+  "slug": "win-env-var-lint",
+  "name_en": "Cross-OS Shell Variable Expansion Auditor",
+  "name_zh": "跨平台环境变量展开语法冲突审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "env-vars",
+    "expansion",
+    "shell-lint",
+    "portability",
+    "变量展开",
+    "环境变量",
+    "跨平台语法",
+    "脚本审计"
+  ],
+  "summary_en": "Audits scripts and configs offline for cross-OS variable syntax traps (%VAR% vs $VAR vs ${VAR}), mixed expansion styles, unquoted vars, and missing default guards.",
+  "summary_zh": "离线审计脚本与配置中的跨平台环境变量展开陷阱（%VAR%、$VAR、${VAR}），检测混合风格、未加引号展开及缺失默认值保护。",
+  "homepage": "https://superai.fan/plugins/win-env-var-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-env-var-lint",
+  "zero_trust_verified": true
+}

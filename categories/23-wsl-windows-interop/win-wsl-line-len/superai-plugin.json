@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-line-len",
+  "slug": "win-wsl-line-len",
+  "name_en": "Long-Path & Deep-Tree Repo Hygiene Audit",
+  "name_zh": "超长路径与深层嵌套目录跨平台体检器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "max-path",
+    "long-paths",
+    "deep-tree",
+    "wsl-interop",
+    "repo-hygiene",
+    "超长路径审计",
+    "深层目录检查",
+    "路径预算分析",
+    "跨平台体检",
+    "WSL互操作"
+  ],
+  "summary_en": "Scans repository file-list manifests for paths approaching or exceeding Windows 260-char MAX_PATH limits (with checkout prefix budgeting), excessive directory nesting, and overly long filename segments.",
+  "summary_zh": "扫描仓库文件清单中逼近或超过 Windows 260 字符 MAX_PATH 上限的路径（支持检出根路径前缀预算）、过深目录嵌套及超长文件名段。",
+  "homepage": "https://superai.fan/plugins/win-wsl-line-len",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-line-len",
+  "zero_trust_verified": true
+}

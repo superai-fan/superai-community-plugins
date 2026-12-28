@@ -1,0 +1,32 @@
+{
+  "id": "superai-form-schema-ui",
+  "slug": "form-schema-ui",
+  "name_en": "JSON Schema to Accessible Form Builder",
+  "name_zh": "JSON Schema 无障碍表单生成器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-schema",
+    "form-builder",
+    "wcag",
+    "accessibility",
+    "html5-forms",
+    "validation",
+    "无障碍表单",
+    "表单生成",
+    "字段校验",
+    "双语错误提示"
+  ],
+  "summary_en": "Transform JSON Schema definitions into semantic WCAG-accessible HTML5 forms, validate payloads strictly with bilingual EN/ZH field-level errors, and audit accessibility.",
+  "summary_zh": "将 JSON Schema 转换为语义化 WCAG 无障碍 HTML5 表单，提供严格的字段级校验与中英双语错误提示，并支持表单可访问性审计与默认值提取。",
+  "homepage": "https://superai.fan/plugins/form-schema-ui",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/form-schema-ui",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-fewshot-qa",
+  "slug": "prompt-fewshot-qa",
+  "name_en": "Few-Shot Format Consistency & Bias QA",
+  "name_zh": "少样本示例格式一致性与类别偏置审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "few-shot-qa",
+    "label-skew",
+    "recency-bias",
+    "format-drift",
+    "prompt-audit",
+    "少样本审计",
+    "类别偏置",
+    "近因偏差",
+    "格式一致性",
+    "提示工程"
+  ],
+  "summary_en": "Audit few-shot prompt examples for label skew, recency-order bias, JSON schema drift, duplicate shots, and token-budget imbalance.",
+  "summary_zh": "检查少样本提示词示例中的标签分布偏斜、结尾近因偏置、输出格式漂移、重复示例与 Token 长度失衡。",
+  "homepage": "https://superai.fan/plugins/prompt-fewshot-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-fewshot-qa",
+  "zero_trust_verified": true
+}

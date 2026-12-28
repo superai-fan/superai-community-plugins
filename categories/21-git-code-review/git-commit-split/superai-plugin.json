@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-commit-split",
+  "slug": "git-commit-split",
+  "name_en": "Mixed-Concern Diff Hunk Split Advisor",
+  "name_zh": "混合职责 Diff 代码块拆分建议器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "commit-split",
+    "atomic-commits",
+    "diff-hunks",
+    "conventional-commits",
+    "git-hygiene",
+    "原子提交",
+    "代码块拆分",
+    "混合职责",
+    "规范提交",
+    "评审优化"
+  ],
+  "summary_en": "Cluster unified diff hunks by subsystem, file role, and test-vs-source concerns into atomic commit-split plans with suggested Conventional Commit messages.",
+  "summary_zh": "按子系统、文件角色与源码/测试职责聚类统一 diff 代码块，生成原子提交拆分方案与建议 Conventional Commit 标题。",
+  "homepage": "https://superai.fan/plugins/git-commit-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-commit-split",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-error-bucket",
+  "slug": "eval-error-bucket",
+  "name_en": "Failure-Mode Taxonomy & Error Cluster Lab",
+  "name_zh": "评测失败样本归类与错误模式聚类分析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "error-taxonomy",
+    "failure-clusters",
+    "pareto-analysis",
+    "root-cause",
+    "benchmark-qa",
+    "错误归类",
+    "失败聚类",
+    "帕累托分析",
+    "根因定位",
+    "评测诊断"
+  ],
+  "summary_en": "Classify failed benchmark records into failure-mode taxonomy buckets, cluster uncategorized errors via n-gram Jaccard similarity, and output Pareto fix plans.",
+  "summary_zh": "将评测失败样本归类到错误模式分类体系，通过 n-gram Jaccard 聚类未分类错误并输出帕累托根因修复优先级。",
+  "homepage": "https://superai.fan/plugins/eval-error-bucket",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-error-bucket",
+  "zero_trust_verified": true
+}

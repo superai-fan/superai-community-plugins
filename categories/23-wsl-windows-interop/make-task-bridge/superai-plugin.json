@@ -1,0 +1,32 @@
+{
+  "id": "superai-make-task-bridge",
+  "slug": "make-task-bridge",
+  "name_en": "Makefile / Justfile Cross-OS Portability Linter",
+  "name_zh": "Makefile 与任务脚本跨平台兼容性审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "makefile",
+    "justfile",
+    "task-runner",
+    "portability",
+    "任务脚本",
+    "跨平台审计",
+    "Makefile体检",
+    "构建规范"
+  ],
+  "summary_en": "Audits Makefiles and taskfiles offline for space-vs-tab recipe errors, missing .PHONY declarations, undefined variables, non-portable shellisms, CRLF, and missing help targets.",
+  "summary_zh": "离线审计 Makefile 与任务脚本中的空格缩进错误、遗漏 .PHONY 声明、未定义变量、非可移植命令、CRLF 换行及缺失 help 目标。",
+  "homepage": "https://superai.fan/plugins/make-task-bridge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/make-task-bridge",
+  "zero_trust_verified": true
+}

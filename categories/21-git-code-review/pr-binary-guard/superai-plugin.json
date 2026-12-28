@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-binary-guard",
+  "slug": "pr-binary-guard",
+  "name_en": "Diff Binary, Minified & Oversized Gate",
+  "name_zh": "PR 二进制大文件与压缩产物拦截门禁",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "binary-guard",
+    "pr-gate",
+    "minified-check",
+    "artifact-block",
+    "二进制拦截",
+    "压缩产物",
+    "PR门禁",
+    "大文件检查"
+  ],
+  "summary_en": "Inspects PR changed-file manifests to block accidental committed binaries, sourcemaps, minified bundles, archives, and oversized test fixtures with allowlist exemption rules.",
+  "summary_zh": "审查 PR 变更文件清单，自动拦截误提交的二进制文件、sourcemap、压缩混淆包、归档包与超大测试固件，支持白名单豁免规则。",
+  "homepage": "https://superai.fan/plugins/pr-binary-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-binary-guard",
+  "zero_trust_verified": true
+}

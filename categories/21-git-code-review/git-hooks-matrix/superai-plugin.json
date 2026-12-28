@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-hooks-matrix",
+  "slug": "git-hooks-matrix",
+  "name_en": "Local vs CI Check Parity Matrix Auditor",
+  "name_zh": "本地钩子与 CI 门禁一致性矩阵审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-hooks",
+    "pre-commit",
+    "ci-parity",
+    "quality-gate",
+    "钩子矩阵",
+    "CI一致性",
+    "门禁审计",
+    "慢检查治理"
+  ],
+  "summary_en": "Compares declarative local pre-commit hooks against CI workflow jobs to detect missing fast local linters, unguarded CI gaps, duplicated slow checks, and parity drift.",
+  "summary_zh": "对比声明式本地 pre-commit 钩子与 CI 流水线任务，识别缺失的本地快检、未受保护的 CI 缺口、重复慢检查与门禁一致性漂移。",
+  "homepage": "https://superai.fan/plugins/git-hooks-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-hooks-matrix",
+  "zero_trust_verified": true
+}

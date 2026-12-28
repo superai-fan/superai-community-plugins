@@ -1,0 +1,32 @@
+{
+  "id": "superai-shell-profile-lint",
+  "slug": "shell-profile-lint",
+  "name_en": "Cross-Shell RC & Startup Profiler Linter",
+  "name_zh": "跨终端启动脚本与配置体检器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "shell",
+    "bashrc",
+    "zshrc",
+    "startup-profiler",
+    "crlf",
+    "启动脚本",
+    "配置体检",
+    "性能优化",
+    "跨终端"
+  ],
+  "summary_en": "Audits .bashrc, .zshrc, and profile scripts offline for slow startup patterns, duplicate PATH appends, unquoted expansions, CRLF line endings, and /mnt sourcing.",
+  "summary_zh": "离线体检 .bashrc、.zshrc 与 profile 启动脚本，识别启动慢热模式、重复 PATH 追加、未加引号变量展开、CRLF 换行损坏与 /mnt 跨盘加载。",
+  "homepage": "https://superai.fan/plugins/shell-profile-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/shell-profile-lint",
+  "zero_trust_verified": true
+}

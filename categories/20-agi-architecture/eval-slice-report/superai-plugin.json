@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-slice-report",
+  "slug": "eval-slice-report",
+  "name_en": "Subgroup & Stratified Eval Breakdown Lab",
+  "name_zh": "分层子集评测与长尾短板剖析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sliced-metrics",
+    "subgroup-analysis",
+    "wilson-ci",
+    "simpson-paradox",
+    "error-breakdown",
+    "分层评测",
+    "子集短板",
+    "置信区间",
+    "辛普森悖论",
+    "评测报告"
+  ],
+  "summary_en": "Slice offline agent benchmark records by category, language, difficulty, or length with Wilson confidence intervals, worst-group gaps, and Simpson's paradox alerts.",
+  "summary_zh": "按类别、语言、难度或长度对离线评测结果分层切片，计算 Wilson 置信区间、最差子集短板与辛普森悖论反转预警。",
+  "homepage": "https://superai.fan/plugins/eval-slice-report",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-slice-report",
+  "zero_trust_verified": true
+}

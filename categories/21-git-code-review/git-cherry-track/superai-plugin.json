@@ -1,0 +1,30 @@
+{
+  "id": "superai-git-cherry-track",
+  "slug": "git-cherry-track",
+  "name_en": "Release-Branch Backport & Cherry-Pick QA",
+  "name_zh": "发版分支回溯补丁与 Cherry-Pick 追踪器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cherry-pick",
+    "backport",
+    "release-branch",
+    "hotfix-track",
+    "回溯补丁",
+    "发版分支",
+    "漏合入检测",
+    "补丁一致性"
+  ],
+  "summary_en": "Tracks hotfix and backport-labeled commits across main and release branches by patch ID or title similarity, flagging missing cherry-picks and diverged patches.",
+  "summary_zh": "通过 patch_id 或标题归一化在 main 与 release 发版分支间追踪热修复与回溯补丁，自动识别漏回溯提交与补丁内容分叉。",
+  "homepage": "https://superai.fan/plugins/git-cherry-track",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-cherry-track",
+  "zero_trust_verified": true
+}

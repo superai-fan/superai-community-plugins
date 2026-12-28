@@ -1,0 +1,32 @@
+{
+  "id": "superai-guardrail-rule-sim",
+  "slug": "guardrail-rule-sim",
+  "name_en": "Input/Output Policy Rule & Latency Simulator",
+  "name_zh": "输入输出护栏策略规则与延迟模拟器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "guardrail-rules",
+    "policy-simulator",
+    "latency-budget",
+    "rule-conflicts",
+    "redaction-pipeline",
+    "护栏策略",
+    "规则模拟",
+    "延迟预算",
+    "冲突检测",
+    "脱敏流水线"
+  ],
+  "summary_en": "Evaluates declarative defensive allow, deny, redact, and escalate guardrail rule pipelines with short-circuit ordering, rule-conflict detection, and p95 latency budget simulation.",
+  "summary_zh": "模拟评估声明式防御性允许/拒绝/脱敏/升级护栏规则流水线，支持短路顺序执行、规则冲突与遮蔽检测以及 P95 延迟预算核算。",
+  "homepage": "https://superai.fan/plugins/guardrail-rule-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/guardrail-rule-sim",
+  "zero_trust_verified": true
+}

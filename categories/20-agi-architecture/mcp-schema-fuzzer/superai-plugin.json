@@ -1,0 +1,32 @@
+{
+  "id": "superai-mcp-schema-fuzzer",
+  "slug": "mcp-schema-fuzzer",
+  "name_en": "MCP Tool Schema Contract & Edge-Case Tester",
+  "name_zh": "MCP 工具 Schema 契约与边界测试生成器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp-schema",
+    "json-schema",
+    "contract-testing",
+    "boundary-fuzzing",
+    "token-bloat",
+    "工具契约",
+    "边界测试",
+    "Schema审计",
+    "参数校验",
+    "提示词瘦身"
+  ],
+  "summary_en": "Validates MCP tool inputSchema contracts, generates deterministic boundary and invalid test cases, flags ambiguous descriptions, and measures schema token bloat.",
+  "summary_zh": "校验 MCP 工具 inputSchema 契约质量，确定性生成边界与异常测试用例，识别模糊描述并评估工具定义带来的上下文 Token 膨胀。",
+  "homepage": "https://superai.fan/plugins/mcp-schema-fuzzer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/mcp-schema-fuzzer",
+  "zero_trust_verified": true
+}

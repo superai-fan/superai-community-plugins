@@ -1,0 +1,32 @@
+{
+  "id": "superai-kpi-card-composer",
+  "slug": "kpi-card-composer",
+  "name_en": "Executive KPI Metric Card SVG/HTML Studio",
+  "name_zh": "高管 KPI 指标卡片与趋势迷你图工坊",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kpi-card",
+    "sparkline",
+    "dashboard-ui",
+    "svg-chart",
+    "metric-card",
+    "accessibility",
+    "KPI卡片",
+    "迷你趋势图",
+    "仪表盘组件",
+    "双模主题"
+  ],
+  "summary_en": "Render accessible zero-CDN KPI metric cards and dashboards with inline SVG sparklines, polarity-aware delta badges, target progress bars, and light/dark themes.",
+  "summary_zh": "生成零 CDN 的无障碍 KPI 指标卡片与响应式仪表盘，内置内联 SVG 迷你趋势图、极性感知涨跌标签、目标达成进度条及浅深双模主题。",
+  "homepage": "https://superai.fan/plugins/kpi-card-composer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/kpi-card-composer",
+  "zero_trust_verified": true
+}

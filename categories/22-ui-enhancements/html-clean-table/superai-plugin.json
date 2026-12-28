@@ -1,0 +1,32 @@
+{
+  "id": "superai-html-clean-table",
+  "slug": "html-clean-table",
+  "name_en": "HTML Table Normalizer & Accessibility Fixer",
+  "name_zh": "HTML 表格结构清洗与无障碍自动修复器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-table",
+    "table-a11y",
+    "wcag-1.3.1",
+    "html-cleaner",
+    "scope-headers",
+    "html-parser",
+    "表格结构修复",
+    "表头scope补全",
+    "冗余属性清洗",
+    "响应式表格"
+  ],
+  "summary_en": "Cleans and repairs HTML tables with stdlib html.parser by stripping deprecated layout attributes, adding caption/thead/tbody structure, scope='col'/'row' headers, and responsive scroll wrappers.",
+  "summary_zh": "使用标准库 html.parser 清洗并自动修复 HTML 表格，剔除过时排版属性，补全 caption、thead/tbody、scope='col'/'row' 表头语义与响应式滚动容器。",
+  "homepage": "https://superai.fan/plugins/html-clean-table",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/html-clean-table",
+  "zero_trust_verified": true
+}

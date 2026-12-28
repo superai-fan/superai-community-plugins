@@ -1,0 +1,32 @@
+{
+  "id": "superai-patch-conflict-sim",
+  "slug": "patch-conflict-sim",
+  "name_en": "Three-Way Text & Patch Conflict Analyzer",
+  "name_zh": "三路合并与补丁冲突预测分析器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "three-way-merge",
+    "merge-conflict",
+    "patch-overlap",
+    "branch-integration",
+    "diff3",
+    "三路合并",
+    "冲突预测",
+    "补丁重叠",
+    "分支合并",
+    "差异合并"
+  ],
+  "summary_en": "Perform clean-room three-way line merges with conflict markers, predict hunk overlaps across concurrent unified patches, and rank branch integration risk.",
+  "summary_zh": "执行纯标准库三路文本行级合并并生成冲突标记，预测多分支统一补丁的 hunk 重叠区间，评估分支集成冲突风险。",
+  "homepage": "https://superai.fan/plugins/patch-conflict-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/patch-conflict-sim",
+  "zero_trust_verified": true
+}

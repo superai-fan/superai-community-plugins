@@ -1,0 +1,32 @@
+{
+  "id": "superai-empty-state-kit",
+  "slug": "empty-state-kit",
+  "name_en": "UI Empty, Error & Loading State Copy Kit",
+  "name_zh": "界面空态报错与加载文案套件",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ux-writing",
+    "empty-state",
+    "error-copy",
+    "microcopy",
+    "i18n",
+    "html-preview",
+    "空态文案",
+    "报错提示",
+    "加载状态",
+    "双语界面文案"
+  ],
+  "summary_en": "Generate bilingual EN/ZH UX microcopy for empty, 404, offline, permission, rate-limit, retryable error, and loading states, audit tone quality, and render zero-CDN HTML preview cards.",
+  "summary_zh": "生成空态、404、离线、无权限、限流、可重试错误及加载状态的中英双语界面文案，审计文案语气与可用性缺陷，并渲染零 CDN 的 HTML 预览卡片。",
+  "homepage": "https://superai.fan/plugins/empty-state-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/empty-state-kit",
+  "zero_trust_verified": true
+}

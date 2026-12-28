@@ -1,0 +1,30 @@
+{
+  "id": "superai-md-math-diagram-ui",
+  "slug": "md-math-diagram-ui",
+  "name_en": "Markdown Math & Diagram Preview UI",
+  "name_zh": "Markdown 公式与图表预览器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "math",
+    "latex",
+    "mermaid",
+    "preview",
+    "公式",
+    "流程图",
+    "预览卡片"
+  ],
+  "summary_en": "Markdown preprocessor and preview-card builder detecting inline/block math, code fences, and Mermaid blocks with delimiter validation and self-contained HTML.",
+  "summary_zh": "Markdown 预处理与预览卡片构建器，识别行内/块级公式、代码围栏与 Mermaid 图表块，校验定界符配对并输出零外部依赖 HTML。",
+  "homepage": "https://superai.fan/plugins/md-math-diagram-ui",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/md-math-diagram-ui",
+  "zero_trust_verified": true
+}

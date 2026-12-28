@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-file-lock-qa",
+  "slug": "win-file-lock-qa",
+  "name_en": "Cross-OS Build Artifact & Lock-Contention",
+  "name_zh": "跨系统构建产物锁竞争与并行安全审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "build-locks",
+    "parallel-builds",
+    "race-condition",
+    "artifacts",
+    "锁竞争",
+    "并行构建",
+    "产物冲突",
+    "安全审计"
+  ],
+  "summary_en": "Analyzes parallel build job output-path graphs offline to detect overlapping write targets, shared lockfile contention, case-insensitive artifact races, and execution waves.",
+  "summary_zh": "离线分析并行构建任务的输出路径图，检测重叠写入目标、共享锁文件竞争、大小写不敏感产物竞态，并规划无冲突并行波次。",
+  "homepage": "https://superai.fan/plugins/win-file-lock-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-file-lock-qa",
+  "zero_trust_verified": true
+}

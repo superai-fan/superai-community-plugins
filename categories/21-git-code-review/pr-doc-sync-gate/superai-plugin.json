@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-doc-sync-gate",
+  "slug": "pr-doc-sync-gate",
+  "name_en": "Code-Change to Docs-Update Sync Gate",
+  "name_zh": "代码接口改动与文档同步更新门禁检查器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "doc-sync",
+    "pr-gate",
+    "changelog-check",
+    "api-docs",
+    "文档同步",
+    "接口门禁",
+    "变更日志校验",
+    "PR规范"
+  ],
+  "summary_en": "Maps changed source files and API modules to required documentation and changelog targets, flagging PRs that alter public interfaces without corresponding doc updates.",
+  "summary_zh": "将 PR 变更的源码与接口模块映射至必更新的文档与变更日志目标，拦截修改公共接口却遗漏文档同步的变更并生成检查报告。",
+  "homepage": "https://superai.fan/plugins/pr-doc-sync-gate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-doc-sync-gate",
+  "zero_trust_verified": true
+}

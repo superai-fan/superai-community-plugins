@@ -1,0 +1,32 @@
+{
+  "id": "superai-import-layer-guard",
+  "slug": "import-layer-guard",
+  "name_en": "Clean-Architecture Layer Import Boundary Guard",
+  "name_zh": "分层架构导入边界静态守卫",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "clean-architecture",
+    "layer-guard",
+    "import-boundaries",
+    "python-ast",
+    "mermaid",
+    "分层架构",
+    "导入边界",
+    "架构守卫",
+    "依赖越界",
+    "静态检查"
+  ],
+  "summary_en": "AST-enforce clean-architecture layer import rules across Python modules (e.g. domain must not import infra), emit violation matrices, and render Mermaid diagrams.",
+  "summary_zh": "基于 Python AST 强制校验分层架构导入边界规则（如 domain 禁止依赖 infra），输出越界矩阵与 Mermaid 架构依赖图。",
+  "homepage": "https://superai.fan/plugins/import-layer-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/import-layer-guard",
+  "zero_trust_verified": true
+}

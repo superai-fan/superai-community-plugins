@@ -1,0 +1,32 @@
+{
+  "id": "superai-pr-label-router",
+  "slug": "pr-label-router",
+  "name_en": "Diff-Path to PR Auto-Label & Triage Router",
+  "name_zh": "变更路径自动打标与分流规则引擎",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pr-labeling",
+    "auto-triage",
+    "glob-rules",
+    "reviewer-routing",
+    "size-labels",
+    "自动打标",
+    "变更分流",
+    "规则审计",
+    "评审路由",
+    "标签冲突"
+  ],
+  "summary_en": "Evaluate changed file globs and diff line counts against declarative PR labeling rules to emit matched labels, size tags, suggested reviewers, and rule-conflict diagnostics.",
+  "summary_zh": "按声明式规则评估变更文件路径与差异行数，自动输出命中标签、体量分级、建议评审人并诊断重叠或冲突规则。",
+  "homepage": "https://superai.fan/plugins/pr-label-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-label-router",
+  "zero_trust_verified": true
+}

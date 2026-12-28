@@ -1,0 +1,32 @@
+{
+  "id": "superai-pr-size-splitter",
+  "slug": "pr-size-splitter",
+  "name_en": "Oversized PR Slicer & Stack Planner",
+  "name_zh": "超大 PR 拆分与堆叠评审规划器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pr-splitting",
+    "stacked-prs",
+    "unified-diff",
+    "code-review",
+    "diff-analysis",
+    "PR拆分",
+    "堆叠评审",
+    "差异分析",
+    "评审负载",
+    "风险评估"
+  ],
+  "summary_en": "Parse unified diffs, score review size and risk hotspots, cluster related files by directory and dependency hints, and plan ordered stacked PR slices.",
+  "summary_zh": "解析统一 diff 补丁，评估评审体积与风险热点，按目录与依赖关系聚类文件，并规划有序可评审的堆叠 PR 拆分方案。",
+  "homepage": "https://superai.fan/plugins/pr-size-splitter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-size-splitter",
+  "zero_trust_verified": true
+}

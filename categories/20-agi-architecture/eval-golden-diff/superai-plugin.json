@@ -1,0 +1,32 @@
+{
+  "id": "superai-eval-golden-diff",
+  "slug": "eval-golden-diff",
+  "name_en": "Golden Reference Version Diff & Drift QA",
+  "name_zh": "评测金标准集版本变更与基线漂移审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "golden-dataset",
+    "dataset-diff",
+    "label-drift",
+    "eval-comparability",
+    "version-qa",
+    "金标准集",
+    "数据漂移",
+    "标注变更",
+    "基线可比性",
+    "评测治理"
+  ],
+  "summary_en": "Diff v1 vs v2 golden evaluation datasets tracking added, removed, relabeled, and edited items, label-distribution shifts, and benchmark comparability scores.",
+  "summary_zh": "对比新旧两版评测金标准集，追踪样本增删、改标与题面编辑、类别分布漂移并计算跨版本成绩可比性评分。",
+  "homepage": "https://superai.fan/plugins/eval-golden-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/eval-golden-diff",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-html-meta-seo-qa",
+  "slug": "html-meta-seo-qa",
+  "name_en": "HTML Head Meta, OpenGraph & Card Linter",
+  "name_zh": "HTML 头部元标签与社交分享卡片审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-meta",
+    "opengraph",
+    "seo-linter",
+    "social-card",
+    "html-parser",
+    "canonical-url",
+    "元标签审计",
+    "社交分享卡片",
+    "SEO检查",
+    "头部规范校验"
+  ],
+  "summary_en": "Parses HTML head tags with stdlib html.parser to audit title/description lengths, viewport, canonical URL, OpenGraph, and social card metadata with character-limit preview cards.",
+  "summary_zh": "使用标准库 html.parser 解析 HTML head 标签，审计标题与描述长度、视口、规范链接、OpenGraph 与社交卡片元信息，并生成字数截断预览。",
+  "homepage": "https://superai.fan/plugins/html-meta-seo-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/html-meta-seo-qa",
+  "zero_trust_verified": true
+}

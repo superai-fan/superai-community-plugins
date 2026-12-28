@@ -1,0 +1,32 @@
+{
+  "id": "superai-loading-ux-advisor",
+  "slug": "loading-ux-advisor",
+  "name_en": "Perceived-Latency & Progress UX Pattern Lab",
+  "name_zh": "感知延迟阈值与加载反馈模式顾问",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "loading-ux",
+    "perceived-latency",
+    "skeleton",
+    "progress-bar",
+    "anti-flicker",
+    "ux-patterns",
+    "感知延迟",
+    "加载反馈",
+    "防闪烁",
+    "进度模式"
+  ],
+  "summary_en": "Map operation latency distributions against 100ms/1s/10s perceived-latency thresholds to optimal loading UX patterns, audit spinner anti-flicker settings, and generate staged copy.",
+  "summary_zh": "基于 100ms/1s/10s 感知延迟阈值将耗时分布映射到最佳加载反馈模式，审计闪烁与无障碍配置，并生成分阶段中英双语进度文案。",
+  "homepage": "https://superai.fan/plugins/loading-ux-advisor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/loading-ux-advisor",
+  "zero_trust_verified": true
+}

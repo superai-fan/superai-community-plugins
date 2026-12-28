@@ -1,0 +1,32 @@
+{
+  "id": "superai-palette-wcag-html",
+  "slug": "palette-wcag-html",
+  "name_en": "Interactive Zero-JS Color Swatch Spec Sheet",
+  "name_zh": "零脚本交互式配色规范色卡生成器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "color-swatch",
+    "wcag-contrast",
+    "oklch",
+    "design-system",
+    "styleguide",
+    "zero-js",
+    "配色规范",
+    "色卡生成",
+    "对比度徽章",
+    "零脚本HTML"
+  ],
+  "summary_en": "Compile brand and semantic color palettes into print-ready zero-JS, zero-CDN HTML swatch spec sheets with exact hex/rgb/hsl/oklch conversions and WCAG AA/AAA contrast badges.",
+  "summary_zh": "将品牌色与语义色配置编译为支持打印的零脚本、零 CDN HTML 配色规范色卡，精确转换 hex/rgb/hsl/oklch 并标注 WCAG AA/AAA 对比度徽章。",
+  "homepage": "https://superai.fan/plugins/palette-wcag-html",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/palette-wcag-html",
+  "zero_trust_verified": true
+}

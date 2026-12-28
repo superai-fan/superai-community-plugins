@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-file-hotspot",
+  "slug": "pr-file-hotspot",
+  "name_en": "High-Churn & High-Bug Risk File Radar",
+  "name_zh": "高频震荡与缺陷密集文件风险雷达",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "file-hotspot",
+    "churn-radar",
+    "bug-density",
+    "review-risk",
+    "热点文件",
+    "震荡雷达",
+    "缺陷密度",
+    "重构优先级"
+  ],
+  "summary_en": "Ranks high-risk repository files by combining commit churn frequency, bugfix-commit ratio, line turnover, and contributor spread to prioritize reviews and refactors.",
+  "summary_zh": "综合提交震荡频率、缺陷修复占比、代码行变动与协作人数计算文件风险分，定位高危热点文件以辅助重点评审与重构排期。",
+  "homepage": "https://superai.fan/plugins/pr-file-hotspot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-file-hotspot",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-nav-ia-card-sort",
+  "slug": "nav-ia-card-sort",
+  "name_en": "Information Architecture & Card-Sort Lab",
+  "name_zh": "信息架构与卡片分类聚类分析工坊",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "card-sorting",
+    "information-architecture",
+    "similarity-matrix",
+    "dendrogram",
+    "navigation-ux",
+    "svg-heatmap",
+    "卡片分类",
+    "信息架构",
+    "相似度矩阵",
+    "层次聚类"
+  ],
+  "summary_en": "Compute pairwise card-sorting similarity matrices, run UPGMA hierarchical dendrogram clustering, propose navigation menu labels, and render zero-CDN SVG heatmaps.",
+  "summary_zh": "基于用户卡片分类测试结果计算两两相似度矩阵，执行层次聚类与树状图切分，推荐导航分组名称并导出零 CDN SVG 热力图。",
+  "homepage": "https://superai.fan/plugins/nav-ia-card-sort",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/nav-ia-card-sort",
+  "zero_trust_verified": true
+}

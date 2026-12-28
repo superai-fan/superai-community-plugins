@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-path-case-qa",
+  "slug": "win-path-case-qa",
+  "name_en": "Case-Insensitive Collision & Git Path QA",
+  "name_zh": "大小写不敏感路径冲突与 Git 兼容审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "git",
+    "case-collision",
+    "path-audit",
+    "reserved-names",
+    "大小写冲突",
+    "路径审计",
+    "Git兼容",
+    "跨系统校验"
+  ],
+  "summary_en": "Scans repository path inventories offline for Windows/macOS case-folding collisions, trailing spaces or dots, illegal characters, reserved device names, and directory/file clashes.",
+  "summary_zh": "离线扫描仓库路径清单中的 Windows/macOS 大小写折叠冲突、末尾空格或点、非法字符、保留设备名以及文件与目录同名冲突。",
+  "homepage": "https://superai.fan/plugins/win-path-case-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-path-case-qa",
+  "zero_trust_verified": true
+}

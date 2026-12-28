@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-summary-writer",
+  "slug": "pr-summary-writer",
+  "name_en": "PR Summary Writer",
+  "name_zh": "PR 摘要生成器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pull-request",
+    "pr-summary",
+    "diff",
+    "blast-radius",
+    "test-plan",
+    "PR描述",
+    "风险评估",
+    "变更摘要"
+  ],
+  "summary_en": "Diff-to-PR-description synthesizer that summarizes changed modules and symbols, estimates risk level and blast radius, and generates a reviewer checklist and test-plan Markdown.",
+  "summary_zh": "Diff 到 PR 描述自动合成工具，汇总变更模块与符号、评估风险等级和影响半径，并生成评审检查清单与测试计划 Markdown。",
+  "homepage": "https://superai.fan/plugins/pr-summary-writer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-summary-writer",
+  "zero_trust_verified": true
+}

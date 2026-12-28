@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-path-sanitize",
+  "slug": "win-path-sanitize",
+  "name_en": "Cross-OS Filename & Path Sanitizer Kit",
+  "name_zh": "跨系统文件名与路径安全清洗套件",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "filename",
+    "sanitizer",
+    "unicode-nfc",
+    "reserved-names",
+    "文件名清洗",
+    "路径规范化",
+    "跨系统兼容",
+    "长度限制"
+  ],
+  "summary_en": "Sanitizes filenames and relative paths for safe Windows, Linux, and macOS storage: illegal chars, reserved device names, trailing dots/spaces, NFC normalization, and UTF-8 byte limits.",
+  "summary_zh": "面向 Windows/Linux/macOS 跨系统存储安全清洗文件名与相对路径，处理非法字符、保留设备名、末尾点或空格、NFC 归一化与 UTF-8 字节上限。",
+  "homepage": "https://superai.fan/plugins/win-path-sanitize",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-path-sanitize",
+  "zero_trust_verified": true
+}

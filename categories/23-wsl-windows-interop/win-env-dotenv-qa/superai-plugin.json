@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-env-dotenv-qa",
+  "slug": "win-env-dotenv-qa",
+  "name_en": "Cross-OS Dotenv Template & Schema Auditor",
+  "name_zh": "跨平台环境变量模板与规范审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "dotenv",
+    "env-template",
+    "schema-audit",
+    "crlf-bom",
+    "环境变量模板",
+    "配置规范",
+    "跨平台审计",
+    "占位符校验"
+  ],
+  "summary_en": "Audits env.example and env.template files offline for duplicate keys, CRLF or UTF-8 BOM traps, quoting pitfalls, missing comments, placeholder safety, and schema parity.",
+  "summary_zh": "离线审计 env.example 与 env.template 模板文件中的重复键、CRLF 与 UTF-8 BOM 问题、引号陷阱、缺失注释、占位符安全性及模式一致性。",
+  "homepage": "https://superai.fan/plugins/win-env-dotenv-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-env-dotenv-qa",
+  "zero_trust_verified": true
+}

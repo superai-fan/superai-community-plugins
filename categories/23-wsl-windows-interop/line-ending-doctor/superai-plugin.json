@@ -1,0 +1,30 @@
+{
+  "id": "superai-line-ending-doctor",
+  "slug": "line-ending-doctor",
+  "name_en": "Line Ending Doctor",
+  "name_zh": "行尾符与编码体检医生",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "line-endings",
+    "crlf",
+    "lf",
+    "utf8-bom",
+    "editorconfig",
+    "gitattributes",
+    "换行符",
+    "编码检测"
+  ],
+  "summary_en": "Cross-platform text encoding and CRLF/LF/CR/mixed line-ending auditor with UTF-8 BOM detection, .editorconfig/.gitattributes generation, and safe normalization planning.",
+  "summary_zh": "跨平台文本编码与 CRLF/LF/CR/混合换行符体检工具，支持 UTF-8 BOM 检测、生成 .editorconfig/.gitattributes 配置以及安全规范化计划。",
+  "homepage": "https://superai.fan/plugins/line-ending-doctor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/line-ending-doctor",
+  "zero_trust_verified": true
+}

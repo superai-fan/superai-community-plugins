@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-bot-summary",
+  "slug": "pr-bot-summary",
+  "name_en": "Diff-to-Reviewer File-Tour & Risk Guide",
+  "name_zh": "PR 变更文件导览与重点评审路径生成器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pr-summary",
+    "review-tour",
+    "diff-risk",
+    "reading-order",
+    "评审导览",
+    "阅读顺序",
+    "变更风险",
+    "PR摘要"
+  ],
+  "summary_en": "Parses unified diffs or file lists into an optimal reviewer reading order (schema -> core -> adapters -> tests -> docs) with per-file risk tags and Markdown tour guides.",
+  "summary_zh": "解析 Unified Diff 或文件变更清单，按架构阅读顺序（schema -> core -> adapters -> tests -> docs）编排评审路线并附风险标签与 Markdown 导览。",
+  "homepage": "https://superai.fan/plugins/pr-bot-summary",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-bot-summary",
+  "zero_trust_verified": true
+}

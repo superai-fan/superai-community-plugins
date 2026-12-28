@@ -1,0 +1,32 @@
+{
+  "id": "superai-pr-checklist-gate",
+  "slug": "pr-checklist-gate",
+  "name_en": "PR Review Gate & Policy Checklist Engine",
+  "name_zh": "PR 合入检查清单与门禁引擎",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pr-gate",
+    "merge-policy",
+    "review-checklist",
+    "ci-checks",
+    "code-review",
+    "合入门禁",
+    "检查清单",
+    "评审策略",
+    "合并校验",
+    "质量门禁"
+  ],
+  "summary_en": "Evaluate pull request metadata (diff size, test ratio, labels, linked issues, approvals, CI checks) against customizable merge policies with pass/block receipts.",
+  "summary_zh": "依据自定义合入策略评估 PR 元数据（变更体量、测试占比、标签、关联单号、审批与 CI 状态），生成可审计的放行或阻塞门禁回执。",
+  "homepage": "https://superai.fan/plugins/pr-checklist-gate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-checklist-gate",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-tag-policy-qa",
+  "slug": "git-tag-policy-qa",
+  "name_en": "Release Tag, Signing & SemVer Hygiene QA",
+  "name_zh": "发版标签命名与 SemVer 规范审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-tags",
+    "semver",
+    "release-hygiene",
+    "tag-signing",
+    "monotonic-version",
+    "发版标签",
+    "标签规范",
+    "签名审计",
+    "语义化版本",
+    "版本递增"
+  ],
+  "summary_en": "Validate git tag histories for SemVer naming compliance, monotonic version ordering, annotated/signed tag enforcement, missing release notes, and stray prereleases.",
+  "summary_zh": "审计 Git 标签历史的 SemVer 命名合规性、版本单调递增性、附注与签名要求、缺失发版说明与异常预发布标签。",
+  "homepage": "https://superai.fan/plugins/git-tag-policy-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-tag-policy-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-blame-hotfix",
+  "slug": "git-blame-hotfix",
+  "name_en": "Incident-to-Commit Ownership & Hotfix Router",
+  "name_zh": "故障堆栈归因与热修复路由引擎",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-blame",
+    "incident-attribution",
+    "hotfix-routing",
+    "revert-safety",
+    "stack-trace",
+    "故障归因",
+    "热修复路由",
+    "回滚安全",
+    "堆栈分析",
+    "责任定位"
+  ],
+  "summary_en": "Map incident stack traces and blame line ranges to recent commits and authors, rank hotfix owner candidates, and evaluate revert-safety preconditions.",
+  "summary_zh": "将线上故障堆栈与 blame 行区间映射到近期提交与作者，排序热修复责任候选人并评估提交回滚安全性。",
+  "homepage": "https://superai.fan/plugins/git-blame-hotfix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-blame-hotfix",
+  "zero_trust_verified": true
+}

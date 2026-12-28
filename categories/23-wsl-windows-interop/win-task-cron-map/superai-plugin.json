@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-task-cron-map",
+  "slug": "win-task-cron-map",
+  "name_en": "Cron Expression to Scheduled-Task Spec Map",
+  "name_zh": "Cron 表达式与计划任务规范双向映射器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "cron",
+    "scheduler",
+    "task-spec",
+    "next-run",
+    "计划任务",
+    "Cron映射",
+    "定时调度",
+    "双向转换"
+  ],
+  "summary_en": "Converts between 5-field cron expressions and declarative cross-OS scheduled-task JSON specs with human-readable summaries and deterministic next-run previews.",
+  "summary_zh": "在 5 字段 Cron 表达式与声明式跨系统计划任务 JSON 规范之间双向转换，提供自然语言摘要与确定性下次运行时间预览。",
+  "homepage": "https://superai.fan/plugins/win-task-cron-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-task-cron-map",
+  "zero_trust_verified": true
+}

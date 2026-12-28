@@ -1,0 +1,32 @@
+{
+  "id": "superai-mcp-contract-diff",
+  "slug": "mcp-contract-diff",
+  "name_en": "MCP Tool Contract Diff & Compatibility QA",
+  "name_zh": "MCP 工具契约差异与兼容性审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp-contract",
+    "catalog-diff",
+    "breaking-change",
+    "tool-versioning",
+    "compat-audit",
+    "契约差异",
+    "兼容审计",
+    "工具目录",
+    "破坏性变更",
+    "版本治理"
+  ],
+  "summary_en": "Diff two MCP tool catalog snapshots detecting removed/renamed tools, breaking inputSchema changes, tightened bounds, and SemVer compatibility verdicts.",
+  "summary_zh": "对比两版 MCP 工具目录快照，检测工具删除、入参 Schema 破坏性变更、边界收紧与 SemVer 兼容性判定。",
+  "homepage": "https://superai.fan/plugins/mcp-contract-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/mcp-contract-diff",
+  "zero_trust_verified": true
+}

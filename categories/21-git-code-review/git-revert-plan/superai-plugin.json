@@ -1,0 +1,32 @@
+{
+  "id": "superai-git-revert-plan",
+  "slug": "git-revert-plan",
+  "name_en": "Safe Multi-Commit Revert & Rollback Planner",
+  "name_zh": "多提交安全回滚与依赖次序规划器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git-revert",
+    "rollback-plan",
+    "commit-dag",
+    "conflict-check",
+    "release-safety",
+    "多提交回滚",
+    "回滚规划",
+    "依赖次序",
+    "冲突预警",
+    "发布安全"
+  ],
+  "summary_en": "Analyze commit DAGs and file overlaps to plan conflict-free multi-commit revert sequences, flag downstream dependent commits, and generate rollback checklists.",
+  "summary_zh": "基于提交 DAG 与文件重叠分析规划无冲突的多提交回滚顺序，标记下游依赖提交并生成回滚执行检查清单。",
+  "homepage": "https://superai.fan/plugins/git-revert-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/git-revert-plan",
+  "zero_trust_verified": true
+}
