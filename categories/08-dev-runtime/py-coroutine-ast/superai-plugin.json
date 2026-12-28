@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-coroutine-ast",
+  "slug": "py-coroutine-ast",
+  "name_en": "Python Generator & Async-Gen AST",
+  "name_zh": "Python 生成器与异步生成器审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "generators",
+    "async-generator",
+    "coroutines",
+    "生成器审计",
+    "异步生成器",
+    "协程规范",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST generator and async-generator lifecycle auditor: flags try/finally yield cleanup risks, explicit StopIteration raises (PEP 479), return-in-async-gen, and yield-from hygiene.",
+  "summary_zh": "纯 Python AST 生成器与异步生成器生命周期审计器：识别 yield 周围的 try/finally 清理风险、PEP 479 显式 StopIteration 异常、异步生成器 return 值及 yield from 规范。",
+  "homepage": "https://superai.fan/plugins/py-coroutine-ast",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-coroutine-ast",
+  "zero_trust_verified": true
+}

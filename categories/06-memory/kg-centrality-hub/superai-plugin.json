@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-centrality-hub",
+  "slug": "kg-centrality-hub",
+  "name_en": "KG Centrality & k-Core Suite",
+  "name_zh": "知识图谱中心性套件",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "brandes-betweenness",
+    "closeness-centrality",
+    "eigenvector-katz",
+    "k-core-decomp",
+    "knowledge-graph",
+    "图中心性",
+    "核分解",
+    "枢纽识别"
+  ],
+  "summary_en": "Pure-Python knowledge-graph centrality suite implementing Brandes betweenness, Wasserman-Faust closeness, eigenvector and Katz centralities, k-core decomposition, and unified hub leaderboards.",
+  "summary_zh": "纯 Python 知识图谱中心性分析套件，实现 Brandes 介数中心性、接近中心性、特征向量与 Katz 中心性、k-核分解以及综合枢纽排行榜。",
+  "homepage": "https://superai.fan/plugins/kg-centrality-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-centrality-hub",
+  "zero_trust_verified": true
+}

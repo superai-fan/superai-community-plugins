@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-table-a11y",
+  "slug": "html-table-a11y",
+  "name_en": "HTML Table Accessibility Auditor",
+  "name_zh": "HTML 表格无障碍审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-table",
+    "accessibility",
+    "a11y",
+    "wcag",
+    "headers",
+    "表格无障碍",
+    "表头语义",
+    "布局检测"
+  ],
+  "summary_en": "Offline HTML table accessibility auditor via html.parser checking captions, thead/tbody, th scope, headers/id bindings, empty cells, and layout-table misuse.",
+  "summary_zh": "离线 HTML 表格无障碍审计插件，检查 caption、thead/tbody、th scope、headers/id 关联、空表头及布局表格误用。",
+  "homepage": "https://superai.fan/plugins/html-table-a11y",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-table-a11y",
+  "zero_trust_verified": true
+}

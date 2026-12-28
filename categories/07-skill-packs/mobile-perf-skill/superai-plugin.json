@@ -1,0 +1,31 @@
+{
+  "id": "superai-mobile-perf-skill",
+  "slug": "mobile-perf-skill",
+  "name_en": "Mobile Performance & Battery Review Skill",
+  "name_zh": "移动端性能与耗电评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-performance",
+    "battery-audit",
+    "cold-start",
+    "frame-pacing",
+    "memory-footprint",
+    "offline-resilience",
+    "移动端性能",
+    "功耗优化"
+  ],
+  "summary_en": "Mobile performance and battery review skill auditing cold-start budgets, frame pacing, memory footprints, background sync batching, and offline resilience checklists.",
+  "summary_zh": "移动端性能与电池功耗评审技能包：审计冷启动耗时预算、帧率与掉帧率、内存占用、后台同步批处理以及离线容灾恢复能力。",
+  "homepage": "https://superai.fan/plugins/mobile-perf-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/mobile-perf-skill",
+  "zero_trust_verified": true
+}

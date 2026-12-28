@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-regex-perf-lint",
+  "slug": "py-regex-perf-lint",
+  "name_en": "Python Regex Performance & ReDoS Linter",
+  "name_zh": "Python 正则回溯与 ReDoS 审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "regex",
+    "redos",
+    "backtracking",
+    "performance",
+    "static-analysis",
+    "python",
+    "正则审计",
+    "回溯风险",
+    "性能分析",
+    "安全检查"
+  ],
+  "summary_en": "Static Python regex ReDoS and catastrophic backtracking analyzer detecting nested quantifiers, overlapping alternations, unbounded dot-stars, and inline flags with hardened rewrite suggestions.",
+  "summary_zh": "离线 Python 正则表达式回溯与 ReDoS 静态审计插件，识别嵌套量词、重叠分支、无界通配与内联标志陷阱，并提供安全改写建议。",
+  "homepage": "https://superai.fan/plugins/py-regex-perf-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-regex-perf-lint",
+  "zero_trust_verified": true
+}

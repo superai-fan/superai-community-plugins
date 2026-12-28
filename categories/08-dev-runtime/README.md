@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/08-dev-runtime/`).
 
 - **Official Category ID**: `dev-runtime`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `53` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (53)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,30 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`py-async-lint-kit`](./py-async-lint-kit/) | Python Async/Await 陷阱审计器 / Python Async Pitfall Linter | `local_bridge` | `MIT` | 纯 Python AST async/await 陷阱审计插件，检测协程内阻塞调用（如 time.sleep/同步文件读写）、疑似漏写  |
 | [`py-bool-simplifier`](./py-bool-simplifier/) | Python 布尔表达式简化器 / Python Boolean Simplifier | `local_bridge` | `MIT` | 纯 Python AST 条件与布尔复杂度分析器：检测深层嵌套 if/else、德摩根简化候选、冗余比较，并给出守卫子句扁平化重构建议。 |
 | [`py-callgraph-ast`](./py-callgraph-ast/) | Python AST 调用图与递归分析器 / Python AST Call-Graph Builder | `local_bridge` | `MIT` | 纯 Python AST 模块内调用图构建器：解析函数调用关系、检测直接与相互递归、识别未调用辅助函数、计算扇入扇出并导出 Mermai |
+| [`py-circ-import-fix`](./py-circ-import-fix/) | Python 循环导入修复方案规划器 / Python Circular Import Remediation Planner | `local_bridge` | `MIT` | 纯 Python AST 循环导入修复规划插件，识别 __init__.py 重导出环、计算最小反馈弧割边集，并生成 TYPE_CHEC |
+| [`py-cli-contract`](./py-cli-contract/) | Python Argparse CLI 契约审计器 / Python Argparse CLI Contract QA | `local_bridge` | `MIT` | 纯 Python AST argparse 命令行契约审计器：识别缺少 help/type/choices 的参数、命名风格不一致与重复 |
+| [`py-comprehen-lint`](./py-comprehen-lint/) | Python 推导式与循环重构顾问 / Python Comprehension Loop Linter | `local_bridge` | `MIT` | 纯 Python AST 循环与推导式重构顾问：识别可改为列表/集合/字典推导式的 append 循环、可改为 any/all/sum/ |
+| [`py-context-mgr-qa`](./py-context-mgr-qa/) | Python 上下文管理器与资源审计器 / Python Context Manager & Resource Auditor | `local_bridge` | `MIT` | 纯 Python AST 资源管理审计插件，检测 with 块外调用 open()、未安全释放的锁/临时文件/数据库句柄、过宽 with |
+| [`py-coroutine-ast`](./py-coroutine-ast/) | Python 生成器与异步生成器审计器 / Python Generator & Async-Gen AST | `local_bridge` | `MIT` | 纯 Python AST 生成器与异步生成器生命周期审计器：识别 yield 周围的 try/finally 清理风险、PEP 479  |
+| [`py-cov-branch-qa`](./py-cov-branch-qa/) | Python 分支与 MC/DC 覆盖检查器 / Python Branch & MC/DC QA | `local_bridge` | `MIT` | 纯 Python AST 条件分支与 MC/DC 轻量测试义务枚举器：提取布尔决策点、生成真值表测试清单，并识别常量条件与死分支。 |
+| [`py-dataclass-diff`](./py-dataclass-diff/) | Python 数据类与枚举结构差异器 / Python Dataclass & Schema Differ | `local_bridge` | `MIT` | 纯 Python AST 数据模型差异分析器：对比 dataclass、TypedDict 与 Enum 的字段删改、类型变化、默认值变 |
+| [`py-dead-branch`](./py-dead-branch/) | Python 死分支与常量折叠检测器 / Python Dead Branch & Folding QA | `local_bridge` | `MIT` | 纯 Python AST 常量折叠与不可达分支检测器：识别 if True/False 死分支、return/raise/break/c |
+| [`py-doc-doctest-qa`](./py-doc-doctest-qa/) | Python Doctest 语法与静态审计器 / Python Doctest AST Auditor | `local_bridge` | `MIT` | 纯 Python AST 文档字符串 >>> 示例与语法审计器：提取 doctest 代码块、校验 AST 语法、识别未定义名称与格式问 |
+| [`py-doc-sync-audit`](./py-doc-sync-audit/) | Python 文档示例代码同步审计器 / Python Doc-to-Code Sync Auditor | `local_bridge` | `MIT` | AST 与 Markdown 代码示例同步审计插件，提取文档中的 python 代码块，验证语法合法性并核对所调用函数及关键字参数是否与 |
+| [`py-docstr-auditor`](./py-docstr-auditor/) | Python 文档字符串一致性审计器 / Python Docstring Consistency Auditor | `local_bridge` | `MIT` | 纯 Python AST 文档字符串一致性审计插件，解析 Google/NumPy/reST 风格文档，核对参数、返回值与异常声明是否与 |
+| [`py-error-msg-lint`](./py-error-msg-lint/) | Python 异常信息质量检查器 / Python Error Message Linter | `local_bridge` | `MIT` | 纯 Python AST 异常与断言信息质量检查器：检测空 raise、泛化模糊文案、缺少上下文变量、以及错误信息中误插敏感变量名。 |
+| [`py-exception-audit`](./py-exception-audit/) | Python 异常处理与链式规范审计器 / Python Exception Handling Auditor | `local_bridge` | `MIT` | 纯 Python AST 异常处理审计插件，检测裸 except、宽泛捕获、静默吞错、缺失 raise ... from exc 链式抛 |
+| [`py-fixture-audit`](./py-fixture-audit/) | Pytest Fixture 依赖与规范审计器 / Pytest Fixture Graph Auditor | `local_bridge` | `MIT` | 纯 Python AST pytest fixture 审计插件，跨文件映射 fixture 定义与测试参数，检测未使用、遮蔽、重复、宽 |
+| [`py-globals-audit`](./py-globals-audit/) | Python 全局状态与副作用审计器 / Python Module State & Globals Auditor | `local_bridge` | `MIT` | 纯 Python AST 模块状态与副作用审计插件，识别可变默认参数、模块级可变全局变量、global/nonlocal 修改、导入期副 |
+| [`py-import-layer`](./py-import-layer/) | Python 分层架构依赖检查器 / Python Import Layer Checker | `local_bridge` | `MIT` | 纯 Python AST 分层架构依赖检查器：校验模块间允许的依赖方向（如 api -> service -> domain），拦截违规 |
+| [`py-import-sort-kit`](./py-import-sort-kit/) | Python 导入排序与导出校验工具 / Python Import Sort & Export Kit | `local_bridge` | `MIT` | 基于 AST 的 Python 导入排序与 __all__ 校验插件，按 PEP 8 自动归类标准库、第三方与本地导入，检测未使用/重复 |
+| [`py-logging-audit`](./py-logging-audit/) | Python 日志规范与敏感字段审计器 / Python Logging Hygiene Auditor | `local_bridge` | `MIT` | 纯 Python AST 日志规范审计插件，识别日志中的 f-string/.format 急切格式化、异常块缺失 exc_info、残 |
+| [`py-magic-dunder`](./py-magic-dunder/) | Python 魔术方法契约审计器 / Python Dunder Contract Auditor | `local_bridge` | `MIT` | 纯 Python AST 魔术方法契约审计器：检查重写 __eq__ 缺失 __hash__、成对上下文管理器、排序协议完整性以及 __ |
+| [`py-magic-num-lint`](./py-magic-num-lint/) | Python 魔法数字与字面量审计器 / Python Magic Literals & Maintainability Linter | `local_bridge` | `MIT` | 纯 Python AST 可维护性审计插件，识别未命名魔法数字、重复字符串字面量、深层嵌套三元表达式与过长解包赋值，并推荐命名常量重构方 |
+| [`py-mock-spec-audit`](./py-mock-spec-audit/) | Python Mock 规范审计器 / Python Mock Spec Auditor | `local_bridge` | `MIT` | 纯 Python AST 测试 Mock 卫生审计器：检测缺少 spec/autospec 的 Mock/MagicMock、未断言 M |
+| [`py-perf-hotspot`](./py-perf-hotspot/) | Python 性能热点反模式审计器 / Python Static Performance Hotspot Linter | `local_bridge` | `MIT` | 纯 Python AST 静态性能反模式审计插件，检测循环内字符串 += 拼接、列表成员查询、重复 re.compile、嵌套 O(n^ |
+| [`py-pytest-gap-scan`](./py-pytest-gap-scan/) | Pytest 测试质量与缺口扫描器 / Pytest Suite Gap Scanner | `local_bridge` | `MIT` | 纯 Python AST 测试套件质量审计插件，比对源码公共接口与 pytest 测试用例，识别未测 API、无断言或平凡断言测试、过度 |
+| [`py-regex-gen-safe`](./py-regex-gen-safe/) | 安全正则生成器与测试套件 / Safe Regex Builder & Harness | `cloud_mcp` | `MIT` | 可验证的安全正则生成器与测试套件：基于内置规范生成锚定、无灾难回溯的 email/slug/SemVer/ISO日期/UUID/十六进制 |
+| [`py-regex-perf-lint`](./py-regex-perf-lint/) | Python 正则回溯与 ReDoS 审计器 / Python Regex Performance & ReDoS Linter | `local_bridge` | `MIT` | 离线 Python 正则表达式回溯与 ReDoS 静态审计插件，识别嵌套量词、重叠分支、无界通配与内联标志陷阱，并提供安全改写建议。 |
+| [`py-security-lint`](./py-security-lint/) | Python 防御式安全编码检查器 / Python Defensive Coding Linter | `local_bridge` | `MIT` | 纯 Python AST 防御式安全编码检查器：识别用于鉴权的 assert、弱摘要算法、临时文件竞态、过宽异常捕获、不安全 XML 解 |
+| [`superai-persistent-terminal`](./superai-persistent-terminal/) | SuperAI 持久化终端会话管理器 / SuperAI Persistent Terminal | `local_bridge` | `MIT` | 净室工作区持久化终端状态管理器，支持高危命令拦截、敏感环境变量自动脱敏及无 shell 注入风险的 argv 安全执行。 |

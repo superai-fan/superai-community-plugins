@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-pin-policy",
+  "slug": "memory-pin-policy",
+  "name_en": "Memory Pin Governance Policy",
+  "name_zh": "置顶记忆治理评估器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory-pinning",
+    "pin-budget",
+    "stale-detection",
+    "unpin-ranking",
+    "context-protection",
+    "置顶记忆",
+    "记忆预算",
+    "过期清理"
+  ],
+  "summary_en": "Pinned-memory governance evaluator that enforces count, token, and protected-context ratio budgets, detects stale or superseded pins, ranks unpin candidates, and reconciles compliant pin sets.",
+  "summary_zh": "置顶记忆治理与预算评估工具，支持数量、Token 与受保护上下文占比约束检查，检测过期与被取代置顶项，排序取消置顶候选并生成合规置顶集合。",
+  "homepage": "https://superai.fan/plugins/memory-pin-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-pin-policy",
+  "zero_trust_verified": true
+}

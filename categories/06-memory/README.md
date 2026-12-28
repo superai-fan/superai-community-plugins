@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/06-memory/`).
 
 - **Official Category ID**: `memory`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (52)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`hll-theta-sketch`](./hll-theta-sketch/) | Theta草图基数估计器 / Theta Sketch Cardinality Engine | `local_bridge` | `MIT` | 纯 Python Theta Sketch 基数估计引擎，支持精确到采样模式自动切换、草图级并集/交集/差集运算、Jaccard 相似度 |
 | [`hnsw-lite-index`](./hnsw-lite-index/) | 轻量分层近似近邻索引器 / HNSW Lite Index | `local_bridge` | `MIT` | 纯 Python 轻量分层邻近图近似近邻索引器 (HNSW/NSW-lite)，支持余弦与 L2 向量建图检索、度数 M 与搜索宽度 e |
 | [`hypergraph-mem`](./hypergraph-mem/) | 超图多元关系记忆库 / Hypergraph N-Ary Memory Store | `cloud_mcp` | `MIT` | 纯 Python 超图多元关系记忆库，支持多实体事件超边建模、星形与团展开图转换、共现关联检索、度分布与基数统计以及最短超路径查询。 |
+| [`hyperloglog-sketch`](./hyperloglog-sketch/) | HyperLogLog 与 Count-Min 概率草图器 / HyperLogLog Sketch | `local_bridge` | `MIT` | 纯 Python 概率草图工具包，实现 HyperLogLog 基数估计与 Count-Min Sketch 热点频次统计，支持草图合并 |
+| [`inverted-idx-lab`](./inverted-idx-lab/) | 布尔短语与邻近倒排索引器 / Inverted Idx Lab | `local_bridge` | `MIT` | 纯 Python 位置倒排索引实验室，支持布尔 (AND/OR/NOT)、精确短语与邻近度查询，提供倒排表差值编码统计及可解释的命中位置 |
+| [`kd-tree-spatial`](./kd-tree-spatial/) | KD树高维近邻索引 / KD-Tree Spatial Embedding Index | `local_bridge` | `MIT` | 纯 Python N 维 KD 树空间与向量索引，支持循环轴或最大方差轴平衡建树、精确 k 近邻与半径查询、树平衡度审计及与暴力扫描的召 |
+| [`kg-centrality-hub`](./kg-centrality-hub/) | 知识图谱中心性套件 / KG Centrality & k-Core Suite | `cloud_mcp` | `MIT` | 纯 Python 知识图谱中心性分析套件，实现 Brandes 介数中心性、接近中心性、特征向量与 Katz 中心性、k-核分解以及综合 |
+| [`kg-cycle-breaker`](./kg-cycle-breaker/) | 知识图谱环路破除器 / KG Cycle Breaker | `cloud_mcp` | `MIT` | 知识图谱层级环路检测与 DAG 恢复工具，支持识别 is_a、part_of 等关系中的有向环、计算最小代价反馈弧割集、验证拓扑排序并生 |
+| [`kg-infer-rules`](./kg-infer-rules/) | 知识图谱规则推理机 / KG Datalog Inference Engine | `cloud_mcp` | `MIT` | 纯 Python Datalog-lite 前向链知识图谱规则推理引擎，支持传递、对称、逆关系、子类及自定义规则不动点推导，并提供完整溯 |
+| [`kg-link-predict`](./kg-link-predict/) | 知识图谱缺失链路预测器 / KG Link Predict | `cloud_mcp` | `MIT` | 纯 Python 知识图谱链路预测工具包，支持共同邻居、Adamic-Adar、Jaccard、优先连接与资源分配五种指标对缺失边打分并 |
+| [`kg-path-explainer`](./kg-path-explainer/) | 知识图谱路径解释器 / KG Path Rationale Explainer | `cloud_mcp` | `MIT` | 多跳知识图谱推理路径解释器，将 (s,p,o) 三元组链路转化为清晰的中英双语自然语言解释，支持最弱环节、乘积与几何平均置信度传播及证据 |
+| [`kg-schema-migrator`](./kg-schema-migrator/) | 知识图谱本体迁移规划器 / KG Schema Migrator | `local_bridge` | `MIT` | 知识图谱本体迁移规划插件，支持在 (s, p, o) 三元组上执行重命名、拆分、合并、删除与默认值回填变换，校验引用约束并自动生成逆向回 |
+| [`kg-shacl-lite`](./kg-shacl-lite/) | SHACL轻量图约束校验器 / SHACL-Lite KG Shape Validator | `cloud_mcp` | `MIT` | 纯 Python SHACL-lite 知识图谱形状约束校验器，支持 minCount/maxCount、数据类型、类别、正则、枚举、长 |
+| [`kg-sparql-lite`](./kg-sparql-lite/) | SPARQL轻量图查询引擎 / SPARQL-Lite KG Query Engine | `cloud_mcp` | `MIT` | 纯 Python SPARQL-lite 知识图谱三元组查询引擎，支持 SELECT/DISTINCT、WHERE 多模式连接、OPTI |
+| [`kg-triple-audit`](./kg-triple-audit/) | 知识图谱三元组质量审计器 / KG Triple Audit | `local_bridge` | `MIT` | 知识图谱 (s, p, o) 三元组质量与本体一致性审计插件，校验基数约束、定义域/值域类型、缺失逆关系、对称与传递违规、悬空实体与孤立 |
+| [`kv-ttl-evict-sim`](./kv-ttl-evict-sim/) | 记忆缓存淘汰策略模拟器 / KV TTL Evict Sim | `local_bridge` | `MIT` | 记忆与缓存淘汰策略模拟器，支持 LRU、LFU、FIFO、TTL 与 ARC-lite 访问轨迹回放，对比命中率、字节命中率、驱逐抖动与 |
+| [`lru-2q-cache-sim`](./lru-2q-cache-sim/) | 多策略缓存淘汰模拟器 / LRU/2Q/TinyLFU Cache Simulator | `local_bridge` | `MIT` | 感知准入的缓存淘汰模拟器，在真实或混合 Zipf+顺序扫描轨迹上对比 LRU、FIFO、2Q 与 TinyLFU-lite 的命中率曲线 |
+| [`lsh-cosine-index`](./lsh-cosine-index/) | 超平面LSH余弦检索索引 / Random-Hyperplane LSH Index | `local_bridge` | `MIT` | 纯 Python 随机超平面局部敏感哈希（LSH）近似余弦近邻索引，支持基于投影边界的多探测扩展、相对暴力检索的召回率评测、参数调优与哈 |
+| [`lsm-bloom-tuner`](./lsm-bloom-tuner/) | LSM布隆与缓存调优器 / LSM Bloom & Cache Tuner | `local_bridge` | `MIT` | LSM 树布隆过滤器位数分配、块缓存与合并放大比解析调优器，支持 Monkey 非均匀位分配、读写放大与内存帕累托前沿扫描及策略对比。 |
+| [`mem-quota-planner`](./mem-quota-planner/) | 分层记忆容量与压缩规划器 / Mem Quota Planner | `local_bridge` | `MIT` | 分层记忆存储容量与压缩规划插件，建模热/温/冷三级留存层、zlib 压缩率测量、驱逐阈值、按月增长预测曲线及存储成本与召回率权衡分析。 |
+| [`memory-audit-trail`](./memory-audit-trail/) | 记忆变更防篡改审计账本 / Memory Audit Trail | `local_bridge` | `MIT` | 追加式记忆变更审计账本插件，记录增删改与置顶事件及操作者/原因与 SHA-256 哈希链，支持篡改检测、异常抖动突发识别与任意时刻状态重 |
+| [`memory-compactor`](./memory-compactor/) | 记忆账本无损压缩整合器 / Memory Compactor | `hybrid` | `MIT` | 对话与记忆账本压缩整合插件，支持合并覆盖更新、折叠近重复条目、保护置顶锚点、严控 token 预算，并校验关键事实的无损保留率。 |
+| [`memory-decay-prune`](./memory-decay-prune/) | 记忆衰减修剪规划器 / Memory Decay Prune | `local_bridge` | `MIT` | 记忆生命周期与遗忘曲线修剪规划插件，综合艾宾浩斯指数衰减、访问频次、置顶与重要性评分，模拟存储预算下的保留演化并生成保留、合并、归档或清 |
+| [`memory-graph-diff`](./memory-graph-diff/) | 知识图谱快照差异对比器 / Memory Graph Diff | `local_bridge` | `MIT` | 知识图谱快照差异对比插件，比较前后两版节点、边与标签，识别新增、删除、重命名实体、簇合并与拆分、新引入孤立节点并生成有序迁移补丁操作。 |
+| [`memory-merge-3way`](./memory-merge-3way/) | 三路记忆结构化合并器 / Memory Merge 3-Way | `local_bridge` | `MIT` | 结构化三路记忆对象合并插件，对 base、ours 与 theirs 执行字段级冲突检测、列表集合去重合并、可配冲突消解策略，并输出完整 |
+| [`memory-persona-map`](./memory-persona-map/) | 用户画像与偏好属性消解器 / Memory Persona Map | `hybrid` | `MIT` | 用户偏好与画像属性消解插件，融合显式与推断特征并施加置信度衰减，检测矛盾偏好、遵守置顶覆盖并生成紧凑的画像上下文摘要块。 |
+| [`memory-pin-policy`](./memory-pin-policy/) | 置顶记忆治理评估器 / Memory Pin Governance Policy | `local_bridge` | `MIT` | 置顶记忆治理与预算评估工具，支持数量、Token 与受保护上下文占比约束检查，检测过期与被取代置顶项，排序取消置顶候选并生成合规置顶集合 |
+| [`memory-privacy-acl`](./memory-privacy-acl/) | 记忆隐私与权限审计器 / Memory Privacy ACL Auditor | `local_bridge` | `MIT` | 多租户与多智能体记忆访问控制及被遗忘权审计工具，支持命名空间与标签谓词校验、跨租户泄露检测、策略覆盖分析与级联删除清单规划。 |
+| [`memory-shard-router`](./memory-shard-router/) | 多租户记忆分片路由器 / Memory Shard Router | `hybrid` | `MIT` | 多租户与命名空间记忆分片路由规划插件，支持一致性哈希环路由、虚拟节点调优、负载偏斜度指标、重平衡迁移计划与命名空间隔离检查。 |

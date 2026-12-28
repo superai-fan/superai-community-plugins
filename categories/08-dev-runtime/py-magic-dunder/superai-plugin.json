@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-magic-dunder",
+  "slug": "py-magic-dunder",
+  "name_en": "Python Dunder Contract Auditor",
+  "name_zh": "Python 魔术方法契约审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "dunder-methods",
+    "data-model",
+    "contract-audit",
+    "魔术方法",
+    "数据模型",
+    "契约审计",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST dunder-method contract auditor: checks __eq__ without __hash__, paired __enter__/__exit__ and __aenter__/__aexit__, __lt__ ordering completeness, and __repr__/__exit__ signatures.",
+  "summary_zh": "纯 Python AST 魔术方法契约审计器：检查重写 __eq__ 缺失 __hash__、成对上下文管理器、排序协议完整性以及 __repr__/__exit__ 参数签名规范。",
+  "homepage": "https://superai.fan/plugins/py-magic-dunder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-magic-dunder",
+  "zero_trust_verified": true
+}

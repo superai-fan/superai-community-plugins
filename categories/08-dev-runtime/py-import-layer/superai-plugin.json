@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-import-layer",
+  "slug": "py-import-layer",
+  "name_en": "Python Import Layer Checker",
+  "name_zh": "Python 分层架构依赖检查器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "architecture",
+    "layer-guard",
+    "dependency-rules",
+    "分层架构",
+    "依赖约束",
+    "导入检查",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST architectural layering checker: enforces allowed dependency directions (e.g. api -> service -> domain), flags forbidden cross-layer imports, and emits a violation graph with remediation hints.",
+  "summary_zh": "纯 Python AST 分层架构依赖检查器：校验模块间允许的依赖方向（如 api -> service -> domain），拦截违规跨层导入并输出依赖违规图与修复建议。",
+  "homepage": "https://superai.fan/plugins/py-import-layer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-import-layer",
+  "zero_trust_verified": true
+}

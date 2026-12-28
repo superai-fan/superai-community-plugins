@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-client-hints",
+  "slug": "http-client-hints",
+  "name_en": "HTTP Client Hints Privacy Auditor",
+  "name_zh": "HTTP Client Hints 隐私与缓存审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "client-hints",
+    "accept-ch",
+    "critical-ch",
+    "privacy-budget",
+    "http-headers",
+    "客户端提示",
+    "隐私熵值",
+    "缓存协商"
+  ],
+  "summary_en": "Audit HTTP Client Hints headers (Accept-CH, Critical-CH, Sec-CH-UA*, Permissions-Policy ch-*) for fingerprinting entropy, Vary cache coupling, round-trip retry cost, and HTTPS compliance.",
+  "summary_zh": "离线审计 HTTP Accept-CH、Critical-CH 与 Sec-CH-UA* 客户端提示响应头，评估指纹熵值、Vary 缓存耦合与首屏重发开销。",
+  "homepage": "https://superai.fan/plugins/http-client-hints",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-client-hints",
+  "zero_trust_verified": true
+}

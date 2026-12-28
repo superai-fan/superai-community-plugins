@@ -1,0 +1,30 @@
+{
+  "id": "superai-model-context-audit",
+  "slug": "model-context-audit",
+  "name_en": "Long-Context Risk Auditor",
+  "name_zh": "长上下文衰减审计器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "long-context",
+    "context-rot",
+    "lost-in-middle",
+    "attention",
+    "prompt-layout",
+    "长上下文",
+    "中间迷失",
+    "注意力分布"
+  ],
+  "summary_en": "Long-context lost-in-the-middle and context-rot analyzer measuring instruction depth, duplicate paragraph ratio, recency bias exposure, and anchor density with reordering plans.",
+  "summary_zh": "长上下文“中间迷失”与上下文腐烂风险分析器，度量关键指令埋深、段落重复率、近因偏差暴露与注意力锚点密度，并生成重排优化方案。",
+  "homepage": "https://superai.fan/plugins/model-context-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/model-context-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-onboarding-doc-kit",
+  "slug": "onboarding-doc-kit",
+  "name_en": "Onboarding Guide Skill Kit",
+  "name_zh": "入职与上手指南技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "onboarding",
+    "developer-guide",
+    "checklist",
+    "glossary",
+    "bilingual",
+    "上手指南",
+    "新人入职",
+    "环境自检"
+  ],
+  "summary_en": "Developer and user onboarding guide scaffolder and auditor: validate prerequisites, day-1 and week-1 milestones, local setup checks, glossary, and troubleshooting links; score completeness and emit bilingual guides.",
+  "summary_zh": "开发者与用户上手指南生成与审计技能包：校验前置依赖、Day-1/Week-1 里程碑、本地环境自检、术语表与排障条目，评估完整度并生成中英双语指南。",
+  "homepage": "https://superai.fan/plugins/onboarding-doc-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/onboarding-doc-kit",
+  "zero_trust_verified": true
+}

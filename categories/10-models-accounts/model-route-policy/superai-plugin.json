@@ -1,0 +1,30 @@
+{
+  "id": "superai-model-route-policy",
+  "slug": "model-route-policy",
+  "name_en": "Model Routing Policy Engine",
+  "name_zh": "模型路由策略引擎",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "model-routing",
+    "cost-optimization",
+    "fallback",
+    "llm-ops",
+    "latency",
+    "模型路由",
+    "成本优化",
+    "回退策略"
+  ],
+  "summary_en": "Multi-model capability, cost, and latency routing policy engine that scores candidates under hard constraints, builds fallback chains, and simulates batch workload savings.",
+  "summary_zh": "多模型能力、成本与延迟路由策略引擎，支持硬约束筛选、多维度软权重评分、回退链生成与批量负载成本节省模拟。",
+  "homepage": "https://superai.fan/plugins/model-route-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/model-route-policy",
+  "zero_trust_verified": true
+}

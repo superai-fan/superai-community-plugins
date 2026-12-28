@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-auth-parser",
+  "slug": "http-auth-parser",
+  "name_en": "HTTP Auth Header Parser & Auditor",
+  "name_zh": "HTTP 认证响应头解析审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc-9110",
+    "rfc-7235",
+    "www-authenticate",
+    "bearer",
+    "http-auth",
+    "认证头解析",
+    "鉴权审计",
+    "挑战头构建"
+  ],
+  "summary_en": "Offline RFC 9110/7235 HTTP Authorization and WWW-Authenticate header parser, security auditor, and challenge builder for Basic, Bearer, Digest, and HOBA schemes.",
+  "summary_zh": "离线 RFC 9110/7235 HTTP Authorization 与 WWW-Authenticate 响应头解析、安全审计及挑战头构建插件，覆盖 Basic、Bearer、Digest 与 HOBA。",
+  "homepage": "https://superai.fan/plugins/http-auth-parser",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-auth-parser",
+  "zero_trust_verified": true
+}

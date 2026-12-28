@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-alt-svc-qa",
+  "slug": "http-alt-svc-qa",
+  "name_en": "HTTP Alt-Svc & HSTS Auditor",
+  "name_zh": "HTTP Alt-Svc 与 HSTS 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hsts",
+    "alt-svc",
+    "http3",
+    "tls-security",
+    "http-headers",
+    "安全响应头",
+    "HSTS预加载",
+    "协议升级"
+  ],
+  "summary_en": "Parse and validate HTTP Alt-Svc, Strict-Transport-Security (HSTS), and Upgrade-Insecure-Requests headers for max-age, includeSubDomains, preload readiness, and HTTP/3 syntax.",
+  "summary_zh": "离线解析并校验 HTTP Alt-Svc、HSTS（Strict-Transport-Security）与协议升级响应头，评估 preload 就绪度与 HTTP/3 通告语法。",
+  "homepage": "https://superai.fan/plugins/http-alt-svc-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-alt-svc-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-template-lint",
+  "slug": "html-template-lint",
+  "name_en": "HTML Template Security Linter",
+  "name_zh": "HTML 模板安全与卫生审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-templates",
+    "jinja2",
+    "handlebars",
+    "xss-hygiene",
+    "template-lint",
+    "模板安全",
+    "HTML检查",
+    "转义审计"
+  ],
+  "summary_en": "Lint HTML, Jinja, and Handlebars-style templates for unescaped raw interpolation cues, unclosed tags, duplicate attributes, nested interactive elements, and inline event handlers.",
+  "summary_zh": "离线审计 HTML、Jinja 与 Handlebars 风格模板中的未转义插值、未闭合标签、重复属性、嵌套交互元素与内联事件风险。",
+  "homepage": "https://superai.fan/plugins/html-template-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-template-lint",
+  "zero_trust_verified": true
+}

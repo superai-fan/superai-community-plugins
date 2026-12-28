@@ -1,0 +1,31 @@
+{
+  "id": "superai-mcp-prompt-pack",
+  "slug": "mcp-prompt-pack",
+  "name_en": "MCP Prompt Pack Validator",
+  "name_zh": "MCP 提示模板包校验器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp-prompts",
+    "template-pack",
+    "role-alternation",
+    "placeholders",
+    "bundle-export",
+    "模板包校验",
+    "角色交替",
+    "占位符安全",
+    "提示库导出"
+  ],
+  "summary_en": "Offline MCP prompts template library validator and bundle exporter checking argument schemas, role alternation, safe placeholder binding, duplicate names, and per-prompt size caps.",
+  "summary_zh": "离线 MCP `prompts` 模板库校验与打包导出器，支持检查参数定义、消息角色交替、占位符安全绑定、重名冲突与单模板体积上限。",
+  "homepage": "https://superai.fan/plugins/mcp-prompt-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/mcp-prompt-pack",
+  "zero_trust_verified": true
+}

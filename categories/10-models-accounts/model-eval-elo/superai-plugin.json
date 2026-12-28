@@ -1,0 +1,30 @@
+{
+  "id": "superai-model-eval-elo",
+  "slug": "model-eval-elo",
+  "name_en": "Model Elo Leaderboard Engine",
+  "name_zh": "模型盲测 Elo 排行榜引擎",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "elo",
+    "bradley-terry",
+    "arena",
+    "leaderboard",
+    "confidence-interval",
+    "模型盲测",
+    "Elo评分",
+    "排行榜"
+  ],
+  "summary_en": "Pairwise blind-comparison Elo and Bradley-Terry leaderboard calculator computing ratings, win/loss/draw matrices, bootstrap CIs, and minimum separation sample sizes.",
+  "summary_zh": "成对盲测 Elo 与 Bradley-Terry 排行榜计算器，输出模型评分、胜负平矩阵、Bootstrap 置信区间与区分候选模型所需的最小样本量。",
+  "homepage": "https://superai.fan/plugins/model-eval-elo",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/model-eval-elo",
+  "zero_trust_verified": true
+}

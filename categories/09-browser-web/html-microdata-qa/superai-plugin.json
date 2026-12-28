@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-microdata-qa",
+  "slug": "html-microdata-qa",
+  "name_en": "HTML Microdata & RDFa QA",
+  "name_zh": "HTML 微数据与 RDFa 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "microdata",
+    "rdfa-lite",
+    "json-ld",
+    "structured-data",
+    "seo-audit",
+    "微数据",
+    "结构化数据",
+    "语义标记"
+  ],
+  "summary_en": "Extract and validate HTML5 Microdata (itemscope/itemprop/itemtype) and RDFa-lite (vocab/typeof/property) entities using html.parser, with deterministic conversion to JSON-LD.",
+  "summary_zh": "基于纯标准库 html.parser 离线提取并校验 HTML5 Microdata 与 RDFa-lite 结构化实体，支持转换为 JSON-LD。",
+  "homepage": "https://superai.fan/plugins/html-microdata-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-microdata-qa",
+  "zero_trust_verified": true
+}

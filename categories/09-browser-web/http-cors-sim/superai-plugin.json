@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-cors-sim",
+  "slug": "http-cors-sim",
+  "name_en": "HTTP CORS Policy Simulator",
+  "name_zh": "HTTP CORS 策略模拟器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cors",
+    "preflight",
+    "http-options",
+    "access-control",
+    "browser-security",
+    "跨域策略",
+    "预检请求",
+    "浏览器安全"
+  ],
+  "summary_en": "Simulate browser HTTP CORS simple requests and OPTIONS preflight handshakes, evaluating origin, methods, headers, credentials, and exposed headers to return allow/block verdicts.",
+  "summary_zh": "离线模拟浏览器 HTTP CORS 简单请求与 OPTIONS 预检握手，评估来源、方法、请求头、凭据与暴露头并输出放行/拦截结论。",
+  "homepage": "https://superai.fan/plugins/http-cors-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-cors-sim",
+  "zero_trust_verified": true
+}

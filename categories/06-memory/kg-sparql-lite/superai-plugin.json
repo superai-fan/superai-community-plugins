@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-sparql-lite",
+  "slug": "kg-sparql-lite",
+  "name_en": "SPARQL-Lite KG Query Engine",
+  "name_zh": "SPARQL轻量图查询引擎",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sparql-lite",
+    "knowledge-graph",
+    "triple-query",
+    "pattern-join",
+    "optional-filter",
+    "图查询",
+    "三元组检索",
+    "知识图谱"
+  ],
+  "summary_en": "Pure-Python SPARQL-lite triple-pattern query engine supporting SELECT, DISTINCT, WHERE joins, OPTIONAL blocks, safe FILTER expressions, ORDER BY, LIMIT/OFFSET, ASK queries, and selectivity-ordered query plans.",
+  "summary_zh": "纯 Python SPARQL-lite 知识图谱三元组查询引擎，支持 SELECT/DISTINCT、WHERE 多模式连接、OPTIONAL 可选块、安全 FILTER 过滤、排序分页、ASK 判定与查询计划分析。",
+  "homepage": "https://superai.fan/plugins/kg-sparql-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-sparql-lite",
+  "zero_trust_verified": true
+}

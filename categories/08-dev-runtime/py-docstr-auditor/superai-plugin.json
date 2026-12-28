@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-docstr-auditor",
+  "slug": "py-docstr-auditor",
+  "name_en": "Python Docstring Consistency Auditor",
+  "name_zh": "Python 文档字符串一致性审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docstring",
+    "ast",
+    "documentation",
+    "python",
+    "google-style",
+    "consistency",
+    "文档字符串",
+    "签名一致性",
+    "静态审计",
+    "代码质量"
+  ],
+  "summary_en": "Pure-Python AST docstring consistency auditor parsing Google, NumPy, and reST styles to verify documented params, returns, and raises against real function signatures and compute coverage scores.",
+  "summary_zh": "纯 Python AST 文档字符串一致性审计插件，解析 Google/NumPy/reST 风格文档，核对参数、返回值与异常声明是否与真实函数签名一致并计算覆盖率评分。",
+  "homepage": "https://superai.fan/plugins/py-docstr-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-docstr-auditor",
+  "zero_trust_verified": true
+}

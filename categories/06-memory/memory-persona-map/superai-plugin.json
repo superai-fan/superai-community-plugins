@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-persona-map",
+  "slug": "memory-persona-map",
+  "name_en": "Memory Persona Map",
+  "name_zh": "用户画像与偏好属性消解器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "persona",
+    "preferences",
+    "profile",
+    "reconciliation",
+    "用户画像",
+    "偏好消解",
+    "属性合并"
+  ],
+  "summary_en": "User-preference and persona attribute reconciler merging explicit and inferred traits with confidence decay, detecting contradictory preferences, honoring pinned overrides, and rendering compact persona profile blocks.",
+  "summary_zh": "用户偏好与画像属性消解插件，融合显式与推断特征并施加置信度衰减，检测矛盾偏好、遵守置顶覆盖并生成紧凑的画像上下文摘要块。",
+  "homepage": "https://superai.fan/plugins/memory-persona-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-persona-map",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-mlops-model-kit",
+  "slug": "mlops-model-kit",
+  "name_en": "MLOps Model-Serving Review Kit",
+  "name_zh": "MLOps 模型服务与生命周期评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mlops",
+    "model-serving",
+    "training-serving-skew",
+    "shadow-deploy",
+    "drift-monitoring",
+    "model-card",
+    "模型上线评审",
+    "漂移监控"
+  ],
+  "summary_en": "MLOps model-serving and lifecycle review skill auditing training-serving skew, feature parity, shadow deployments, drift monitors, rollback plans, and model cards.",
+  "summary_zh": "MLOps 模型服务与生命周期评审技能包：审计训练-推理偏差、特征一致性、影子流量部署、数据与预测漂移监控、一键回滚及模型卡完整性。",
+  "homepage": "https://superai.fan/plugins/mlops-model-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/mlops-model-kit",
+  "zero_trust_verified": true
+}

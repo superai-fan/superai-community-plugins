@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-globals-audit",
+  "slug": "py-globals-audit",
+  "name_en": "Python Module State & Globals Auditor",
+  "name_zh": "Python 全局状态与副作用审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "globals",
+    "side-effects",
+    "ast",
+    "thread-safety",
+    "mutable-defaults",
+    "python",
+    "全局状态",
+    "可变默认参数",
+    "导入副作用",
+    "线程安全"
+  ],
+  "summary_en": "Pure-Python AST module-state and side-effect auditor detecting mutable default arguments, module-level mutable globals, global/nonlocal mutations, import-time calls, and thread-safety smells.",
+  "summary_zh": "纯 Python AST 模块状态与副作用审计插件，识别可变默认参数、模块级可变全局变量、global/nonlocal 修改、导入期副作用调用及线程安全隐患。",
+  "homepage": "https://superai.fan/plugins/py-globals-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-globals-audit",
+  "zero_trust_verified": true
+}

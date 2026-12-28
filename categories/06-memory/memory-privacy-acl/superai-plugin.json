@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-privacy-acl",
+  "slug": "memory-privacy-acl",
+  "name_en": "Memory Privacy ACL Auditor",
+  "name_zh": "记忆隐私与权限审计器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory-acl",
+    "multi-tenant",
+    "privacy-audit",
+    "rtbf-erasure",
+    "leak-detection",
+    "记忆权限",
+    "跨租户审计",
+    "被遗忘权"
+  ],
+  "summary_en": "Multi-tenant and agent memory ACL policy evaluator and right-to-be-forgotten auditor. Enforces namespace and tag predicates, detects cross-tenant leak paths, audits policy hygiene, and generates cascading deletion manifests.",
+  "summary_zh": "多租户与多智能体记忆访问控制及被遗忘权审计工具，支持命名空间与标签谓词校验、跨租户泄露检测、策略覆盖分析与级联删除清单规划。",
+  "homepage": "https://superai.fan/plugins/memory-privacy-acl",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-privacy-acl",
+  "zero_trust_verified": true
+}

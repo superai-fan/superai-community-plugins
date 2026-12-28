@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-permissions",
+  "slug": "http-permissions",
+  "name_en": "HTTP Permissions-Policy Auditor",
+  "name_zh": "HTTP Permissions-Policy 权限头审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "permissions-policy",
+    "feature-policy",
+    "browser-security",
+    "http-headers",
+    "privacy",
+    "权限策略",
+    "安全响应头",
+    "隐私加固"
+  ],
+  "summary_en": "Parse and audit HTTP Permissions-Policy structured-field headers for wildcard origins, high-risk APIs (camera/microphone/geolocation/usb), preset generation, and embedded allow= parity.",
+  "summary_zh": "离线解析并审计 HTTP Permissions-Policy 结构化响应头，检测通配符授权、高危浏览器能力暴露，生成预设并校验嵌入 allow 属性一致性。",
+  "homepage": "https://superai.fan/plugins/http-permissions",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-permissions",
+  "zero_trust_verified": true
+}

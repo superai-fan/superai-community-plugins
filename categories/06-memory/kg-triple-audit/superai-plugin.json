@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-triple-audit",
+  "slug": "kg-triple-audit",
+  "name_en": "KG Triple Audit",
+  "name_zh": "知识图谱三元组质量审计器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "knowledge-graph",
+    "ontology",
+    "triples",
+    "validation",
+    "三元组审计",
+    "本体校验",
+    "图谱质量"
+  ],
+  "summary_en": "Knowledge-graph (s, p, o) triple quality and ontology consistency auditor checking cardinality constraints, domain/range types, missing inverse predicates, symmetry/transitivity violations, dangling entities, and orphan nodes.",
+  "summary_zh": "知识图谱 (s, p, o) 三元组质量与本体一致性审计插件，校验基数约束、定义域/值域类型、缺失逆关系、对称与传递违规、悬空实体与孤立节点。",
+  "homepage": "https://superai.fan/plugins/kg-triple-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-triple-audit",
+  "zero_trust_verified": true
+}

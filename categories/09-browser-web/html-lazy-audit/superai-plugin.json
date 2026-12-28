@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-lazy-audit",
+  "slug": "html-lazy-audit",
+  "name_en": "HTML Critical Path & Lazy Auditor",
+  "name_zh": "HTML 关键路径与懒加载审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "critical-path",
+    "render-blocking",
+    "defer",
+    "lazy-loading",
+    "fetchpriority",
+    "关键路径",
+    "渲染阻塞",
+    "懒加载审计"
+  ],
+  "summary_en": "Offline HTML critical-rendering-path auditor via html.parser detecting render-blocking head resources, missing defer/async, hero lazy-load issues, and fetchpriority gaps.",
+  "summary_zh": "离线 HTML 关键渲染路径审计插件，检测 head 内阻塞渲染的资源、缺失 defer/async、首屏懒加载反模式及 fetchpriority 建议。",
+  "homepage": "https://superai.fan/plugins/html-lazy-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-lazy-audit",
+  "zero_trust_verified": true
+}

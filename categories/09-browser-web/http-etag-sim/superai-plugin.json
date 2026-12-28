@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-etag-sim",
+  "slug": "http-etag-sim",
+  "name_en": "HTTP ETag Conditional Simulator",
+  "name_zh": "HTTP ETag 条件请求模拟器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "etag",
+    "rfc-9110",
+    "conditional-request",
+    "304",
+    "412",
+    "条件请求",
+    "协商缓存",
+    "乐观锁"
+  ],
+  "summary_en": "Offline RFC 9110 HTTP conditional-request simulator evaluating strong/weak ETag, If-Match, If-None-Match, If-Modified-Since, and If-Unmodified-Since for 200/304/412.",
+  "summary_zh": "离线 RFC 9110 HTTP 条件请求模拟插件，支持强弱 ETag、If-Match、If-None-Match、If-Modified-Since 与 If-Unmodified-Since 判定 200/304/412。",
+  "homepage": "https://superai.fan/plugins/http-etag-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-etag-sim",
+  "zero_trust_verified": true
+}

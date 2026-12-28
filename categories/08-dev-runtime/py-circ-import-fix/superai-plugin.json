@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-circ-import-fix",
+  "slug": "py-circ-import-fix",
+  "name_en": "Python Circular Import Remediation Planner",
+  "name_zh": "Python 循环导入修复方案规划器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "circular-imports",
+    "refactoring",
+    "ast",
+    "type-checking",
+    "init-py",
+    "python",
+    "循环导入修复",
+    "重构规划",
+    "最小割边",
+    "包初始化"
+  ],
+  "summary_en": "Pure-Python AST circular-import remediation planner isolating __init__.py re-export cycles, computing minimal feedback-arc cut sets, and generating TYPE_CHECKING, protocol, and lazy-import refactor patches.",
+  "summary_zh": "纯 Python AST 循环导入修复规划插件，识别 __init__.py 重导出环、计算最小反馈弧割边集，并生成 TYPE_CHECKING、Protocol 抽象与延迟导入重构建议。",
+  "homepage": "https://superai.fan/plugins/py-circ-import-fix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-circ-import-fix",
+  "zero_trust_verified": true
+}

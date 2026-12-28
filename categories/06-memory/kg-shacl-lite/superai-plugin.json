@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-shacl-lite",
+  "slug": "kg-shacl-lite",
+  "name_en": "SHACL-Lite KG Shape Validator",
+  "name_zh": "SHACL轻量图约束校验器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "shacl-lite",
+    "kg-validation",
+    "shape-constraints",
+    "schema-audit",
+    "ontology-qa",
+    "图约束校验",
+    "SHACL规范",
+    "本体质检"
+  ],
+  "summary_en": "Pure-Python SHACL-lite knowledge-graph shape validator enforcing minCount, maxCount, datatype, class, pattern, enum, length, and numeric range constraints over (s,p,o) graphs with W3C-style violation reports.",
+  "summary_zh": "纯 Python SHACL-lite 知识图谱形状约束校验器，支持 minCount/maxCount、数据类型、类别、正则、枚举、长度与数值范围约束，并支持自动推断形状与报告差异对比。",
+  "homepage": "https://superai.fan/plugins/kg-shacl-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-shacl-lite",
+  "zero_trust_verified": true
+}

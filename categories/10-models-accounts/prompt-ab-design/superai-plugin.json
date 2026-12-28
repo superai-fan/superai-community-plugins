@@ -1,0 +1,31 @@
+{
+  "id": "superai-prompt-ab-design",
+  "slug": "prompt-ab-design",
+  "name_en": "Prompt A/B Power Designer",
+  "name_zh": "提示词 A/B 功效规划器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ab-testing",
+    "power-analysis",
+    "sample-size",
+    "mde",
+    "holm-bonferroni",
+    "实验功效",
+    "样本量规划",
+    "多重校正",
+    "序贯边界"
+  ],
+  "summary_en": "Offline LLM A/B experiment power-analysis and sample-size planner supporting paired/unpaired MDE, Holm-Bonferroni and Bonferroni corrections, and O'Brien-Fleming sequential stopping bounds.",
+  "summary_zh": "离线 LLM 提示词 A/B 实验功效分析与样本量规划器，支持配对/独立样本 MDE、Holm/Bonferroni 多重假设校正与 O'Brien-Fleming 序贯早停边界。",
+  "homepage": "https://superai.fan/plugins/prompt-ab-design",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-ab-design",
+  "zero_trust_verified": true
+}

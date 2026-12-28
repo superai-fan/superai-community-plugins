@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-link-header",
+  "slug": "http-link-header",
+  "name_en": "HTTP Link Header Toolkit",
+  "name_zh": "HTTP Link 响应头工具集",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc-8288",
+    "link-header",
+    "pagination",
+    "preload",
+    "http-headers",
+    "Link响应头",
+    "关系解析",
+    "协议校验"
+  ],
+  "summary_en": "Offline RFC 8288 HTTP Link header parser, validator, filter, and builder supporting next/prev/canonical/preload/preconnect/describedby relations and parameters.",
+  "summary_zh": "离线 RFC 8288 HTTP Link 响应头解析、校验、筛选与构建插件，支持分页、规范链接、预加载与描述关系及参数往返格式化。",
+  "homepage": "https://superai.fan/plugins/http-link-header",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-link-header",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-observability-kit",
+  "slug": "observability-kit",
+  "name_en": "Observability Design-Review Kit",
+  "name_zh": "可观测性设计评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "observability",
+    "opentelemetry",
+    "RED-USE",
+    "cardinality",
+    "trace-sampling",
+    "alert-routing",
+    "可观测性",
+    "告警治理"
+  ],
+  "summary_en": "OpenTelemetry, RED, and USE observability design-review skill covering metric cardinality traps, structured logs, trace sampling policies, alert routing, and runbook link completeness.",
+  "summary_zh": "基于 OpenTelemetry、RED 与 USE 的可观测性设计评审技能包：审计指标高基数陷阱、结构化日志、链路采样策略、告警路由与手册链接完整性。",
+  "homepage": "https://superai.fan/plugins/observability-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/observability-kit",
+  "zero_trust_verified": true
+}

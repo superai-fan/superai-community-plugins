@@ -1,0 +1,31 @@
+{
+  "id": "superai-feature-spec-skill",
+  "slug": "feature-spec-skill",
+  "name_en": "Feature Spec & Gherkin Skill",
+  "name_zh": "需求规格与验收技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "feature-spec",
+    "prd",
+    "gherkin",
+    "acceptance-criteria",
+    "bdd",
+    "需求规格",
+    "验收标准",
+    "Gherkin校验"
+  ],
+  "summary_en": "Feature specification and Gherkin acceptance-criteria skill: scaffold PRD specs, validate Given/When/Then scenarios, check metrics/rollout/non-goals completeness, and score engineering readiness.",
+  "summary_zh": "需求规格（PRD）与 Gherkin 验收标准技能包：生成结构化功能规格、校验 Given/When/Then 场景、检查指标/灰度/非目标完整度并评估研发就绪度。",
+  "homepage": "https://superai.fan/plugins/feature-spec-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/feature-spec-skill",
+  "zero_trust_verified": true
+}

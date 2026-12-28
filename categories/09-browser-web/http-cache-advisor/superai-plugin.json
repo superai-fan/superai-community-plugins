@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-cache-advisor",
+  "slug": "http-cache-advisor",
+  "name_en": "HTTP Cache & CDN Advisor",
+  "name_zh": "HTTP 缓存与 CDN 策略顾问",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "http-cache",
+    "cache-control",
+    "cdn",
+    "etag",
+    "vary",
+    "缓存策略",
+    "CDN模拟",
+    "响应头优化"
+  ],
+  "summary_en": "Offline HTTP caching and CDN freshness simulator parsing Cache-Control, Expires, ETag, Vary, and Age, flagging leakage risks and recommending optimal headers.",
+  "summary_zh": "离线 HTTP 缓存与 CDN 新鲜度模拟插件，解析 Cache-Control、Expires、ETag、Vary 与 Age，识别共享缓存泄露风险并给出最优策略建议。",
+  "homepage": "https://superai.fan/plugins/http-cache-advisor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-cache-advisor",
+  "zero_trust_verified": true
+}

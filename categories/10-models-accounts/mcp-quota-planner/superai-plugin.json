@@ -1,0 +1,31 @@
+{
+  "id": "superai-mcp-quota-planner",
+  "slug": "mcp-quota-planner",
+  "name_en": "MCP Quota & Capacity Planner",
+  "name_zh": "MCP 多租户配额容量规划器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp-quota",
+    "token-bucket",
+    "multi-tenant",
+    "noisy-neighbor",
+    "sla-headroom",
+    "配额规划",
+    "令牌桶",
+    "多租户隔离",
+    "容量余量"
+  ],
+  "summary_en": "Offline multi-tenant MCP server concurrency, token-bucket, per-tool cost, and SLA headroom capacity planner with noisy-neighbor isolation checks.",
+  "summary_zh": "离线多租户 MCP 服务端并发、令牌桶、单工具成本与 SLA 余量容量规划器，支持噪邻隔离风险检测。",
+  "homepage": "https://superai.fan/plugins/mcp-quota-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/mcp-quota-planner",
+  "zero_trust_verified": true
+}

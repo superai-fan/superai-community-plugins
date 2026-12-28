@@ -1,0 +1,31 @@
+{
+  "id": "superai-lora-param-calc",
+  "slug": "lora-param-calc",
+  "name_en": "LoRA & QLoRA Parameter Calculator",
+  "name_zh": "LoRA/QLoRA 参数显存计算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lora",
+    "qlora",
+    "dora",
+    "vram",
+    "fine-tuning",
+    "微调参数",
+    "显存估算",
+    "激活重计算",
+    "优化器开销"
+  ],
+  "summary_en": "Offline LoRA, QLoRA, and DoRA fine-tuning calculator for trainable adapter parameter counts, AdamW vs 8-bit optimizer VRAM, activation checkpointing savings, and training FLOPs.",
+  "summary_zh": "离线 LoRA/QLoRA/DoRA 微调资源计算器，支持估算可训练适配器参数量、AdamW/8-bit 优化器显存、激活重计算收益与训练 FLOPs。",
+  "homepage": "https://superai.fan/plugins/lora-param-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/lora-param-calc",
+  "zero_trust_verified": true
+}

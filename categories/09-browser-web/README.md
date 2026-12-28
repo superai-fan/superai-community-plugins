@@ -3,10 +3,10 @@
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/09-browser-web/`).
 
 - **Official Category ID**: `browser-web`
-- **Live Plugins in This Batch**: `26` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
 - **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (26)
+## Included Plugins (52)
 
 | Plugin | Name | Mode | License | Summary |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,3 +36,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`html-aria-live-qa`](./html-aria-live-qa/) | HTML 动态区域与焦点审计器 / HTML ARIA Live & Focus Auditor | `cloud_mcp` | `MIT` | 离线 HTML 动态区域与焦点管理审计插件，检查 aria-live、status/alert/dialog 角色、正值 tabinde |
 | [`html-canonical-qa`](./html-canonical-qa/) | 多语言 Canonical 与 Robots 矩阵审计器 / Multi-Locale Canonical Matrix QA | `cloud_mcp` | `MIT` | 离线审计多语言页面元数据矩阵，检查 canonical 自引用、hreflang 双向互链、分页一致性及与 robots noindex |
 | [`html-clean-markdown`](./html-clean-markdown/) | HTML 净洁转 Markdown / HTML Clean Markdown | `cloud_mcp` | `MIT` | 纯标准库 HTML 转 Markdown 工具，基于 html.parser 自动剔除脚本、样式、导航与广告区块，保留标题、列表、链接、 |
+| [`html-diff-dom`](./html-diff-dom/) | HTML DOM 结构对比器 / HTML DOM Structural Differ | `cloud_mcp` | `MIT` | 离线 HTML DOM 结构差异对比插件，忽略无关空白与属性顺序，精准输出新增/删除/移动节点、属性变更与文本差异报告。 |
+| [`html-form-schema`](./html-form-schema/) | HTML 表单转 JSON-Schema 提取器 / HTML Form to JSON-Schema Extractor | `cloud_mcp` | `MIT` | 基于纯标准库 html.parser 将 HTML 表单提取为 JSON-Schema 与 OpenAPI requestBody 规范 |
+| [`html-img-perf-qa`](./html-img-perf-qa/) | HTML 图片性能与 CLS 审计器 / HTML Image Perf & CLS Auditor | `cloud_mcp` | `MIT` | 离线 HTML img/picture/source 性能与 CLS 审计插件，检查宽高属性、首屏懒加载反模式、srcset/sizes |
+| [`html-jsonld-gen`](./html-jsonld-gen/) | JSON-LD 结构化片段生成器 / JSON-LD Snippet Generator | `cloud_mcp` | `MIT` | 离线 JSON-LD 结构化片段生成插件，支持 Article、Product、FAQPage、BreadcrumbList、Softw |
+| [`html-lazy-audit`](./html-lazy-audit/) | HTML 关键路径与懒加载审计器 / HTML Critical Path & Lazy Auditor | `cloud_mcp` | `MIT` | 离线 HTML 关键渲染路径审计插件，检测 head 内阻塞渲染的资源、缺失 defer/async、首屏懒加载反模式及 fetchpr |
+| [`html-meta-social`](./html-meta-social/) | HTML Head 社交与 SEO 元数据审计器 / HTML Head & Social Meta Auditor | `cloud_mcp` | `MIT` | 离线审计 HTML head 区域 SEO 与社交元数据完整性（title、description、canonical、og:*、twi |
+| [`html-microdata-qa`](./html-microdata-qa/) | HTML 微数据与 RDFa 审计器 / HTML Microdata & RDFa QA | `cloud_mcp` | `MIT` | 基于纯标准库 html.parser 离线提取并校验 HTML5 Microdata 与 RDFa-lite 结构化实体，支持转换为 J |
+| [`html-outline-audit`](./html-outline-audit/) | HTML5 大纲与语义审计器 / HTML5 Outline & Semantics Auditor | `cloud_mcp` | `MIT` | 离线 HTML5 文档语义、地标与标题层级审计插件，检查 lang、唯一 h1、跳级标题、语义地标、图片 alt 及重复 ID。 |
+| [`html-print-css-kit`](./html-print-css-kit/) | 打印与 PDF 样式审计器 / Print & PDF Stylesheet Auditor | `cloud_mcp` | `MIT` | 离线打印与 PDF CSS 样式审计插件，检查 @page 纸张尺寸与边距、break-inside、孤寡行控制、链接 URL 展开及模 |
+| [`html-print-meta`](./html-print-meta/) | Schema 转静态 HTML 文档表生成器 / Schema-to-HTML Doc Table Generator | `cloud_mcp` | `MIT` | 离线将 JSON-Schema 与 OpenAPI 接口规范转换为安全转义、带锚点 ID 的无脚本静态 HTML 文档表格片段。 |
+| [`html-svg-inline`](./html-svg-inline/) | HTML 内联 SVG 审计器 / HTML Inline SVG Auditor | `cloud_mcp` | `MIT` | 离线审计 HTML 中内联 SVG 的无障碍属性（role、aria-hidden、title）、defs 重复 ID、不安全标签及过重 |
+| [`html-table-a11y`](./html-table-a11y/) | HTML 表格无障碍审计器 / HTML Table Accessibility Auditor | `cloud_mcp` | `MIT` | 离线 HTML 表格无障碍审计插件，检查 caption、thead/tbody、th scope、headers/id 关联、空表头及 |
+| [`html-table-csv`](./html-table-csv/) | HTML 表格转 CSV/JSON 提取器 / HTML Table Grid Extractor | `cloud_mcp` | `MIT` | 基于纯标准库 html.parser 解析 HTML 表格并完整展开 rowspan/colspan 合并单元格，导出为 CSV、TSV |
+| [`html-template-lint`](./html-template-lint/) | HTML 模板安全与卫生审计器 / HTML Template Security Linter | `cloud_mcp` | `MIT` | 离线审计 HTML、Jinja 与 Handlebars 风格模板中的未转义插值、未闭合标签、重复属性、嵌套交互元素与内联事件风险。 |
+| [`http-accept-negot`](./http-accept-negot/) | HTTP 内容协商求解器 / HTTP Content Negotiation Solver | `cloud_mcp` | `MIT` | 离线求解 RFC 9110 HTTP Accept、Accept-Language 与 Accept-Encoding 内容协商，支持  |
+| [`http-alt-svc-qa`](./http-alt-svc-qa/) | HTTP Alt-Svc 与 HSTS 审计器 / HTTP Alt-Svc & HSTS Auditor | `cloud_mcp` | `MIT` | 离线解析并校验 HTTP Alt-Svc、HSTS（Strict-Transport-Security）与协议升级响应头，评估 prel |
+| [`http-auth-parser`](./http-auth-parser/) | HTTP 认证响应头解析审计器 / HTTP Auth Header Parser & Auditor | `cloud_mcp` | `MIT` | 离线 RFC 9110/7235 HTTP Authorization 与 WWW-Authenticate 响应头解析、安全审计及挑战 |
+| [`http-cache-advisor`](./http-cache-advisor/) | HTTP 缓存与 CDN 策略顾问 / HTTP Cache & CDN Advisor | `cloud_mcp` | `MIT` | 离线 HTTP 缓存与 CDN 新鲜度模拟插件，解析 Cache-Control、Expires、ETag、Vary 与 Age，识别共 |
+| [`http-client-hints`](./http-client-hints/) | HTTP Client Hints 隐私与缓存审计器 / HTTP Client Hints Privacy Auditor | `cloud_mcp` | `MIT` | 离线审计 HTTP Accept-CH、Critical-CH 与 Sec-CH-UA* 客户端提示响应头，评估指纹熵值、Vary 缓存 |
+| [`http-cors-sim`](./http-cors-sim/) | HTTP CORS 策略模拟器 / HTTP CORS Policy Simulator | `cloud_mcp` | `MIT` | 离线模拟浏览器 HTTP CORS 简单请求与 OPTIONS 预检握手，评估来源、方法、请求头、凭据与暴露头并输出放行/拦截结论。 |
+| [`http-csp-report`](./http-csp-report/) | HTTP 报告接口与 NEL 审计器 / HTTP Reporting-API & NEL Auditor | `cloud_mcp` | `MIT` | 离线解析并校验 HTTP Reporting-Endpoints、旧版 Report-To 与 NEL 网络错误日志响应头，并模拟故障采 |
+| [`http-digest-check`](./http-digest-check/) | HTTP 摘要头 (RFC 9530) 校验器 / HTTP Digest (RFC 9530) Verifier | `cloud_mcp` | `MIT` | 离线解析、生成、校验并协商 RFC 9530 HTTP Content-Digest、Repr-Digest 与 Want-Conten |
+| [`http-etag-sim`](./http-etag-sim/) | HTTP ETag 条件请求模拟器 / HTTP ETag Conditional Simulator | `cloud_mcp` | `MIT` | 离线 RFC 9110 HTTP 条件请求模拟插件，支持强弱 ETag、If-Match、If-None-Match、If-Modifi |
+| [`http-link-header`](./http-link-header/) | HTTP Link 响应头工具集 / HTTP Link Header Toolkit | `cloud_mcp` | `MIT` | 离线 RFC 8288 HTTP Link 响应头解析、校验、筛选与构建插件，支持分页、规范链接、预加载与描述关系及参数往返格式化。 |
+| [`http-permissions`](./http-permissions/) | HTTP Permissions-Policy 权限头审计器 / HTTP Permissions-Policy Auditor | `cloud_mcp` | `MIT` | 离线解析并审计 HTTP Permissions-Policy 结构化响应头，检测通配符授权、高危浏览器能力暴露，生成预设并校验嵌入 a |
+| [`http-range-parser`](./http-range-parser/) | HTTP 字节范围解析与规划器 / HTTP Byte-Range Parser & Planner | `cloud_mcp` | `MIT` | 离线 RFC 9110 HTTP Range、Content-Range 与 If-Range 解析器，判定 206/416 可满足性、 |

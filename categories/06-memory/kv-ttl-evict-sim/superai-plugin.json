@@ -1,0 +1,30 @@
+{
+  "id": "superai-kv-ttl-evict-sim",
+  "slug": "kv-ttl-evict-sim",
+  "name_en": "KV TTL Evict Sim",
+  "name_zh": "记忆缓存淘汰策略模拟器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "cache",
+    "eviction",
+    "lru",
+    "lfu",
+    "ttl",
+    "缓存淘汰",
+    "命中率模拟"
+  ],
+  "summary_en": "Memory and cache eviction policy simulator supporting LRU, LFU, FIFO, TTL, and ARC-lite replay over access traces, comparing hit ratio, byte hit ratio, eviction churn, cold-miss rate, and recommending optimal policy and sizing.",
+  "summary_zh": "记忆与缓存淘汰策略模拟器，支持 LRU、LFU、FIFO、TTL 与 ARC-lite 访问轨迹回放，对比命中率、字节命中率、驱逐抖动与冷未命中率，并推荐最佳策略与容量。",
+  "homepage": "https://superai.fan/plugins/kv-ttl-evict-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kv-ttl-evict-sim",
+  "zero_trust_verified": true
+}

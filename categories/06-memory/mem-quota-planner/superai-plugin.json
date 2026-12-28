@@ -1,0 +1,30 @@
+{
+  "id": "superai-mem-quota-planner",
+  "slug": "mem-quota-planner",
+  "name_en": "Mem Quota Planner",
+  "name_zh": "分层记忆容量与压缩规划器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "storage",
+    "tiering",
+    "quota",
+    "compression",
+    "容量规划",
+    "冷热分层",
+    "成本估算"
+  ],
+  "summary_en": "Tiered memory storage capacity and compression planner modeling hot/warm/cold retention tiers, real zlib payload compression ratios, eviction thresholds, monthly growth curves, and cost-versus-recall trade-offs.",
+  "summary_zh": "分层记忆存储容量与压缩规划插件，建模热/温/冷三级留存层、zlib 压缩率测量、驱逐阈值、按月增长预测曲线及存储成本与召回率权衡分析。",
+  "homepage": "https://superai.fan/plugins/mem-quota-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/mem-quota-planner",
+  "zero_trust_verified": true
+}

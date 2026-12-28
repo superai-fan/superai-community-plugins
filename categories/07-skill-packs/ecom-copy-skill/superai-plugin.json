@@ -1,0 +1,32 @@
+{
+  "id": "superai-ecom-copy-skill",
+  "slug": "ecom-copy-skill",
+  "name_en": "E-Commerce Copywriting Skill",
+  "name_zh": "电商卖点文案技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ecommerce-copy",
+    "aida-pas-fab",
+    "title-seo",
+    "compliance-lint",
+    "copywriting",
+    "电商文案",
+    "卖点提炼",
+    "标题SEO",
+    "违禁词检测"
+  ],
+  "summary_en": "E-commerce selling-point copywriter skill with AIDA/PAS/FAB template engines, product title SEO scoring, and advertising compliance forbidden-word linting.",
+  "summary_zh": "电商卖点文案技能包，内置 AIDA/PAS/FAB 模板引擎、商品标题 SEO 评分器与广告合规违禁词检测器。",
+  "homepage": "https://superai.fan/plugins/ecom-copy-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/ecom-copy-skill",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-doc-sync-audit",
+  "slug": "py-doc-sync-audit",
+  "name_en": "Python Doc-to-Code Sync Auditor",
+  "name_zh": "Python 文档示例代码同步审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "documentation",
+    "markdown",
+    "ast",
+    "code-examples",
+    "drift-detection",
+    "python",
+    "文档同步",
+    "示例校验",
+    "签名漂移",
+    "静态检查"
+  ],
+  "summary_en": "AST-to-Markdown code-example validator extracting fenced python snippets from README/docs, verifying syntax parseability, and checking referenced function and keyword argument names against real module signatures.",
+  "summary_zh": "AST 与 Markdown 代码示例同步审计插件，提取文档中的 python 代码块，验证语法合法性并核对所调用函数及关键字参数是否与真实源码签名一致。",
+  "homepage": "https://superai.fan/plugins/py-doc-sync-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-doc-sync-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-magic-num-lint",
+  "slug": "py-magic-num-lint",
+  "name_en": "Python Magic Literals & Maintainability Linter",
+  "name_zh": "Python 魔法数字与字面量审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "magic-numbers",
+    "literals",
+    "ast",
+    "maintainability",
+    "refactoring",
+    "python",
+    "魔法数字",
+    "重复字符串",
+    "嵌套三元",
+    "常量重构"
+  ],
+  "summary_en": "Pure-Python AST maintainability linter detecting unnamed magic numbers, duplicate string literals, overly nested ternary expressions, and long tuple-unpack assignments with named-constant refactors.",
+  "summary_zh": "纯 Python AST 可维护性审计插件，识别未命名魔法数字、重复字符串字面量、深层嵌套三元表达式与过长解包赋值，并推荐命名常量重构方案。",
+  "homepage": "https://superai.fan/plugins/py-magic-num-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-magic-num-lint",
+  "zero_trust_verified": true
+}

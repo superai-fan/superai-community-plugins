@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-path-explainer",
+  "slug": "kg-path-explainer",
+  "name_en": "KG Path Rationale Explainer",
+  "name_zh": "知识图谱路径解释器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kg-explainer",
+    "multi-hop-reasoning",
+    "weakest-link",
+    "bilingual-rationale",
+    "triple-chain",
+    "多跳推理",
+    "路径解释",
+    "置信度传播"
+  ],
+  "summary_en": "Multi-hop knowledge-graph rationale explainer converting (subject, predicate, object) traversal chains into concise bilingual EN/ZH explanations with weakest-link, product, and geometric-mean confidence propagation.",
+  "summary_zh": "多跳知识图谱推理路径解释器，将 (s,p,o) 三元组链路转化为清晰的中英双语自然语言解释，支持最弱环节、乘积与几何平均置信度传播及证据卡片生成。",
+  "homepage": "https://superai.fan/plugins/kg-path-explainer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-path-explainer",
+  "zero_trust_verified": true
+}

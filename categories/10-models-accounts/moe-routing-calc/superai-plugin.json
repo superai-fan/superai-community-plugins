@@ -1,0 +1,31 @@
+{
+  "id": "superai-moe-routing-calc",
+  "slug": "moe-routing-calc",
+  "name_en": "MoE Routing Calculator",
+  "name_zh": "MoE 专家路由计算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "moe",
+    "mixture-of-experts",
+    "load-balance",
+    "capacity-factor",
+    "bandwidth",
+    "混合专家",
+    "负载均衡",
+    "激活参数",
+    "显存带宽"
+  ],
+  "summary_en": "Offline analytical Mixture-of-Experts (MoE) calculator for active vs total parameters, auxiliary load-balance loss, expert capacity-factor token drop simulation, and memory-bandwidth sizing.",
+  "summary_zh": "离线混合专家（MoE）解析计算器，支持计算激活与总参数量、辅助负载均衡损失、专家容量因子丢包仿真以及显存带宽需求估算。",
+  "homepage": "https://superai.fan/plugins/moe-routing-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/moe-routing-calc",
+  "zero_trust_verified": true
+}

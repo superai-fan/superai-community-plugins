@@ -1,0 +1,31 @@
+{
+  "id": "superai-migration-cutover",
+  "slug": "migration-cutover",
+  "name_en": "Migration Cutover Playbook Skill",
+  "name_zh": "迁移割接手册技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cutover",
+    "blue-green",
+    "dual-write",
+    "reconciliation",
+    "rollback",
+    "迁移割接",
+    "蓝绿切换",
+    "数据对账"
+  ],
+  "summary_en": "Blue-green, dual-write, and maintenance-window cutover playbook skill: verify freeze checklists, row-count reconciliation gates, rollback trigger timers, and stakeholder comms milestones.",
+  "summary_zh": "蓝绿、双写与停机维护窗口割接手册技能包：核验变更冻结清单、行数与校验和对账门禁、回滚倒计时触发器及干系人沟通节点。",
+  "homepage": "https://superai.fan/plugins/migration-cutover",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/migration-cutover",
+  "zero_trust_verified": true
+}

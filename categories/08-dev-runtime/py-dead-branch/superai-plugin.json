@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-dead-branch",
+  "slug": "py-dead-branch",
+  "name_en": "Python Dead Branch & Folding QA",
+  "name_zh": "Python 死分支与常量折叠检测器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "dead-branch",
+    "constant-folding",
+    "unreachable-code",
+    "死分支检测",
+    "常量折叠",
+    "不可达代码",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST constant-folding and unreachable-branch detector: flags if True/False blocks, statements after return/raise/break/continue, duplicate elif tests, and boolean tautologies.",
+  "summary_zh": "纯 Python AST 常量折叠与不可达分支检测器：识别 if True/False 死分支、return/raise/break/continue 后的不可达语句、重复 elif 条件及恒真恒假表达式。",
+  "homepage": "https://superai.fan/plugins/py-dead-branch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-dead-branch",
+  "zero_trust_verified": true
+}

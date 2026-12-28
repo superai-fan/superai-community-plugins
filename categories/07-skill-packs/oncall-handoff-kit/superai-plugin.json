@@ -1,0 +1,31 @@
+{
+  "id": "superai-oncall-handoff-kit",
+  "slug": "oncall-handoff-kit",
+  "name_en": "On-Call Handoff Skill Kit",
+  "name_zh": "值班交接技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oncall",
+    "handoff",
+    "sre",
+    "shift-report",
+    "alert-fatigue",
+    "值班交接",
+    "告警降噪",
+    "SRE运维"
+  ],
+  "summary_en": "SRE shift-handoff and incident-readiness skill: structure active alerts, degraded components, pending rollouts, noisy monitors, and follow-ups; validate ownership completeness; and compute shift risk levels.",
+  "summary_zh": "SRE 值班交接与应急就绪技能包：结构化梳理活跃告警、降级组件、待推进发布、噪声监控与跟进项，校验责任人完整性并计算值班风险等级。",
+  "homepage": "https://superai.fan/plugins/oncall-handoff-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/oncall-handoff-kit",
+  "zero_trust_verified": true
+}

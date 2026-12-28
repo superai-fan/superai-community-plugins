@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-error-msg-lint",
+  "slug": "py-error-msg-lint",
+  "name_en": "Python Error Message Linter",
+  "name_zh": "Python 异常信息质量检查器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "error-messages",
+    "exception-lint",
+    "observability",
+    "异常信息",
+    "错误信息规范",
+    "静态检查",
+    "可观测性"
+  ],
+  "summary_en": "Pure-Python AST linter for exception and assertion message quality: flags empty raises, vague generic strings, missing runtime context variables, and sensitive variable interpolation in error text.",
+  "summary_zh": "纯 Python AST 异常与断言信息质量检查器：检测空 raise、泛化模糊文案、缺少上下文变量、以及错误信息中误插敏感变量名。",
+  "homepage": "https://superai.fan/plugins/py-error-msg-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-error-msg-lint",
+  "zero_trust_verified": true
+}

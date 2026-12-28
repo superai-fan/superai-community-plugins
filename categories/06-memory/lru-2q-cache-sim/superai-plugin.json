@@ -1,0 +1,30 @@
+{
+  "id": "superai-lru-2q-cache-sim",
+  "slug": "lru-2q-cache-sim",
+  "name_en": "LRU/2Q/TinyLFU Cache Simulator",
+  "name_zh": "多策略缓存淘汰模拟器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cache-simulator",
+    "two-queue-2q",
+    "tinylfu-lite",
+    "scan-resistance",
+    "hit-ratio-curve",
+    "缓存淘汰",
+    "抗扫描污染",
+    "命中率曲线"
+  ],
+  "summary_en": "Admission-aware cache simulator comparing LRU, FIFO, 2Q, and TinyLFU-lite scan-resistance on real or synthetic Zipf plus sequential traces with hit-ratio curves, capacity sweeps, and scan-pollution audits.",
+  "summary_zh": "感知准入的缓存淘汰模拟器，在真实或混合 Zipf+顺序扫描轨迹上对比 LRU、FIFO、2Q 与 TinyLFU-lite 的命中率曲线、容量扫描及抗扫描污染能力。",
+  "homepage": "https://superai.fan/plugins/lru-2q-cache-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/lru-2q-cache-sim",
+  "zero_trust_verified": true
+}

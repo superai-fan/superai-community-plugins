@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-logging-audit",
+  "slug": "py-logging-audit",
+  "name_en": "Python Logging Hygiene Auditor",
+  "name_zh": "Python 日志规范与敏感字段审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "logging",
+    "ast",
+    "observability",
+    "pii-leak",
+    "python",
+    "lint",
+    "日志审计",
+    "懒加载格式",
+    "敏感泄露",
+    "异常日志"
+  ],
+  "summary_en": "Pure-Python AST logging hygiene auditor flagging eager f-string or .format() calls in loggers, missing exc_info in except blocks, leftover print calls, sensitive field names, and level misuse.",
+  "summary_zh": "纯 Python AST 日志规范审计插件，识别日志中的 f-string/.format 急切格式化、异常块缺失 exc_info、残留 print、敏感字段泄露风险与级别误用。",
+  "homepage": "https://superai.fan/plugins/py-logging-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-logging-audit",
+  "zero_trust_verified": true
+}

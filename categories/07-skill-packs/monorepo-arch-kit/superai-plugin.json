@@ -1,0 +1,31 @@
+{
+  "id": "superai-monorepo-arch-kit",
+  "slug": "monorepo-arch-kit",
+  "name_en": "Monorepo Architecture Skill Kit",
+  "name_zh": "Monorepo 架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "monorepo",
+    "codeowners",
+    "architecture",
+    "layer-rules",
+    "ci-affected",
+    "单体仓库",
+    "包边界治理",
+    "影响范围"
+  ],
+  "summary_en": "Monorepo package-boundary and build-ownership review skill: validate CODEOWNERS coverage, layer dependency rules, shared-library blast radius, and affected-target CI rules.",
+  "summary_zh": "Monorepo 包边界与构建权属评审技能包：校验 CODEOWNERS 覆盖率、分层依赖规则、共享库爆炸半径与受影响目标 CI 策略。",
+  "homepage": "https://superai.fan/plugins/monorepo-arch-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/monorepo-arch-kit",
+  "zero_trust_verified": true
+}

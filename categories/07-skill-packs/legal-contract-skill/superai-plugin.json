@@ -1,0 +1,32 @@
+{
+  "id": "superai-legal-contract-skill",
+  "slug": "legal-contract-skill",
+  "name_en": "Contract Clause Checklist Skill",
+  "name_zh": "合同条款自查技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "contract-checklist",
+    "redline-review",
+    "bilingual-summary",
+    "risk-flags",
+    "not-legal-advice",
+    "合同自查",
+    "条款清单",
+    "红线提示",
+    "双语摘要"
+  ],
+  "summary_en": "Plain-language contract clause checklist analyzer covering liability, IP, payment, termination, and confidentiality with redline risk hints and bilingual summaries (not legal advice).",
+  "summary_zh": "通俗语言合同条款自查技能包，覆盖责任限制、知识产权、付款、终止与保密清单，提供红线风险提示与双语摘要（非正式法律意见）。",
+  "homepage": "https://superai.fan/plugins/legal-contract-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/legal-contract-skill",
+  "zero_trust_verified": true
+}

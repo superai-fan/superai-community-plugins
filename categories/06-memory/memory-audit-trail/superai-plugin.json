@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-audit-trail",
+  "slug": "memory-audit-trail",
+  "name_en": "Memory Audit Trail",
+  "name_zh": "记忆变更防篡改审计账本",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "audit-trail",
+    "hash-chain",
+    "event-sourcing",
+    "tamper-evident",
+    "审计账本",
+    "防篡改",
+    "回溯重建"
+  ],
+  "summary_en": "Append-only memory mutation ledger recording insert, update, delete, and pin events with actor/reason metadata and SHA-256 hash chaining, detecting tampering, abnormal churn bursts, and reconstructing point-in-time state.",
+  "summary_zh": "追加式记忆变更审计账本插件，记录增删改与置顶事件及操作者/原因与 SHA-256 哈希链，支持篡改检测、异常抖动突发识别与任意时刻状态重建。",
+  "homepage": "https://superai.fan/plugins/memory-audit-trail",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-audit-trail",
+  "zero_trust_verified": true
+}

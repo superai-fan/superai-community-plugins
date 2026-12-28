@@ -1,0 +1,31 @@
+{
+  "id": "superai-fin-ledger-skill",
+  "slug": "fin-ledger-skill",
+  "name_en": "Financial Double-Entry Ledger Skill",
+  "name_zh": "金融级复式账本与对账评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fin-ledger",
+    "reconciliation",
+    "holds-capture",
+    "bankers-rounding",
+    "trial-balance",
+    "audit-proof",
+    "资金账本",
+    "财务对账"
+  ],
+  "summary_en": "Double-entry financial ledger and reconciliation review skill auditing sum-zero invariants, idempotency keys, pending holds and captures, rounding policies, and hash-chained audit proofs.",
+  "summary_zh": "金融级复式账本与对账评审技能包：审计借贷归零不变量、幂等键、预授权冻结与入账（Holds/Capture）、舍入策略、试算平衡与哈希链审计证明。",
+  "homepage": "https://superai.fan/plugins/fin-ledger-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/fin-ledger-skill",
+  "zero_trust_verified": true
+}

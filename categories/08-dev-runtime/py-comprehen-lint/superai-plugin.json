@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-comprehen-lint",
+  "slug": "py-comprehen-lint",
+  "name_en": "Python Comprehension Loop Linter",
+  "name_zh": "Python 推导式与循环重构顾问",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "comprehensions",
+    "generator-perf",
+    "loop-refactor",
+    "推导式",
+    "生成器优化",
+    "循环重构",
+    "代码质量"
+  ],
+  "summary_en": "Pure-Python AST loop-refactor advisor: detects append-loops convertible to list/set/dict comprehensions, generator-friendly reductions (any/all/sum/join), and eager list allocations inside calls.",
+  "summary_zh": "纯 Python AST 循环与推导式重构顾问：识别可改为列表/集合/字典推导式的 append 循环、可改为 any/all/sum/join 的归约循环及不必要的急切列表分配。",
+  "homepage": "https://superai.fan/plugins/py-comprehen-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-comprehen-lint",
+  "zero_trust_verified": true
+}

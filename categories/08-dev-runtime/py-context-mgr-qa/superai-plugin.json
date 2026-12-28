@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-context-mgr-qa",
+  "slug": "py-context-mgr-qa",
+  "name_en": "Python Context Manager & Resource Auditor",
+  "name_zh": "Python 上下文管理器与资源审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "context-manager",
+    "resource-leak",
+    "ast",
+    "with-statement",
+    "file-io",
+    "python",
+    "上下文管理器",
+    "资源泄漏",
+    "句柄管理",
+    "静态审计"
+  ],
+  "summary_en": "Pure-Python AST resource-management auditor flagging open() calls outside with blocks, unclosed lock/temp/db handles, overly broad with bodies, and incomplete __enter__/__exit__ protocol pairs.",
+  "summary_zh": "纯 Python AST 资源管理审计插件，检测 with 块外调用 open()、未安全释放的锁/临时文件/数据库句柄、过宽 with 块及缺失 __enter__/__exit__ 配对。",
+  "homepage": "https://superai.fan/plugins/py-context-mgr-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-context-mgr-qa",
+  "zero_trust_verified": true
+}

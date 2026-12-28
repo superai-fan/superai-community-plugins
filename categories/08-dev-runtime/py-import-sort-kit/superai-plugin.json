@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-import-sort-kit",
+  "slug": "py-import-sort-kit",
+  "name_en": "Python Import Sort & Export Kit",
+  "name_zh": "Python 导入排序与导出校验工具",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "imports",
+    "isort",
+    "pep8",
+    "ast",
+    "exports",
+    "dunder-all",
+    "导入排序",
+    "规范检查",
+    "导出校验",
+    "代码整洁"
+  ],
+  "summary_en": "AST-aware Python import sorter and __all__ verifier classifying stdlib, third-party, and local imports per PEP 8, detecting unused/duplicate/wildcard imports, and formatting sorted blocks.",
+  "summary_zh": "基于 AST 的 Python 导入排序与 __all__ 校验插件，按 PEP 8 自动归类标准库、第三方与本地导入，检测未使用/重复/通配符导入并输出规范排序结果。",
+  "homepage": "https://superai.fan/plugins/py-import-sort-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-import-sort-kit",
+  "zero_trust_verified": true
+}

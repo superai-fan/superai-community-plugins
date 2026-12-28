@@ -1,0 +1,30 @@
+{
+  "id": "superai-json-schema-tight",
+  "slug": "json-schema-tight",
+  "name_en": "JSON Schema Strict Tightener",
+  "name_zh": "JSON Schema 严格化转换器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-schema",
+    "strict-mode",
+    "structured-output",
+    "schema-audit",
+    "sample-gen",
+    "Schema严格化",
+    "复杂度审计",
+    "样例生成"
+  ],
+  "summary_en": "JSON Schema normalizer, LLM strict-mode converter, and complexity auditor that enforces additionalProperties false, completes required lists, and generates valid sample instances.",
+  "summary_zh": "JSON Schema 规范化、大模型严格模式转换与复杂度审计工具，支持补全 required、设置 additionalProperties: false、检测不兼容关键字及生成合法样例数据。",
+  "homepage": "https://superai.fan/plugins/json-schema-tight",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/json-schema-tight",
+  "zero_trust_verified": true
+}

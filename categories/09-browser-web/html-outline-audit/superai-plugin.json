@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-outline-audit",
+  "slug": "html-outline-audit",
+  "name_en": "HTML5 Outline & Semantics Auditor",
+  "name_zh": "HTML5 大纲与语义审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html5",
+    "semantics",
+    "headings",
+    "landmarks",
+    "accessibility",
+    "HTML大纲",
+    "标题层级",
+    "地标审计"
+  ],
+  "summary_en": "Offline HTML5 document semantics, landmark, and heading-hierarchy auditor checking lang, h1 uniqueness, skipped levels, landmarks, image alt text, and duplicate IDs.",
+  "summary_zh": "离线 HTML5 文档语义、地标与标题层级审计插件，检查 lang、唯一 h1、跳级标题、语义地标、图片 alt 及重复 ID。",
+  "homepage": "https://superai.fan/plugins/html-outline-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-outline-audit",
+  "zero_trust_verified": true
+}

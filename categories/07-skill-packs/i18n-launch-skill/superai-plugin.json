@@ -1,0 +1,31 @@
+{
+  "id": "superai-i18n-launch-skill",
+  "slug": "i18n-launch-skill",
+  "name_en": "Global Localization & RTL/CJK Launch Skill",
+  "name_zh": "全球本地化与 RTL/CJK 上线评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n-launch",
+    "localization",
+    "rtl-layout",
+    "cjk-fonts",
+    "plural-rules",
+    "pseudo-l10n",
+    "全球本地化",
+    "多语言上线"
+  ],
+  "summary_en": "Global localization and RTL/CJK launch-readiness skill auditing date, number, currency, and plural formats, UI expansion bounds, font coverage, legal copy, and QA matrices.",
+  "summary_zh": "全球本地化与 RTL/CJK 上线就绪度评审技能包：审计日期/数字/货币与复数规则、UI 文本膨胀预留、字体覆盖、法务文案与多语言 QA 矩阵。",
+  "homepage": "https://superai.fan/plugins/i18n-launch-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/i18n-launch-skill",
+  "zero_trust_verified": true
+}

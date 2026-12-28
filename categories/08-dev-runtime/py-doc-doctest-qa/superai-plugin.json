@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-doc-doctest-qa",
+  "slug": "py-doc-doctest-qa",
+  "name_en": "Python Doctest AST Auditor",
+  "name_zh": "Python Doctest 语法与静态审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "doctest-audit",
+    "docstring-qa",
+    "static-check",
+    "文档测试",
+    "语法校验",
+    "示例审计",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST docstring >>> snippet and syntax auditor: extracts doctest blocks, checks AST validity, flags undefined names and prompt formatting issues with zero dynamic code execution.",
+  "summary_zh": "纯 Python AST 文档字符串 >>> 示例与语法审计器：提取 doctest 代码块、校验 AST 语法、识别未定义名称与格式问题，全程零动态执行。",
+  "homepage": "https://superai.fan/plugins/py-doc-doctest-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-doc-doctest-qa",
+  "zero_trust_verified": true
+}

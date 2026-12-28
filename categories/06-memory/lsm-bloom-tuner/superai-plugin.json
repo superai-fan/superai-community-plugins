@@ -1,0 +1,30 @@
+{
+  "id": "superai-lsm-bloom-tuner",
+  "slug": "lsm-bloom-tuner",
+  "name_en": "LSM Bloom & Cache Tuner",
+  "name_zh": "LSM布隆与缓存调优器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lsm-tuning",
+    "monkey-bloom",
+    "block-cache",
+    "pareto-sweep",
+    "read-amplification",
+    "布隆调优",
+    "LSM参数",
+    "帕累托前沿"
+  ],
+  "summary_en": "Analytical LSM-tree Bloom-filter bits-per-key, block-cache, and compaction-ratio optimizer featuring Monkey non-uniform bit allocation, read/write/memory Pareto sweeps, and strategy comparisons.",
+  "summary_zh": "LSM 树布隆过滤器位数分配、块缓存与合并放大比解析调优器，支持 Monkey 非均匀位分配、读写放大与内存帕累托前沿扫描及策略对比。",
+  "homepage": "https://superai.fan/plugins/lsm-bloom-tuner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/lsm-bloom-tuner",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-print-css-kit",
+  "slug": "html-print-css-kit",
+  "name_en": "Print & PDF Stylesheet Auditor",
+  "name_zh": "打印与 PDF 样式审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css",
+    "print-css",
+    "pdf",
+    "at-page",
+    "pagination",
+    "打印样式",
+    "PDF排版",
+    "分页规则"
+  ],
+  "summary_en": "Offline print and PDF CSS stylesheet auditor for @page and @media print checking page size, margins, break-inside, orphans/widows, link expansion, and scaffolding.",
+  "summary_zh": "离线打印与 PDF CSS 样式审计插件，检查 @page 纸张尺寸与边距、break-inside、孤寡行控制、链接 URL 展开及模板生成。",
+  "homepage": "https://superai.fan/plugins/html-print-css-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-print-css-kit",
+  "zero_trust_verified": true
+}

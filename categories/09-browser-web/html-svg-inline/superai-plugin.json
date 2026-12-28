@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-svg-inline",
+  "slug": "html-svg-inline",
+  "name_en": "HTML Inline SVG Auditor",
+  "name_zh": "HTML 内联 SVG 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg",
+    "inline-svg",
+    "accessibility",
+    "a11y",
+    "html-audit",
+    "内联SVG",
+    "无障碍审计",
+    "体积优化"
+  ],
+  "summary_en": "Audit inline SVG elements inside HTML for accessibility (role, aria-hidden, title, labelledby), duplicate IDs across defs, unsafe elements, and heavy path byte weight.",
+  "summary_zh": "离线审计 HTML 中内联 SVG 的无障碍属性（role、aria-hidden、title）、defs 重复 ID、不安全标签及过重 path 路径体积。",
+  "homepage": "https://superai.fan/plugins/html-svg-inline",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-svg-inline",
+  "zero_trust_verified": true
+}

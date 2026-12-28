@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-decay-prune",
+  "slug": "memory-decay-prune",
+  "name_en": "Memory Decay Prune",
+  "name_zh": "记忆衰减修剪规划器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "decay",
+    "pruning",
+    "forgetting-curve",
+    "lifecycle",
+    "记忆衰减",
+    "遗忘曲线",
+    "容量修剪"
+  ],
+  "summary_en": "Memory lifecycle and forgetting-curve pruning planner combining Ebbinghaus/exponential recency decay with access frequency, pin status, and importance to simulate storage budgets and propose keep, merge, archive, or prune actions.",
+  "summary_zh": "记忆生命周期与遗忘曲线修剪规划插件，综合艾宾浩斯指数衰减、访问频次、置顶与重要性评分，模拟存储预算下的保留演化并生成保留、合并、归档或清理建议。",
+  "homepage": "https://superai.fan/plugins/memory-decay-prune",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-decay-prune",
+  "zero_trust_verified": true
+}

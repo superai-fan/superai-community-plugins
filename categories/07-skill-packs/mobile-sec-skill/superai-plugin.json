@@ -1,0 +1,31 @@
+{
+  "id": "superai-mobile-sec-skill",
+  "slug": "mobile-sec-skill",
+  "name_en": "Mobile App Security Review Skill",
+  "name_zh": "移动端应用安全评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mobile-security",
+    "owasp-masvs",
+    "secure-storage",
+    "tls-pinning",
+    "webview-isolation",
+    "deep-links",
+    "移动安全",
+    "客户端加固"
+  ],
+  "summary_en": "OWASP MASVS-inspired mobile app security review skill auditing hardware-backed storage, TLS pinning, deep-link safety, WebView isolation, and release hardening.",
+  "summary_zh": "基于 OWASP MASVS 思路的移动端安全评审技能包：审计硬件安全存储、TLS 证书绑定、深度链接校验、WebView 隔离及发布包加固清单。",
+  "homepage": "https://superai.fan/plugins/mobile-sec-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/mobile-sec-skill",
+  "zero_trust_verified": true
+}

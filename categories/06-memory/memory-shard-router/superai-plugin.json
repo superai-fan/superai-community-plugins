@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-shard-router",
+  "slug": "memory-shard-router",
+  "name_en": "Memory Shard Router",
+  "name_zh": "多租户记忆分片路由器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "sharding",
+    "consistent-hashing",
+    "multi-tenant",
+    "routing",
+    "记忆分片",
+    "一致性哈希",
+    "租户隔离"
+  ],
+  "summary_en": "Multi-tenant and namespace memory sharding router using consistent hashing rings, virtual-node tuning, balance skew metrics, rebalance migration planning, and namespace isolation checks.",
+  "summary_zh": "多租户与命名空间记忆分片路由规划插件，支持一致性哈希环路由、虚拟节点调优、负载偏斜度指标、重平衡迁移计划与命名空间隔离检查。",
+  "homepage": "https://superai.fan/plugins/memory-shard-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-shard-router",
+  "zero_trust_verified": true
+}

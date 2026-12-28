@@ -1,0 +1,31 @@
+{
+  "id": "superai-kv-cache-evict",
+  "slug": "kv-cache-evict",
+  "name_en": "KV-Cache Eviction Simulator",
+  "name_zh": "KV 缓存驱逐策略仿真器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kv-cache",
+    "eviction",
+    "attention-sink",
+    "heavy-hitter",
+    "sliding-window",
+    "缓存驱逐",
+    "注意力汇聚",
+    "重命中保留",
+    "显存预算"
+  ],
+  "summary_en": "Offline analytical KV-cache eviction policy simulator comparing Sliding Window, Attention-Sink, and Heavy-Hitter (H2O-lite) retention under strict token budgets on synthetic or custom attention traces.",
+  "summary_zh": "离线 KV 缓存驱逐策略解析仿真器，在严格 Token 预算下对比滑动窗口、注意力汇聚与重命中保留（H2O-lite）策略在注意力轨迹上的保留质量。",
+  "homepage": "https://superai.fan/plugins/kv-cache-evict",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/kv-cache-evict",
+  "zero_trust_verified": true
+}

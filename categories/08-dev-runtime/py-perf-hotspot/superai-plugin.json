@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-perf-hotspot",
+  "slug": "py-perf-hotspot",
+  "name_en": "Python Static Performance Hotspot Linter",
+  "name_zh": "Python 性能热点反模式审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "performance",
+    "ast",
+    "optimization",
+    "complexity",
+    "loops",
+    "python",
+    "性能热点",
+    "反模式检测",
+    "循环优化",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST static performance anti-pattern linter detecting string += in loops, membership tests on literal lists inside loops, repeated re.compile calls, and nested O(n^2) loops with O(n) rewrite hints.",
+  "summary_zh": "纯 Python AST 静态性能反模式审计插件，检测循环内字符串 += 拼接、列表成员查询、重复 re.compile、嵌套 O(n^2) 扫描并提供 O(n) 改写建议。",
+  "homepage": "https://superai.fan/plugins/py-perf-hotspot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-perf-hotspot",
+  "zero_trust_verified": true
+}

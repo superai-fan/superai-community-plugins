@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-jsonld-gen",
+  "slug": "html-jsonld-gen",
+  "name_en": "JSON-LD Snippet Generator",
+  "name_zh": "JSON-LD 结构化片段生成器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-ld",
+    "structured-data",
+    "howto",
+    "breadcrumb",
+    "seo-generator",
+    "片段生成",
+    "富摘要",
+    "安全转义"
+  ],
+  "summary_en": "Offline JSON-LD snippet generator building safely escaped Article, Product, FAQPage, BreadcrumbList, SoftwareApplication, and HowTo graphs with field validation.",
+  "summary_zh": "离线 JSON-LD 结构化片段生成插件，支持 Article、Product、FAQPage、BreadcrumbList、SoftwareApplication 与 HowTo 及安全转义。",
+  "homepage": "https://superai.fan/plugins/html-jsonld-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-jsonld-gen",
+  "zero_trust_verified": true
+}

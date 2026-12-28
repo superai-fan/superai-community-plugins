@@ -1,0 +1,30 @@
+{
+  "id": "superai-llm-cost-forecaster",
+  "slug": "llm-cost-forecaster",
+  "name_en": "LLM Spend Forecaster",
+  "name_zh": "大模型月度费用预测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cost-forecast",
+    "finops",
+    "traffic-growth",
+    "budget-p95",
+    "tier-routing",
+    "成本预测",
+    "预算规划",
+    "分级路由"
+  ],
+  "summary_en": "Scenario-based LLM workload budget forecaster modeling input, output, and cache-read mixes, traffic growth curves, multi-tier routing, and monthly P50/P95 spend projections.",
+  "summary_zh": "基于场景的大模型负载月度预算预测器，建模输入/输出/缓存读取占比、流量增长曲线、多层级模型分流与月度 P50/P95 支出预测。",
+  "homepage": "https://superai.fan/plugins/llm-cost-forecaster",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/llm-cost-forecaster",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-mcp-err-normalizer",
+  "slug": "mcp-err-normalizer",
+  "name_en": "MCP Error Normalizer",
+  "name_zh": "MCP 错误码归一化器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp",
+    "json-rpc",
+    "error-code",
+    "retry-policy",
+    "fault-triage",
+    "错误归一化",
+    "重试分类",
+    "协议校验",
+    "故障排查"
+  ],
+  "summary_en": "Offline MCP JSON-RPC 2.0 error-code validator and retry classifier that normalizes -32700 to -32603, MCP server codes, and custom errors with retryability flags, backoff hints, and remediation guidance.",
+  "summary_zh": "离线 MCP JSON-RPC 2.0 错误码校验与重试分类工具，支持归一化标准错误码、MCP 服务端错误码与自定义错误，输出重试标记、退避建议与修复提示。",
+  "homepage": "https://superai.fan/plugins/mcp-err-normalizer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/mcp-err-normalizer",
+  "zero_trust_verified": true
+}

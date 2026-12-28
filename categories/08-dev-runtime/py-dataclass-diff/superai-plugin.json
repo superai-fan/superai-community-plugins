@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-dataclass-diff",
+  "slug": "py-dataclass-diff",
+  "name_en": "Python Dataclass & Schema Differ",
+  "name_zh": "Python 数据类与枚举结构差异器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "dataclass-diff",
+    "schema-compat",
+    "enum-diff",
+    "数据类差异",
+    "结构兼容性",
+    "枚举变更",
+    "破坏性变更"
+  ],
+  "summary_en": "Pure-Python AST schema differ for dataclass, TypedDict, and Enum models: detects removed or retyped fields, default shifts, removed Enum variants, and emits a compatibility verdict.",
+  "summary_zh": "纯 Python AST 数据模型差异分析器：对比 dataclass、TypedDict 与 Enum 的字段删改、类型变化、默认值变更及枚举成员移除，输出兼容性判定。",
+  "homepage": "https://superai.fan/plugins/py-dataclass-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-dataclass-diff",
+  "zero_trust_verified": true
+}

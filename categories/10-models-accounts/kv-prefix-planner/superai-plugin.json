@@ -1,0 +1,30 @@
+{
+  "id": "superai-kv-prefix-planner",
+  "slug": "kv-prefix-planner",
+  "name_en": "KV Prefix Cache Planner",
+  "name_zh": "KV 前缀缓存规划器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-caching",
+    "kv-cache",
+    "prefix-reuse",
+    "token-savings",
+    "llm-ops",
+    "前缀缓存",
+    "KV复用",
+    "成本估算"
+  ],
+  "summary_en": "Prompt-caching and KV-prefix reuse optimizer that segments prompts into stable prefixes vs dynamic suffixes, detects volatile cache-breakers, and estimates token savings.",
+  "summary_zh": "提示词缓存与 KV 前缀复用优化器，将多轮提示词划分为稳定前缀与动态后缀，定位破坏缓存命中的易变片段并估算 Token 与费用节省。",
+  "homepage": "https://superai.fan/plugins/kv-prefix-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/kv-prefix-planner",
+  "zero_trust_verified": true
+}

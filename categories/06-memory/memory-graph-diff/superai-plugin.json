@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-graph-diff",
+  "slug": "memory-graph-diff",
+  "name_en": "Memory Graph Diff",
+  "name_zh": "知识图谱快照差异对比器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "knowledge-graph",
+    "diff",
+    "migration",
+    "snapshot",
+    "图谱对比",
+    "快照差异",
+    "迁移补丁"
+  ],
+  "summary_en": "Knowledge-graph snapshot differ comparing v1 vs v2 nodes, edges, and labels to detect added/removed/renamed entities, cluster merges and splits, newly introduced orphans, and ordered migration patch operations.",
+  "summary_zh": "知识图谱快照差异对比插件，比较前后两版节点、边与标签，识别新增、删除、重命名实体、簇合并与拆分、新引入孤立节点并生成有序迁移补丁操作。",
+  "homepage": "https://superai.fan/plugins/memory-graph-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-graph-diff",
+  "zero_trust_verified": true
+}

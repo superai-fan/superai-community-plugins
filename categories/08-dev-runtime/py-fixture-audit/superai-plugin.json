@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-fixture-audit",
+  "slug": "py-fixture-audit",
+  "name_en": "Pytest Fixture Graph Auditor",
+  "name_zh": "Pytest Fixture 依赖与规范审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pytest",
+    "fixtures",
+    "ast",
+    "testing",
+    "teardown",
+    "scope",
+    "测试夹具",
+    "作用域检查",
+    "资源释放",
+    "静态审计"
+  ],
+  "summary_en": "Pure-Python AST pytest fixture auditor mapping fixture definitions against test parameters to detect unused, shadowed, duplicate, broad-scope, and missing-teardown fixtures across multi-file suites.",
+  "summary_zh": "纯 Python AST pytest fixture 审计插件，跨文件映射 fixture 定义与测试参数，检测未使用、遮蔽、重复、宽作用域与缺失 yield 清理的夹具。",
+  "homepage": "https://superai.fan/plugins/py-fixture-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-fixture-audit",
+  "zero_trust_verified": true
+}

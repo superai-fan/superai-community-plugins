@@ -1,0 +1,30 @@
+{
+  "id": "superai-inverted-idx-lab",
+  "slug": "inverted-idx-lab",
+  "name_en": "Inverted Idx Lab",
+  "name_zh": "布尔短语与邻近倒排索引器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "inverted-index",
+    "boolean-search",
+    "phrase-search",
+    "proximity",
+    "倒排索引",
+    "布尔检索",
+    "短语查询"
+  ],
+  "summary_en": "Pure-Python positional inverted search index supporting boolean (AND/OR/NOT), exact phrase, and proximity queries with delta-gap posting compression stats and explainable scoring breakdown.",
+  "summary_zh": "纯 Python 位置倒排索引实验室，支持布尔 (AND/OR/NOT)、精确短语与邻近度查询，提供倒排表差值编码统计及可解释的命中位置与得分拆解。",
+  "homepage": "https://superai.fan/plugins/inverted-idx-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/inverted-idx-lab",
+  "zero_trust_verified": true
+}

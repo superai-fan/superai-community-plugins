@@ -1,0 +1,31 @@
+{
+  "id": "superai-payments-pci-kit",
+  "slug": "payments-pci-kit",
+  "name_en": "Payments Checkout & PCI-DSS Review Kit",
+  "name_zh": "支付结算与 PCI-DSS 合规评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "payments-pci",
+    "pci-dss",
+    "tokenization",
+    "3ds-sca",
+    "idempotent-charge",
+    "chargeback",
+    "支付合规",
+    "交易风控"
+  ],
+  "summary_en": "Payments checkout and PCI-DSS review skill auditing card tokenization, idempotent charges, 3DS/SCA compliance, webhook reconciliation, refunds, and chargeback readiness.",
+  "summary_zh": "支付结算与 PCI-DSS 评审技能包：审计卡号令牌化、扣款幂等性、3DS/SCA 强认证、Webhook 异步对账、退款控制与拒付（Chargeback）响应流程。",
+  "homepage": "https://superai.fan/plugins/payments-pci-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/payments-pci-kit",
+  "zero_trust_verified": true
+}

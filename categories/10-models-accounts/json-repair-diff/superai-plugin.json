@@ -1,0 +1,31 @@
+{
+  "id": "superai-json-repair-diff",
+  "slug": "json-repair-diff",
+  "name_en": "JSON Repair Diff Tracker",
+  "name_zh": "JSON 修复故障趋势追踪器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-repair",
+    "failure-tracking",
+    "regression-diff",
+    "structured-output",
+    "schema-drift",
+    "输出故障分类",
+    "版本回归",
+    "修复追踪",
+    "格式漂移"
+  ],
+  "summary_en": "Offline structured LLM output failure-class tracker that categorizes recurring malformed JSON issues across model revisions (fences, truncation, quotes, trailing commas, types) and computes trend deltas.",
+  "summary_zh": "离线结构化输出故障分类追踪器，跨模型版本归类常见畸形 JSON 问题（代码围栏、截断、单引号、尾随逗号、类型偏差）并计算回归趋势差值。",
+  "homepage": "https://superai.fan/plugins/json-repair-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/json-repair-diff",
+  "zero_trust_verified": true
+}

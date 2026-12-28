@@ -1,0 +1,31 @@
+{
+  "id": "superai-incident-sim-skill",
+  "slug": "incident-sim-skill",
+  "name_en": "Tabletop Incident Drill Skill",
+  "name_zh": "桌面事故演练技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tabletop-drill",
+    "incident-sim",
+    "war-room",
+    "sre-training",
+    "debrief",
+    "桌面演练",
+    "作战室模拟",
+    "应急培训"
+  ],
+  "summary_en": "Tabletop incident game-day and war-room drill skill: build timed scenarios with escalating twists, evaluate comms/escalation/triage speed, track decision logs, and emit debrief scorecards.",
+  "summary_zh": "桌面事故推演与作战室演练技能包：生成含定时突发情节的演练剧本，评估沟通/升级/分诊响应速度，跟踪决策日志并输出复盘评分卡。",
+  "homepage": "https://superai.fan/plugins/incident-sim-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/incident-sim-skill",
+  "zero_trust_verified": true
+}

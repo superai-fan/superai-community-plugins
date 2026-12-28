@@ -1,0 +1,30 @@
+{
+  "id": "superai-prompt-ab-harness",
+  "slug": "prompt-ab-harness",
+  "name_en": "Prompt A/B Eval Harness",
+  "name_zh": "提示词 A/B 评测工具",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-eval",
+    "ab-testing",
+    "rubric",
+    "llm-benchmark",
+    "statistics",
+    "提示词评测",
+    "AB对比",
+    "评分标准"
+  ],
+  "summary_en": "Offline prompt template A/B comparison and eval harness that renders variants, scores outputs on deterministic rubrics, and computes win/tie/loss and paired sign stats.",
+  "summary_zh": "离线提示词模板 A/B 对比与评测工具，支持参数化渲染候选变体、按确定性评分准则打分，并计算胜平负矩阵与配对符号检验统计量。",
+  "homepage": "https://superai.fan/plugins/prompt-ab-harness",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-ab-harness",
+  "zero_trust_verified": true
+}

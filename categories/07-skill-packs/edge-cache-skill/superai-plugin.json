@@ -1,0 +1,31 @@
+{
+  "id": "superai-edge-cache-skill",
+  "slug": "edge-cache-skill",
+  "name_en": "CDN & Edge Caching Review Skill",
+  "name_zh": "CDN 与边缘缓存架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "edge-cache",
+    "cdn-architecture",
+    "cache-key-audit",
+    "stale-while-revalidate",
+    "stampede-protection",
+    "purge-strategy",
+    "边缘缓存",
+    "缓存命中率"
+  ],
+  "summary_en": "CDN and edge-caching architecture review skill auditing cache keys, TTL and stale-while-revalidate policies, stampede protection, purge strategies, and hit-ratio targets.",
+  "summary_zh": "CDN 与边缘缓存架构评审技能包：审计缓存键设计、TTL 与 stale-while-revalidate 策略、缓存击穿防护、刷新失效方案及命中率目标。",
+  "homepage": "https://superai.fan/plugins/edge-cache-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/edge-cache-skill",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-openai-failover-gw",
+  "slug": "openai-failover-gw",
+  "name_en": "OpenAI Failover Gateway",
+  "name_zh": "OpenAI 兼容多网关故障转移路由器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openai",
+    "failover",
+    "gateway",
+    "circuit-breaker",
+    "retry-backoff",
+    "多网关",
+    "故障转移",
+    "熔断器",
+    "重试退避",
+    "负载均衡"
+  ],
+  "summary_en": "OpenAI-compatible multi-gateway failover router featuring health scoring, circuit breaker transitions, weighted or priority selection, retry/backoff planning, and pluggable transport simulation.",
+  "summary_zh": "OpenAI 兼容多网关故障转移路由器，提供健康度评分、熔断状态机、权重/优先级选路、重试退避计划与可插拔传输层模拟。",
+  "homepage": "https://superai.fan/plugins/openai-failover-gw",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/openai-failover-gw",
+  "zero_trust_verified": true
+}

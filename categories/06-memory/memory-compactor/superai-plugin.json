@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-compactor",
+  "slug": "memory-compactor",
+  "name_en": "Memory Compactor",
+  "name_zh": "记忆账本无损压缩整合器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "compaction",
+    "dedup",
+    "token-budget",
+    "retention",
+    "记忆压缩",
+    "账本整合",
+    "事实保留"
+  ],
+  "summary_en": "Conversation and memory ledger compactor that merges superseded updates, collapses near-duplicate entries, preserves pinned anchors, enforces strict token budgets, and verifies lossless key-fact retention.",
+  "summary_zh": "对话与记忆账本压缩整合插件，支持合并覆盖更新、折叠近重复条目、保护置顶锚点、严控 token 预算，并校验关键事实的无损保留率。",
+  "homepage": "https://superai.fan/plugins/memory-compactor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-compactor",
+  "zero_trust_verified": true
+}

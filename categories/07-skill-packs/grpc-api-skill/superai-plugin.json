@@ -1,0 +1,31 @@
+{
+  "id": "superai-grpc-api-skill",
+  "slug": "grpc-api-skill",
+  "name_en": "gRPC & Protobuf API Review Skill",
+  "name_zh": "gRPC 与 Protobuf 接口评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "grpc-api",
+    "protobuf",
+    "wire-compatibility",
+    "reserved-tags",
+    "streaming-errors",
+    "deadlines",
+    "gRPC评审",
+    "协议兼容性"
+  ],
+  "summary_en": "gRPC and Protobuf API design-review skill auditing field numbers, reserved tags, enum zero values, streaming errors, deadlines, pagination, and wire backward compatibility.",
+  "summary_zh": "gRPC 与 Protobuf 接口设计评审技能包：审计字段编号与 reserved 保留标签、枚举零值、流式错误处理、超时截止时间、分页规范及线协议向后兼容性。",
+  "homepage": "https://superai.fan/plugins/grpc-api-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/grpc-api-skill",
+  "zero_trust_verified": true
+}

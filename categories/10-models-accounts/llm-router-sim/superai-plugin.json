@@ -1,0 +1,30 @@
+{
+  "id": "superai-llm-router-sim",
+  "slug": "llm-router-sim",
+  "name_en": "LLM Router Replay Simulator",
+  "name_zh": "模型路由回放模拟器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "router-sim",
+    "replay",
+    "fallback-rate",
+    "sla-pass",
+    "cost-per-1m",
+    "路由回放",
+    "容灾模拟",
+    "质量门槛"
+  ],
+  "summary_en": "Deterministic workload replay simulator over multi-model routing policies measuring fallback rates, SLA pass percentages, blended cost per 1M tokens, and quality floor compliance.",
+  "summary_zh": "确定性多模型路由策略负载回放模拟器，评估回退触发率、SLA 达标率、百万 Token 综合成本与质量下限合规度。",
+  "homepage": "https://superai.fan/plugins/llm-router-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/llm-router-sim",
+  "zero_trust_verified": true
+}

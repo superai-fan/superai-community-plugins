@@ -1,0 +1,30 @@
+{
+  "id": "superai-json-patch-stream",
+  "slug": "json-patch-stream",
+  "name_en": "Partial JSON Stream Parser",
+  "name_zh": "流式残缺 JSON 预览解析器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "partial-json",
+    "streaming",
+    "incremental-parse",
+    "live-preview",
+    "llm-tokens",
+    "流式JSON",
+    "残缺补全",
+    "增量解析"
+  ],
+  "summary_en": "Incremental partial-JSON stream parser for LLM token fragments that auto-closes open strings, arrays, and objects for live previews while tracking completion and stalls.",
+  "summary_zh": "面向大模型 Token 流的增量残缺 JSON 解析器，自动闭合未完成的字符串、数组与对象以支持实时预览，并追踪补全进度与停滞片段。",
+  "homepage": "https://superai.fan/plugins/json-patch-stream",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/json-patch-stream",
+  "zero_trust_verified": true
+}

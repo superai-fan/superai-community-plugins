@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-link-predict",
+  "slug": "kg-link-predict",
+  "name_en": "KG Link Predict",
+  "name_zh": "知识图谱缺失链路预测器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "knowledge-graph",
+    "link-prediction",
+    "adamic-adar",
+    "jaccard",
+    "链路预测",
+    "缺失关系",
+    "图谱补全"
+  ],
+  "summary_en": "Pure-Python knowledge-graph link prediction toolkit scoring candidate missing edges via Common Neighbors, Adamic-Adar, Jaccard, Preferential Attachment, and Resource Allocation with ranked explanations.",
+  "summary_zh": "纯 Python 知识图谱链路预测工具包，支持共同邻居、Adamic-Adar、Jaccard、优先连接与资源分配五种指标对缺失边打分并输出可解释依据。",
+  "homepage": "https://superai.fan/plugins/kg-link-predict",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-link-predict",
+  "zero_trust_verified": true
+}

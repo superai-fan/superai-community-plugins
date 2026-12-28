@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-mock-spec-audit",
+  "slug": "py-mock-spec-audit",
+  "name_en": "Python Mock Spec Auditor",
+  "name_zh": "Python Mock 规范审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-testing",
+    "mock-audit",
+    "autospec",
+    "ast-analysis",
+    "Python测试",
+    "Mock审计",
+    "静态分析",
+    "单测质量"
+  ],
+  "summary_en": "Pure-Python AST auditor for test mock hygiene: detects Mock/MagicMock missing spec or autospec, unasserted mocks, excessive mocking density, and fragile patch target paths with actionable fixes.",
+  "summary_zh": "纯 Python AST 测试 Mock 卫生审计器：检测缺少 spec/autospec 的 Mock/MagicMock、未断言 Mock、过度 Mock 密度及脆弱 patch 路径，并给出修复建议。",
+  "homepage": "https://superai.fan/plugins/py-mock-spec-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-mock-spec-audit",
+  "zero_trust_verified": true
+}

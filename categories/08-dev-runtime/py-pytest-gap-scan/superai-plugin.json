@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-pytest-gap-scan",
+  "slug": "py-pytest-gap-scan",
+  "name_en": "Pytest Suite Gap Scanner",
+  "name_zh": "Pytest 测试质量与缺口扫描器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pytest",
+    "testing",
+    "ast",
+    "test-quality",
+    "gap-analysis",
+    "mocks",
+    "测试质量",
+    "缺口分析",
+    "未测接口",
+    "断言检查"
+  ],
+  "summary_en": "Pure-Python AST test-suite auditor matching public source APIs against pytest files, detecting untested functions, assertion-free or trivial tests, excessive mocks/skips, and long test bodies.",
+  "summary_zh": "纯 Python AST 测试套件质量审计插件，比对源码公共接口与 pytest 测试用例，识别未测 API、无断言或平凡断言测试、过度 Mock/跳过及过长测试函数。",
+  "homepage": "https://superai.fan/plugins/py-pytest-gap-scan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-pytest-gap-scan",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-form-schema",
+  "slug": "html-form-schema",
+  "name_en": "HTML Form to JSON-Schema Extractor",
+  "name_zh": "HTML 表单转 JSON-Schema 提取器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-form",
+    "json-schema",
+    "openapi",
+    "form-validation",
+    "schema-gen",
+    "表单提取",
+    "模式生成",
+    "接口文档"
+  ],
+  "summary_en": "Extract HTML <form> controls via html.parser into JSON-Schema and OpenAPI requestBody specs, mapping input types, required, pattern, min/max, minlength/maxlength, and select enums.",
+  "summary_zh": "基于纯标准库 html.parser 将 HTML 表单提取为 JSON-Schema 与 OpenAPI requestBody 规范，映射类型、必填、正则、范围与下拉枚举。",
+  "homepage": "https://superai.fan/plugins/html-form-schema",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-form-schema",
+  "zero_trust_verified": true
+}

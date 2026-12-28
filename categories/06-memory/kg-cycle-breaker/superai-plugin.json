@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-cycle-breaker",
+  "slug": "kg-cycle-breaker",
+  "name_en": "KG Cycle Breaker",
+  "name_zh": "知识图谱环路破除器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cycle-detection",
+    "feedback-arc-set",
+    "dag-restoration",
+    "ontology-repair",
+    "knowledge-graph",
+    "环路检测",
+    "反馈弧集",
+    "本体修复"
+  ],
+  "summary_en": "Knowledge-graph hierarchy cycle detector and DAG restorer. Finds directed cycles across relations such as is_a and part_of, computes low-confidence feedback-arc break sets, restores topological order, and explains ontology repairs.",
+  "summary_zh": "知识图谱层级环路检测与 DAG 恢复工具，支持识别 is_a、part_of 等关系中的有向环、计算最小代价反馈弧割集、验证拓扑排序并生成本体修复说明。",
+  "homepage": "https://superai.fan/plugins/kg-cycle-breaker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-cycle-breaker",
+  "zero_trust_verified": true
+}

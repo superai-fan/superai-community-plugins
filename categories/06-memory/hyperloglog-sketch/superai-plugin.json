@@ -1,0 +1,30 @@
+{
+  "id": "superai-hyperloglog-sketch",
+  "slug": "hyperloglog-sketch",
+  "name_en": "HyperLogLog Sketch",
+  "name_zh": "HyperLogLog 与 Count-Min 概率草图器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "hyperloglog",
+    "count-min",
+    "cardinality",
+    "heavy-hitters",
+    "基数估计",
+    "概率草图",
+    "热点频次"
+  ],
+  "summary_en": "Pure-Python probabilistic sketch toolkit implementing HyperLogLog cardinality estimation and Count-Min Sketch heavy-hitter tracking with sketch merging, error bounds, and memory comparison against exact sets.",
+  "summary_zh": "纯 Python 概率草图工具包，实现 HyperLogLog 基数估计与 Count-Min Sketch 热点频次统计，支持草图合并、理论误差界计算及与精确集合的内存对比。",
+  "homepage": "https://superai.fan/plugins/hyperloglog-sketch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/hyperloglog-sketch",
+  "zero_trust_verified": true
+}

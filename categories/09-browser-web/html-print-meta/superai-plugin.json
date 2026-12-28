@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-print-meta",
+  "slug": "html-print-meta",
+  "name_en": "Schema-to-HTML Doc Table Generator",
+  "name_zh": "Schema 转静态 HTML 文档表生成器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-schema",
+    "openapi",
+    "html-docs",
+    "static-html",
+    "html-escaping",
+    "文档生成",
+    "接口表格",
+    "静态网页"
+  ],
+  "summary_en": "Convert JSON-Schema objects and OpenAPI endpoint specs into accessible, strictly escaped static HTML documentation table snippets with anchor IDs and zero JS or external assets.",
+  "summary_zh": "离线将 JSON-Schema 与 OpenAPI 接口规范转换为安全转义、带锚点 ID 的无脚本静态 HTML 文档表格片段。",
+  "homepage": "https://superai.fan/plugins/html-print-meta",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-print-meta",
+  "zero_trust_verified": true
+}

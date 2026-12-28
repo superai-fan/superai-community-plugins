@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-schema-migrator",
+  "slug": "kg-schema-migrator",
+  "name_en": "KG Schema Migrator",
+  "name_zh": "知识图谱本体迁移规划器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "knowledge-graph",
+    "ontology",
+    "migration",
+    "rollback",
+    "本体迁移",
+    "图谱重构",
+    "回滚计划"
+  ],
+  "summary_en": "Knowledge-graph ontology migration planner applying rename, split, merge, drop, and default-backfill transforms to (s, p, o) triples while verifying referential constraints and generating inverse rollback operations.",
+  "summary_zh": "知识图谱本体迁移规划插件，支持在 (s, p, o) 三元组上执行重命名、拆分、合并、删除与默认值回填变换，校验引用约束并自动生成逆向回滚操作。",
+  "homepage": "https://superai.fan/plugins/kg-schema-migrator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-schema-migrator",
+  "zero_trust_verified": true
+}

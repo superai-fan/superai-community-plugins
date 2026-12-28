@@ -1,0 +1,31 @@
+{
+  "id": "superai-llm-ops-skill",
+  "slug": "llm-ops-skill",
+  "name_en": "Production LLMOps Review Skill",
+  "name_zh": "生产级 LLMOps 评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "llmops",
+    "prompt-versioning",
+    "eval-gates",
+    "model-fallback",
+    "cost-caps",
+    "pii-tracing",
+    "大模型运维",
+    "幻觉监控"
+  ],
+  "summary_en": "Production LLMOps review skill auditing prompt versioning, CI eval gates, model fallbacks, cost caps, PII-safe tracing, and hallucination monitoring readiness.",
+  "summary_zh": "生产级 LLMOps 评审技能包：审计提示词版本化、CI 评测门禁、模型降级回退、成本上限、脱敏链路追踪及幻觉与引用率监控。",
+  "homepage": "https://superai.fan/plugins/llm-ops-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/llm-ops-skill",
+  "zero_trust_verified": true
+}

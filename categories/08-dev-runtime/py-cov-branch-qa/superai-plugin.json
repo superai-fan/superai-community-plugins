@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-cov-branch-qa",
+  "slug": "py-cov-branch-qa",
+  "name_en": "Python Branch & MC/DC QA",
+  "name_zh": "Python 分支与 MC/DC 覆盖检查器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "branch-coverage",
+    "mcdc-testing",
+    "test-design",
+    "分支覆盖",
+    "决策表",
+    "死分支检测",
+    "用例设计"
+  ],
+  "summary_en": "Pure-Python AST conditional-branch and MC/DC-lite obligation enumerator: extracts boolean decision points, generates truth-table test checklists, and flags constant or dead branches.",
+  "summary_zh": "纯 Python AST 条件分支与 MC/DC 轻量测试义务枚举器：提取布尔决策点、生成真值表测试清单，并识别常量条件与死分支。",
+  "homepage": "https://superai.fan/plugins/py-cov-branch-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-cov-branch-qa",
+  "zero_trust_verified": true
+}

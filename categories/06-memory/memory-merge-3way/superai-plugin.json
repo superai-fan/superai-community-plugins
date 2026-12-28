@@ -1,0 +1,30 @@
+{
+  "id": "superai-memory-merge-3way",
+  "slug": "memory-merge-3way",
+  "name_en": "Memory Merge 3-Way",
+  "name_zh": "三路记忆结构化合并器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "three-way-merge",
+    "conflict-resolution",
+    "sync",
+    "audit",
+    "三路合并",
+    "冲突消解",
+    "记忆同步"
+  ],
+  "summary_en": "Structured 3-way memory object merger combining base, ours, and theirs with field-level conflict detection, list-set reconciliation, configurable resolution strategies, and full audit trails.",
+  "summary_zh": "结构化三路记忆对象合并插件，对 base、ours 与 theirs 执行字段级冲突检测、列表集合去重合并、可配冲突消解策略，并输出完整审计记录。",
+  "homepage": "https://superai.fan/plugins/memory-merge-3way",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-merge-3way",
+  "zero_trust_verified": true
+}

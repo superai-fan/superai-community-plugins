@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-table-csv",
+  "slug": "html-table-csv",
+  "name_en": "HTML Table Grid Extractor",
+  "name_zh": "HTML 表格转 CSV/JSON 提取器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-table",
+    "rowspan-colspan",
+    "csv-export",
+    "markdown-table",
+    "data-extraction",
+    "表格提取",
+    "跨行跨列",
+    "格式转换"
+  ],
+  "summary_en": "Extract HTML <table> elements via pure-stdlib html.parser with full rowspan/colspan grid expansion and convert them cleanly to CSV, TSV, JSON records, or Markdown tables.",
+  "summary_zh": "基于纯标准库 html.parser 解析 HTML 表格并完整展开 rowspan/colspan 合并单元格，导出为 CSV、TSV、JSON 或 Markdown 表格。",
+  "homepage": "https://superai.fan/plugins/html-table-csv",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-table-csv",
+  "zero_trust_verified": true
+}

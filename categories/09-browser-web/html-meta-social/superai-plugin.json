@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-meta-social",
+  "slug": "html-meta-social",
+  "name_en": "HTML Head & Social Meta Auditor",
+  "name_zh": "HTML Head 社交与 SEO 元数据审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meta-tags",
+    "opengraph",
+    "twitter-card",
+    "seo-audit",
+    "favicons",
+    "社交卡片",
+    "元数据审计",
+    "搜索优化"
+  ],
+  "summary_en": "Audit HTML <head> SEO and social metadata completeness (title, description, canonical, og:*, twitter:*, icons, viewport) and preview cross-platform title/description truncation.",
+  "summary_zh": "离线审计 HTML head 区域 SEO 与社交元数据完整性（title、description、canonical、og:*、twitter:*、图标与视口）并预览跨平台截断。",
+  "homepage": "https://superai.fan/plugins/html-meta-social",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-meta-social",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-csp-report",
+  "slug": "http-csp-report",
+  "name_en": "HTTP Reporting-API & NEL Auditor",
+  "name_zh": "HTTP 报告接口与 NEL 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "reporting-api",
+    "reporting-endpoints",
+    "report-to",
+    "nel",
+    "http-telemetry",
+    "报告接口",
+    "网络错误日志",
+    "响应头校验"
+  ],
+  "summary_en": "Parse, validate, and simulate failure sampling for HTTP Reporting-API headers (Reporting-Endpoints, legacy Report-To, and NEL Network Error Logging) with HTTPS and quota checks.",
+  "summary_zh": "离线解析并校验 HTTP Reporting-Endpoints、旧版 Report-To 与 NEL 网络错误日志响应头，并模拟故障采样率与上报流量。",
+  "homepage": "https://superai.fan/plugins/http-csp-report",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-csp-report",
+  "zero_trust_verified": true
+}

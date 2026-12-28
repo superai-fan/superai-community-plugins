@@ -1,0 +1,31 @@
+{
+  "id": "superai-incident-postmortem",
+  "slug": "incident-postmortem",
+  "name_en": "Incident Postmortem Skill",
+  "name_zh": "事故复盘技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "incident",
+    "postmortem",
+    "sre",
+    "mttd-mttr",
+    "five-whys",
+    "事故复盘",
+    "无指责文化",
+    "根因分析"
+  ],
+  "summary_en": "Blameless SRE incident postmortem generator and auditor: parse timelines, compute MTTD/MTTA/MTTR, scaffold 5-Whys root causes, validate action items, and render clean Markdown reports.",
+  "summary_zh": "无指责 SRE 事故复盘生成与审计技能包：解析时间线、计算 MTTD/MTTA/MTTR、构建 5-Whys 根因脚手架、校验改进项并输出规范 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/incident-postmortem",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/incident-postmortem",
+  "zero_trust_verified": true
+}

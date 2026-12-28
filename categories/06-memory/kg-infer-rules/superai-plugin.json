@@ -1,0 +1,30 @@
+{
+  "id": "superai-kg-infer-rules",
+  "slug": "kg-infer-rules",
+  "name_en": "KG Datalog Inference Engine",
+  "name_zh": "知识图谱规则推理机",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "datalog-lite",
+    "forward-chaining",
+    "kg-inference",
+    "ontology-rules",
+    "provenance-trace",
+    "前向推理",
+    "规则引擎",
+    "溯源证明"
+  ],
+  "summary_en": "Pure-Python Datalog-lite forward-chaining knowledge-graph rule engine deriving transitive, symmetric, inverse, subclass, and custom Horn-rule triples to fixpoint with full derivation provenance traces.",
+  "summary_zh": "纯 Python Datalog-lite 前向链知识图谱规则推理引擎，支持传递、对称、逆关系、子类及自定义规则不动点推导，并提供完整溯源证明树与规则安全审计。",
+  "homepage": "https://superai.fan/plugins/kg-infer-rules",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kg-infer-rules",
+  "zero_trust_verified": true
+}

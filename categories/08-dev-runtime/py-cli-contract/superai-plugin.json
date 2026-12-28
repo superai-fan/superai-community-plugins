@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-cli-contract",
+  "slug": "py-cli-contract",
+  "name_en": "Python Argparse CLI Contract QA",
+  "name_zh": "Python Argparse CLI 契约审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "argparse-lint",
+    "cli-contract",
+    "docs-generator",
+    "命令行审计",
+    "参数契约",
+    "文档生成",
+    "代码质量"
+  ],
+  "summary_en": "Pure-Python AST argparse CLI contract auditor: flags missing help text, missing types or choices, inconsistent flag casing, duplicate flags, and generates Markdown CLI usage tables.",
+  "summary_zh": "纯 Python AST argparse 命令行契约审计器：识别缺少 help/type/choices 的参数、命名风格不一致与重复选项，并自动生成 Markdown 用法表。",
+  "homepage": "https://superai.fan/plugins/py-cli-contract",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-cli-contract",
+  "zero_trust_verified": true
+}

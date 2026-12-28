@@ -1,0 +1,31 @@
+{
+  "id": "superai-iac-review-skill",
+  "slug": "iac-review-skill",
+  "name_en": "IaC PR Review Skill",
+  "name_zh": "IaC 变更评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "iac",
+    "terraform",
+    "infra-review",
+    "blast-radius",
+    "drift-audit",
+    "基础设施评审",
+    "变更风险",
+    "回滚清单"
+  ],
+  "summary_en": "Infrastructure-as-Code PR review skill: audit state drift, blast radius, immutable image/module pins, encryption and backup settings, tagging hygiene, and rollback plans with sign-off checklists.",
+  "summary_zh": "基础设施即代码（IaC）PR 评审技能包：审计状态漂移、变更爆炸半径、镜像与模块版本锁定、加密与备份配置、标签治理与回滚预案。",
+  "homepage": "https://superai.fan/plugins/iac-review-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/iac-review-skill",
+  "zero_trust_verified": true
+}

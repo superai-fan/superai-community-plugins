@@ -1,0 +1,32 @@
+{
+  "id": "superai-model-latency-bench",
+  "slug": "model-latency-bench",
+  "name_en": "Model Latency Bench",
+  "name_zh": "大模型延迟与吞吐基准评测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "benchmark",
+    "ttft",
+    "tps",
+    "latency",
+    "percentile",
+    "延迟评测",
+    "首字延迟",
+    "吞吐量",
+    "基准测试",
+    "SLA"
+  ],
+  "summary_en": "LLM TTFT, TPS, p50/p95/p99 latency, and reliability benchmarker operating on timing samples or a pluggable runner, outputting rankings, SLA checks, and Markdown comparison tables.",
+  "summary_zh": "基于采样数据或可插拔运行器的大模型 TTFT、TPS、p50/p95/p99 延迟与可靠性基准评测器，支持排序、SLA 校验与 Markdown 对比表。",
+  "homepage": "https://superai.fan/plugins/model-latency-bench",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/model-latency-bench",
+  "zero_trust_verified": true
+}

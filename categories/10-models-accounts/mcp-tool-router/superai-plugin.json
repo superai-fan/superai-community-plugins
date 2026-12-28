@@ -1,0 +1,30 @@
+{
+  "id": "superai-mcp-tool-router",
+  "slug": "mcp-tool-router",
+  "name_en": "MCP Tool Intent Router",
+  "name_zh": "MCP 工具意图路由器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-routing",
+    "mcp",
+    "bm25",
+    "disambiguation",
+    "intent-matching",
+    "工具路由",
+    "意图匹配",
+    "歧义消解"
+  ],
+  "summary_en": "Offline natural-language-to-MCP-tool matcher and disambiguator ranking candidate tools via BM25, parameter keyword overlap, and arg-extractability with margin alerts.",
+  "summary_zh": "离线自然语言到 MCP 工具匹配与消歧器，结合 BM25、意图/参数关键词重叠与参数可提取度对候选工具排序，并给出置信度及次优差距告警。",
+  "homepage": "https://superai.fan/plugins/mcp-tool-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/mcp-tool-router",
+  "zero_trust_verified": true
+}

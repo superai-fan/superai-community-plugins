@@ -1,0 +1,30 @@
+{
+  "id": "superai-lsh-cosine-index",
+  "slug": "lsh-cosine-index",
+  "name_en": "Random-Hyperplane LSH Index",
+  "name_zh": "超平面LSH余弦检索索引",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "lsh-cosine",
+    "random-hyperplane",
+    "multiprobe-lsh",
+    "approx-nn",
+    "recall-tuning",
+    "局部敏感哈希",
+    "余弦近邻",
+    "多探测调优"
+  ],
+  "summary_en": "Pure-Python random-hyperplane LSH (SimHash) approximate cosine nearest-neighbor index supporting multi-probe 1-bit margin expansion, recall@K evaluation vs brute force, parameter sweeps, and hash-bit explanations.",
+  "summary_zh": "纯 Python 随机超平面局部敏感哈希（LSH）近似余弦近邻索引，支持基于投影边界的多探测扩展、相对暴力检索的召回率评测、参数调优与哈希签名解释。",
+  "homepage": "https://superai.fan/plugins/lsh-cosine-index",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/lsh-cosine-index",
+  "zero_trust_verified": true
+}

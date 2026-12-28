@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-security-lint",
+  "slug": "py-security-lint",
+  "name_en": "Python Defensive Coding Linter",
+  "name_zh": "Python 防御式安全编码检查器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "defensive-coding",
+    "static-security",
+    "code-audit",
+    "防御编程",
+    "安全审计",
+    "静态检查",
+    "代码质量"
+  ],
+  "summary_en": "Pure-Python AST defensive coding linter: flags assert-based guard checks, weak digest algorithms, temp-file race patterns, broad catch-all handlers, unsafe XML parsing, and formatted SQL strings.",
+  "summary_zh": "纯 Python AST 防御式安全编码检查器：识别用于鉴权的 assert、弱摘要算法、临时文件竞态、过宽异常捕获、不安全 XML 解析及字符串拼接 SQL 风险。",
+  "homepage": "https://superai.fan/plugins/py-security-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-security-lint",
+  "zero_trust_verified": true
+}

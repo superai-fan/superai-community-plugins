@@ -1,0 +1,31 @@
+{
+  "id": "superai-event-driven-kit",
+  "slug": "event-driven-kit",
+  "name_en": "Event-Driven Architecture Review Kit",
+  "name_zh": "事件驱动架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "event-driven",
+    "schema-evolution",
+    "idempotency",
+    "dlq-design",
+    "backpressure",
+    "consumer-lag",
+    "事件驱动架构",
+    "消息队列治理"
+  ],
+  "summary_en": "Event-driven architecture review skill auditing schema evolution, consumer idempotency, dead-letter queue design, ordering guarantees, backpressure controls, and consumer-lag readiness.",
+  "summary_zh": "事件驱动架构评审技能包：审计事件 Schema 演进兼容性、消费者幂等性、死信队列（DLQ）设计、顺序保证、背压控制与消费积压就绪度。",
+  "homepage": "https://superai.fan/plugins/event-driven-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/event-driven-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-kd-tree-spatial",
+  "slug": "kd-tree-spatial",
+  "name_en": "KD-Tree Spatial Embedding Index",
+  "name_zh": "KD树高维近邻索引",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kd-tree",
+    "knn-search",
+    "radius-query",
+    "embedding-index",
+    "spatial-pruning",
+    "KD树",
+    "近邻搜索",
+    "半径查询"
+  ],
+  "summary_en": "Pure-Python N-dimensional KD-tree index for spatial and embedding vectors. Supports balanced cyclic or max-spread builds, exact k-NN and radius queries, balance audits, and brute-force benchmark verification.",
+  "summary_zh": "纯 Python N 维 KD 树空间与向量索引，支持循环轴或最大方差轴平衡建树、精确 k 近邻与半径查询、树平衡度审计及与暴力扫描的召回与剪枝对比基准。",
+  "homepage": "https://superai.fan/plugins/kd-tree-spatial",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/kd-tree-spatial",
+  "zero_trust_verified": true
+}

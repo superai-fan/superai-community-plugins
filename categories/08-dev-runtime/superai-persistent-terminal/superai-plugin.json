@@ -1,0 +1,30 @@
+{
+  "id": "superai-persistent-terminal",
+  "slug": "superai-persistent-terminal",
+  "name_en": "SuperAI Persistent Terminal",
+  "name_zh": "SuperAI 持久化终端会话管理器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "terminal",
+    "shell",
+    "command-guard",
+    "runtime",
+    "devtools",
+    "持久化终端",
+    "命令审计",
+    "环境变量脱敏"
+  ],
+  "summary_en": "Clean-room workspace terminal state tracker with dangerous-command guards, sensitive environment redaction, and shell-free argv execution.",
+  "summary_zh": "净室工作区持久化终端状态管理器，支持高危命令拦截、敏感环境变量自动脱敏及无 shell 注入风险的 argv 安全执行。",
+  "homepage": "https://superai.fan/plugins/superai-persistent-terminal",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/superai-persistent-terminal",
+  "zero_trust_verified": true
+}

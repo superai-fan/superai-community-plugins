@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-range-parser",
+  "slug": "http-range-parser",
+  "name_en": "HTTP Byte-Range Parser & Planner",
+  "name_zh": "HTTP 字节范围解析与规划器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc-9110",
+    "http-range",
+    "content-range",
+    "partial-content",
+    "206",
+    "字节范围",
+    "断点续传",
+    "分片规划"
+  ],
+  "summary_en": "Offline RFC 9110 HTTP Range, Content-Range, and If-Range parser evaluating 206 vs 416 satisfiability, coalescing overlaps, and planning multipart byte responses.",
+  "summary_zh": "离线 RFC 9110 HTTP Range、Content-Range 与 If-Range 解析器，判定 206/416 可满足性、合并重叠分片并规划多段字节响应。",
+  "homepage": "https://superai.fan/plugins/http-range-parser",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-range-parser",
+  "zero_trust_verified": true
+}

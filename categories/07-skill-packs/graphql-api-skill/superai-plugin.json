@@ -1,0 +1,31 @@
+{
+  "id": "superai-graphql-api-skill",
+  "slug": "graphql-api-skill",
+  "name_en": "GraphQL Schema Review Skill",
+  "name_zh": "GraphQL 设计评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "graphql",
+    "schema-review",
+    "relay",
+    "query-depth",
+    "deprecation",
+    "GraphQL评审",
+    "Schema规范",
+    "查询复杂度"
+  ],
+  "summary_en": "GraphQL schema design-review skill: audit query depth and complexity exposure, Relay Connection pagination, nullability defaults, enum evolution, breaking diffs, and deprecation hygiene.",
+  "summary_zh": "GraphQL Schema 设计评审技能包：审计查询深度与复杂度风险、Relay Connection 分页、可空性默认值、枚举演进、破坏性变更对比与弃用规范。",
+  "homepage": "https://superai.fan/plugins/graphql-api-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/graphql-api-skill",
+  "zero_trust_verified": true
+}

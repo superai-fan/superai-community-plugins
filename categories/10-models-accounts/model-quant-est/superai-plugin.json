@@ -1,0 +1,30 @@
+{
+  "id": "superai-model-quant-est",
+  "slug": "model-quant-est",
+  "name_en": "LLM VRAM & Quantization Estimator",
+  "name_zh": "模型量化与显存估算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "vram",
+    "quantization",
+    "kv-cache",
+    "gpu-fit",
+    "throughput",
+    "显存估算",
+    "量化部署",
+    "吞吐上限"
+  ],
+  "summary_en": "Analytical LLM VRAM, GQA KV-cache, and throughput calculator covering FP16/BF16/INT8/INT4/Q4_K_M footprints, GPU fit matrices, and memory-bandwidth tokens/sec ceilings.",
+  "summary_zh": "解析式大模型显存、GQA KV-Cache 与吞吐估算器，覆盖 FP16/BF16/INT8/INT4/Q4_K_M 权重体积、GPU 适配矩阵与显存带宽解码吞吐上限。",
+  "homepage": "https://superai.fan/plugins/model-quant-est",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/model-quant-est",
+  "zero_trust_verified": true
+}

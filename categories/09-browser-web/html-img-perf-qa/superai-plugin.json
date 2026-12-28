@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-img-perf-qa",
+  "slug": "html-img-perf-qa",
+  "name_en": "HTML Image Perf & CLS Auditor",
+  "name_zh": "HTML 图片性能与 CLS 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "images",
+    "cls",
+    "lcp",
+    "lazy-loading",
+    "srcset",
+    "图片性能",
+    "响应式图片",
+    "CLS审计"
+  ],
+  "summary_en": "Offline HTML img/picture/source performance and CLS auditor checking width/height, hero lazy-loading anti-patterns, srcset/sizes, decoding hints, and alt coverage.",
+  "summary_zh": "离线 HTML img/picture/source 性能与 CLS 审计插件，检查宽高属性、首屏懒加载反模式、srcset/sizes、解码提示及 alt 覆盖率。",
+  "homepage": "https://superai.fan/plugins/html-img-perf-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-img-perf-qa",
+  "zero_trust_verified": true
+}

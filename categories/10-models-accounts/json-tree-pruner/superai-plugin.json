@@ -1,0 +1,30 @@
+{
+  "id": "superai-json-tree-pruner",
+  "slug": "json-tree-pruner",
+  "name_en": "JSON Payload Budget Pruner",
+  "name_zh": "JSON 载荷预算裁剪器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-pruning",
+    "token-budget",
+    "tool-output",
+    "compression",
+    "summarization",
+    "JSON裁剪",
+    "Token压缩",
+    "工具输出"
+  ],
+  "summary_en": "Token-budget JSON payload trimmer for LLM tool outputs enforcing max depth, head/tail array sampling, string truncation, priority key retention, and telemetry.",
+  "summary_zh": "面向大模型工具输出的 Token 预算 JSON 裁剪器，支持最大深度限制、数组首尾采样、长文本截断、优先键保留及裁剪前后的压缩统计。",
+  "homepage": "https://superai.fan/plugins/json-tree-pruner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/json-tree-pruner",
+  "zero_trust_verified": true
+}

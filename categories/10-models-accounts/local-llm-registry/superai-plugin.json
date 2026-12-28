@@ -1,0 +1,32 @@
+{
+  "id": "superai-local-llm-registry",
+  "slug": "local-llm-registry",
+  "name_en": "Local LLM Registry",
+  "name_zh": "本地大模型目录与显存估算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "local-llm",
+    "ollama",
+    "gguf",
+    "vram",
+    "quantization",
+    "本地模型",
+    "显存估算",
+    "量化",
+    "能力匹配",
+    "清单合并"
+  ],
+  "summary_en": "Local model catalog supporting Ollama/GGUF/llama-style metadata specs, Q4/Q8/FP16 VRAM footprint estimation, capability matching, and discovery manifest merging.",
+  "summary_zh": "支持 Ollama/GGUF/llama 元数据规范的本地模型目录工具，提供 Q4/Q8/FP16 显存占用估算、能力匹配与多源发现清单合并。",
+  "homepage": "https://superai.fan/plugins/local-llm-registry",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/local-llm-registry",
+  "zero_trust_verified": true
+}

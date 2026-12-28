@@ -1,0 +1,30 @@
+{
+  "id": "superai-html-diff-dom",
+  "slug": "html-diff-dom",
+  "name_en": "HTML DOM Structural Differ",
+  "name_zh": "HTML DOM 结构对比器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html",
+    "dom-diff",
+    "structural-diff",
+    "snapshot-testing",
+    "html-parser",
+    "DOM对比",
+    "结构差异",
+    "快照比对"
+  ],
+  "summary_en": "Offline structural HTML DOM tree differ ignoring insignificant whitespace and attribute order, reporting added, removed, moved nodes, attribute and text changes.",
+  "summary_zh": "离线 HTML DOM 结构差异对比插件，忽略无关空白与属性顺序，精准输出新增/删除/移动节点、属性变更与文本差异报告。",
+  "homepage": "https://superai.fan/plugins/html-diff-dom",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/html-diff-dom",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-mcp-batch-planner",
+  "slug": "mcp-batch-planner",
+  "name_en": "MCP Concurrent Wave Planner",
+  "name_zh": "MCP 并发调用波次规划器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp",
+    "concurrency",
+    "dag",
+    "parallel-waves",
+    "conflict-check",
+    "并发规划",
+    "读写冲突",
+    "执行波次"
+  ],
+  "summary_en": "Concurrent MCP tool-call dependency DAG batcher that classifies read/write footprints, detects write-write and read-write conflicts, and schedules safe parallel waves.",
+  "summary_zh": "并发 MCP 工具调用依赖 DAG 批处理器，分析读写资源集合，检测写写与读写冲突，编排安全并行执行波次并估算加速比。",
+  "homepage": "https://superai.fan/plugins/mcp-batch-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/mcp-batch-planner",
+  "zero_trust_verified": true
+}

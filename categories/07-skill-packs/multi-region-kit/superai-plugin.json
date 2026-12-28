@@ -1,0 +1,31 @@
+{
+  "id": "superai-multi-region-kit",
+  "slug": "multi-region-kit",
+  "name_en": "Multi-Region Architecture Review Kit",
+  "name_zh": "多区域容灾架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multi-region",
+    "active-active",
+    "data-residency",
+    "replication-lag",
+    "split-brain",
+    "dns-failover",
+    "多活容灾",
+    "跨区复制"
+  ],
+  "summary_en": "Multi-region active-active and active-passive architecture review skill auditing data residency, replication lag, quorum split-brain guards, DNS failover, and cost matrices.",
+  "summary_zh": "多区域双活/主备架构评审技能包：审计数据驻留合规、跨区复制延迟、仲裁防脑裂保护、DNS 故障切换与多区成本矩阵。",
+  "homepage": "https://superai.fan/plugins/multi-region-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/multi-region-kit",
+  "zero_trust_verified": true
+}

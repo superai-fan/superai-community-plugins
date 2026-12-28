@@ -1,0 +1,31 @@
+{
+  "id": "superai-k8s-deploy-skill",
+  "slug": "k8s-deploy-skill",
+  "name_en": "Kubernetes Deploy Review Skill",
+  "name_zh": "K8s 部署评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kubernetes",
+    "deployment",
+    "probes",
+    "hpa-pdb",
+    "readiness-review",
+    "K8s部署",
+    "生产就绪",
+    "容器评审"
+  ],
+  "summary_en": "Kubernetes deployment readiness review skill: audit probes, resource limits, PDB, HPA, topology spread, and securityContext checklists; score compliance; and emit pre-prod sign-off reports.",
+  "summary_zh": "Kubernetes 部署就绪评审技能包：审计探针、资源配额、PDB、HPA、拓扑分布与安全上下文配置清单，评估合规得分并输出预生产签核报告。",
+  "homepage": "https://superai.fan/plugins/k8s-deploy-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/k8s-deploy-skill",
+  "zero_trust_verified": true
+}

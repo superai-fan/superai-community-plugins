@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-regex-gen-safe",
+  "slug": "py-regex-gen-safe",
+  "name_en": "Safe Regex Builder & Harness",
+  "name_zh": "安全正则生成器与测试套件",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "regex-builder",
+    "redos-safe",
+    "input-validation",
+    "pattern-testing",
+    "安全正则",
+    "防回溯",
+    "格式校验",
+    "正则测试"
+  ],
+  "summary_en": "Verified safe regex builder and test harness: generates anchored non-backtracking patterns for email, slug, SemVer, ISO-date, UUID, and hex specs with positive/negative test suites.",
+  "summary_zh": "可验证的安全正则生成器与测试套件：基于内置规范生成锚定、无灾难回溯的 email/slug/SemVer/ISO日期/UUID/十六进制正则，并附正负测试用例与验证报告。",
+  "homepage": "https://superai.fan/plugins/py-regex-gen-safe",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-regex-gen-safe",
+  "zero_trust_verified": true
+}

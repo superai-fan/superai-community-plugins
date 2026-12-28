@@ -1,0 +1,32 @@
+{
+  "id": "superai-key-pool-rotator",
+  "slug": "key-pool-rotator",
+  "name_en": "Key Pool Rotator",
+  "name_zh": "凭据槽位轮换与隔离管理器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "key-pool",
+    "rotation",
+    "cooldown",
+    "quota-failover",
+    "audit-log",
+    "凭据池",
+    "槽位轮换",
+    "冷却隔离",
+    "配额故障转移",
+    "审计日志"
+  ],
+  "summary_en": "Opaque credential-slot pool manager supporting round-robin, LRU, and health-based rotation, cooldown quarantine, quota exhaustion failover, and rotation audit logs without storing real keys.",
+  "summary_zh": "仅处理不透明槽位 ID 与掩码提示的凭据池管理器，支持轮询/LRU/健康度轮换、冷却隔离、配额耗尽转移与审计日志（零真实密钥）。",
+  "homepage": "https://superai.fan/plugins/key-pool-rotator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/key-pool-rotator",
+  "zero_trust_verified": true
+}

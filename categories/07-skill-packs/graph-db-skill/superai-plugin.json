@@ -1,0 +1,31 @@
+{
+  "id": "superai-graph-db-skill",
+  "slug": "graph-db-skill",
+  "name_en": "Graph-Database Modeling Review Skill",
+  "name_zh": "图数据库建模与查询评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "graph-database",
+    "supernode-risk",
+    "traversal-bounds",
+    "graph-modeling",
+    "node-indexing",
+    "cypher-safety",
+    "图数据库",
+    "图建模评审"
+  ],
+  "summary_en": "Graph-database modeling and query review skill auditing supernode risks, bounded traversals, property-vs-edge trade-offs, indexing, and backup checklists.",
+  "summary_zh": "图数据库建模与查询评审技能包：审计超级节点（Supernode）风险、遍历深度上限、属性与边建模权衡、索引约束及备份恢复检查表。",
+  "homepage": "https://superai.fan/plugins/graph-db-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/graph-db-skill",
+  "zero_trust_verified": true
+}

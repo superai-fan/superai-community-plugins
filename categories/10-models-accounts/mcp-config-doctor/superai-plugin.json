@@ -1,0 +1,30 @@
+{
+  "id": "superai-mcp-config-doctor",
+  "slug": "mcp-config-doctor",
+  "name_en": "MCP Config Doctor",
+  "name_zh": "MCP 配置诊断器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mcp",
+    "config-validator",
+    "redaction",
+    "diagnostics",
+    "troubleshooting",
+    "MCP配置",
+    "配置诊断",
+    "脱敏分享"
+  ],
+  "summary_en": "Offline MCP server configuration validator and troubleshooter covering stdio/sse/streamable_http checks, secret and risky-flag detection, format normalization, and redaction.",
+  "summary_zh": "离线 MCP 服务器配置校验与诊断工具，覆盖 stdio/sse/streamable_http 字段检查、硬编码凭证与高危参数检测、多客户端格式标准化及安全脱敏导出。",
+  "homepage": "https://superai.fan/plugins/mcp-config-doctor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/mcp-config-doctor",
+  "zero_trust_verified": true
+}

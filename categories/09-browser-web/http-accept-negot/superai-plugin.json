@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-accept-negot",
+  "slug": "http-accept-negot",
+  "name_en": "HTTP Content Negotiation Solver",
+  "name_zh": "HTTP 内容协商求解器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "content-negotiation",
+    "rfc-9110",
+    "http-accept",
+    "accept-language",
+    "accept-encoding",
+    "内容协商",
+    "HTTP协议",
+    "权重匹配"
+  ],
+  "summary_en": "Solve RFC 9110 HTTP content negotiation for Accept, Accept-Language, and Accept-Encoding headers with q-value weights, specificity precedence, wildcards, and 406 diagnostics.",
+  "summary_zh": "离线求解 RFC 9110 HTTP Accept、Accept-Language 与 Accept-Encoding 内容协商，支持 q 权重、特异度优先级、通配符与 406 诊断。",
+  "homepage": "https://superai.fan/plugins/http-accept-negot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-accept-negot",
+  "zero_trust_verified": true
+}
