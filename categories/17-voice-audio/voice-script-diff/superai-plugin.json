@@ -1,0 +1,32 @@
+{
+  "id": "superai-voice-script-diff",
+  "slug": "voice-script-diff",
+  "name_en": "Voiceover Script Revision & Pickup Tracker",
+  "name_zh": "配音脚本修订与补录清单追踪器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "voiceover-diff",
+    "pickup-list",
+    "script-revision",
+    "studio-session",
+    "take-tracker",
+    "配音脚本",
+    "补录清单",
+    "版本比对",
+    "棚录成本",
+    "台词修订"
+  ],
+  "summary_en": "Diff two voiceover script revisions to generate studio pickup lists (added, modified, deleted cues), keep-lists of unchanged takes, bilingual duration deltas, word-level change highlights, and pickup cost estimates.",
+  "summary_zh": "比对前后两版配音脚本，自动生成棚录补录清单（新增/修改/删除台词）、可保留旧版音轨 ID 列表、中英文时长变化、词级差异高亮与补录工时成本估算。",
+  "homepage": "https://superai.fan/plugins/voice-script-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/voice-script-diff",
+  "zero_trust_verified": true
+}

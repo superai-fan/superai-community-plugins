@@ -1,0 +1,32 @@
+{
+  "id": "superai-tarot-story-oracle",
+  "slug": "tarot-story-oracle",
+  "name_en": "Narrative Prompt & Spread Story Oracle",
+  "name_zh": "创意写作灵感牌阵与故事签引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "creative-writing",
+    "story-prompt",
+    "card-spread",
+    "narrative-design",
+    "character-arc",
+    "brainstorming",
+    "创意写作",
+    "灵感牌阵",
+    "故事签",
+    "人物弧光"
+  ],
+  "summary_en": "Pure-Python creative writing prompt oracle: draws deterministic seeded narrative card spreads (3-card, 5-card, Hero's Journey, conflict web), combines genre tropes and plot twists, and builds character arc outlines for fiction brainstorming only.",
+  "summary_zh": "纯 Python 创意写作灵感牌阵与故事签引擎，支持可复现的三张/五张/英雄之旅/冲突网叙事牌阵抽取、题材母题与反转组合、以及人物弧光与场景节拍大纲生成（仅限虚构创作脑暴）。",
+  "homepage": "https://superai.fan/plugins/tarot-story-oracle",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/tarot-story-oracle",
+  "zero_trust_verified": true
+}

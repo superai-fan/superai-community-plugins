@@ -1,0 +1,31 @@
+{
+  "id": "superai-theme-print-qa",
+  "slug": "theme-print-qa",
+  "name_en": "Print-Mode Ink-Saving & Page-Break Auditor",
+  "name_zh": "打印样式省墨与分页断行静态审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "print-css",
+    "ink-saving",
+    "page-break",
+    "media-print",
+    "accessibility",
+    "打印样式",
+    "省墨审计",
+    "分页断行",
+    "CSS质检"
+  ],
+  "summary_en": "Audits CSS print stylesheets for dark ink-wasting backgrounds, missing break-inside and heading break-after guards, tiny print fonts, missing @page rules, and link-URL reveal rules.",
+  "summary_zh": "审计 CSS 打印样式表中的深色耗墨背景、缺失的 break-inside 与标题分页保护、过小打印字号、缺失的 @page 页边距以及链接地址显示规则，并生成省墨修复补丁。",
+  "homepage": "https://superai.fan/plugins/theme-print-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-print-qa",
+  "zero_trust_verified": true
+}

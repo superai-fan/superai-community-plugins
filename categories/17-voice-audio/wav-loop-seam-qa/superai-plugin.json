@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-loop-seam-qa",
+  "slug": "wav-loop-seam-qa",
+  "name_en": "Seamless Audio Loop Point & Click Auditor",
+  "name_zh": "音频无缝循环切点与爆音质检器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio-loop",
+    "zero-crossing",
+    "click-detector",
+    "phase-continuity",
+    "loop-crossfade",
+    "无缝循环",
+    "爆音检测",
+    "过零点对齐",
+    "相位连续",
+    "音频质检"
+  ],
+  "summary_en": "Analyze PCM WAV files for click-free seamless looping using zero-crossing alignment, slope/phase continuity, and boundary step-jump scoring, plus loop-point search and crossfade loop rendering.",
+  "summary_zh": "纯 Python 标准库 WAV 无缝循环质检工具，通过过零点对齐、斜率相位连续性与边界跳变评分定位无爆音循环切点，并支持渲染交叉淡化无缝循环音频。",
+  "homepage": "https://superai.fan/plugins/wav-loop-seam-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-loop-seam-qa",
+  "zero_trust_verified": true
+}

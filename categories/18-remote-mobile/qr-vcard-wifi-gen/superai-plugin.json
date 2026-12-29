@@ -1,0 +1,32 @@
+{
+  "id": "superai-qr-vcard-wifi-gen",
+  "slug": "qr-vcard-wifi-gen",
+  "name_en": "Offline SVG QR Payload & vCard Builder",
+  "name_zh": "离线 SVG 二维码与名片封包器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "qr-payload",
+    "vcard-4",
+    "wifi-qr",
+    "svg-matrix",
+    "calendar-vevent",
+    "offline-share",
+    "二维码封包",
+    "电子名片",
+    "无线配网",
+    "离线SVG"
+  ],
+  "summary_en": "Build escaped RFC 6350 vCard 4.0, Wi-Fi provisioning, and calendar VEVENT QR payloads paired with compact standalone offline SVG matrix previews.",
+  "summary_zh": "生成严格转义的 RFC 6350 vCard 4.0 名片、Wi-Fi 配网及日程 VEVENT 二维码载荷，并输出零依赖离线 SVG 矩阵预览。",
+  "homepage": "https://superai.fan/plugins/qr-vcard-wifi-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/qr-vcard-wifi-gen",
+  "zero_trust_verified": true
+}

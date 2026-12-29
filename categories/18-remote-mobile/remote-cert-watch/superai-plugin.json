@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-cert-watch",
+  "slug": "remote-cert-watch",
+  "name_en": "TLS Certificate Expiry & Chain Calendar",
+  "name_zh": "TLS 证书到期日历与续期预警规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tls",
+    "certificates",
+    "expiry-calendar",
+    "san-coverage",
+    "auto-renew",
+    "audit",
+    "证书到期",
+    "续期预警",
+    "域名覆盖",
+    "安全审计"
+  ],
+  "summary_en": "Tracks declarative TLS certificate metadata to flag expiry cliffs, weak key lengths, incomplete chains, and SAN coverage gaps while generating renewal calendars without handling signing material.",
+  "summary_zh": "基于声明式 TLS 证书元数据检测到期悬崖、弱密钥长度、不完整证书链与域名覆盖缺口，生成续期预警日历（不接触任何秘密材料）。",
+  "homepage": "https://superai.fan/plugins/remote-cert-watch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-cert-watch",
+  "zero_trust_verified": true
+}

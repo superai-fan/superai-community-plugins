@@ -1,0 +1,32 @@
+{
+  "id": "superai-transcript-qa-wer",
+  "slug": "transcript-qa-wer",
+  "name_en": "ASR Transcript WER, CER & Diff Evaluator",
+  "name_zh": "语音转写词错率 WER/字错率 CER 评测器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "asr",
+    "wer",
+    "cer",
+    "levenshtein",
+    "transcript-qa",
+    "diff",
+    "语音转写",
+    "词错率",
+    "字错率",
+    "质量评测"
+  ],
+  "summary_en": "Pure-Python ASR transcript evaluator computing Word Error Rate (WER), Character Error Rate (CER) for EN/CJK text, Levenshtein S/D/I breakdowns, batch corpus averages, and aligned diffs.",
+  "summary_zh": "纯 Python 语音转写评测器，支持中英文词错率 WER、字错率 CER、替换/删除/插入 Levenshtein 拆解、批量评测汇总与逐词对齐差异报告。",
+  "homepage": "https://superai.fan/plugins/transcript-qa-wer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/transcript-qa-wer",
+  "zero_trust_verified": true
+}

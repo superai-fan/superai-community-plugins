@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-progress-ring",
+  "slug": "svg-progress-ring",
+  "name_en": "Accessible Radial Gauge & Ring SVG Lab",
+  "name_zh": "无障碍环形进度条与仪表盘纯 SVG 工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "progress-ring",
+    "radial-gauge",
+    "activity-rings",
+    "svg-component",
+    "aria-meter",
+    "环形进度条",
+    "半圆仪表盘",
+    "无障碍组件",
+    "纯SVG"
+  ],
+  "summary_en": "Generates zero-CDN accessible SVG radial progress rings, 180-degree semi-circle gauges, and concentric multi-ring activity meters with ARIA progressbar and meter semantics.",
+  "summary_zh": "生成零 CDN 的无障碍纯 SVG 环形进度条、180 度半圆仪表盘与多层同心活动环组件，内置完整 ARIA progressbar/meter 语义属性与弧长几何计算接口。",
+  "homepage": "https://superai.fan/plugins/svg-progress-ring",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-progress-ring",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-fade-splice",
+  "slug": "wav-fade-splice",
+  "name_en": "Pure-Python WAV Crossfade & Multi-Join",
+  "name_zh": "纯 Python WAV 无缝交叉淡化拼接器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "crossfade",
+    "audio-splice",
+    "equal-power",
+    "multi-join",
+    "podcast-edit",
+    "交叉淡化",
+    "无缝拼接",
+    "音频剪辑",
+    "播客合成"
+  ],
+  "summary_en": "Pure-Python PCM WAV multi-clip splicer supporting linear and equal-power sine/cosine crossfades, silence gap insertion, format consistency checks, and splice timeline manifests.",
+  "summary_zh": "纯 Python PCM WAV 多片段无缝拼接器，支持线性与等功率正弦/余弦交叉淡化、静音间隔插入、采样率/位深一致性校验与拼接时间轴清单。",
+  "homepage": "https://superai.fan/plugins/wav-fade-splice",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-fade-splice",
+  "zero_trust_verified": true
+}

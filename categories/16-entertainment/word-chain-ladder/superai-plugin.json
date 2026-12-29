@@ -1,0 +1,32 @@
+{
+  "id": "superai-word-chain-ladder",
+  "slug": "word-chain-ladder",
+  "name_en": "Word Ladder & Anagram Puzzle Engine",
+  "name_zh": "词梯最短路径与变位词谜题引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "word-ladder",
+    "anagram",
+    "pangram",
+    "word-puzzle",
+    "bfs",
+    "daily-puzzle",
+    "词梯",
+    "变位词",
+    "全字母句",
+    "文字谜题"
+  ],
+  "summary_en": "Pure-Python word puzzle engine: solves shortest BFS word ladders, finds single and multi-word anagrams, checks pangrams/isograms/palindromes, and generates seeded daily word-puzzle packs.",
+  "summary_zh": "纯 Python 词梯最短路径与变位词谜题引擎，支持 BFS 最短词梯求解、单/多词变位词检索、全字母句/异位词/回文校验，以及可复现每日文字谜题包生成。",
+  "homepage": "https://superai.fan/plugins/word-chain-ladder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/word-chain-ladder",
+  "zero_trust_verified": true
+}

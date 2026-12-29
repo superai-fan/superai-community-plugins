@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-pattern-forge",
+  "slug": "svg-pattern-forge",
+  "name_en": "Seamless Geometric SVG Background Forge",
+  "name_zh": "无缝几何 SVG 底纹与网格工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-pattern",
+    "geometric-bg",
+    "data-uri",
+    "seamless-tile",
+    "contrast-audit",
+    "几何底纹",
+    "SVG纹理",
+    "背景网格"
+  ],
+  "summary_en": "Generate tileable dot, grid, crosshatch, stripe, chevron, isometric, diamond, and wave SVG patterns with CSS data-URI background snippets, alpha-blended contrast audits, and zero-CDN previews.",
+  "summary_zh": "纯标准库生成可无缝平铺的点阵、网格、斜纹、人字纹、等距立方、菱形与波浪 SVG 底纹，附带 CSS data-URI 代码、透明度混合对比度审计与零外链预览页。",
+  "homepage": "https://superai.fan/plugins/svg-pattern-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-pattern-forge",
+  "zero_trust_verified": true
+}

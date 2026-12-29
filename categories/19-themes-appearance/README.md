@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/19-themes-appearance/`).
 
-- **Official Category ID**: `themes-appearance`
-- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `themes-appearance`
+- **Live Plugins / 收录插件数**: `75` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (50)
+## Included Plugins / 本分类插件清单 (75)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`border-radius-sys`](./border-radius-sys/) | 嵌套圆角曲率与卡片几何系统套件 / Nested Border-Radius & Surface Geometry Kit | `cloud_mcp` | `MIT` | 计算同心嵌套圆角几何公式（r_inner = max(0, r_outer - padding)），生成从直角到胶囊风格的圆角比例尺，审 |
 | [`brand-kit-export`](./brand-kit-export/) | 多格式品牌视觉规范与令牌打包器 / Multi-Format Brand Styleguide & Token Pack | `cloud_mcp` | `MIT` | 将包含配色、排版、圆角、阴影与间距的统一品牌规范一键编译为 CSS 变量、SCSS 变量、DTCG JSON 令牌以及零外链 HTML  |
@@ -60,3 +60,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`svg-color-recolor`](./svg-color-recolor/) | 多主题 SVG 配色批量映射与重着色器 / Multi-Theme SVG Palette Swapper & Linter | `cloud_mcp` | `MIT` | 安全解析 XML SVG 矢量资源并提取色值，支持通过映射表批量重着色、一键生成浅色/深色/单色/品牌四套主题变体，以及审计硬编码颜色以 |
 | [`svg-divider-pack`](./svg-divider-pack/) | 几何页面分割线纯 SVG 套装生成器 / Geometric Section Divider SVG Pack | `cloud_mcp` | `MIT` | 生成确定性几何页面分割线纯 SVG 套装（锯齿、扇贝弧、括号、V 形折角、对角斜切、阶梯），支持翻转与自定义配色，并导出零 CDN 的  |
 | [`svg-icon-preview`](./svg-icon-preview/) | 图标库零脚本预览目录页生成器 / Icon Library Zero-JS Contact Sheet HTML | `cloud_mcp` | `MIT` | 将 SVG 图标库编译为零外链、零脚本的 HTML 预览目录页，同步展示浅深色背景效果、viewBox 尺寸、字节大小、图元数量与描边摘 |
+| [`svg-loader-kit`](./svg-loader-kit/) | 零脚本纯 SVG 加载动画与减动效套件 / Zero-JS CSS/SVG Spinner & Pulse Kit | `cloud_mcp` | `MIT` | 生成零 JavaScript 的内联 SVG 旋转器、跳动圆点、进度环、律动条与脉冲加载动画组件，内置无障碍状态标签并严格遵循 pref |
+| [`svg-pattern-forge`](./svg-pattern-forge/) | 无缝几何 SVG 底纹与网格工坊 / Seamless Geometric SVG Background Forge | `cloud_mcp` | `MIT` | 纯标准库生成可无缝平铺的点阵、网格、斜纹、人字纹、等距立方、菱形与波浪 SVG 底纹，附带 CSS data-URI 代码、透明度混合对 |
+| [`svg-pattern-tile`](./svg-pattern-tile/) | 色盲友好斜纹网点填充纯 SVG 工坊 / Accessible Hatch & Pattern Fill SVG Lab | `cloud_mcp` | `MIT` | 生成可复用的 SVG <pattern> 填充定义（斜线、交叉网纹、圆点、横竖条纹、折线），结合色盲友好调色板用于无障碍图表与地图区域区 |
+| [`svg-progress-ring`](./svg-progress-ring/) | 无障碍环形进度条与仪表盘纯 SVG 工坊 / Accessible Radial Gauge & Ring SVG Lab | `cloud_mcp` | `MIT` | 生成零 CDN 的无障碍纯 SVG 环形进度条、180 度半圆仪表盘与多层同心活动环组件，内置完整 ARIA progressbar/m |
+| [`svg-qr-frame-kit`](./svg-qr-frame-kit/) | 品牌引导语二维码外框纯 SVG 模板套件 / Branded Call-to-Action QR Frame SVG Kit | `cloud_mcp` | `MIT` | 将二值二维码矩阵封装为带品牌引导语（如扫码访问）的零 CDN 纯 SVG 外框卡片，内置 4 模块静区校验、尺寸合法性检查与前景/背景对 |
+| [`svg-sparkline-lab`](./svg-sparkline-lab/) | 内联迷你趋势图与面积线纯 SVG 工坊 / Inline Micro-Chart & Sparkline SVG Lab | `cloud_mcp` | `MIT` | 生成超轻量无障碍内联 SVG 迷你趋势图（折线、面积线、柱状、胜负条与目标参考带），自动标注极值与末值圆点、ARIA 描述、趋势统计与  |
+| [`svg-sprite-pack`](./svg-sprite-pack/) | SVG 图标雪碧图与 Symbol 编译器 / SVG Icon Sprite Sheet & Symbol Compiler | `cloud_mcp` | `MIT` | 将多个独立 SVG 图标安全合并为单个 <svg><symbol> 雪碧图，支持 ID 前缀防冲突、viewBox 保留、current |
+| [`svg-wave-divider`](./svg-wave-divider/) | 平滑页面波浪分割线与有机图形生成器 / Smooth SVG Section Wave & Blob Generator | `cloud_mcp` | `MIT` | 基于确定性三次贝塞尔曲线生成平滑 SVG 页面波浪分割线、多层渐变波浪过渡与有机流体图形，支持自定义品牌配色并导出零 CDN 的 CSS |
+| [`syntax-theme-lab`](./syntax-theme-lab/) | 代码语法高亮配色工坊 / Code Syntax Highlighting Palette Studio | `cloud_mcp` | `MIT` | 生成与审计代码编辑器语法高亮主题（关键字、字符串、注释、函数、类型与 diff 差异），检测 WCAG 对比度与色盲可区分度，并导出 C |
+| [`tailwind-v4-theme`](./tailwind-v4-theme/) | 设计令牌转 Tailwind 主题编译器 / Design Token to Tailwind CSS Theme Compiler | `cloud_mcp` | `MIT` | 将 W3C DTCG 格式 JSON 设计令牌（颜色、间距、圆角、阴影、排版）编译为 Tailwind v4 CSS @theme 区块 |
+| [`terminal-theme-port`](./terminal-theme-port/) | 跨终端配色主题转换编译器 / Cross-Terminal Color Theme Porter | `local_bridge` | `MIT` | 支持 Base16、Windows Terminal JSON、Alacritty TOML、Ghostty、Kitty、WezTerm |
+| [`theme-alias-lint`](./theme-alias-lint/) | 语义令牌到基础色板分层引用审计器 / Semantic-to-Primitive Token Layer Auditor | `cloud_mcp` | `MIT` | 审计三层设计令牌架构（基础层 primitive → 语义层 semantic → 组件层 component），识别跨层直引、硬编码字 |
+| [`theme-css-minify`](./theme-css-minify/) | 零依赖 CSS 主题压缩与死规则清理器 / Zero-Dep CSS Theme Minifier & Dead-Rule Pruner | `cloud_mcp` | `MIT` | 零依赖压缩 CSS 主题样式表，自动移除注释与冗余空白、合并重复选择器、清理未使用的 :root 变量，并输出原始体积与 gzip 压缩 |
+| [`theme-diff-report`](./theme-diff-report/) | 主题改版前后视觉令牌对比报告生成器 / Before/After Theme Visual Token Diff HTML | `cloud_mcp` | `MIT` | 对比主题改版前后的颜色令牌映射，计算 CIE Lab Delta-E 色差、明度与色相偏移以及 WCAG 对比度改善或退化，并生成零外链 |
+| [`theme-hc-builder`](./theme-hc-builder/) | 高对比度与系统强制配色主题工坊 / Forced-Colors & High-Contrast Theme Forge | `cloud_mcp` | `MIT` | 将品牌色板编译为满足 WCAG AAA（>=7:1）的高对比度浅深双模主题，并生成 CSS forced-colors: active  |
+| [`theme-mode-parity`](./theme-mode-parity/) | 明暗高对比三模令牌对齐与覆盖审计器 / Light/Dark/High-Contrast Token Parity QA | `cloud_mcp` | `MIT` | 对比浅色、深色与高对比度三套设计令牌映射的键名对齐、缺失覆盖与 WCAG AAA 对比度增益，支持自动合成高对比度方案并导出完整三模 C |
+| [`theme-print-qa`](./theme-print-qa/) | 打印样式省墨与分页断行静态审计器 / Print-Mode Ink-Saving & Page-Break Auditor | `cloud_mcp` | `MIT` | 审计 CSS 打印样式表中的深色耗墨背景、缺失的 break-inside 与标题分页保护、过小打印字号、缺失的 @page 页边距以及 |
+| [`theme-radius-qa`](./theme-radius-qa/) | CSS 圆角层级与嵌套曲率一致性审计器 / Border-Radius & Optical Corner Auditor | `cloud_mcp` | `MIT` | 对照设计令牌阶梯审计 CSS border-radius 声明，识别偏离规范的魔数圆角、混用单位与不当大圆角，并校验同心嵌套圆角公式（外 |
+| [`theme-shadow-qa`](./theme-shadow-qa/) | 明暗主题投影可见度与边界对比审计器 / Dark/Light Elevation Contrast & Shadow QA | `cloud_mcp` | `MIT` | 审计明暗双主题下的 UI 卡片海拔层级配置，识别深色模式不可见的黑阴影、过弱的表面亮度差与过重投影透明度，并生成清晰的深色分层底色与描边 |
+| [`theme-token-audit`](./theme-token-audit/) | 设计令牌与对比度审计 / Theme Token Audit | `cloud_mcp` | `MIT` | 设计令牌 JSON/CSS 审计工具，自动校验 WCAG AA/AAA 对比度组合、检测未引用/重复/硬编码色值，并生成保持色相的无障碍 |
+| [`theme-token-docs`](./theme-token-docs/) | 设计令牌 JSON 转双语视觉文档生成器 / Design Token JSON to Bilingual Spec Docs | `cloud_mcp` | `MIT` | 将 W3C DTCG 设计令牌 JSON 树编译为分类清晰的双语 Markdown 规范与零 CDN HTML 视觉文档，内置色块、间距 |
+| [`theme-token-graph`](./theme-token-graph/) | 设计令牌引用影响面与死令牌分析器 / Design Token Impact & Usage Graph Lab | `cloud_mcp` | `MIT` | 分析设计令牌别名引用图，计算修改任一基础令牌的直接与传递影响面（爆炸半径）、识别死令牌、最长引用链与循环引用，并导出 Mermaid 流 |
+| [`type-rhythm-grid`](./type-rhythm-grid/) | 基线网格与垂直排版韵律计算器 / Baseline-Grid Vertical Rhythm Calculator | `cloud_mcp` | `MIT` | 将标题、正文与辅助文字的字号、行高与上下外边距严格对齐至 4px 或 8px 基线网格，审计偏离网格的偏差并导出 CSS 令牌与调试网格 |
+| [`typo-layout-preset`](./typo-layout-preset/) | 排版与字阶预设工坊 / Typo Layout Preset | `cloud_mcp` | `MIT` | 排版与布局预设生成器，支持模块化字阶计算、零外链系统级中英文字体搭配、最佳行宽与行高优化、间距网格以及 CSS 导出。 |
+| [`wcag-palette-mat`](./wcag-palette-mat/) | 全矩阵配色对比度与无障碍色卡 / Full-Matrix WCAG & APCA Contrast Grid | `cloud_mcp` | `MIT` | 为任意品牌调色板计算 N×N 全矩阵 WCAG 2.1 与 APCA 风格 Lc 对比度，筛选通过 AA/AAA 的配对，并导出零外链  |

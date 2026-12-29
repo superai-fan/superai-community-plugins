@@ -1,0 +1,32 @@
+{
+  "id": "superai-voice-glossary-ipa",
+  "slug": "voice-glossary-ipa",
+  "name_en": "Pronunciation Lexicon & Phoneme Hint Manager",
+  "name_zh": "专有名词发音词典与音标标注器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pronunciation-lexicon",
+    "ipa-phoneme",
+    "pls-xml",
+    "homograph-check",
+    "tts-glossary",
+    "发音词典",
+    "音标标注",
+    "多音词检测",
+    "缩写读法",
+    "语音合成"
+  ],
+  "summary_en": "Manage TTS pronunciation overrides (IPA, alias, respelling), detect ambiguous English homographs and acronyms in voiceover scripts, annotate text/SSML safely, and export W3C PLS 1.0 XML lexicons.",
+  "summary_zh": "管理 TTS 专有名词发音覆写（IPA 音标/别名/谐音），扫描脚本中的英文多音同形词与大写缩写，安全标注文本或 SSML，并导出 W3C PLS 1.0 XML 发音词典。",
+  "homepage": "https://superai.fan/plugins/voice-glossary-ipa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/voice-glossary-ipa",
+  "zero_trust_verified": true
+}

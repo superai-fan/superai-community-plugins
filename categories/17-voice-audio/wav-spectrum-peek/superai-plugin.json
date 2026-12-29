@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-spectrum-peek",
+  "slug": "wav-spectrum-peek",
+  "name_en": "Pure-Python DFT Audio Spectrum & Pitch Lab",
+  "name_zh": "纯 Python 音频频谱与基频分析实验室",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio-spectrum",
+    "dft-fft",
+    "pitch-detect",
+    "spectral-centroid",
+    "ascii-spectrum",
+    "频谱分析",
+    "基频检测",
+    "频段能量",
+    "零交叉率",
+    "音频质检"
+  ],
+  "summary_en": "Pure-Python WAV Hann-windowed FFT/DFT spectrum analyzer with 7-band energy breakdown (sub-bass to air), spectral centroid/flatness/rolloff, zero-crossing pitch proxy, ASCII spectrum rendering, and spectrum comparison.",
+  "summary_zh": "纯 Python 标准库 WAV 音频频谱分析实验室，支持汉宁窗 FFT/DFT 七频段能量统计、频谱质心/平坦度/滚降频率、基频与过零率估算、ASCII 频谱图与双音频频谱对比。",
+  "homepage": "https://superai.fan/plugins/wav-spectrum-peek",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-spectrum-peek",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-type-rhythm-grid",
+  "slug": "type-rhythm-grid",
+  "name_en": "Baseline-Grid Vertical Rhythm Calculator",
+  "name_zh": "基线网格与垂直排版韵律计算器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "baseline-grid",
+    "vertical-rhythm",
+    "typography",
+    "line-height",
+    "css-tokens",
+    "基线网格",
+    "垂直韵律",
+    "排版节奏"
+  ],
+  "summary_en": "Snap heading, body, and caption font sizes, line-heights, and vertical margins to strict 4px or 8px baseline grids, audit off-grid drift, and emit CSS tokens with optional debug grid overlays.",
+  "summary_zh": "将标题、正文与辅助文字的字号、行高与上下外边距严格对齐至 4px 或 8px 基线网格，审计偏离网格的偏差并导出 CSS 令牌与调试网格叠加层。",
+  "homepage": "https://superai.fan/plugins/type-rhythm-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/type-rhythm-grid",
+  "zero_trust_verified": true
+}

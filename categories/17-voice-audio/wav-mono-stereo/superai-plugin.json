@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-mono-stereo",
+  "slug": "wav-mono-stereo",
+  "name_en": "WAV Channel Balance, Phase & Mid-Side Lab",
+  "name_zh": "WAV 声道平衡相位与中侧分析实验室",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "stereo-field",
+    "mid-side",
+    "phase-correlation",
+    "mono-folddown",
+    "channel-balance",
+    "声道平衡",
+    "中侧分析",
+    "相位相关性",
+    "单声道混缩",
+    "立体声检查"
+  ],
+  "summary_en": "Pure-Python WAV stereo field analyzer computing L/R RMS balance, Pearson phase correlation, Mid/Side energy ratio, stereo width, safe mono fold-down with polarity fix, and Mid/Side stem splitting.",
+  "summary_zh": "纯 Python 标准库 WAV 立体声分析实验室，支持左右声道 RMS 平衡、相位相关系数、Mid/Side 中侧能量比、立体声宽度评估、带反相修复的安全单声道混缩及 Mid/Side 分轨导出。",
+  "homepage": "https://superai.fan/plugins/wav-mono-stereo",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-mono-stereo",
+  "zero_trust_verified": true
+}

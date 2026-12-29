@@ -1,0 +1,32 @@
+{
+  "id": "superai-tmux-session-plan",
+  "slug": "tmux-session-plan",
+  "name_en": "Remote Multiplexer Session Orchestrator",
+  "name_zh": "远程终端多路复用编排器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tmux",
+    "zellij",
+    "remote-session",
+    "terminal-layout",
+    "multiplexer",
+    "workspace-profile",
+    "远程终端",
+    "分屏编排",
+    "会话模板",
+    "命令安全检查"
+  ],
+  "summary_en": "Compile declarative workspace profiles into tmux or zellij layouts with pane proportion validation, ASCII previews, and command-safety linting.",
+  "summary_zh": "将声明式工作区配置编译为 tmux 或 zellij 分屏布局，提供窗格比例校验、ASCII 拓扑预览及命令安全静态检查。",
+  "homepage": "https://superai.fan/plugins/tmux-session-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/tmux-session-plan",
+  "zero_trust_verified": true
+}

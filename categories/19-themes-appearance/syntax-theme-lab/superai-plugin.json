@@ -1,0 +1,30 @@
+{
+  "id": "superai-syntax-theme-lab",
+  "slug": "syntax-theme-lab",
+  "name_en": "Code Syntax Highlighting Palette Studio",
+  "name_zh": "代码语法高亮配色工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "syntax-theme",
+    "code-editor",
+    "wcag-contrast",
+    "colorblind-safe",
+    "css-export",
+    "语法高亮",
+    "代码配色",
+    "无障碍审计"
+  ],
+  "summary_en": "Generate and audit code-editor syntax themes covering keywords, strings, comments, functions, types, and diffs for WCAG contrast and colorblind separability with CSS and JSON export.",
+  "summary_zh": "生成与审计代码编辑器语法高亮主题（关键字、字符串、注释、函数、类型与 diff 差异），检测 WCAG 对比度与色盲可区分度，并导出 CSS 与 JSON 主题包。",
+  "homepage": "https://superai.fan/plugins/syntax-theme-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/syntax-theme-lab",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-dsp-lab",
+  "slug": "wav-dsp-lab",
+  "name_en": "Pure-Python WAV DSP & Tone Lab",
+  "name_zh": "纯 Python WAV 音频处理与合成实验室",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav-dsp",
+    "tone-synthesis",
+    "audio-normalize",
+    "fir-filter",
+    "dbfs-meter",
+    "音频合成",
+    "响度归一化",
+    "滤波降噪",
+    "波形分析",
+    "削波检测"
+  ],
+  "summary_en": "Pure-Python WAV DSP toolkit for tone and chime synthesis, peak/RMS gain normalization, fade envelopes, windowed-sinc FIR low/high-pass filtering, mono downmix, DC-offset removal, clipping detection, and dBFS metering.",
+  "summary_zh": "纯 Python 标准库 WAV 音频处理工具，支持音调与提示音合成、峰值/RMS 归一化、淡入淡出、窗函数 FIR 低通/高通滤波、单声道混缩、直流偏置消除、削波检测与 dBFS 电平计量。",
+  "homepage": "https://superai.fan/plugins/wav-dsp-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-dsp-lab",
+  "zero_trust_verified": true
+}

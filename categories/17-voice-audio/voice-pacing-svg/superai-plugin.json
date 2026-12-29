@@ -1,0 +1,32 @@
+{
+  "id": "superai-voice-pacing-svg",
+  "slug": "voice-pacing-svg",
+  "name_en": "Speech Cadence & Pause Heatmap SVG Lab",
+  "name_zh": "口播语速波动与停顿热力纯 SVG 工坊",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "speech-pacing",
+    "cadence",
+    "svg",
+    "heatmap",
+    "pause-density",
+    "wpm",
+    "语速分析",
+    "停顿热力图",
+    "口播质检",
+    "可视化"
+  ],
+  "summary_en": "Pure-Python analyzer computing windowed WPM/CPM speaking rates and pause density from timed SRT/VTT or JSON transcripts and rendering zero-CDN standalone SVG cadence heatmaps.",
+  "summary_zh": "纯 Python 口播语速与停顿节奏分析工坊，基于带时间戳的字幕或 JSON 计算分窗 WPM/CPM 语速与停顿密度，并输出零外部依赖的纯 SVG 热力图。",
+  "homepage": "https://superai.fan/plugins/voice-pacing-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/voice-pacing-svg",
+  "zero_trust_verified": true
+}

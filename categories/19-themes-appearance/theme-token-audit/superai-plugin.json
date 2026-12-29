@@ -1,0 +1,32 @@
+{
+  "id": "superai-theme-token-audit",
+  "slug": "theme-token-audit",
+  "name_en": "Theme Token Audit",
+  "name_zh": "设计令牌与对比度审计",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "wcag-audit",
+    "contrast-checker",
+    "css-audit",
+    "accessibility",
+    "设计令牌审计",
+    "对比度检查",
+    "无障碍修复",
+    "重复色检测",
+    "硬编码检测"
+  ],
+  "summary_en": "Design-token JSON and CSS auditor verifying WCAG AA/AAA foreground/background contrast pairs, detecting unused, duplicate, and hardcoded color literals, and suggesting accessible color fixes.",
+  "summary_zh": "设计令牌 JSON/CSS 审计工具，自动校验 WCAG AA/AAA 对比度组合、检测未引用/重复/硬编码色值，并生成保持色相的无障碍修复建议。",
+  "homepage": "https://superai.fan/plugins/theme-token-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-token-audit",
+  "zero_trust_verified": true
+}

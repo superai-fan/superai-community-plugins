@@ -1,0 +1,32 @@
+{
+  "id": "superai-story-char-graph",
+  "slug": "story-char-graph",
+  "name_en": "Novel Character Relationship & Scene Matrix",
+  "name_zh": "小说人物关系图谱与出场矩阵工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "story-graph",
+    "character-network",
+    "co-occurrence",
+    "mermaid",
+    "pov-balance",
+    "novel-writing",
+    "人物关系图",
+    "出场矩阵",
+    "小说分析",
+    "中心性"
+  ],
+  "summary_en": "Pure-Python novel character network analyzer: builds chapter/scene co-occurrence matrices, computes degree centrality, top pairs, isolated characters, and POV balance (Gini index), and exports Mermaid relationship graphs.",
+  "summary_zh": "纯 Python 小说人物关系图谱与出场矩阵工坊，支持章节/场景同框矩阵构建、度中心性与核心人物排行、孤立角色检测、POV 戏份均衡度（基尼系数）及 Mermaid 关系图导出。",
+  "homepage": "https://superai.fan/plugins/story-char-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/story-char-graph",
+  "zero_trust_verified": true
+}

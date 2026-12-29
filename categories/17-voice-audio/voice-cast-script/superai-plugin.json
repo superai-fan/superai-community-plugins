@@ -1,0 +1,32 @@
+{
+  "id": "superai-voice-cast-script",
+  "slug": "voice-cast-script",
+  "name_en": "Multi-Speaker Audio Drama Script Compiler",
+  "name_zh": "多人有声剧台本与角色分工编译器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio-drama",
+    "voice-cast",
+    "fountain-script",
+    "cue-sheet",
+    "dialogue-stats",
+    "有声剧台本",
+    "角色分工",
+    "对白解析",
+    "音效标记",
+    "演员提示单"
+  ],
+  "summary_en": "Parse Fountain/Markdown multi-speaker audio drama scripts with scenes, SFX, and parentheticals; validate cast rosters, compute per-character word/time stats, and build actor-specific cue sheets.",
+  "summary_zh": "解析 Fountain/Markdown 多人有声剧台本（支持场次、音效与舞台提示），校验配音演员角色表，统计各角色台词字数与时长，并生成演员专属提示单。",
+  "homepage": "https://superai.fan/plugins/voice-cast-script",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/voice-cast-script",
+  "zero_trust_verified": true
+}

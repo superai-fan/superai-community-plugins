@@ -1,0 +1,30 @@
+{
+  "id": "superai-theme-hc-builder",
+  "slug": "theme-hc-builder",
+  "name_en": "Forced-Colors & High-Contrast Theme Forge",
+  "name_zh": "高对比度与系统强制配色主题工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "high-contrast",
+    "forced-colors",
+    "wcag-aaa",
+    "accessibility",
+    "system-colors",
+    "高对比度",
+    "强制配色",
+    "无障碍主题"
+  ],
+  "summary_en": "Compile brand color tokens into WCAG AAA (>=7:1) high-contrast light and dark themes plus CSS forced-colors: active system-color fallbacks and accessible focus-visible outlines.",
+  "summary_zh": "将品牌色板编译为满足 WCAG AAA（>=7:1）的高对比度浅深双模主题，并生成 CSS forced-colors: active 系统强制配色回退与清晰的焦点环样式。",
+  "homepage": "https://superai.fan/plugins/theme-hc-builder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-hc-builder",
+  "zero_trust_verified": true
+}

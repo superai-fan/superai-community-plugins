@@ -1,0 +1,30 @@
+{
+  "id": "superai-wcag-palette-mat",
+  "slug": "wcag-palette-mat",
+  "name_en": "Full-Matrix WCAG & APCA Contrast Grid",
+  "name_zh": "全矩阵配色对比度与无障碍色卡",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wcag",
+    "apca",
+    "contrast-matrix",
+    "accessibility",
+    "swatch-grid",
+    "对比度矩阵",
+    "无障碍色卡",
+    "配色审计"
+  ],
+  "summary_en": "Compute an N×N foreground/background WCAG 2.1 and APCA-style Lc contrast matrix across any brand palette, list passing AA/AAA pairs, and export zero-CDN HTML swatch grids or Markdown tables.",
+  "summary_zh": "为任意品牌调色板计算 N×N 全矩阵 WCAG 2.1 与 APCA 风格 Lc 对比度，筛选通过 AA/AAA 的配对，并导出零外链 HTML 色卡矩阵与 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/wcag-palette-mat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/wcag-palette-mat",
+  "zero_trust_verified": true
+}

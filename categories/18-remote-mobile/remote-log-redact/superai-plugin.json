@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-log-redact",
+  "slug": "remote-log-redact",
+  "name_en": "Log & Support-Bundle PII Redaction Engine",
+  "name_zh": "远程日志与工单诊断包脱敏清洗引擎",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "redaction",
+    "pii-masking",
+    "support-bundle",
+    "log-sanitizer",
+    "privacy",
+    "audit",
+    "日志脱敏",
+    "隐私保护",
+    "诊断包清洗",
+    "工单安全"
+  ],
+  "summary_en": "Deterministically sanitizes remote logs and support-bundle entries by masking emails, phones, IP addresses, bearer tokens, secret parameters, and key blocks with per-category audit counts.",
+  "summary_zh": "确定性清洗远程日志与工单诊断包中的邮箱、电话、IP 地址、令牌、密钥参数与证书私钥块，并输出分类脱敏计数与洁净度复核报告。",
+  "homepage": "https://superai.fan/plugins/remote-log-redact",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-log-redact",
+  "zero_trust_verified": true
+}

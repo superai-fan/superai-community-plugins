@@ -1,0 +1,30 @@
+{
+  "id": "superai-terminal-theme-port",
+  "slug": "terminal-theme-port",
+  "name_en": "Cross-Terminal Color Theme Porter",
+  "name_zh": "跨终端配色主题转换编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "base16",
+    "terminal-theme",
+    "windows-terminal",
+    "alacritty",
+    "vscode-theme",
+    "终端配色",
+    "主题转换",
+    "对比度审计"
+  ],
+  "summary_en": "Convert color themes bidirectionally across Base16, Windows Terminal JSON, Alacritty TOML, Ghostty, Kitty, WezTerm, and VS Code workbench formats with WCAG contrast auditing.",
+  "summary_zh": "支持 Base16、Windows Terminal JSON、Alacritty TOML、Ghostty、Kitty、WezTerm 与 VS Code 工作台主题双向转换，并附带 ANSI 前景/背景 WCAG 对比度审计与修复建议。",
+  "homepage": "https://superai.fan/plugins/terminal-theme-port",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/terminal-theme-port",
+  "zero_trust_verified": true
+}

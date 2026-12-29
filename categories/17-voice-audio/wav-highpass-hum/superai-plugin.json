@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-highpass-hum",
+  "slug": "wav-highpass-hum",
+  "name_en": "Pure-Python WAV Mains Hum & DC Notch Lab",
+  "name_zh": "纯 Python WAV 电源交流哼声陷波与直流去除器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "hum-removal",
+    "notch-filter",
+    "highpass",
+    "dc-offset",
+    "audio-cleanup",
+    "去哼声",
+    "陷波滤波",
+    "直流去除",
+    "语音降噪"
+  ],
+  "summary_en": "Pure-Python PCM WAV cleanup filter bank that detects 50/60 Hz mains hum via Goertzel DFT, cascades RBJ biquad notch filters for harmonics, blocks DC offset, and measures hum attenuation.",
+  "summary_zh": "纯 Python PCM WAV 交流哼声与直流去除工具，通过 Goertzel 算法检测 50/60 Hz 工频及谐波，级联 RBJ 双二阶陷波器与高通滤波器并输出衰减报告。",
+  "homepage": "https://superai.fan/plugins/wav-highpass-hum",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-highpass-hum",
+  "zero_trust_verified": true
+}

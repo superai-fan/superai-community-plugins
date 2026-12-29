@@ -1,0 +1,32 @@
+{
+  "id": "superai-rpg-map-weather",
+  "slug": "rpg-map-weather",
+  "name_en": "Tabletop Campaign Calendar & Weather Sim",
+  "name_zh": "跑团战役历法与动态天气事件模拟器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tabletop-rpg",
+    "weather-sim",
+    "markov-chain",
+    "calendar",
+    "moon-phase",
+    "travel-rations",
+    "跑团工具",
+    "动态天气",
+    "月相历法",
+    "补给测算"
+  ],
+  "summary_en": "Pure-Python tabletop RPG campaign simulator: generates deterministic Markov-chain multi-day weather across biomes and seasons, tracks fantasy calendars and dual-moon phases, plans travel rations, and rolls encounter omens.",
+  "summary_zh": "纯 Python 跑团战役历法与动态天气事件模拟器，支持多地形四季马尔可夫链天气推演、双月月相与日食计算、行军干粮水源补给规划以及随机奇遇签表。",
+  "homepage": "https://superai.fan/plugins/rpg-map-weather",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/rpg-map-weather",
+  "zero_trust_verified": true
+}

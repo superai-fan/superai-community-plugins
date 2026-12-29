@@ -1,0 +1,31 @@
+{
+  "id": "superai-theme-mode-parity",
+  "slug": "theme-mode-parity",
+  "name_en": "Light/Dark/High-Contrast Token Parity QA",
+  "name_zh": "明暗高对比三模令牌对齐与覆盖审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "theme-parity",
+    "high-contrast",
+    "dark-mode",
+    "wcag-aaa",
+    "design-tokens",
+    "三模对齐",
+    "高对比度",
+    "令牌审计",
+    "无障碍主题"
+  ],
+  "summary_en": "Compares light, dark, and high-contrast token maps for exact key parity, AAA contrast uplift, and missing overrides, then synthesizes high-contrast maps and exports tri-mode CSS.",
+  "summary_zh": "对比浅色、深色与高对比度三套设计令牌映射的键名对齐、缺失覆盖与 WCAG AAA 对比度增益，支持自动合成高对比度方案并导出完整三模 CSS 变量样式。",
+  "homepage": "https://superai.fan/plugins/theme-mode-parity",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-mode-parity",
+  "zero_trust_verified": true
+}

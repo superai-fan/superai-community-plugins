@@ -1,0 +1,32 @@
+{
+  "id": "superai-wireguard-mesh-lint",
+  "slug": "wireguard-mesh-lint",
+  "name_en": "Overlay Mesh Config Topology Auditor",
+  "name_zh": "零信任组网拓扑与配置审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wireguard",
+    "mesh-topology",
+    "cidr-overlap",
+    "mtu-lint",
+    "zero-trust-network",
+    "mermaid-map",
+    "组网审计",
+    "拓扑检查",
+    "路由重叠",
+    "MTU校验"
+  ],
+  "summary_en": "Audit declarative overlay mesh peer topologies for CIDR overlaps, MTU/keepalive/allowed-route misconfigurations, SPOF hubs, and export Mermaid topology maps.",
+  "summary_zh": "审计声明式零信任组网对等节点拓扑，检测 CIDR 路由重叠、MTU/Keepalive/AllowedIPs 配置风险与单点故障枢纽，并输出 Mermaid 拓扑图。",
+  "homepage": "https://superai.fan/plugins/wireguard-mesh-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/wireguard-mesh-lint",
+  "zero_trust_verified": true
+}

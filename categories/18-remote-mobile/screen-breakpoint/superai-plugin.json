@@ -1,0 +1,32 @@
+{
+  "id": "superai-screen-breakpoint",
+  "slug": "screen-breakpoint",
+  "name_en": "Mobile Device Viewport & Safe-Area Catalog",
+  "name_zh": "移动设备视口安全区与像素比目录器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "viewport",
+    "safe-area",
+    "device-catalog",
+    "dpr-assets",
+    "foldable",
+    "media-query",
+    "视口目录",
+    "安全区适配",
+    "像素比资源",
+    "媒体查询"
+  ],
+  "summary_en": "Catalog phone, tablet, and foldable viewports with safe-area insets, compute DPR @1x/@2x/@3x asset dimensions, and emit responsive CSS media-query snippets.",
+  "summary_zh": "内置手机、平板与折叠屏视口及安全区目录，计算 @1x/@2x/@3x 像素比切图尺寸与内存估算，并生成响应式 CSS 媒体查询代码。",
+  "homepage": "https://superai.fan/plugins/screen-breakpoint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/screen-breakpoint",
+  "zero_trust_verified": true
+}

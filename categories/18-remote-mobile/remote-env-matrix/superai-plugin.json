@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-env-matrix",
+  "slug": "remote-env-matrix",
+  "name_en": "Multi-Host Fleet Inventory & Drift Auditor",
+  "name_zh": "多主机配置清单与漂移审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fleet-inventory",
+    "config-drift",
+    "multi-host",
+    "remediation-plan",
+    "package-audit",
+    "env-matrix",
+    "配置漂移",
+    "多主机清单",
+    "基线比对",
+    "修复计划"
+  ],
+  "summary_en": "Compare declarative host and container inventory snapshots across environments, detect package, env, port, and runtime drift, and generate ordered remediation plans.",
+  "summary_zh": "比对跨环境主机与容器配置快照，识别软件包、环境变量、端口及运行时版本漂移，并生成按风险排序的收敛修复计划。",
+  "homepage": "https://superai.fan/plugins/remote-env-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-env-matrix",
+  "zero_trust_verified": true
+}

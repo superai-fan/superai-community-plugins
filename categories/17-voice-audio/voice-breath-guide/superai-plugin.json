@@ -1,0 +1,32 @@
+{
+  "id": "superai-voice-breath-guide",
+  "slug": "voice-breath-guide",
+  "name_en": "Narration Script Breath, Pause & Stress Map",
+  "name_zh": "口播气口停顿与重音节奏标注器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "breath-marks",
+    "narration-script",
+    "tongue-twister",
+    "vocal-stamina",
+    "stress-map",
+    "气口标注",
+    "口播节奏",
+    "绕口令检测",
+    "换气提示",
+    "重音标记"
+  ],
+  "summary_en": "Insert ergonomic breath marks (/, //) into narration scripts from clause length and speech rate, detect tongue-twister clusters, audit vocal stamina spans, and highlight stress emphasis words.",
+  "summary_zh": "根据句长与语速为口播脚本自动插入气口与换气标记（/、//），检测易嘴瓢的绕口令音簇，审计连续长段体能负荷并标注建议重音词。",
+  "homepage": "https://superai.fan/plugins/voice-breath-guide",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/voice-breath-guide",
+  "zero_trust_verified": true
+}

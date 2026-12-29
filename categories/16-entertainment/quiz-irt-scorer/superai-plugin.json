@@ -1,0 +1,32 @@
+{
+  "id": "superai-quiz-irt-scorer",
+  "slug": "quiz-irt-scorer",
+  "name_en": "Item Difficulty, Discrimination & Quiz QA",
+  "name_zh": "题库难度区分度与试卷信度分析器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "psychometrics",
+    "quiz-qa",
+    "cronbach-alpha",
+    "item-difficulty",
+    "discrimination",
+    "distractor-analysis",
+    "试卷信度",
+    "题目难度",
+    "区分度",
+    "干扰项分析"
+  ],
+  "summary_en": "Pure-Python quiz and exam QA lab: computes classical test theory item difficulty (p-value), upper/lower-27% discrimination (D), point-biserial correlation, Cronbach's alpha reliability, and MCQ distractor diagnostics.",
+  "summary_zh": "纯 Python 题库难度区分度与试卷信度分析器，支持经典测量理论难度系数（p 值）、高低分组区分度（D 值）、点双列相关、克朗巴哈 α 信度系数及干扰项效能诊断。",
+  "homepage": "https://superai.fan/plugins/quiz-irt-scorer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/quiz-irt-scorer",
+  "zero_trust_verified": true
+}

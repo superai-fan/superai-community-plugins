@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-wave-divider",
+  "slug": "svg-wave-divider",
+  "name_en": "Smooth SVG Section Wave & Blob Generator",
+  "name_zh": "平滑页面波浪分割线与有机图形生成器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-wave",
+    "section-divider",
+    "organic-blob",
+    "cubic-bezier",
+    "css-mask",
+    "波浪分割线",
+    "有机图形",
+    "贝塞尔曲线",
+    "矢量装饰"
+  ],
+  "summary_en": "Generates deterministic cubic-Bezier SVG section dividers, layered wave transitions, and smooth organic blobs with custom brand palettes, plus zero-CDN CSS data-URI export snippets.",
+  "summary_zh": "基于确定性三次贝塞尔曲线生成平滑 SVG 页面波浪分割线、多层渐变波浪过渡与有机流体图形，支持自定义品牌配色并导出零 CDN 的 CSS data-URI 样式片段。",
+  "homepage": "https://superai.fan/plugins/svg-wave-divider",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-wave-divider",
+  "zero_trust_verified": true
+}

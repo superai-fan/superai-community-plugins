@@ -1,0 +1,31 @@
+{
+  "id": "superai-theme-shadow-qa",
+  "slug": "theme-shadow-qa",
+  "name_en": "Dark/Light Elevation Contrast & Shadow QA",
+  "name_zh": "明暗主题投影可见度与边界对比审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "elevation",
+    "box-shadow",
+    "dark-mode",
+    "surface-contrast",
+    "border-tokens",
+    "投影可见度",
+    "海拔层级",
+    "深色边框",
+    "边界审计"
+  ],
+  "summary_en": "Audits UI card elevation specs across light and dark modes to catch invisible dark-on-dark shadows, weak surface separation, and harsh shadow opacity, then recommends border and tint layers.",
+  "summary_zh": "审计明暗双主题下的 UI 卡片海拔层级配置，识别深色模式不可见的黑阴影、过弱的表面亮度差与过重投影透明度，并生成清晰的深色分层底色与描边建议。",
+  "homepage": "https://superai.fan/plugins/theme-shadow-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-shadow-qa",
+  "zero_trust_verified": true
+}

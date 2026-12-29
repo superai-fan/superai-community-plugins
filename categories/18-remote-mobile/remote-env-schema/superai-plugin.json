@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-env-schema",
+  "slug": "remote-env-schema",
+  "name_en": "Typed Deployment Config Schema Validator",
+  "name_zh": "部署环境配置强类型契约校验器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "config-schema",
+    "typed-validation",
+    "deployment",
+    "secret-safe",
+    "config-diff",
+    "audit",
+    "配置校验",
+    "强类型契约",
+    "部署环境",
+    "脱敏对比"
+  ],
+  "summary_en": "Validates deployment configuration maps against typed schemas supporting int, float, bool, enum, URL, regex, and secret-ref rules with redaction-safe diffs and Markdown docs.",
+  "summary_zh": "基于强类型契约校验部署环境配置映射，支持整数/浮点/布尔/枚举/URL/正则与秘密引用规则，并提供脱敏安全差异对比与文档生成。",
+  "homepage": "https://superai.fan/plugins/remote-env-schema",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-env-schema",
+  "zero_trust_verified": true
+}

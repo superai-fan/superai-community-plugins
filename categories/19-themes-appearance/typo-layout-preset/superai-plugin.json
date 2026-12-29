@@ -1,0 +1,32 @@
+{
+  "id": "superai-typo-layout-preset",
+  "slug": "typo-layout-preset",
+  "name_en": "Typo Layout Preset",
+  "name_zh": "排版与字阶预设工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "typography",
+    "type-scale",
+    "cjk-fonts",
+    "spacing-grid",
+    "layout-preset",
+    "排版预设",
+    "字阶计算",
+    "中英文字体",
+    "行高优化",
+    "栅格间距"
+  ],
+  "summary_en": "Typography and layout preset builder featuring a modular type-scale calculator, system-local CJK/Latin font-stack pairing rules, measure/line-height optimizer, spacing grid generator, and CSS output.",
+  "summary_zh": "排版与布局预设生成器，支持模块化字阶计算、零外链系统级中英文字体搭配、最佳行宽与行高优化、间距网格以及 CSS 导出。",
+  "homepage": "https://superai.fan/plugins/typo-layout-preset",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/typo-layout-preset",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-word-anagram-game",
+  "slug": "word-anagram-game",
+  "name_en": "Countdown / Boggle Grid Word Finder Lab",
+  "name_zh": "字母方阵连词游戏与词库评分工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "boggle",
+    "countdown",
+    "word-grid",
+    "dfs-solver",
+    "scoring",
+    "word-game",
+    "字母方阵",
+    "连词游戏",
+    "词库评分",
+    "寻词求解"
+  ],
+  "summary_en": "Deterministic 4x4 Boggle-style letter-board generator using classic dice sets, prefix-pruned DFS word finder, rarity-weighted scoring, and zero-CDN HTML/SVG board export.",
+  "summary_zh": "纯标准库确定性 4×4 Boggle 字母方阵生成器（还原经典骰面频率），支持前缀剪枝 DFS 连词求解、长度与稀有字母计分及零 CDN HTML/SVG 渲染。",
+  "homepage": "https://superai.fan/plugins/word-anagram-game",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/word-anagram-game",
+  "zero_trust_verified": true
+}

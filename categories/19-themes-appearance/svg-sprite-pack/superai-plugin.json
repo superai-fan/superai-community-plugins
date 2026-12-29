@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-sprite-pack",
+  "slug": "svg-sprite-pack",
+  "name_en": "SVG Icon Sprite Sheet & Symbol Compiler",
+  "name_zh": "SVG 图标雪碧图与 Symbol 编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-sprite",
+    "icon-symbol",
+    "asset-compiler",
+    "viewbox",
+    "currentcolor",
+    "雪碧图编译",
+    "图标打包",
+    "SVG合并"
+  ],
+  "summary_en": "Compile standalone SVG icons into a single <svg><symbol> sprite sheet with safe ID prefixing, viewBox preservation, optional currentColor normalization, manifest JSON, and usage snippets.",
+  "summary_zh": "将多个独立 SVG 图标安全合并为单个 <svg><symbol> 雪碧图，支持 ID 前缀防冲突、viewBox 保留、currentColor 统一化，并输出清单 JSON 与 <use> 调用示例。",
+  "homepage": "https://superai.fan/plugins/svg-sprite-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-sprite-pack",
+  "zero_trust_verified": true
+}

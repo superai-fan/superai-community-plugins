@@ -1,0 +1,32 @@
+{
+  "id": "superai-story-name-forge",
+  "slug": "story-name-forge",
+  "name_en": "Seeded Phonotactic Fantasy Name Forge",
+  "name_zh": "确定性音韵学角色与地名命名工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "name-generator",
+    "phonotactics",
+    "worldbuilding",
+    "fantasy-names",
+    "seeded-rng",
+    "storytelling",
+    "命名工坊",
+    "音韵学",
+    "世界观设定",
+    "角色起名"
+  ],
+  "summary_en": "Deterministic syllable and phonotactic fantasy name forge across six cultural phoneme profiles with pronounceability scoring, edit-distance collision checks, and linked world rosters.",
+  "summary_zh": "纯标准库确定性音韵学奇幻命名工坊，内置六大文化音系模板，支持可读发音评分、编辑距离撞名检测及一键生成角色/地名/派系/神器联动名册。",
+  "homepage": "https://superai.fan/plugins/story-name-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/story-name-forge",
+  "zero_trust_verified": true
+}

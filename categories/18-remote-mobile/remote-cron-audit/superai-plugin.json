@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-cron-audit",
+  "slug": "remote-cron-audit",
+  "name_en": "Distributed Cron Lock & Overlap Auditor",
+  "name_zh": "分布式定时任务锁租约与重叠执行审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "distributed-cron",
+    "lease-ttl",
+    "lock-overlap",
+    "retry-storm",
+    "clock-skew",
+    "audit",
+    "定时任务",
+    "分布式锁",
+    "租约审计",
+    "防重叠"
+  ],
+  "summary_en": "Audits distributed cron job schedules, runtime quantiles, lock lease TTLs, clock skew, and idempotency flags to detect lock-expiry overlaps and recommend safe lease settings.",
+  "summary_zh": "审计分布式定时任务周期、耗时分位、锁租约 TTL、时钟偏移与幂等开关，识别租约过期重叠执行与重试风暴并推荐安全租约参数。",
+  "homepage": "https://superai.fan/plugins/remote-cron-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-cron-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-tailnet-acl-lint",
+  "slug": "tailnet-acl-lint",
+  "name_en": "Tailnet ACL Lint",
+  "name_zh": "零信任覆盖网 ACL 策略审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tailnet",
+    "acl",
+    "zero-trust",
+    "policy",
+    "lint",
+    "least-privilege",
+    "策略审计",
+    "最小权限"
+  ],
+  "summary_en": "Zero-trust overlay-network ACL JSON policy validator that detects overly broad wildcards, undefined or unreachable tags, missing tests, and synthesizes least-privilege rules.",
+  "summary_zh": "零信任覆盖网络 ACL JSON 策略验证器，检测过度宽泛通配符、未定义或不可达标签、缺失测试断言与 SSH 风险，并自动生成最小权限规则建议与访问模拟。",
+  "homepage": "https://superai.fan/plugins/tailnet-acl-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/tailnet-acl-lint",
+  "zero_trust_verified": true
+}

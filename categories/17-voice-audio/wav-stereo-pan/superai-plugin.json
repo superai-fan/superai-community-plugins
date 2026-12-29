@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-stereo-pan",
+  "slug": "wav-stereo-pan",
+  "name_en": "Pure-Python WAV Constant-Power Pan & Mix",
+  "name_zh": "纯 Python WAV 等功率声像定位与多轨混音",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "stereo-pan",
+    "constant-power",
+    "multitrack-mix",
+    "audio-dsp",
+    "stem-mixer",
+    "声像定位",
+    "等功率混音",
+    "多轨合成",
+    "音频制作"
+  ],
+  "summary_en": "Pure-Python constant-power stereo panner (cos/sin pan law) and multi-track PCM WAV stem mixer supporting per-track gain, mute, pan placement, and soft-clip headroom guard.",
+  "summary_zh": "纯 Python 等功率立体声声像定位器（cos/sin 声像律）与多轨 PCM WAV 干声混音器，支持逐轨增益、静音、声像摆位与软削波余量保护。",
+  "homepage": "https://superai.fan/plugins/wav-stereo-pan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-stereo-pan",
+  "zero_trust_verified": true
+}

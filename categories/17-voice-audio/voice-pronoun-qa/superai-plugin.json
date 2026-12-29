@@ -1,0 +1,32 @@
+{
+  "id": "superai-voice-pronoun-qa",
+  "slug": "voice-pronoun-qa",
+  "name_en": "Script Numbers, Units & Dates Normalizer",
+  "name_zh": "口播稿数字日期单位规范化展开器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tts",
+    "text-normalization",
+    "pronunciation",
+    "numbers",
+    "dates",
+    "units",
+    "口播稿",
+    "数字展开",
+    "语音合成",
+    "规范化"
+  ],
+  "summary_en": "Pure-Python TTS text normalizer that detects and expands raw symbols such as currencies ($1.2M), ISO dates (2026-12-26), percentages (45%), versions (v2.1), and data units (3.5GB) into speakable EN/ZH narration.",
+  "summary_zh": "纯 Python TTS 与口播稿规范化工具，自动识别并展开货币、ISO 日期、百分比、版本号、数据容量等符号（如 $1.2M、2026-12-26、45%、3.5GB）为易读中英文文本。",
+  "homepage": "https://superai.fan/plugins/voice-pronoun-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/voice-pronoun-qa",
+  "zero_trust_verified": true
+}

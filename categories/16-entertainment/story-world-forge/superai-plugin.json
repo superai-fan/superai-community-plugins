@@ -1,0 +1,32 @@
+{
+  "id": "superai-story-world-forge",
+  "slug": "story-world-forge",
+  "name_en": "Interactive Worldbuilding & Lore Forge",
+  "name_zh": "互动世界观与剧情设定工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "worldbuilding",
+    "interactive-fiction",
+    "lore-wiki",
+    "timeline",
+    "branching-story",
+    "continuity",
+    "世界观设定",
+    "互动叙事",
+    "时间线校验",
+    "设定集导出"
+  ],
+  "summary_en": "Pure-Python worldbuilding and interactive fiction studio: validates faction/character/timeline continuity, verifies branching narrative reachability and soft-locks, queries chronological lore, and exports zero-CDN HTML/JSON lore wikis.",
+  "summary_zh": "纯 Python 互动世界观与剧情设定工坊，支持阵营/角色/时间线一致性校验、分支剧情可达性与死锁检测、时间线检索，以及无外链零 CDN 的 HTML/JSON 设定百科导出。",
+  "homepage": "https://superai.fan/plugins/story-world-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/story-world-forge",
+  "zero_trust_verified": true
+}

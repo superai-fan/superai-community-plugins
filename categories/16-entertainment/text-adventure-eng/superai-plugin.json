@@ -1,0 +1,30 @@
+{
+  "id": "superai-text-adventure-eng",
+  "slug": "text-adventure-eng",
+  "name_en": "Text Adventure Engine",
+  "name_zh": "互动文字冒险引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "text-adventure",
+    "interactive-fiction",
+    "branching-story",
+    "state-machine",
+    "文字冒险",
+    "互动小说",
+    "分支剧情",
+    "状态快照"
+  ],
+  "summary_en": "Deterministic interactive fiction and branching story engine featuring room graphs, inventory, conditional flags, JSON save/load snapshots, and graph validation.",
+  "summary_zh": "确定性互动小说与分支剧情引擎，支持房间图拓扑、背包道具、条件旗标、JSON 存档读档快照与剧情连通性校验。",
+  "homepage": "https://superai.fan/plugins/text-adventure-eng",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/text-adventure-eng",
+  "zero_trust_verified": true
+}

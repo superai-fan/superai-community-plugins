@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/17-voice-audio/`).
 
-- **Official Category ID**: `voice-audio`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `voice-audio`
+- **Live Plugins / 收录插件数**: `77` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (77)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`audio-bit-budget`](./audio-bit-budget/) | 音频码率体积与播客托管带宽预算器 / Audio File-Size, Bitrate & Hosting Budget | `cloud_mcp` | `MIT` | 纯 Python 音频码率与托管带宽预算工具，精准估算 WAV 无损及 MP3/AAC/Opus/FLAC 体积、播客存储与流量成本、时 |
 | [`audio-chapter-vtt`](./audio-chapter-vtt/) | WebVTT 章节轨生成与时间轴重叠质检器 / WebVTT Chapter Track & Cue-Overlap Linter | `cloud_mcp` | `MIT` | 纯 Python WebVTT 章节轨编译器与时间轴质检器，支持 JSON 章节转标准 WEBVTT、既有轨道解析、单调递增与总时长边界 |
@@ -62,3 +62,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`superai-voice-input`](./superai-voice-input/) | SuperAI 语音输入转写引擎 / SuperAI Voice Input | `hybrid` | `MIT` | 净室纯标准库音频检测、能量 VAD 语音切片、兼容 SenseVoice/Whisper 的本地与云端语音转写请求构建及 SRT/VTT |
 | [`superai-voice-tts`](./superai-voice-tts/) | SuperAI 语音朗读合成引擎 / SuperAI Voice TTS | `hybrid` | `MIT` | 净室双语长文本断句切分器、多音色预设路由、兼容标准接口的 TTS 合成请求构建及离线 WAV 提示音生成引擎。 |
 | [`transcript-diarizer`](./transcript-diarizer/) | 会议转写分轨与口语精修器 / Meeting Transcript Diarizer & Cleaner | `cloud_mcp` | `MIT` | 面向双语会议转写文本的口语精修与分析插件，支持中英文口头禅清理、术语表归一化、同说话人语句合并、发言占比与打断统计以及带时间戳的待办事项 |
+| [`transcript-qa-wer`](./transcript-qa-wer/) | 语音转写词错率 WER/字错率 CER 评测器 / ASR Transcript WER, CER & Diff Evaluator | `cloud_mcp` | `MIT` | 纯 Python 语音转写评测器，支持中英文词错率 WER、字错率 CER、替换/删除/插入 Levenshtein 拆解、批量评测汇总 |
+| [`voice-breath-guide`](./voice-breath-guide/) | 口播气口停顿与重音节奏标注器 / Narration Script Breath, Pause & Stress Map | `cloud_mcp` | `MIT` | 根据句长与语速为口播脚本自动插入气口与换气标记（/、//），检测易嘴瓢的绕口令音簇，审计连续长段体能负荷并标注建议重音词。 |
+| [`voice-cast-script`](./voice-cast-script/) | 多人有声剧台本与角色分工编译器 / Multi-Speaker Audio Drama Script Compiler | `cloud_mcp` | `MIT` | 解析 Fountain/Markdown 多人有声剧台本（支持场次、音效与舞台提示），校验配音演员角色表，统计各角色台词字数与时长，并生 |
+| [`voice-glossary-ipa`](./voice-glossary-ipa/) | 专有名词发音词典与音标标注器 / Pronunciation Lexicon & Phoneme Hint Manager | `cloud_mcp` | `MIT` | 管理 TTS 专有名词发音覆写（IPA 音标/别名/谐音），扫描脚本中的英文多音同形词与大写缩写，安全标注文本或 SSML，并导出 W3 |
+| [`voice-pacing-svg`](./voice-pacing-svg/) | 口播语速波动与停顿热力纯 SVG 工坊 / Speech Cadence & Pause Heatmap SVG Lab | `cloud_mcp` | `MIT` | 纯 Python 口播语速与停顿节奏分析工坊，基于带时间戳的字幕或 JSON 计算分窗 WPM/CPM 语速与停顿密度，并输出零外部依赖 |
+| [`voice-pronoun-qa`](./voice-pronoun-qa/) | 口播稿数字日期单位规范化展开器 / Script Numbers, Units & Dates Normalizer | `cloud_mcp` | `MIT` | 纯 Python TTS 与口播稿规范化工具，自动识别并展开货币、ISO 日期、百分比、版本号、数据容量等符号（如 $1.2M、2026 |
+| [`voice-script-diff`](./voice-script-diff/) | 配音脚本修订与补录清单追踪器 / Voiceover Script Revision & Pickup Tracker | `cloud_mcp` | `MIT` | 比对前后两版配音脚本，自动生成棚录补录清单（新增/修改/删除台词）、可保留旧版音轨 ID 列表、中英文时长变化、词级差异高亮与补录工时成 |
+| [`wav-dither-bit`](./wav-dither-bit/) | 纯 Python WAV 位深转换与 TPDF 抖动器 / Pure-Python WAV Bit-Depth & TPDF Dither | `local_bridge` | `MIT` | 纯 Python 标准库 WAV 位深转换工具，支持 24/16/8-bit PCM 量化、确定性 TPDF/RPDF 抖动、量化噪声信 |
+| [`wav-dsp-lab`](./wav-dsp-lab/) | 纯 Python WAV 音频处理与合成实验室 / Pure-Python WAV DSP & Tone Lab | `local_bridge` | `MIT` | 纯 Python 标准库 WAV 音频处理工具，支持音调与提示音合成、峰值/RMS 归一化、淡入淡出、窗函数 FIR 低通/高通滤波、单 |
+| [`wav-echo-reverb`](./wav-echo-reverb/) | 纯 Python WAV 延迟回声与梳状混响器 / Pure-Python WAV Delay, Echo & Comb FX | `local_bridge` | `MIT` | 纯 Python PCM WAV 延迟回声与梳状混响处理器，支持 BPM 节拍同步、拍击回声、干湿比混合、尾音延展及软削波保护。 |
+| [`wav-eq-biquad`](./wav-eq-biquad/) | 纯 Python 双二阶参量均衡与高通滤波器 / Pure-Python Biquad Peaking/Shelf Audio EQ | `local_bridge` | `MIT` | 纯 Python RBJ 双二阶滤波与参量均衡工具，支持 WAV 高通、低通、高低架与峰值均衡处理、频响表计算及峰值防削波保护。 |
+| [`wav-fade-splice`](./wav-fade-splice/) | 纯 Python WAV 无缝交叉淡化拼接器 / Pure-Python WAV Crossfade & Multi-Join | `local_bridge` | `MIT` | 纯 Python PCM WAV 多片段无缝拼接器，支持线性与等功率正弦/余弦交叉淡化、静音间隔插入、采样率/位深一致性校验与拼接时间轴 |
+| [`wav-gen-noise`](./wav-gen-noise/) | 纯 Python 白噪粉噪棕噪专注音 WAV 合成器 / Pure-Python White/Pink/Brown Noise WAV | `local_bridge` | `MIT` | 纯 Python 确定性随机种子 PCM WAV 噪音合成器，支持白噪、Voss-McCartney 粉噪与布朗噪专注音生成、淡入淡出包 |
+| [`wav-highpass-hum`](./wav-highpass-hum/) | 纯 Python WAV 电源交流哼声陷波与直流去除器 / Pure-Python WAV Mains Hum & DC Notch Lab | `local_bridge` | `MIT` | 纯 Python PCM WAV 交流哼声与直流去除工具，通过 Goertzel 算法检测 50/60 Hz 工频及谐波，级联 RBJ  |
+| [`wav-loop-seam-qa`](./wav-loop-seam-qa/) | 音频无缝循环切点与爆音质检器 / Seamless Audio Loop Point & Click Auditor | `local_bridge` | `MIT` | 纯 Python 标准库 WAV 无缝循环质检工具，通过过零点对齐、斜率相位连续性与边界跳变评分定位无爆音循环切点，并支持渲染交叉淡化无 |
+| [`wav-mono-stereo`](./wav-mono-stereo/) | WAV 声道平衡相位与中侧分析实验室 / WAV Channel Balance, Phase & Mid-Side Lab | `local_bridge` | `MIT` | 纯 Python 标准库 WAV 立体声分析实验室，支持左右声道 RMS 平衡、相位相关系数、Mid/Side 中侧能量比、立体声宽度评 |
+| [`wav-noise-gate`](./wav-noise-gate/) | 纯 Python WAV 噪声门与动态压缩器 / Pure-Python WAV Noise Gate & Compressor | `local_bridge` | `MIT` | 纯 Python 标准库 WAV 噪声门与软拐点动态压缩器，支持阈值/启动/保持/释放/底噪衰减控制、增益压缩统计以及一体化人声动态处理 |
+| [`wav-pitch-detect`](./wav-pitch-detect/) | 纯 Python 自相关基频检测与音高标定器 / Pure-Python Autocorrelation Pitch Tracker | `local_bridge` | `MIT` | 纯 Python PCM WAV 归一化自相关基频 (F0) 检测与音高标定器，输出最近乐理音名、音分偏差、音准稳定性统计及有声帧占比。 |
+| [`wav-pitch-shift`](./wav-pitch-shift/) | 纯 Python WAV 变速重采样与音高实验室 / Pure-Python WAV Resample & Speed Lab | `local_bridge` | `MIT` | 纯 Python 标准库 WAV 重采样与变速实验室，支持线性与三次 Catmull-Rom 插值进行采样率转换（48k/44.1k/1 |
+| [`wav-rms-timeline`](./wav-rms-timeline/) | 纯 Python WAV 分段响度包络与 CSV 导出 / Pure-Python WAV Loudness Envelope & CSV | `local_bridge` | `MIT` | 纯 Python PCM WAV 分段响度包络分析器，计算分窗 RMS/峰值 dBFS、识别削波 burst 与低电平掉音，支持 CSV |
+| [`wav-silence-trim`](./wav-silence-trim/) | WAV 静音裁剪与响度分析 / WAV Silence Trim | `local_bridge` | `MIT` | 纯 Python 标准库 PCM WAV 分析与处理工具，支持 RMS dBFS 响度测量、静音段检测、裁剪规划与执行、峰值归一化及淡入 |
+| [`wav-spectrum-peek`](./wav-spectrum-peek/) | 纯 Python 音频频谱与基频分析实验室 / Pure-Python DFT Audio Spectrum & Pitch Lab | `local_bridge` | `MIT` | 纯 Python 标准库 WAV 音频频谱分析实验室，支持汉宁窗 FFT/DFT 七频段能量统计、频谱质心/平坦度/滚降频率、基频与过零 |
+| [`wav-stereo-pan`](./wav-stereo-pan/) | 纯 Python WAV 等功率声像定位与多轨混音 / Pure-Python WAV Constant-Power Pan & Mix | `local_bridge` | `MIT` | 纯 Python 等功率立体声声像定位器（cos/sin 声像律）与多轨 PCM WAV 干声混音器，支持逐轨增益、静音、声像摆位与软削 |
+| [`wav-tone-sweep`](./wav-tone-sweep/) | 纯 Python 扫频与音频测试信号 WAV 合成器 / Pure-Python Chirp, Sine & Test-Tone WAV | `local_bridge` | `MIT` | 纯 Python PCM WAV 音频测试信号合成器，支持线性/对数扫频、DTMF 双音多频序列、立体声左右声道识别信号与单音谐波失真  |
+| [`wav-trim-silence`](./wav-trim-silence/) | 纯 Python WAV 静音切段与片段清单器 / Pure-Python WAV Auto-Split by Silence | `local_bridge` | `MIT` | 纯 Python PCM WAV 静音检测与切段工具，基于 RMS 能量输出非破坏性片段清单、静音区间表、安全边距裁剪统计，并支持按清单 |

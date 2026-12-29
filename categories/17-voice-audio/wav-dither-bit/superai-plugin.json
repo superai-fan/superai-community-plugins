@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-dither-bit",
+  "slug": "wav-dither-bit",
+  "name_en": "Pure-Python WAV Bit-Depth & TPDF Dither",
+  "name_zh": "纯 Python WAV 位深转换与 TPDF 抖动器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bit-depth",
+    "tpdf-dither",
+    "wav-quantize",
+    "snr-meter",
+    "pcm-convert",
+    "位深转换",
+    "TPDF抖动",
+    "量化噪声",
+    "信噪比测量",
+    "音频母带"
+  ],
+  "summary_en": "Pure-Python PCM WAV bit-depth converter (24-bit, 16-bit, 8-bit) with deterministic TPDF/RPDF dithering, quantization noise-floor SNR measurement, peak headroom checks, and dither-mode comparison.",
+  "summary_zh": "纯 Python 标准库 WAV 位深转换工具，支持 24/16/8-bit PCM 量化、确定性 TPDF/RPDF 抖动、量化噪声信噪比（SNR）测量、峰值余量保护及多种抖动模式对比。",
+  "homepage": "https://superai.fan/plugins/wav-dither-bit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-dither-bit",
+  "zero_trust_verified": true
+}

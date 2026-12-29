@@ -1,0 +1,30 @@
+{
+  "id": "superai-ssh-config-auditor",
+  "slug": "ssh-config-auditor",
+  "name_en": "SSH Config Auditor",
+  "name_zh": "SSH 客户端配置安全审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ssh",
+    "security",
+    "audit",
+    "linter",
+    "hardening",
+    "config",
+    "配置审计",
+    "安全加固"
+  ],
+  "summary_en": "Offline SSH client config text parser and security hardening linter that flags weak ciphers, KEX, forwarding, password auth, missing keepalives, and duplicate aliases.",
+  "summary_zh": "离线 SSH 客户端配置文本解析与安全加固审计工具，检测弱加密套件、弱密钥交换、转发风险、密码登录、缺失保活与重复 Host 别名，并生成加固建议。",
+  "homepage": "https://superai.fan/plugins/ssh-config-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/ssh-config-auditor",
+  "zero_trust_verified": true
+}

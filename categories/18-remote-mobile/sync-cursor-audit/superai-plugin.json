@@ -1,0 +1,32 @@
+{
+  "id": "superai-sync-cursor-audit",
+  "slug": "sync-cursor-audit",
+  "name_en": "Pagination Cursor & Delta-Sync Token Auditor",
+  "name_zh": "增量同步游标与分页一致性审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cursor-pagination",
+    "delta-sync",
+    "token-audit",
+    "backfill-safety",
+    "watermark",
+    "consistency",
+    "游标审计",
+    "增量同步",
+    "分页去重",
+    "断点续传"
+  ],
+  "summary_en": "Audit opaque cursor pagination and delta-sync sequences for duplicates, gaps, ordering inversions, cursor loops, TTL expiry, and backfill restart safety.",
+  "summary_zh": "审计不透明游标分页与增量同步序列中的重复、漏数、乱序反转、游标死循环、TTL 过期及断点回溯续传安全性。",
+  "homepage": "https://superai.fan/plugins/sync-cursor-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/sync-cursor-audit",
+  "zero_trust_verified": true
+}

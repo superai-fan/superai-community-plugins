@@ -1,0 +1,31 @@
+{
+  "id": "superai-theme-radius-qa",
+  "slug": "theme-radius-qa",
+  "name_en": "Border-Radius & Optical Corner Auditor",
+  "name_zh": "CSS 圆角层级与嵌套曲率一致性审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "border-radius",
+    "optical-corners",
+    "design-tokens",
+    "css-audit",
+    "concentric-nesting",
+    "圆角规范",
+    "嵌套曲率",
+    "圆角审计",
+    "令牌对齐"
+  ],
+  "summary_en": "Audits CSS border-radius declarations against a token scale to flag off-scale magic values, unit mixing, and oversized card corners, and validates concentric nested radius math.",
+  "summary_zh": "对照设计令牌阶梯审计 CSS border-radius 声明，识别偏离规范的魔数圆角、混用单位与不当大圆角，并校验同心嵌套圆角公式（外圆角 = 内圆角 + 内边距）及自动吸附修复。",
+  "homepage": "https://superai.fan/plugins/theme-radius-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-radius-qa",
+  "zero_trust_verified": true
+}

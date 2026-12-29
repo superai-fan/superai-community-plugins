@@ -1,0 +1,32 @@
+{
+  "id": "superai-rhythm-beat-grid",
+  "slug": "rhythm-beat-grid",
+  "name_en": "Euclidean Rhythm & Drum Pattern Studio",
+  "name_zh": "欧几里得节奏与鼓点网格工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rhythm",
+    "euclidean",
+    "drum-pattern",
+    "polyrhythm",
+    "midi-events",
+    "music-making",
+    "欧几里得节奏",
+    "鼓点网格",
+    "复合节奏",
+    "节拍编曲"
+  ],
+  "summary_en": "Pure-Python Euclidean rhythm and drum pattern studio: implements Bjorklund E(k,n,rotation) generators, polyrhythm LCM step-grids, swing/velocity timing compilation, and exports ASCII grids, MIDI-event JSON, and ABC percussion notation.",
+  "summary_zh": "纯 Python 欧几里得节奏与鼓点网格工坊，支持 Bjorklund E(k,n,rotation) 节奏生成、多轨复合节奏步进网格、摇摆度与力度曲线编译，以及 ASCII 鼓谱、MIDI 事件轨与 ABC 打击乐谱导出。",
+  "homepage": "https://superai.fan/plugins/rhythm-beat-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/rhythm-beat-grid",
+  "zero_trust_verified": true
+}

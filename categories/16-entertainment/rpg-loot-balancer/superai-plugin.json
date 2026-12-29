@@ -1,0 +1,32 @@
+{
+  "id": "superai-rpg-loot-balancer",
+  "slug": "rpg-loot-balancer",
+  "name_en": "RPG Drop-Table, Pity & Economy Balancer",
+  "name_zh": "游戏掉落表保底概率与数值平衡器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rpg",
+    "loot-table",
+    "pity-system",
+    "game-balance",
+    "monte-carlo",
+    "expected-value",
+    "掉落表",
+    "保底概率",
+    "数值平衡",
+    "游戏经济"
+  ],
+  "summary_en": "Pure-Python RPG loot and pity balancer: validates weighted drop tables and expected values, computes exact soft/hard pity PMF/CDF curves and p90/p99 pull counts, runs seeded Monte Carlo trials, and projects shard economies.",
+  "summary_zh": "纯 Python 游戏掉落表与保底数值平衡器，支持加权掉落表校验与期望值计算、软/硬保底精确概率分布与分位数求解、可复现蒙特卡洛模拟以及重复碎片兑换经济测算。",
+  "homepage": "https://superai.fan/plugins/rpg-loot-balancer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/rpg-loot-balancer",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-health-qa",
+  "slug": "remote-health-qa",
+  "name_en": "Healthcheck & Readiness Probe Config QA",
+  "name_zh": "服务存活探针与就绪阈值配置审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "healthcheck",
+    "readiness-probe",
+    "liveness-probe",
+    "startup-probe",
+    "flapping-guard",
+    "k8s-probes",
+    "存活探针",
+    "就绪检测",
+    "防抖动审计",
+    "启动预算"
+  ],
+  "summary_en": "Audit liveness, readiness, and startup probe intervals, timeouts, and failure thresholds to prevent premature kills, flapping, and slow traffic drain.",
+  "summary_zh": "审计服务 liveness、readiness 与 startup 探针的周期、超时和失败阈值，识别过早强杀、抖动重启及慢摘流风险。",
+  "homepage": "https://superai.fan/plugins/remote-health-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-health-qa",
+  "zero_trust_verified": true
+}

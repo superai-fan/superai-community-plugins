@@ -1,0 +1,32 @@
+{
+  "id": "superai-sokoban-level-lab",
+  "slug": "sokoban-level-lab",
+  "name_en": "Sokoban Puzzle Validator & BFS/A* Solver",
+  "name_zh": "推箱子关卡校验与最短步数求解工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sokoban",
+    "puzzle-solver",
+    "a-star",
+    "level-design",
+    "deadlock",
+    "svg-export",
+    "推箱子",
+    "关卡校验",
+    "最短步数",
+    "死锁检测"
+  ],
+  "summary_en": "Pure-Python Sokoban level lab: validates box/goal parity and map structure, detects corner deadlocks, solves compact levels with A* and deadlock pruning, replays move strings, and exports zero-CDN SVG snapshots.",
+  "summary_zh": "纯 Python 推箱子关卡校验与最短步数求解工坊，支持箱点数量平衡校验、死角死锁检测、带启发剪枝的 A* 自动求解、走法回放核验及零 CDN SVG 关卡图导出。",
+  "homepage": "https://superai.fan/plugins/sokoban-level-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/sokoban-level-lab",
+  "zero_trust_verified": true
+}

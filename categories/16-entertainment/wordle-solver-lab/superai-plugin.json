@@ -1,0 +1,32 @@
+{
+  "id": "superai-wordle-solver-lab",
+  "slug": "wordle-solver-lab",
+  "name_en": "Information-Theory Word Puzzle Solver",
+  "name_zh": "信息熵猜词游戏策略实验室",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wordle",
+    "word-puzzle",
+    "shannon-entropy",
+    "information-theory",
+    "strategy",
+    "benchmark",
+    "猜词游戏",
+    "信息熵",
+    "策略求解",
+    "基准评测"
+  ],
+  "summary_en": "Pure-Python information-theory word puzzle lab: scores duplicate-aware G/Y/B feedback, filters candidates with hard-mode rules, ranks guesses by Shannon entropy gain, and benchmarks solver performance across custom word lists.",
+  "summary_zh": "纯 Python 信息熵猜词游戏策略实验室，支持精确处理重复字母的绿/黄/灰反馈计算、困难模式候选过滤、香农信息熵最优猜测排序与自定义词表基准测试。",
+  "homepage": "https://superai.fan/plugins/wordle-solver-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/wordle-solver-lab",
+  "zero_trust_verified": true
+}

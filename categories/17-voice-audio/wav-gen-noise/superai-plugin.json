@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-gen-noise",
+  "slug": "wav-gen-noise",
+  "name_en": "Pure-Python White/Pink/Brown Noise WAV",
+  "name_zh": "纯 Python 白噪粉噪棕噪专注音 WAV 合成器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "noise-generator",
+    "pink-noise",
+    "brown-noise",
+    "white-noise",
+    "focus-audio",
+    "白噪音",
+    "粉噪音",
+    "棕噪音",
+    "音频合成"
+  ],
+  "summary_en": "Deterministic seeded pure-Python PCM WAV synthesizer generating white, Voss-McCartney pink, and Brownian focus noise with fade-in/out envelopes, normalization, and spectral tilt stats.",
+  "summary_zh": "纯 Python 确定性随机种子 PCM WAV 噪音合成器，支持白噪、Voss-McCartney 粉噪与布朗噪专注音生成、淡入淡出包络及峰值/RMS 检测。",
+  "homepage": "https://superai.fan/plugins/wav-gen-noise",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-gen-noise",
+  "zero_trust_verified": true
+}

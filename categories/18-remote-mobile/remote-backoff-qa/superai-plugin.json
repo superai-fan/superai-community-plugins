@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-backoff-qa",
+  "slug": "remote-backoff-qa",
+  "name_en": "Remote Retry Backoff & Storm Policy QA",
+  "name_zh": "远程重试退避策略与雪崩风险审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retry-policy",
+    "backoff",
+    "retry-storm",
+    "amplification",
+    "jitter",
+    "circuit-breaker",
+    "重试退避",
+    "雪崩防护",
+    "放大倍数",
+    "重试预算"
+  ],
+  "summary_en": "Audits remote service retry policies for missing jitter, non-idempotent retries, and unbounded budgets while modeling multi-hop multiplicative retry storm amplification across call chains.",
+  "summary_zh": "审计远程服务重试策略中的缺少抖动、非幂等重试与预算缺失风险，计算多跳调用链的乘法重试放大倍数并推荐安全预算上限。",
+  "homepage": "https://superai.fan/plugins/remote-backoff-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-backoff-qa",
+  "zero_trust_verified": true
+}

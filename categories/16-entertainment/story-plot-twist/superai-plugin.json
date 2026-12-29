@@ -1,0 +1,32 @@
+{
+  "id": "superai-story-plot-twist",
+  "slug": "story-plot-twist",
+  "name_en": "Plot-Twist & Foreshadowing Audit Forge",
+  "name_zh": "剧情反转设计与伏笔回收审计工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "storytelling",
+    "plot-twist",
+    "foreshadowing",
+    "screenwriting",
+    "narrative-qa",
+    "creative-writing",
+    "剧情反转",
+    "伏笔审计",
+    "剧作设计",
+    "故事工坊"
+  ],
+  "summary_en": "Deterministic plot-twist blueprint generator across genres and eight classic archetypes, foreshadowing clue-to-payoff auditor, and zero-CDN writer's room twist cards.",
+  "summary_zh": "纯标准库确定性剧情反转蓝图生成器（八大经典反转母题 × 多题材），支持伏笔—回收链完备度审计及零 CDN 编剧室反转设定卡导出。",
+  "homepage": "https://superai.fan/plugins/story-plot-twist",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/story-plot-twist",
+  "zero_trust_verified": true
+}

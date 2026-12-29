@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-echo-reverb",
+  "slug": "wav-echo-reverb",
+  "name_en": "Pure-Python WAV Delay, Echo & Comb FX",
+  "name_zh": "纯 Python WAV 延迟回声与梳状混响器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "delay",
+    "echo",
+    "reverb",
+    "comb-filter",
+    "audio-fx",
+    "延迟回声",
+    "梳状混响",
+    "音频特效",
+    "语音处理"
+  ],
+  "summary_en": "Pure-Python PCM WAV delay, slapback echo, and Schroeder-style comb reverb processor with BPM tempo sync, wet/dry mixing, tail padding, and soft-clip headroom guard.",
+  "summary_zh": "纯 Python PCM WAV 延迟回声与梳状混响处理器，支持 BPM 节拍同步、拍击回声、干湿比混合、尾音延展及软削波保护。",
+  "homepage": "https://superai.fan/plugins/wav-echo-reverb",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-echo-reverb",
+  "zero_trust_verified": true
+}

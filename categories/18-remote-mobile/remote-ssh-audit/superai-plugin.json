@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-ssh-audit",
+  "slug": "remote-ssh-audit",
+  "name_en": "Remote Port, Tunnel & Bastion Policy QA",
+  "name_zh": "远程端口转发与跳板策略合规审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tunnel-policy",
+    "bastion",
+    "port-forward",
+    "least-privilege",
+    "compliance",
+    "audit",
+    "端口转发",
+    "跳板策略",
+    "最小权限",
+    "远程审计"
+  ],
+  "summary_en": "Audits declarative remote port-forward and bastion hop policies for wildcard binds, exposed admin ports, missing expiry dates, MFA gaps, listener conflicts, and unreachable or bypassing routes.",
+  "summary_zh": "审计声明式远程端口转发与跳板机策略中的通配监听绑定、高危管理端口暴露、缺少过期时间、MFA 缺失、端口冲突及绕行风险并生成加固清单。",
+  "homepage": "https://superai.fan/plugins/remote-ssh-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-ssh-audit",
+  "zero_trust_verified": true
+}

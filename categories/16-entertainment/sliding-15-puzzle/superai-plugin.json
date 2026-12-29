@@ -1,0 +1,32 @@
+{
+  "id": "superai-sliding-15-puzzle",
+  "slug": "sliding-15-puzzle",
+  "name_en": "N-Puzzle Solvability & Manhattan A* Solver",
+  "name_zh": "数字华容道可解性判定与最优解工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sliding-puzzle",
+    "15-puzzle",
+    "8-puzzle",
+    "a-star",
+    "inversion-parity",
+    "solver",
+    "数字华容道",
+    "可解性判定",
+    "最优解",
+    "启发搜索"
+  ],
+  "summary_en": "Pure-Python 8-puzzle and 15-puzzle solver: verifies inversion-parity solvability, generates reproducible shuffled boards, solves optimally via Manhattan + Linear-Conflict A* search, and replays step sequences.",
+  "summary_zh": "纯 Python 数字华容道（3x3/4x4）可解性判定与最优解工坊，支持逆序数奇偶可解性检测、可复现洗牌出题、曼哈顿距离+线性冲突 A* 最优求解与步骤回放。",
+  "homepage": "https://superai.fan/plugins/sliding-15-puzzle",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/sliding-15-puzzle",
+  "zero_trust_verified": true
+}

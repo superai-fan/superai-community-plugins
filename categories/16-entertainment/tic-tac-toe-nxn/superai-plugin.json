@@ -1,0 +1,32 @@
+{
+  "id": "superai-tic-tac-toe-nxn",
+  "slug": "tic-tac-toe-nxn",
+  "name_en": "Generalized N×N K-in-a-Row & Gravity Lab",
+  "name_zh": "广义井字棋与连子棋规则求解工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tic-tac-toe",
+    "m-n-k-game",
+    "misere",
+    "minimax",
+    "board-game",
+    "svg-board",
+    "井字棋",
+    "连子棋",
+    "反井字棋",
+    "博弈求解"
+  ],
+  "summary_en": "Generalized NxN K-in-a-row board validator supporting standard, Misere, and gravity variants, win/fork detection, optimal 3x3 minimax solver, and zero-CDN ASCII/SVG rendering.",
+  "summary_zh": "纯标准库广义 N×N K 连子井字棋引擎，支持标准规则、反井字棋（Misere）与重力模式、胜负与双杀威胁分析、3×3 最优极小极大求解及零 CDN ASCII/SVG 渲染。",
+  "homepage": "https://superai.fan/plugins/tic-tac-toe-nxn",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/tic-tac-toe-nxn",
+  "zero_trust_verified": true
+}

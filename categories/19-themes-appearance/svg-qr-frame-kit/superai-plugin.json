@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-qr-frame-kit",
+  "slug": "svg-qr-frame-kit",
+  "name_en": "Branded Call-to-Action QR Frame SVG Kit",
+  "name_zh": "品牌引导语二维码外框纯 SVG 模板套件",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "qr-frame",
+    "svg-card",
+    "quiet-zone",
+    "brand-badge",
+    "wcag-contrast",
+    "二维码外框",
+    "扫码引导",
+    "静区校验",
+    "纯SVG"
+  ],
+  "summary_en": "Wraps binary QR matrices into clean zero-CDN branded SVG call-to-action cards with scan-me badges, quiet-zone validation (>= 4 modules), and foreground contrast checks.",
+  "summary_zh": "将二值二维码矩阵封装为带品牌引导语（如扫码访问）的零 CDN 纯 SVG 外框卡片，内置 4 模块静区校验、尺寸合法性检查与前景/背景对比度审计。",
+  "homepage": "https://superai.fan/plugins/svg-qr-frame-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-qr-frame-kit",
+  "zero_trust_verified": true
+}

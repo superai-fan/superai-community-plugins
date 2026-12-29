@@ -1,0 +1,30 @@
+{
+  "id": "superai-tailwind-v4-theme",
+  "slug": "tailwind-v4-theme",
+  "name_en": "Design Token to Tailwind CSS Theme Compiler",
+  "name_zh": "设计令牌转 Tailwind 主题编译器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tailwind-v4",
+    "design-tokens",
+    "dtcg",
+    "css-theme",
+    "token-diff",
+    "主题编译",
+    "设计令牌",
+    "样式变量"
+  ],
+  "summary_en": "Compile W3C DTCG JSON design tokens (colors, spacing, radius, shadows, typography) into Tailwind v4 CSS @theme blocks, utility class maps, and structured token diff reports.",
+  "summary_zh": "将 W3C DTCG 格式 JSON 设计令牌（颜色、间距、圆角、阴影、排版）编译为 Tailwind v4 CSS @theme 区块、工具类映射表与令牌版本差异报告。",
+  "homepage": "https://superai.fan/plugins/tailwind-v4-theme",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/tailwind-v4-theme",
+  "zero_trust_verified": true
+}

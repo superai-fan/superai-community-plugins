@@ -1,0 +1,30 @@
+{
+  "id": "superai-theme-css-minify",
+  "slug": "theme-css-minify",
+  "name_en": "Zero-Dep CSS Theme Minifier & Dead-Rule Pruner",
+  "name_zh": "零依赖 CSS 主题压缩与死规则清理器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-minify",
+    "dead-rules",
+    "theme-optimizer",
+    "gzip-savings",
+    "custom-properties",
+    "CSS压缩",
+    "死规则清理",
+    "体积优化"
+  ],
+  "summary_en": "Minify CSS theme stylesheets with zero dependencies by stripping comments and whitespace, merging duplicate selectors, pruning unused :root variables, and reporting raw and gzip byte savings.",
+  "summary_zh": "零依赖压缩 CSS 主题样式表，自动移除注释与冗余空白、合并重复选择器、清理未使用的 :root 变量，并输出原始体积与 gzip 压缩节省报告。",
+  "homepage": "https://superai.fan/plugins/theme-css-minify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-css-minify",
+  "zero_trust_verified": true
+}

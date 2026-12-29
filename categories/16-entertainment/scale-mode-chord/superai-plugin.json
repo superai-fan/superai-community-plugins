@@ -1,0 +1,32 @@
+{
+  "id": "superai-scale-mode-chord",
+  "slug": "scale-mode-chord",
+  "name_en": "Modal Interchange & Chord Substitution Lab",
+  "name_zh": "调式互换与爵士代理和弦编配工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "jazz-harmony",
+    "modal-interchange",
+    "tritone-sub",
+    "reharmonization",
+    "chord-substitution",
+    "music-theory",
+    "调式互换",
+    "代理和弦",
+    "三全音替代",
+    "爵士和声"
+  ],
+  "summary_en": "Pure-Python jazz harmony and reharmonization lab: computes tritone substitutions with guide-tone checks, secondary dominants, borrowed modal-interchange chords, and progression reharmonization suggestions.",
+  "summary_zh": "纯 Python 调式互换与爵士代理和弦编配工坊，支持三全音替代（验证共同导音）、副属和弦生成、借用调式互换和弦及和弦进行重配建议。",
+  "homepage": "https://superai.fan/plugins/scale-mode-chord",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/scale-mode-chord",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-pitch-detect",
+  "slug": "wav-pitch-detect",
+  "name_en": "Pure-Python Autocorrelation Pitch Tracker",
+  "name_zh": "纯 Python 自相关基频检测与音高标定器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "pitch-detection",
+    "autocorrelation",
+    "f0",
+    "tuning",
+    "music-note",
+    "基频检测",
+    "音高标定",
+    "自相关",
+    "音准分析"
+  ],
+  "summary_en": "Pure-Python normalized autocorrelation pitch (F0) tracker for PCM WAV files mapping detected frequencies to nearest musical notes, cents deviations, pitch stability stats, and voiced-frame ratios.",
+  "summary_zh": "纯 Python PCM WAV 归一化自相关基频 (F0) 检测与音高标定器，输出最近乐理音名、音分偏差、音准稳定性统计及有声帧占比。",
+  "homepage": "https://superai.fan/plugins/wav-pitch-detect",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-pitch-detect",
+  "zero_trust_verified": true
+}

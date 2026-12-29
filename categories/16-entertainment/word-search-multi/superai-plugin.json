@@ -1,0 +1,32 @@
+{
+  "id": "superai-word-search-multi",
+  "slug": "word-search-multi",
+  "name_en": "Bilingual & Diagonal Word-Search Forge",
+  "name_zh": "多方向寻词网格与教学字谜工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "word-search",
+    "puzzle-generator",
+    "bilingual",
+    "cjk",
+    "education",
+    "svg-puzzle",
+    "寻词游戏",
+    "字谜网格",
+    "双语教学",
+    "益智谜题"
+  ],
+  "summary_en": "Seeded 8-direction English and CJK word-search grid generator with answer-key coordinates, overlap density metrics, grid solver verifier, and zero-CDN HTML/SVG export.",
+  "summary_zh": "纯标准库可复现 8 方向中英文寻词网格生成器，输出答案坐标、交叉重叠密度统计、网格寻词求解器及零 CDN 可打印 HTML/SVG 字谜。",
+  "homepage": "https://superai.fan/plugins/word-search-multi",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/word-search-multi",
+  "zero_trust_verified": true
+}

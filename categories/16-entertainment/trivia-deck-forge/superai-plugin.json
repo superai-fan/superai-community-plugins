@@ -1,0 +1,32 @@
+{
+  "id": "superai-trivia-deck-forge",
+  "slug": "trivia-deck-forge",
+  "name_en": "Spaced-Repetition Flashcard & Trivia Deck Lab",
+  "name_zh": "间隔重复知识卡片与题库工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "flashcards",
+    "trivia",
+    "spaced-repetition",
+    "sm2",
+    "leitner",
+    "quiz-sheet",
+    "知识卡片",
+    "题库校验",
+    "间隔重复",
+    "测验排版"
+  ],
+  "summary_en": "Pure-Python flashcard and trivia deck lab: validates MCQ/cloze/QA cards for duplicate stems and distractor bias, computes SM-2 and Leitner spaced-repetition schedules, and exports zero-CDN printable HTML quiz sheets.",
+  "summary_zh": "纯 Python 间隔重复知识卡片与题库工坊，支持单选/填空/问答卡片查重与干扰项平衡检查、SM-2 与 Leitner 复习排期计算，以及零 CDN 可打印测验卷 HTML 导出。",
+  "homepage": "https://superai.fan/plugins/trivia-deck-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/trivia-deck-forge",
+  "zero_trust_verified": true
+}

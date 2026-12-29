@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-tone-sweep",
+  "slug": "wav-tone-sweep",
+  "name_en": "Pure-Python Chirp, Sine & Test-Tone WAV",
+  "name_zh": "纯 Python 扫频与音频测试信号 WAV 合成器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "chirp",
+    "sine-sweep",
+    "test-tone",
+    "dtmf",
+    "calibration",
+    "扫频信号",
+    "测试音频",
+    "声道校准",
+    "谐波失真"
+  ],
+  "summary_en": "Pure-Python PCM WAV test-signal synthesizer producing linear and logarithmic frequency sweeps, DTMF dual-tone sequences, stereo L/R channel ID checks, and single-tone THD sanity metrics.",
+  "summary_zh": "纯 Python PCM WAV 音频测试信号合成器，支持线性/对数扫频、DTMF 双音多频序列、立体声左右声道识别信号与单音谐波失真 (THD) 检测。",
+  "homepage": "https://superai.fan/plugins/wav-tone-sweep",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-tone-sweep",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-theme-alias-lint",
+  "slug": "theme-alias-lint",
+  "name_en": "Semantic-to-Primitive Token Layer Auditor",
+  "name_zh": "语义令牌到基础色板分层引用审计器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "alias-lint",
+    "semantic-tokens",
+    "primitive-tokens",
+    "architecture-qa",
+    "语义令牌",
+    "分层审计",
+    "引用环检测",
+    "令牌架构"
+  ],
+  "summary_en": "Verifies three-tier design token architectures (primitive, semantic, component) by flagging direct primitive leaks, hardcoded literals, inverted references, broken aliases, and cycles.",
+  "summary_zh": "审计三层设计令牌架构（基础层 primitive → 语义层 semantic → 组件层 component），识别跨层直引、硬编码字面量、逆向引用、断链别名与循环引用问题。",
+  "homepage": "https://superai.fan/plugins/theme-alias-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-alias-lint",
+  "zero_trust_verified": true
+}

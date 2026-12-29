@@ -1,0 +1,30 @@
+{
+  "id": "superai-remote-sync-plan",
+  "slug": "remote-sync-plan",
+  "name_en": "Remote Sync Plan",
+  "name_zh": "带宽感知远程增量同步规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sync",
+    "delta",
+    "bandwidth",
+    "sha256",
+    "rollback",
+    "resume",
+    "增量同步",
+    "回滚清单"
+  ],
+  "summary_en": "Bandwidth-aware directory delta sync planner with SHA-256 manifest diffing, include/exclude globs, resume chunk estimator, dry-run execution plan, and rollback manifest.",
+  "summary_zh": "带宽感知目录增量同步规划器，支持 SHA-256 清单比对、包含/排除通配规则、断点续传分片估算、Dry-Run 同步计划与回滚清单生成。",
+  "homepage": "https://superai.fan/plugins/remote-sync-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-sync-plan",
+  "zero_trust_verified": true
+}

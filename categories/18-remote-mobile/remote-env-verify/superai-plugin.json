@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-env-verify",
+  "slug": "remote-env-verify",
+  "name_en": "Deployment Config Parity & Secret-Key Spec",
+  "name_zh": "多环境部署配置对齐与必需键校验器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "config-parity",
+    "deployment-qa",
+    "env-schema",
+    "prod-guard",
+    "secret-masking",
+    "multi-env",
+    "配置对齐",
+    "部署校验",
+    "生产守卫",
+    "键值规范"
+  ],
+  "summary_en": "Verify dev, staging, and prod deployment configuration manifests against required schemas, flagging missing keys, type mismatches, placeholders, and unsafe prod debug flags.",
+  "summary_zh": "对照必需字段规范校验 dev、staging 与 prod 多环境部署配置，识别缺键、类型不符、占位符残留及生产调试开关风险并自动脱敏敏感值。",
+  "homepage": "https://superai.fan/plugins/remote-env-verify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-env-verify",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-sync-backoff-lab",
+  "slug": "sync-backoff-lab",
+  "name_en": "Mobile Background-Sync Battery & Backoff",
+  "name_zh": "移动端后台同步电量与退避窗口模拟器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "background-sync",
+    "battery",
+    "exponential-backoff",
+    "jitter",
+    "radio-tail",
+    "coalescing",
+    "后台同步",
+    "电量估算",
+    "退避策略",
+    "抖动模拟"
+  ],
+  "summary_en": "Simulates mobile background sync wake-ups, batch coalescing, cellular radio-tail energy drain, and exponential backoff jitter strategies under intermittent connectivity.",
+  "summary_zh": "模拟移动端弱网环境下的后台同步唤醒、批量合并、蜂窝射频尾能耗及指数退避抖动策略，量化每日电量占用与重试惊群分散度。",
+  "homepage": "https://superai.fan/plugins/sync-backoff-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/sync-backoff-lab",
+  "zero_trust_verified": true
+}

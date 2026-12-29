@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-pitch-shift",
+  "slug": "wav-pitch-shift",
+  "name_en": "Pure-Python WAV Resample & Speed Lab",
+  "name_zh": "纯 Python WAV 变速重采样与音高实验室",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav-resample",
+    "speed-change",
+    "semitone-shift",
+    "cubic-interp",
+    "sample-rate",
+    "重采样",
+    "变速变调",
+    "半音移调",
+    "采样率转换",
+    "纯Python音频"
+  ],
+  "summary_en": "Pure-Python PCM WAV resampler supporting linear and Catmull-Rom cubic interpolation for sample-rate conversion (48k/44.1k/22.05k/16k/8k), varispeed playback scaling, semitone pitch shifting, and peak-safe checks.",
+  "summary_zh": "纯 Python 标准库 WAV 重采样与变速实验室，支持线性与三次 Catmull-Rom 插值进行采样率转换（48k/44.1k/16k 等）、无级变速、半音移调与峰值防削波保护。",
+  "homepage": "https://superai.fan/plugins/wav-pitch-shift",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-pitch-shift",
+  "zero_trust_verified": true
+}

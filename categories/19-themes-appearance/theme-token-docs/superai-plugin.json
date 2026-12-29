@@ -1,0 +1,31 @@
+{
+  "id": "superai-theme-token-docs",
+  "slug": "theme-token-docs",
+  "name_en": "Design Token JSON to Bilingual Spec Docs",
+  "name_zh": "设计令牌 JSON 转双语视觉文档生成器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "dtcg",
+    "visual-docs",
+    "html-preview",
+    "markdown-docs",
+    "设计令牌",
+    "双语文档",
+    "色板预览",
+    "规范生成"
+  ],
+  "summary_en": "Compiles W3C DTCG design-token JSON trees into categorized bilingual Markdown specs and zero-CDN HTML visual documentation featuring live color, spacing, radius, and shadow previews.",
+  "summary_zh": "将 W3C DTCG 设计令牌 JSON 树编译为分类清晰的双语 Markdown 规范与零 CDN HTML 视觉文档，内置色块、间距条、圆角与阴影实时预览及文档完整度审计。",
+  "homepage": "https://superai.fan/plugins/theme-token-docs",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-token-docs",
+  "zero_trust_verified": true
+}

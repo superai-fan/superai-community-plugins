@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-rms-timeline",
+  "slug": "wav-rms-timeline",
+  "name_en": "Pure-Python WAV Loudness Envelope & CSV",
+  "name_zh": "纯 Python WAV 分段响度包络与 CSV 导出",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "rms",
+    "loudness",
+    "envelope",
+    "csv-export",
+    "svg-waveform",
+    "响度包络",
+    "削波检测",
+    "掉音告警",
+    "波形图"
+  ],
+  "summary_en": "Pure-Python windowed RMS and peak dBFS loudness envelope analyzer for PCM WAV files, exporting CSV timelines, flagging clipping bursts or quiet dropouts, and rendering zero-CDN SVG waveform bars.",
+  "summary_zh": "纯 Python PCM WAV 分段响度包络分析器，计算分窗 RMS/峰值 dBFS、识别削波 burst 与低电平掉音，支持 CSV 导出与零依赖 SVG 波形条渲染。",
+  "homepage": "https://superai.fan/plugins/wav-rms-timeline",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-rms-timeline",
+  "zero_trust_verified": true
+}

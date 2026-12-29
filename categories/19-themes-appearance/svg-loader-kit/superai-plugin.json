@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-loader-kit",
+  "slug": "svg-loader-kit",
+  "name_en": "Zero-JS CSS/SVG Spinner & Pulse Kit",
+  "name_zh": "零脚本纯 SVG 加载动画与减动效套件",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-loader",
+    "spinner",
+    "reduced-motion",
+    "css-animation",
+    "progress-ring",
+    "加载动画",
+    "零脚本",
+    "减动效",
+    "进度环"
+  ],
+  "summary_en": "Emits zero-JS inline SVG spinners, bouncing dots, progress rings, bars, and pulse loaders with accessible status labels and CSS rules honoring prefers-reduced-motion: reduce.",
+  "summary_zh": "生成零 JavaScript 的内联 SVG 旋转器、跳动圆点、进度环、律动条与脉冲加载动画组件，内置无障碍状态标签并严格遵循 prefers-reduced-motion 减动效偏好。",
+  "homepage": "https://superai.fan/plugins/svg-loader-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-loader-kit",
+  "zero_trust_verified": true
+}

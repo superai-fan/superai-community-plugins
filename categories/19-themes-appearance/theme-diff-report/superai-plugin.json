@@ -1,0 +1,30 @@
+{
+  "id": "superai-theme-diff-report",
+  "slug": "theme-diff-report",
+  "name_en": "Before/After Theme Visual Token Diff HTML",
+  "name_zh": "主题改版前后视觉令牌对比报告生成器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "theme-diff",
+    "visual-diff",
+    "delta-e",
+    "wcag-regression",
+    "html-report",
+    "主题对比",
+    "令牌差异",
+    "色差报告"
+  ],
+  "summary_en": "Diff before and after theme color token maps computing CIE Lab Delta-E, lightness and hue shifts, WCAG contrast regressions or improvements, and zero-CDN side-by-side HTML swatch reports.",
+  "summary_zh": "对比主题改版前后的颜色令牌映射，计算 CIE Lab Delta-E 色差、明度与色相偏移以及 WCAG 对比度改善或退化，并生成零外链并排 HTML 色卡差异报告。",
+  "homepage": "https://superai.fan/plugins/theme-diff-report",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-diff-report",
+  "zero_trust_verified": true
+}

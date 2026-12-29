@@ -1,0 +1,32 @@
+{
+  "id": "superai-sudoku-killer-lab",
+  "slug": "sudoku-killer-lab",
+  "name_en": "Killer Sudoku Cage & Partition Solver",
+  "name_zh": "杀手数独笼子约束与拆分求解工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "killer-sudoku",
+    "sudoku",
+    "cage-partitions",
+    "constraint-solver",
+    "logic-puzzle",
+    "svg-board",
+    "杀手数独",
+    "笼子拆分",
+    "数独求解",
+    "逻辑谜题"
+  ],
+  "summary_en": "Killer Sudoku cage-sum partition calculator, rule-45 board validator, backtracking solver for 4x4/6x6/9x9 caged grids, and standalone zero-CDN SVG puzzle renderer.",
+  "summary_zh": "纯标准库杀手数独（Killer Sudoku）工具集，支持笼子和值唯一数字拆分表、45 法则与笼子合法性校验、4/6/9 阶回溯求解及零 CDN SVG 渲染。",
+  "homepage": "https://superai.fan/plugins/sudoku-killer-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/sudoku-killer-lab",
+  "zero_trust_verified": true
+}

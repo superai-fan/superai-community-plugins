@@ -1,0 +1,30 @@
+{
+  "id": "superai-quiz-trivia-host",
+  "slug": "quiz-trivia-host",
+  "name_en": "Quiz & Trivia Host",
+  "name_zh": "双语趣味问答主持",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quiz",
+    "trivia",
+    "streak-scoring",
+    "bilingual-game",
+    "趣味问答",
+    "知识竞赛",
+    "连对计分",
+    "提示阶梯"
+  ],
+  "summary_en": "Interactive bilingual trivia and quiz host with category and difficulty filtering, seeded shuffling, progressive hints, streak scoring, and post-game summary reports.",
+  "summary_zh": "互动式中英双语趣味问答主持人，支持分类与难度筛选、固定种子洗牌、阶梯提示、连对计分与赛后复盘报告。",
+  "homepage": "https://superai.fan/plugins/quiz-trivia-host",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/quiz-trivia-host",
+  "zero_trust_verified": true
+}

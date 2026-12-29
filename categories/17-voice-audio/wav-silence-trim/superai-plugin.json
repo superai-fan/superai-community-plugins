@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-silence-trim",
+  "slug": "wav-silence-trim",
+  "name_en": "WAV Silence Trim",
+  "name_zh": "WAV 静音裁剪与响度分析",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "audio",
+    "silence",
+    "trim",
+    "dbfs",
+    "loudness",
+    "normalize",
+    "fade",
+    "静音裁剪",
+    "响度分析"
+  ],
+  "summary_en": "Pure-Python PCM WAV loudness analyzer and processor featuring RMS dBFS metering, silence detection, trim planning/execution, peak normalization, and fade-in/out.",
+  "summary_zh": "纯 Python 标准库 PCM WAV 分析与处理工具，支持 RMS dBFS 响度测量、静音段检测、裁剪规划与执行、峰值归一化及淡入淡出处理。",
+  "homepage": "https://superai.fan/plugins/wav-silence-trim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-silence-trim",
+  "zero_trust_verified": true
+}

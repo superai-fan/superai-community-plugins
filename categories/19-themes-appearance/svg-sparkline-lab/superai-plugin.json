@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-sparkline-lab",
+  "slug": "svg-sparkline-lab",
+  "name_en": "Inline Micro-Chart & Sparkline SVG Lab",
+  "name_zh": "内联迷你趋势图与面积线纯 SVG 工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sparkline",
+    "inline-svg",
+    "micro-chart",
+    "data-viz",
+    "accessibility",
+    "迷你趋势图",
+    "面积线图",
+    "内联SVG"
+  ],
+  "summary_en": "Render ultra-compact accessible inline SVG sparklines (line, area, bar, winloss, reference-band) with min/max/last highlight dots, ARIA summaries, trend statistics, and ASCII previews.",
+  "summary_zh": "生成超轻量无障碍内联 SVG 迷你趋势图（折线、面积线、柱状、胜负条与目标参考带），自动标注极值与末值圆点、ARIA 描述、趋势统计与 ASCII 预览。",
+  "homepage": "https://superai.fan/plugins/svg-sparkline-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-sparkline-lab",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-story-beat-sheet",
+  "slug": "story-beat-sheet",
+  "name_en": "Screenplay & Novel Beat-Sheet Pacing Lab",
+  "name_zh": "剧本与小说节拍表节奏结构工坊",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "screenplay",
+    "beat-sheet",
+    "story-structure",
+    "save-the-cat",
+    "pacing",
+    "tension-arc",
+    "剧本结构",
+    "节拍表",
+    "叙事节奏",
+    "张力曲线"
+  ],
+  "summary_en": "Pure-Python screenplay and novel beat-sheet lab: maps scenes onto Save-the-Cat (15 beats), Three-Act, or Hero's Journey templates, audits act proportions and pacing gaps, analyzes tension curves, and renders zero-CDN HTML/SVG boards.",
+  "summary_zh": "纯 Python 剧本与小说节拍表节奏结构工坊，支持救猫咪 15 节拍、三幕剧与英雄之旅映射、幕比例偏差与中段塌陷检测、张力曲线分析及零 CDN HTML/SVG 看板导出。",
+  "homepage": "https://superai.fan/plugins/story-beat-sheet",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/story-beat-sheet",
+  "zero_trust_verified": true
+}

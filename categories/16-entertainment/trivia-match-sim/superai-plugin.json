@@ -1,0 +1,32 @@
+{
+  "id": "superai-trivia-match-sim",
+  "slug": "trivia-match-sim",
+  "name_en": "Bracket & Quiz Difficulty Curve Modeler",
+  "name_zh": "答题闯关难度曲线与通关率模拟器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "trivia",
+    "quiz-balance",
+    "difficulty-curve",
+    "monte-carlo",
+    "game-balance",
+    "survival-rate",
+    "答题闯关",
+    "难度曲线",
+    "通关率模拟",
+    "游戏数值策划"
+  ],
+  "summary_en": "Models multi-round trivia survival curves, runs seeded Monte Carlo tournaments with streaks and lifelines, tunes difficulty curves to target win rates, and compares lifeline impact.",
+  "summary_zh": "建模多轮答题闯关的逐轮存活概率曲线，支持含连击加分与复活/排除卡的确定性蒙特卡洛模拟，反推目标通关率难度曲线并量化道具收益。",
+  "homepage": "https://superai.fan/plugins/trivia-match-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/trivia-match-sim",
+  "zero_trust_verified": true
+}

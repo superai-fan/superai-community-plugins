@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-heartbeat",
+  "slug": "remote-heartbeat",
+  "name_en": "Distributed Worker Lease & Liveness Sim",
+  "name_zh": "分布式节点心跳租约与假死检测模拟器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "heartbeat",
+    "phi-accrual",
+    "failure-detector",
+    "worker-lease",
+    "liveness",
+    "jitter",
+    "心跳检测",
+    "假死判定",
+    "租约调优",
+    "节点活性"
+  ],
+  "summary_en": "Simulates fixed-timeout and phi-accrual failure detectors over jittery worker heartbeat traces, measuring false-positive failovers versus detection lag and recommending lease settings.",
+  "summary_zh": "在抖动网络心跳轨迹上仿真固定超时与 Phi-Accrual 故障检测器，权衡误判切换率与检测延迟并推荐合理租约参数。",
+  "homepage": "https://superai.fan/plugins/remote-heartbeat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-heartbeat",
+  "zero_trust_verified": true
+}

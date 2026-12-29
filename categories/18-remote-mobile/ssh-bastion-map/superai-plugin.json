@@ -1,0 +1,32 @@
+{
+  "id": "superai-ssh-bastion-map",
+  "slug": "ssh-bastion-map",
+  "name_en": "Multi-Hop Jump Host & Bastion Graph Planner",
+  "name_zh": "多跳堡垒机拓扑与可达性规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bastion",
+    "jump-host",
+    "proxy-jump",
+    "reachability-dag",
+    "cycle-detector",
+    "mermaid-topology",
+    "堡垒机拓扑",
+    "多跳可达性",
+    "单点故障",
+    "跳板规划"
+  ],
+  "summary_en": "Validate declarative multi-hop bastion and jump-host reachability DAGs, detect circular hops, unreachable nodes, and SPOFs, and emit ProxyJump configs plus Mermaid graphs.",
+  "summary_zh": "校验声明式多跳堡垒机可达性有向图，检测环路跳转、不可达节点、单点故障与非堡垒机暴露端口，并生成 ProxyJump 配置与 Mermaid 拓扑图。",
+  "homepage": "https://superai.fan/plugins/ssh-bastion-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/ssh-bastion-map",
+  "zero_trust_verified": true
+}

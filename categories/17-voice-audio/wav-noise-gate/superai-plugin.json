@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-noise-gate",
+  "slug": "wav-noise-gate",
+  "name_en": "Pure-Python WAV Noise Gate & Compressor",
+  "name_zh": "纯 Python WAV 噪声门与动态压缩器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "noise-gate",
+    "audio-compressor",
+    "dynamic-range",
+    "voice-cleanup",
+    "wav-dsp",
+    "噪声门",
+    "动态压缩",
+    "人声降噪",
+    "增益衰减",
+    "音频动态处理"
+  ],
+  "summary_en": "Pure-Python WAV envelope-follower noise gate (threshold/attack/hold/release/floor) and soft-knee dynamic range compressor with makeup gain, gain-reduction telemetry, and voice cleanup chain.",
+  "summary_zh": "纯 Python 标准库 WAV 噪声门与软拐点动态压缩器，支持阈值/启动/保持/释放/底噪衰减控制、增益压缩统计以及一体化人声动态处理链。",
+  "homepage": "https://superai.fan/plugins/wav-noise-gate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-noise-gate",
+  "zero_trust_verified": true
+}

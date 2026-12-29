@@ -1,0 +1,31 @@
+{
+  "id": "superai-theme-token-graph",
+  "slug": "theme-token-graph",
+  "name_en": "Design Token Impact & Usage Graph Lab",
+  "name_zh": "设计令牌引用影响面与死令牌分析器",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-tokens",
+    "dependency-graph",
+    "blast-radius",
+    "dead-tokens",
+    "impact-analysis",
+    "影响面分析",
+    "死令牌检测",
+    "依赖图",
+    "引用链路"
+  ],
+  "summary_en": "Analyzes design-token alias graphs to compute edit blast radius, dead unreferenced tokens, longest reference chains, cycles, and Mermaid flowchart visualizations.",
+  "summary_zh": "分析设计令牌别名引用图，计算修改任一基础令牌的直接与传递影响面（爆炸半径）、识别死令牌、最长引用链与循环引用，并导出 Mermaid 流向图。",
+  "homepage": "https://superai.fan/plugins/theme-token-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/theme-token-graph",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-webhook-qa",
+  "slug": "remote-webhook-qa",
+  "name_en": "Webhook Endpoint Hygiene & Timeout Matrix",
+  "name_zh": "Webhook 端点超时幂等与安全规范审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "timeout",
+    "idempotency",
+    "https",
+    "retry-budget",
+    "audit",
+    "端点审计",
+    "超时矩阵",
+    "幂等校验",
+    "签名验证"
+  ],
+  "summary_en": "Audits declarative webhook endpoint configurations for HTTPS enforcement, TLS floor, signature verification, idempotency headers, timeout caps, and worst-case retry delivery matrices.",
+  "summary_zh": "审计声明式 Webhook 端点的 HTTPS 强制、TLS 版本门槛、签名验签、幂等请求头与超时上限，计算最坏重试耗时矩阵并校验事件订阅覆盖。",
+  "homepage": "https://superai.fan/plugins/remote-webhook-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-webhook-qa",
+  "zero_trust_verified": true
+}

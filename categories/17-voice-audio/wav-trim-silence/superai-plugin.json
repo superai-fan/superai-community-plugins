@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-trim-silence",
+  "slug": "wav-trim-silence",
+  "name_en": "Pure-Python WAV Auto-Split by Silence",
+  "name_zh": "纯 Python WAV 静音切段与片段清单器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "silence-detection",
+    "audio-split",
+    "vad",
+    "segment-manifest",
+    "podcast",
+    "静音切段",
+    "语音分割",
+    "片段清单",
+    "音频预处理"
+  ],
+  "summary_en": "Pure-Python RMS silence detector for PCM WAV files producing non-destructive speech segment manifests, silence interval maps, configurable padding margins, optional WAV clip export, and duration stats.",
+  "summary_zh": "纯 Python PCM WAV 静音检测与切段工具，基于 RMS 能量输出非破坏性片段清单、静音区间表、安全边距裁剪统计，并支持按清单导出切片 WAV。",
+  "homepage": "https://superai.fan/plugins/wav-trim-silence",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-trim-silence",
+  "zero_trust_verified": true
+}

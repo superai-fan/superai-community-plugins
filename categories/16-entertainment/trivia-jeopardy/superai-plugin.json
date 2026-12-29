@@ -1,0 +1,32 @@
+{
+  "id": "superai-trivia-jeopardy",
+  "slug": "trivia-jeopardy",
+  "name_en": "Category-Grid Trivia Board & Score Engine",
+  "name_zh": "分值题板问答竞赛主持与计分引擎",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "trivia",
+    "quiz-show",
+    "jeopardy",
+    "scoreboard",
+    "wagering",
+    "party-game",
+    "问答竞赛",
+    "分值题板",
+    "计分引擎",
+    "团建互动"
+  ],
+  "summary_en": "Pure-Python quiz-show board and scoring engine: validates multi-category value grids, renders ASCII/zero-CDN HTML boards, tallies team score ledgers with Daily Double rules, and computes strategic wager bounds.",
+  "summary_zh": "纯 Python 分值题板问答竞赛主持与计分引擎，支持多分类分值题板校验、ASCII 与零 CDN HTML 题板渲染、多队积分账本与翻倍题结算以及策略下注金额计算。",
+  "homepage": "https://superai.fan/plugins/trivia-jeopardy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/trivia-jeopardy",
+  "zero_trust_verified": true
+}

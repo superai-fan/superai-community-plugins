@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-config-qa",
+  "slug": "remote-config-qa",
+  "name_en": "Feature-Flag & Remote-Config Rollout QA",
+  "name_zh": "远程配置与特性开关依赖及过期审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "feature-flags",
+    "remote-config",
+    "rollout",
+    "kill-switch",
+    "dependency-cycle",
+    "audit",
+    "特性开关",
+    "远程配置",
+    "灰度发布",
+    "依赖检测"
+  ],
+  "summary_en": "Audits declarative feature-flag registries for stale 100%-rolled-out flags, expired flags, cyclic dependencies, dead segments, and missing kill-switches with deterministic rollout evaluation.",
+  "summary_zh": "审计声明式远程配置与特性开关注册表中的过期与全量陈旧开关、循环依赖、失效人群分群及熔断开关缺失，支持确定性分桶求值。",
+  "homepage": "https://superai.fan/plugins/remote-config-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-config-qa",
+  "zero_trust_verified": true
+}

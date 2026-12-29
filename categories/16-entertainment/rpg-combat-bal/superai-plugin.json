@@ -1,0 +1,32 @@
+{
+  "id": "superai-rpg-combat-bal",
+  "slug": "rpg-combat-bal",
+  "name_en": "Turn-Based Encounter DPS & TTK Balancer",
+  "name_zh": "回合制战斗数值平衡与期望回合模拟器",
+  "version": "1.0.0",
+  "category": "entertainment",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rpg-balance",
+    "combat-sim",
+    "dpr",
+    "ttk",
+    "monte-carlo",
+    "game-design",
+    "回合制战斗",
+    "数值平衡",
+    "期望伤害",
+    "击杀回合"
+  ],
+  "summary_en": "Calculates RPG unit DPR and TTK with armor mitigation and crits, runs seeded Monte Carlo party-vs-enemy encounters, and tunes boss HP to hit target win rates or fight length.",
+  "summary_zh": "计算含护甲减伤与暴击曲线的回合制期望伤害（DPR）与击杀回合（TTK），执行确定性蒙特卡洛组队战斗模拟，并反推目标胜率/回合数的 Boss 血量。",
+  "homepage": "https://superai.fan/plugins/rpg-combat-bal",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/16-entertainment/rpg-combat-bal",
+  "zero_trust_verified": true
+}

@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/16-entertainment/`).
 
-- **Official Category ID**: `entertainment`
-- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `entertainment`
+- **Live Plugins / 收录插件数**: `75` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (50)
+## Included Plugins / 本分类插件清单 (75)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`anagram-word-lab`](./anagram-word-lab/) | 双语回文变位词与文字谜题工坊 / Bilingual Wordplay, Palindrome & Rhymes | `cloud_mcp` | `MIT` | 双语（中英文）回文校验与单字修正建议器、变位词与字母池重组求解器、全字母句/禁字母句/无重复字母句核验器及可复现文字谜题生成器。 |
 | [`ascii-cinema-craft`](./ascii-cinema-craft/) | ASCII 动画与终端分镜工坊 / ASCII Animation & Storyboard Craft | `cloud_mcp` | `MIT` | 纯 Python ASCII 动画与终端分镜工坊，支持关键帧时间轴编排、擦除/淡入淡出/滚动/打字机/溶解转场生成、画布尺寸与安全字符检 |
@@ -60,3 +60,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`poetry-rhyme-map`](./poetry-rhyme-map/) | 诗歌韵脚模式与节拍结构分析工坊 / End-Rhyme Scheme & Stanza Pattern Analyzer | `cloud_mcp` | `MIT` | 基于音尾启发式规则自动识别 ABAB、AABB、ABBA、打油诗与十四行诗等诗歌韵脚模式，统计每行音节与节拍对称性，并检测近似韵与行内韵 |
 | [`puzzle-sudoku-lab`](./puzzle-sudoku-lab/) | 数独出题求解与分级提示工坊 / Sudoku Generator, Solver & Hint Lab | `cloud_mcp` | `MIT` | 纯 Python 9x9 数独出题求解与分级提示工坊，支持约束传播与回溯求解、唯一解校验、基于人工技巧的难度分级、可复现随机出题及分步推 |
 | [`quest-graph-lint`](./quest-graph-lint/) | RPG 任务链依赖与多结局可达性审计器 / RPG Quest Dependency & Branching Linter | `cloud_mcp` | `MIT` | 审计 RPG 游戏任务依赖有向无环图（DAG），检测循环前置、缺失引用、不可达结局、道具软锁与奖励节奏失衡，并导出 Mermaid 任务 |
+| [`quiz-irt-scorer`](./quiz-irt-scorer/) | 题库难度区分度与试卷信度分析器 / Item Difficulty, Discrimination & Quiz QA | `cloud_mcp` | `MIT` | 纯 Python 题库难度区分度与试卷信度分析器，支持经典测量理论难度系数（p 值）、高低分组区分度（D 值）、点双列相关、克朗巴哈 α |
+| [`quiz-trivia-host`](./quiz-trivia-host/) | 双语趣味问答主持 / Quiz & Trivia Host | `cloud_mcp` | `MIT` | 互动式中英双语趣味问答主持人，支持分类与难度筛选、固定种子洗牌、阶梯提示、连对计分与赛后复盘报告。 |
+| [`rhythm-beat-grid`](./rhythm-beat-grid/) | 欧几里得节奏与鼓点网格工坊 / Euclidean Rhythm & Drum Pattern Studio | `cloud_mcp` | `MIT` | 纯 Python 欧几里得节奏与鼓点网格工坊，支持 Bjorklund E(k,n,rotation) 节奏生成、多轨复合节奏步进网格、 |
+| [`rpg-combat-bal`](./rpg-combat-bal/) | 回合制战斗数值平衡与期望回合模拟器 / Turn-Based Encounter DPS & TTK Balancer | `cloud_mcp` | `MIT` | 计算含护甲减伤与暴击曲线的回合制期望伤害（DPR）与击杀回合（TTK），执行确定性蒙特卡洛组队战斗模拟，并反推目标胜率/回合数的 Bos |
+| [`rpg-loot-balancer`](./rpg-loot-balancer/) | 游戏掉落表保底概率与数值平衡器 / RPG Drop-Table, Pity & Economy Balancer | `cloud_mcp` | `MIT` | 纯 Python 游戏掉落表与保底数值平衡器，支持加权掉落表校验与期望值计算、软/硬保底精确概率分布与分位数求解、可复现蒙特卡洛模拟以及 |
+| [`rpg-map-weather`](./rpg-map-weather/) | 跑团战役历法与动态天气事件模拟器 / Tabletop Campaign Calendar & Weather Sim | `cloud_mcp` | `MIT` | 纯 Python 跑团战役历法与动态天气事件模拟器，支持多地形四季马尔可夫链天气推演、双月月相与日食计算、行军干粮水源补给规划以及随机奇 |
+| [`scale-mode-chord`](./scale-mode-chord/) | 调式互换与爵士代理和弦编配工坊 / Modal Interchange & Chord Substitution Lab | `cloud_mcp` | `MIT` | 纯 Python 调式互换与爵士代理和弦编配工坊，支持三全音替代（验证共同导音）、副属和弦生成、借用调式互换和弦及和弦进行重配建议。 |
+| [`sliding-15-puzzle`](./sliding-15-puzzle/) | 数字华容道可解性判定与最优解工坊 / N-Puzzle Solvability & Manhattan A* Solver | `cloud_mcp` | `MIT` | 纯 Python 数字华容道（3x3/4x4）可解性判定与最优解工坊，支持逆序数奇偶可解性检测、可复现洗牌出题、曼哈顿距离+线性冲突 A |
+| [`sokoban-level-lab`](./sokoban-level-lab/) | 推箱子关卡校验与最短步数求解工坊 / Sokoban Puzzle Validator & BFS/A* Solver | `cloud_mcp` | `MIT` | 纯 Python 推箱子关卡校验与最短步数求解工坊，支持箱点数量平衡校验、死角死锁检测、带启发剪枝的 A* 自动求解、走法回放核验及零  |
+| [`story-beat-sheet`](./story-beat-sheet/) | 剧本与小说节拍表节奏结构工坊 / Screenplay & Novel Beat-Sheet Pacing Lab | `cloud_mcp` | `MIT` | 纯 Python 剧本与小说节拍表节奏结构工坊，支持救猫咪 15 节拍、三幕剧与英雄之旅映射、幕比例偏差与中段塌陷检测、张力曲线分析及零 |
+| [`story-char-graph`](./story-char-graph/) | 小说人物关系图谱与出场矩阵工坊 / Novel Character Relationship & Scene Matrix | `cloud_mcp` | `MIT` | 纯 Python 小说人物关系图谱与出场矩阵工坊，支持章节/场景同框矩阵构建、度中心性与核心人物排行、孤立角色检测、POV 戏份均衡度（ |
+| [`story-name-forge`](./story-name-forge/) | 确定性音韵学角色与地名命名工坊 / Seeded Phonotactic Fantasy Name Forge | `cloud_mcp` | `MIT` | 纯标准库确定性音韵学奇幻命名工坊，内置六大文化音系模板，支持可读发音评分、编辑距离撞名检测及一键生成角色/地名/派系/神器联动名册。 |
+| [`story-plot-twist`](./story-plot-twist/) | 剧情反转设计与伏笔回收审计工坊 / Plot-Twist & Foreshadowing Audit Forge | `cloud_mcp` | `MIT` | 纯标准库确定性剧情反转蓝图生成器（八大经典反转母题 × 多题材），支持伏笔—回收链完备度审计及零 CDN 编剧室反转设定卡导出。 |
+| [`story-world-forge`](./story-world-forge/) | 互动世界观与剧情设定工坊 / Interactive Worldbuilding & Lore Forge | `cloud_mcp` | `MIT` | 纯 Python 互动世界观与剧情设定工坊，支持阵营/角色/时间线一致性校验、分支剧情可达性与死锁检测、时间线检索，以及无外链零 CDN |
+| [`sudoku-killer-lab`](./sudoku-killer-lab/) | 杀手数独笼子约束与拆分求解工坊 / Killer Sudoku Cage & Partition Solver | `cloud_mcp` | `MIT` | 纯标准库杀手数独（Killer Sudoku）工具集，支持笼子和值唯一数字拆分表、45 法则与笼子合法性校验、4/6/9 阶回溯求解及零 |
+| [`tarot-story-oracle`](./tarot-story-oracle/) | 创意写作灵感牌阵与故事签引擎 / Narrative Prompt & Spread Story Oracle | `cloud_mcp` | `MIT` | 纯 Python 创意写作灵感牌阵与故事签引擎，支持可复现的三张/五张/英雄之旅/冲突网叙事牌阵抽取、题材母题与反转组合、以及人物弧光与 |
+| [`text-adventure-eng`](./text-adventure-eng/) | 互动文字冒险引擎 / Text Adventure Engine | `cloud_mcp` | `MIT` | 确定性互动小说与分支剧情引擎，支持房间图拓扑、背包道具、条件旗标、JSON 存档读档快照与剧情连通性校验。 |
+| [`tic-tac-toe-nxn`](./tic-tac-toe-nxn/) | 广义井字棋与连子棋规则求解工坊 / Generalized N×N K-in-a-Row & Gravity Lab | `cloud_mcp` | `MIT` | 纯标准库广义 N×N K 连子井字棋引擎，支持标准规则、反井字棋（Misere）与重力模式、胜负与双杀威胁分析、3×3 最优极小极大求解 |
+| [`trivia-deck-forge`](./trivia-deck-forge/) | 间隔重复知识卡片与题库工坊 / Spaced-Repetition Flashcard & Trivia Deck Lab | `cloud_mcp` | `MIT` | 纯 Python 间隔重复知识卡片与题库工坊，支持单选/填空/问答卡片查重与干扰项平衡检查、SM-2 与 Leitner 复习排期计算， |
+| [`trivia-jeopardy`](./trivia-jeopardy/) | 分值题板问答竞赛主持与计分引擎 / Category-Grid Trivia Board & Score Engine | `cloud_mcp` | `MIT` | 纯 Python 分值题板问答竞赛主持与计分引擎，支持多分类分值题板校验、ASCII 与零 CDN HTML 题板渲染、多队积分账本与翻 |
+| [`trivia-match-sim`](./trivia-match-sim/) | 答题闯关难度曲线与通关率模拟器 / Bracket & Quiz Difficulty Curve Modeler | `cloud_mcp` | `MIT` | 建模多轮答题闯关的逐轮存活概率曲线，支持含连击加分与复活/排除卡的确定性蒙特卡洛模拟，反推目标通关率难度曲线并量化道具收益。 |
+| [`word-anagram-game`](./word-anagram-game/) | 字母方阵连词游戏与词库评分工坊 / Countdown / Boggle Grid Word Finder Lab | `cloud_mcp` | `MIT` | 纯标准库确定性 4×4 Boggle 字母方阵生成器（还原经典骰面频率），支持前缀剪枝 DFS 连词求解、长度与稀有字母计分及零 CDN |
+| [`word-chain-ladder`](./word-chain-ladder/) | 词梯最短路径与变位词谜题引擎 / Word Ladder & Anagram Puzzle Engine | `cloud_mcp` | `MIT` | 纯 Python 词梯最短路径与变位词谜题引擎，支持 BFS 最短词梯求解、单/多词变位词检索、全字母句/异位词/回文校验，以及可复现每 |
+| [`word-search-multi`](./word-search-multi/) | 多方向寻词网格与教学字谜工坊 / Bilingual & Diagonal Word-Search Forge | `cloud_mcp` | `MIT` | 纯标准库可复现 8 方向中英文寻词网格生成器，输出答案坐标、交叉重叠密度统计、网格寻词求解器及零 CDN 可打印 HTML/SVG 字谜 |
+| [`wordle-solver-lab`](./wordle-solver-lab/) | 信息熵猜词游戏策略实验室 / Information-Theory Word Puzzle Solver | `cloud_mcp` | `MIT` | 纯 Python 信息熵猜词游戏策略实验室，支持精确处理重复字母的绿/黄/灰反馈计算、困难模式候选过滤、香农信息熵最优猜测排序与自定义词 |

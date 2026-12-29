@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-sync-retry",
+  "slug": "remote-sync-retry",
+  "name_en": "Idempotent Client Sync Journal Verifier",
+  "name_zh": "客户端离线同步日志幂等性与重放审计器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sync-journal",
+    "idempotency",
+    "replay",
+    "checkpoint",
+    "sequence-gap",
+    "offline-first",
+    "同步日志",
+    "幂等审计",
+    "断点重放",
+    "防重复"
+  ],
+  "summary_en": "Audits mobile offline sync operation journals for monotonic sequence IDs, duplicate operation UUIDs, partial-batch gaps, and replay checkpoints, with idempotent replay simulation.",
+  "summary_zh": "审计客户端离线同步操作日志的序号单调性、重复 UUID、批次缺口与安全重放位点，支持日志去重及幂等重放仿真校验。",
+  "homepage": "https://superai.fan/plugins/remote-sync-retry",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-sync-retry",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-svg-pattern-tile",
+  "slug": "svg-pattern-tile",
+  "name_en": "Accessible Hatch & Pattern Fill SVG Lab",
+  "name_zh": "色盲友好斜纹网点填充纯 SVG 工坊",
+  "version": "1.0.0",
+  "category": "themes-appearance",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-pattern",
+    "hatch-fill",
+    "colorblind-safe",
+    "data-viz",
+    "accessibility",
+    "斜纹填充",
+    "网点纹理",
+    "色盲友好",
+    "纯SVG"
+  ],
+  "summary_en": "Generates reusable SVG <pattern> definitions (diagonal hatch, crosshatch, dots, stripes, chevron) paired with CVD-safe palettes for accessible data charts and choropleth maps.",
+  "summary_zh": "生成可复用的 SVG <pattern> 填充定义（斜线、交叉网纹、圆点、横竖条纹、折线），结合色盲友好调色板用于无障碍图表与地图区域区分。",
+  "homepage": "https://superai.fan/plugins/svg-pattern-tile",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/19-themes-appearance/svg-pattern-tile",
+  "zero_trust_verified": true
+}

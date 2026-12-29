@@ -1,0 +1,32 @@
+{
+  "id": "superai-wav-eq-biquad",
+  "slug": "wav-eq-biquad",
+  "name_en": "Pure-Python Biquad Peaking/Shelf Audio EQ",
+  "name_zh": "纯 Python 双二阶参量均衡与高通滤波器",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wav",
+    "biquad",
+    "equalizer",
+    "audio-dsp",
+    "highpass",
+    "peaking-eq",
+    "音频均衡器",
+    "双二阶滤波",
+    "语音处理",
+    "频率响应"
+  ],
+  "summary_en": "Pure-Python RBJ biquad filter bank for WAV audio supporting highpass, lowpass, low/high shelf, and peaking EQ bands with frequency-response tables, peak headroom metering, and clip guard.",
+  "summary_zh": "纯 Python RBJ 双二阶滤波与参量均衡工具，支持 WAV 高通、低通、高低架与峰值均衡处理、频响表计算及峰值防削波保护。",
+  "homepage": "https://superai.fan/plugins/wav-eq-biquad",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/17-voice-audio/wav-eq-biquad",
+  "zero_trust_verified": true
+}

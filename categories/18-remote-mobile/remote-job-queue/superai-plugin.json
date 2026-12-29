@@ -1,0 +1,32 @@
+{
+  "id": "superai-remote-job-queue",
+  "slug": "remote-job-queue",
+  "name_en": "Async Background Job & Webhook SLA Planner",
+  "name_zh": "远程异步任务队列与吞吐 SLA 规划器",
+  "version": "1.0.0",
+  "category": "remote-mobile",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "job-queue",
+    "erlang-c",
+    "littles-law",
+    "worker-sizing",
+    "priority-lane",
+    "sla-planner",
+    "异步队列",
+    "并发规划",
+    "饥饿检测",
+    "吞吐SLA"
+  ],
+  "summary_en": "Plan async background job and webhook queues with M/M/c Erlang-C wait latency, Little's Law sizing, worker concurrency solvers, priority starvation checks, and retry headroom.",
+  "summary_zh": "基于 M/M/c Erlang-C 与利特尔法则规划异步任务与 Webhook 队列时延、最小工作协程数、优先级饥饿检测及重试余量预算。",
+  "homepage": "https://superai.fan/plugins/remote-job-queue",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/18-remote-mobile/remote-job-queue",
+  "zero_trust_verified": true
+}
