@@ -1,0 +1,30 @@
+{
+  "id": "superai-structured-out-eval",
+  "slug": "structured-out-eval",
+  "name_en": "Structured Output Evaluator",
+  "name_zh": "结构化输出评测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "structured-output",
+    "schema-eval",
+    "drift-detection",
+    "llm-grading",
+    "json-csv",
+    "结构化输出",
+    "Schema评测",
+    "漂移检测"
+  ],
+  "summary_en": "Offline LLM structured output grader and drift tracker scoring JSON, YAML-lite, and CSV responses against target schemas and expected fields across model runs.",
+  "summary_zh": "离线大模型结构化输出评测与漂移追踪器，支持按目标 Schema 与期望字段对 JSON、YAML 子集与 CSV 响应打分，并对比多轮运行的模式漂移。",
+  "homepage": "https://superai.fan/plugins/structured-out-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/structured-out-eval",
+  "zero_trust_verified": true
+}

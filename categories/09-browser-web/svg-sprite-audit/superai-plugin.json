@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-sprite-audit",
+  "slug": "svg-sprite-audit",
+  "name_en": "SVG Sprite Bundle Auditor",
+  "name_zh": "SVG 图标雪碧图审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg",
+    "sprite",
+    "icons",
+    "viewbox",
+    "currentcolor",
+    "SVG雪碧图",
+    "图标审计",
+    "主题适配"
+  ],
+  "summary_en": "Offline SVG icon-sprite bundle auditor parsing symbol and defs trees to catch duplicate IDs, missing viewBox, hardcoded fills, unused defs, and byte-weight bloat.",
+  "summary_zh": "离线 SVG 图标雪碧图审计插件，解析 symbol 与 defs 树，检测重复 ID、缺失 viewBox、硬编码填充色、未用定义与体积排行。",
+  "homepage": "https://superai.fan/plugins/svg-sprite-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/svg-sprite-audit",
+  "zero_trust_verified": true
+}

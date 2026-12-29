@@ -1,0 +1,30 @@
+{
+  "id": "superai-perf-triage-skill",
+  "slug": "perf-triage-skill",
+  "name_en": "Performance Triage Skill",
+  "name_zh": "性能排障技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "performance",
+    "latency",
+    "use-red",
+    "profiling",
+    "benchmark",
+    "性能排障",
+    "延迟优化",
+    "基准测试"
+  ],
+  "summary_en": "Latency and throughput performance triage skill: guide USE/RED diagnostics, rank bottleneck hypotheses, compare benchmark deltas, score triage completeness, and render structured Markdown triage memos.",
+  "summary_zh": "延迟与吞吐性能排障技能包：提供 USE/RED 诊断清单、瓶颈假设排序、基准测试对比、完整度评分与结构化 Markdown 排障备忘录导出。",
+  "homepage": "https://superai.fan/plugins/perf-triage-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/perf-triage-skill",
+  "zero_trust_verified": true
+}

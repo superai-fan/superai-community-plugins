@@ -1,0 +1,30 @@
+{
+  "id": "superai-privacy-dpia-skill",
+  "slug": "privacy-dpia-skill",
+  "name_en": "Privacy DPIA Workflow Skill",
+  "name_zh": "隐私影响评估技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dpia",
+    "privacy",
+    "gdpr",
+    "risk-matrix",
+    "data-protection",
+    "隐私评估",
+    "DPIA流程",
+    "数据合规"
+  ],
+  "summary_en": "Data Protection Impact Assessment (DPIA) workflow skill: map data subjects, fields, and processors; score likelihood-by-impact risk matrices; verify safeguards; evaluate approval gates; and emit DPIA sign-off docs.",
+  "summary_zh": "数据保护影响评估（DPIA）工作流技能包：梳理数据主体、字段与处理方，计算可能性×影响风险矩阵，校验安全保障措施，判定审批门禁并生成 DPIA 签核文档。",
+  "homepage": "https://superai.fan/plugins/privacy-dpia-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/privacy-dpia-skill",
+  "zero_trust_verified": true
+}

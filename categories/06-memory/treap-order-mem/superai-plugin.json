@@ -1,0 +1,30 @@
+{
+  "id": "superai-treap-order-mem",
+  "slug": "treap-order-mem",
+  "name_en": "Randomized Treap Order Store",
+  "name_zh": "随机树堆有序统计库",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "treap",
+    "order-statistics",
+    "split-merge",
+    "range-sum",
+    "rank-select",
+    "树堆",
+    "顺序统计",
+    "分裂合并"
+  ],
+  "summary_en": "Pure-Python randomized Treap (ordered BST plus max-heap) supporting deterministic seeded insert and delete, split and merge operations, k-th order statistics, rank queries, and augmented O(log N) range sums.",
+  "summary_zh": "纯 Python 随机树堆（Treap）有序记忆结构，支持固定种子可复现增删、按枢轴分裂与合并、第 k 小顺序统计、排名查询以及基于子树增广的区间求和。",
+  "homepage": "https://superai.fan/plugins/treap-order-mem",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/treap-order-mem",
+  "zero_trust_verified": true
+}

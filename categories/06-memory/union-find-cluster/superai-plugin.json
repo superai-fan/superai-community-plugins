@@ -1,0 +1,30 @@
+{
+  "id": "superai-union-find-cluster",
+  "slug": "union-find-cluster",
+  "name_en": "Union-Find Equivalence Linker",
+  "name_zh": "并查集等价链接器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "union-find",
+    "disjoint-set",
+    "entity-linking",
+    "rollback-dsu",
+    "merge-explanation",
+    "并查集",
+    "等价聚类",
+    "快照回滚"
+  ],
+  "summary_en": "Pure-Python Weighted Quick-Union Disjoint-Set (DSU) equivalence linker with path compression, rollback snapshots, connected-component statistics, mega-cluster alerts, and shortest merge-explanation trees.",
+  "summary_zh": "纯 Python 加权按秩并查集（DSU）等价实体链接器，支持路径压缩、快照回滚、连通分量统计、巨型簇过度合并预警以及最短合并解释链输出。",
+  "homepage": "https://superai.fan/plugins/union-find-cluster",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/union-find-cluster",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-web-table-extract",
+  "slug": "web-table-extract",
+  "name_en": "Web Table Extract",
+  "name_zh": "网页表格智能提取",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-table",
+    "table-extractor",
+    "colspan-rowspan",
+    "csv-json-markdown",
+    "网页表格提取",
+    "合并单元格展开",
+    "列类型推断",
+    "表格转CSV"
+  ],
+  "summary_en": "Robust pure-stdlib HTML table extractor handling colspan and rowspan expansion, header normalization, column type inference, and safe CSV, JSON, and Markdown exports.",
+  "summary_zh": "健壮的纯标准库 HTML 表格提取器，支持 colspan/rowspan 合并单元格展开、表头规范化、列类型推断以及安全的 CSV/JSON/Markdown 导出。",
+  "homepage": "https://superai.fan/plugins/web-table-extract",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/web-table-extract",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-speculative-dec",
+  "slug": "speculative-dec",
+  "name_en": "Speculative Decoding Calculator",
+  "name_zh": "投机解码加速比计算器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "speculative-decoding",
+    "speedup",
+    "draft-model",
+    "acceptance-rate",
+    "inference",
+    "投机解码",
+    "加速比计算",
+    "草稿模型",
+    "推理优化"
+  ],
+  "summary_en": "Offline analytical speculative-decoding speedup calculator modeling draft acceptance rate alpha, draft length gamma, target/draft cost ratio, expected accepted tokens per step, and break-even frontiers.",
+  "summary_zh": "离线投机解码加速比解析计算器，基于草稿接受率 alpha、草稿步长 gamma 与开销比建模单步期望产出 Token、净加速比与盈亏平衡边界。",
+  "homepage": "https://superai.fan/plugins/speculative-dec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/speculative-dec",
+  "zero_trust_verified": true
+}

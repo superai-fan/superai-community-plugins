@@ -1,0 +1,30 @@
+{
+  "id": "superai-storage-arch-kit",
+  "slug": "storage-arch-kit",
+  "name_en": "Storage Architecture Review Kit",
+  "name_zh": "对象/块/数据库存储架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "storage-architecture",
+    "lifecycle-tiering",
+    "durability-replication",
+    "hot-prefix-skew",
+    "snapshot-policy",
+    "egress-cost",
+    "存储架构",
+    "分层生命周期"
+  ],
+  "summary_en": "Object, block, and database storage architecture review skill auditing tiering lifecycles, durability and replication, hot-prefix skew, encryption, snapshots, and egress costs.",
+  "summary_zh": "对象、块与数据库存储架构评审技能包：审计分层生命周期、持久性与副本策略、热点前缀倾斜、加密保护、快照机制与出口流量成本估算。",
+  "homepage": "https://superai.fan/plugins/storage-arch-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/storage-arch-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-splay-tree-mem",
+  "slug": "splay-tree-mem",
+  "name_en": "Splay Tree Self-Adjusting Index",
+  "name_zh": "伸展树自适应记忆索引",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "splay-tree",
+    "self-adjusting",
+    "zig-zig-rotation",
+    "temporal-locality",
+    "split-join",
+    "伸展树",
+    "自适应索引",
+    "局部性加速"
+  ],
+  "summary_en": "Pure-Python self-adjusting Splay Tree memory index implementing zig, zig-zig, and zig-zag rotations, split and join primitives, inclusive range queries, and temporal-locality speedup benchmarks.",
+  "summary_zh": "纯 Python 自适应伸展树（Splay Tree）记忆索引，实现 zig/zig-zig/zig-zag 旋转、分裂与连接、闭区间查询以及时间局部性热点访问加速基准对比。",
+  "homepage": "https://superai.fan/plugins/splay-tree-mem",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/splay-tree-mem",
+  "zero_trust_verified": true
+}

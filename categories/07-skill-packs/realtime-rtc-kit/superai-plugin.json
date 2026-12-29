@@ -1,0 +1,30 @@
+{
+  "id": "superai-realtime-rtc-kit",
+  "slug": "realtime-rtc-kit",
+  "name_en": "Real-Time Sync & RTC Review Kit",
+  "name_zh": "实时通信与 WebSocket/RTC 评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "realtime-sync",
+    "websocket",
+    "webrtc-sse",
+    "reconnect-jitter",
+    "gap-recovery",
+    "presence-fanout",
+    "实时通信",
+    "断线重连"
+  ],
+  "summary_en": "Real-time WebSocket, WebRTC, and SSE sync review skill auditing reconnect jitter, heartbeats, sequence gap recovery, backpressure policies, and presence fanout bandwidth.",
+  "summary_zh": "实时 WebSocket/WebRTC/SSE 同步架构评审技能包：审计重连抖动、心跳超时、消息序号断层补齐、慢消费背压策略与在线状态（Presence）扇出带宽估算。",
+  "homepage": "https://superai.fan/plugins/realtime-rtc-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/realtime-rtc-kit",
+  "zero_trust_verified": true
+}

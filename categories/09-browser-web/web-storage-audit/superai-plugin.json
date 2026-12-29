@@ -1,0 +1,30 @@
+{
+  "id": "superai-web-storage-audit",
+  "slug": "web-storage-audit",
+  "name_en": "Web Storage Quota & Hygiene Auditor",
+  "name_zh": "浏览器存储配额与卫生审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "localstorage",
+    "indexeddb",
+    "web-storage",
+    "quota",
+    "browser-security",
+    "浏览器存储",
+    "配额审计",
+    "键名卫生"
+  ],
+  "summary_en": "Offline Web Storage auditor estimating UTF-16 byte quota consumption for localStorage, sessionStorage, and Cache API, flagging risky keys, missing TTLs, and cleanup plans.",
+  "summary_zh": "离线浏览器存储审计插件，估算 UTF-16 字节配额占用，检测风险键名、缺失 TTL 与版本前缀并输出清理优化方案。",
+  "homepage": "https://superai.fan/plugins/web-storage-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/web-storage-audit",
+  "zero_trust_verified": true
+}

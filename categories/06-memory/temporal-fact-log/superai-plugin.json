@@ -1,0 +1,30 @@
+{
+  "id": "superai-temporal-fact-log",
+  "slug": "temporal-fact-log",
+  "name_en": "Temporal Fact Log",
+  "name_zh": "双时态事实账本",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "bitemporal",
+    "facts",
+    "timeline",
+    "audit",
+    "双时态",
+    "事实账本",
+    "快照对比"
+  ],
+  "summary_en": "Bitemporal event and fact ledger managing valid_from/valid_to and recorded_at intervals, supporting point-in-time as_of queries, overlap and gap detection, timeline history views, and knowledge snapshot diffs across dates.",
+  "summary_zh": "双时态事实账本插件，管理事实的有效期区间与记录时间，支持任意时间点 as_of 查询、区间重叠与断档检测、实体时间线回溯及跨日期知识快照对比。",
+  "homepage": "https://superai.fan/plugins/temporal-fact-log",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/temporal-fact-log",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-pagination-seo-lab",
+  "slug": "pagination-seo-lab",
+  "name_en": "Pagination & Facet SEO Lab",
+  "name_zh": "分页与筛选 SEO 审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pagination",
+    "faceted-search",
+    "crawl-budget",
+    "canonical",
+    "seo",
+    "分页SEO",
+    "分面筛选",
+    "抓取预算"
+  ],
+  "summary_en": "Offline web pagination and faceted-filter crawl-budget auditor validating canonical, rel prev/next, noindex, parameter explosions, and generating clean link headers.",
+  "summary_zh": "离线网页分页与分面筛选抓取预算审计插件，校验 canonical、rel prev/next、noindex 与参数组合爆炸并生成规范链接标签。",
+  "homepage": "https://superai.fan/plugins/pagination-seo-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/pagination-seo-lab",
+  "zero_trust_verified": true
+}

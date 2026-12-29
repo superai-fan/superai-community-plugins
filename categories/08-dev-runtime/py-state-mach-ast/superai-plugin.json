@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-state-mach-ast",
+  "slug": "py-state-mach-ast",
+  "name_en": "Python Implicit State Machine AST",
+  "name_zh": "Python 隐式状态机提取器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "state-machine",
+    "enum-refactor",
+    "boolean-flags",
+    "状态机",
+    "枚举重构",
+    "布尔标志",
+    "静态分析"
+  ],
+  "summary_en": "Pure-Python AST implicit state-machine extractor: detects tangled is_*/has_* boolean flag combinations in classes, builds transition hints, and suggests explicit Enum state definitions.",
+  "summary_zh": "纯 Python AST 隐式状态机提取器：识别类中缠绕的 is_*/has_* 布尔标志组合，推导状态迁移候选并生成显式 Enum 状态定义建议。",
+  "homepage": "https://superai.fan/plugins/py-state-mach-ast",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-state-mach-ast",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-seo-hreflang-lab",
+  "slug": "seo-hreflang-lab",
+  "name_en": "International SEO Hreflang Lab",
+  "name_zh": "多语言 SEO Hreflang 实验室",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hreflang",
+    "i18n-seo",
+    "sitemap",
+    "bcp-47",
+    "reciprocal-links",
+    "多语言SEO",
+    "互指校验",
+    "站点地图"
+  ],
+  "summary_en": "Offline international SEO hreflang cluster auditor validating BCP 47 codes, self-refs, x-default, reciprocal pairs, and generating XML sitemap alternate snippets.",
+  "summary_zh": "离线多语言 SEO hreflang 聚类校验插件，验证 BCP 47 标签、自引用、x-default 与双向互指关系并生成 XML 站点地图片段。",
+  "homepage": "https://superai.fan/plugins/seo-hreflang-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/seo-hreflang-lab",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-sitemap-link-audit",
+  "slug": "sitemap-link-audit",
+  "name_en": "Sitemap Link Audit",
+  "name_zh": "站点地图与链接体检",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sitemap-xml",
+    "link-audit",
+    "robots-txt",
+    "redirect-chain",
+    "站点地图解析",
+    "死链检查",
+    "爬虫深度分析",
+    "robots规则匹配"
+  ],
+  "summary_en": "Offline XML sitemap and HTML anchor link auditor detecting broken, duplicate, fragment, and non-HTTPS links, redirect loops, crawl depth distributions, and robots.txt rules.",
+  "summary_zh": "离线 XML 站点地图与 HTML 链接审计工具，可检测失效、重复、缺失锚点及非 HTTPS 链接，分析重定向链路、抓取深度分布并匹配 robots.txt 规则。",
+  "homepage": "https://superai.fan/plugins/sitemap-link-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/sitemap-link-audit",
+  "zero_trust_verified": true
+}

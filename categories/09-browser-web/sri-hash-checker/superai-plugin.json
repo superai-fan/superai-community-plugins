@@ -1,0 +1,30 @@
+{
+  "id": "superai-sri-hash-checker",
+  "slug": "sri-hash-checker",
+  "name_en": "SRI Hash Generator & Checker",
+  "name_zh": "SRI 完整性哈希校验器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sri",
+    "subresource-integrity",
+    "sha384",
+    "supply-chain",
+    "html-security",
+    "SRI哈希",
+    "完整性校验",
+    "资源安全"
+  ],
+  "summary_en": "Offline Subresource Integrity (SRI) generator, verifier, and HTML tag auditor supporting sha256/sha384/sha512 digests, multi-hash sets, and unpinned asset checks.",
+  "summary_zh": "离线子资源完整性（SRI）哈希生成、校验与 HTML 标签审计插件，支持 sha256/sha384/sha512 摘要与未锁定外部资源检测。",
+  "homepage": "https://superai.fan/plugins/sri-hash-checker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/sri-hash-checker",
+  "zero_trust_verified": true
+}

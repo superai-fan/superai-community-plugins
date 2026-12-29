@@ -1,0 +1,30 @@
+{
+  "id": "superai-xml-xpath-lite",
+  "slug": "xml-xpath-lite",
+  "name_en": "XML & XPath-Lite Workbench",
+  "name_zh": "XML 与 XPath 查询工作台",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "xml",
+    "xpath",
+    "xml-diff",
+    "schema-infer",
+    "formatter",
+    "XML解析",
+    "XPath查询",
+    "结构对比"
+  ],
+  "summary_en": "Pure-stdlib safe XML parser, XPath-lite query engine, formatter, structural differ, and schema inferrer rejecting DTD/ENTITY declarations offline.",
+  "summary_zh": "纯标准库安全 XML 解析与 XPath 精简查询插件，阻断 DTD/ENTITY 实体声明，支持属性谓词检索、美化压缩、树差异对比与结构推断。",
+  "homepage": "https://superai.fan/plugins/xml-xpath-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/xml-xpath-lite",
+  "zero_trust_verified": true
+}

@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/10-models-accounts/`).
 
-- **Official Category ID**: `models-accounts`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `models-accounts`
+- **Live Plugins / 收录插件数**: `78` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (78)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`agent-handoff-spec`](./agent-handoff-spec/) | 多智能体交接契约校验器 / Agent Handoff Spec Validator | `cloud_mcp` | `MIT` | 离线多智能体委派交接契约校验器，支持允许边白名单、输入输出载荷校验、循环深度限制、升级规则审计与死胡同节点检测。 |
 | [`agent-loop-guard`](./agent-loop-guard/) | 智能体循环与震荡熔断器 / Agent Loop & Thrash Guard | `hybrid` | `MIT` | 智能体动作轨迹循环与震荡检测器，识别完全重复调用、ABAB 往复震荡、错误重试风暴及零进展状态停滞，并输出停止或重规划干预指令。 |
@@ -62,3 +62,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`openai-failover-gw`](./openai-failover-gw/) | OpenAI 兼容多网关故障转移路由器 / OpenAI Failover Gateway | `hybrid` | `MIT` | OpenAI 兼容多网关故障转移路由器，提供健康度评分、熔断状态机、权重/优先级选路、重试退避计划与可插拔传输层模拟。 |
 | [`prompt-ab-design`](./prompt-ab-design/) | 提示词 A/B 功效规划器 / Prompt A/B Power Designer | `cloud_mcp` | `MIT` | 离线 LLM 提示词 A/B 实验功效分析与样本量规划器，支持配对/独立样本 MDE、Holm/Bonferroni 多重假设校正与 O |
 | [`prompt-ab-harness`](./prompt-ab-harness/) | 提示词 A/B 评测工具 / Prompt A/B Eval Harness | `local_bridge` | `MIT` | 离线提示词模板 A/B 对比与评测工具，支持参数化渲染候选变体、按确定性评分准则打分，并计算胜平负矩阵与配对符号检验统计量。 |
+| [`prompt-chain-eval`](./prompt-chain-eval/) | 提示词链评估器 / Prompt Chain Evaluator | `cloud_mcp` | `MIT` | 离线多步提示词链流水线仿真器，支持中间变量契约校验、错误传播建模、累计截断损耗分析与步骤耗时/成本瀑布图计算。 |
+| [`prompt-cost-tree`](./prompt-cost-tree/) | 提示词成本归因树 / Prompt Cost Attribution Tree | `cloud_mcp` | `MIT` | 离线层级化提示词与智能体 Token/成本归因树，按系统提示、工具定义、RAG、子智能体与重试汇总成本占比并输出高收益剪枝杠杆。 |
+| [`prompt-diff-viewer`](./prompt-diff-viewer/) | 提示词版本差异分析器 / Prompt Version Diff Viewer | `cloud_mcp` | `MIT` | 提示词模板版本差异与风险分析器，对比前后修订中的约束增删、护栏规则丢失、变量占位符不一致、语气变化与 Token 增量。 |
+| [`prompt-inject-vec`](./prompt-inject-vec/) | LLM 防御覆盖率评分器 / LLM Defense Coverage Scorecard | `local_bridge` | `MIT` | 离线防御型 OWASP-LLM 鲁棒性控制项目录与防御覆盖率评分器，仅提供防御清单与配置审计（零攻击载荷），用于识别缺失护栏层并生成 Q |
+| [`prompt-locale-qa`](./prompt-locale-qa/) | 多语言提示词包一致性检查器 / Multilingual Prompt Pack QA | `cloud_mcp` | `MIT` | 多语言提示词包一致性审计器，对比 EN/ZH/JA/ES/DE 等变体的占位符一致性、约束否定极性漂移、禁用词泄漏与 Token 膨胀倍 |
+| [`prompt-minify-kit`](./prompt-minify-kit/) | 提示词与 Schema 精简器 / Prompt & Schema Minifier | `cloud_mcp` | `MIT` | 无损/近无损提示词与 JSON Schema 精简器，去除冗余空白、注释与装饰性 Markdown 噪声，并输出精确 Token 与字节 |
+| [`prompt-schema-adapt`](./prompt-schema-adapt/) | 多厂商提示词与工具调用协议适配器 / Prompt Schema Adapter | `cloud_mcp` | `MIT` | 跨 OpenAI、Anthropic、Gemini 与归一化协议的消息及工具调用载荷转换器，内置参数裁剪与安全校验。 |
+| [`prompt-template-qa`](./prompt-template-qa/) | 多格式提示词模板检查器 / Prompt Template Static QA | `cloud_mcp` | `MIT` | 多格式提示词模板检查器，兼容 {var}、{{var}} 与 $var 语法，检测括号失衡、缺失或冗余变量、未转义输入槽位、重复指令并估 |
+| [`prompt-var-binder`](./prompt-var-binder/) | 提示词变量绑定校验器 / Prompt Variable Binder | `cloud_mcp` | `MIT` | 强类型提示词模板注册表与变量绑定校验器，支持 str/int/list/enum/max_len 槽位约束、确定性转义以及缺失或未使用占 |
+| [`provider-error-map`](./provider-error-map/) | 模型错误映射与重试器 / Provider Error Classifier | `cloud_mcp` | `MIT` | 统一大模型服务商 HTTP 与 API 错误分类器，支持归一化 OpenAI、Anthropic、Gemini 与本地服务错误载荷，解析 |
+| [`quant-awq-calc`](./quant-awq-calc/) | 权重量化误差仿真器 / Quantization Error Simulator | `cloud_mcp` | `MIT` | 离线权重与 KV 量化误差解析仿真器，对比 RTN、分组 INT4、NF4-lite 与 FP8（E4M3-lite）在合成分布上的 M |
+| [`rag-chunk-eval`](./rag-chunk-eval/) | RAG 分块策略评测器 / RAG Chunking Evaluator | `cloud_mcp` | `MIT` | 离线 RAG 分块策略评测基准，支持评估答案片段完整性、边界截断率、重叠上下文膨胀度，并对比固定长度、句子与段落分块以推荐最优窗口与重叠 |
+| [`rag-chunk-rerank`](./rag-chunk-rerank/) | RAG 片段重排引擎 / RAG Chunk Reranker | `cloud_mcp` | `MIT` | 离线 RAG 检索片段重排引擎，融合 BM25、精确短语加权、查询词覆盖率、位置偏置与 MMR 多样性惩罚，并输出可解释的得分拆解。 |
+| [`rate-limit-governor`](./rate-limit-governor/) | 双维 RPM/TPM 限流与公平调度器 / Rate Limit Governor | `hybrid` | `MIT` | 双维 RPM 与 TPM 令牌桶/滑动窗口限流控制器，支持租户配额、突发控制、Retry-After 计算与 Jain 公平性指标。 |
+| [`schema-enum-guard`](./schema-enum-guard/) | 枚举与受限值规范化器 / Schema Enum Value Guard | `cloud_mcp` | `MIT` | 大模型受限值与枚举规范化器，校验提取字段是否满足允许枚举、正则与别名映射，支持大小写与拼写漂移模糊归并并标记域外幻觉值。 |
+| [`speculative-dec`](./speculative-dec/) | 投机解码加速比计算器 / Speculative Decoding Calculator | `cloud_mcp` | `MIT` | 离线投机解码加速比解析计算器，基于草稿接受率 alpha、草稿步长 gamma 与开销比建模单步期望产出 Token、净加速比与盈亏平衡 |
+| [`stream-sse-parser`](./stream-sse-parser/) | SSE 流式分片解析器 / SSE Stream Delta Parser | `cloud_mcp` | `MIT` | Server-Sent Events (SSE) 分片流重组与大模型增量归一化器，支持解析任意拆分帧、重组文本与工具调用增量，并检测丢帧 |
+| [`structured-out-eval`](./structured-out-eval/) | 结构化输出评测器 / Structured Output Evaluator | `cloud_mcp` | `MIT` | 离线大模型结构化输出评测与漂移追踪器，支持按目标 Schema 与期望字段对 JSON、YAML 子集与 CSV 响应打分，并对比多轮运 |
+| [`system-prompt-lint`](./system-prompt-lint/) | 系统提示词静态检查器 / System Prompt Quality Linter | `cloud_mcp` | `MIT` | 系统提示词清晰度、冲突与边界静态检查器，检测自相矛盾指令、缺失输出格式说明、模糊措辞、不可信输入分隔缺失及过长膨胀并生成精简清单。 |
+| [`token-bpe-trainer`](./token-bpe-trainer/) | BPE 分词器训练与评测器 / Token BPE Trainer | `local_bridge` | `MIT` | 离线纯 Python 字节级 BPE 分词器训练与编解码工具，可从样例语料学习合并规则、评估分词肥力与压缩率，并对比不同词表规模效果。 |
+| [`tool-arg-fuzz-qa`](./tool-arg-fuzz-qa/) | 工具参数边界测试生成器 / MCP Tool Boundary QA Generator | `local_bridge` | `MIT` | MCP 工具参数 JSON Schema 边界与负向测试用例生成器，自动合成合法、缺必填、错类型、枚举越界及数值边界载荷，并评估处理器报 |
+| [`tool-call-repair`](./tool-call-repair/) | 工具调用 JSON 修复器 / Tool Call JSON Repair | `cloud_mcp` | `MIT` | 离线大模型 JSON 与工具调用参数修复引擎，支持剥离代码块围栏、修复常见语法缺陷、按 JSON Schema 强转类型并输出修复日志与 |
+| [`tool-chain-budget`](./tool-chain-budget/) | 智能体调用链预算预测器 / Agent Tool Chain Budgeter | `cloud_mcp` | `MIT` | 多步智能体工具调用预算与复合增长预测器，建模步数、每跳上下文膨胀、重试倍率、循环上限并执行成本与延迟封顶校验。 |
+| [`tool-desc-optimizer`](./tool-desc-optimizer/) | 工具描述清晰度优化器 / MCP Tool Spec Optimizer | `cloud_mcp` | `MIT` | MCP 工具描述与参数 Schema 清晰度检查器，检测模糊措辞、冗余膨胀、缺失类型/枚举说明与跨工具词法混淆，并生成节省 Token  |
+| [`tool-param-infer`](./tool-param-infer/) | 工具参数槽位推断器 / Tool Parameter Inferrer | `cloud_mcp` | `MIT` | 离线自然语言到结构化 MCP 参数的槽位填充器，基于确定性正则、实体、日期、数值、布尔与枚举规则抽取参数，并输出置信度与缺失必填项追问提 |
+| [`tool-spec-migrate`](./tool-spec-migrate/) | 跨厂商工具规范转换器 / Multi-Vendor Tool Schema Converter | `cloud_mcp` | `MIT` | 多厂商工具定义转换器，在 OpenAI Chat/Responses、Anthropic Tools、Gemini FunctionDe |

@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-type-safety",
+  "slug": "sql-type-safety",
+  "name_en": "SQL Type Safety Linter",
+  "name_zh": "SQL 字段类型安全审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-types",
+    "schema-lint",
+    "data-integrity",
+    "migration-qa",
+    "SQL类型安全",
+    "表结构审计",
+    "数据精度",
+    "迁移校验"
+  ],
+  "summary_en": "Offline SQL schema and query type-safety linter: flags FLOAT for currency, INT ID overflow risk, narrow VARCHAR fields, timezone-naive timestamps, and implicit join-key type mismatches.",
+  "summary_zh": "离线 SQL 表结构与查询类型安全静态检查器：识别金额使用 FLOAT、INT 主键溢出风险、过窄 VARCHAR、无时区时间戳及隐式 JOIN 键类型不匹配。",
+  "homepage": "https://superai.fan/plugins/sql-type-safety",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-type-safety",
+  "zero_trust_verified": true
+}

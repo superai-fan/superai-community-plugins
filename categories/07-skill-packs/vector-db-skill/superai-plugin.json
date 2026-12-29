@@ -1,0 +1,30 @@
+{
+  "id": "superai-vector-db-skill",
+  "slug": "vector-db-skill",
+  "name_en": "Vector-DB & Hybrid-RAG Architecture Skill",
+  "name_zh": "向量数据库与混合检索架构技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "vector-db",
+    "hybrid-rag",
+    "hnsw-tuning",
+    "metadata-prefilter",
+    "quantization-recall",
+    "reindexing-sla",
+    "向量数据库",
+    "混合检索"
+  ],
+  "summary_en": "Vector-DB and hybrid-RAG architecture review skill auditing HNSW/IVF parameters, metadata pre-filtering, quantization recall and RAM sizing, and zero-downtime re-indexing SLAs.",
+  "summary_zh": "向量数据库与混合 RAG 架构评审技能包：审计 HNSW/IVF 索引参数、元数据预过滤与租户隔离、量化召回与内存测算以及零停机重建索引 SLA。",
+  "homepage": "https://superai.fan/plugins/vector-db-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/vector-db-skill",
+  "zero_trust_verified": true
+}

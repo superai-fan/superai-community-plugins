@@ -1,0 +1,30 @@
+{
+  "id": "superai-ux-copy-audit-skill",
+  "slug": "ux-copy-audit-skill",
+  "name_en": "UX Copy Audit Skill",
+  "name_zh": "UX 文案与无障碍审查技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ux-copy",
+    "microcopy",
+    "accessibility",
+    "tone-consistency",
+    "bilingual",
+    "UX文案",
+    "无障碍用语",
+    "界面微文案"
+  ],
+  "summary_en": "Product UX microcopy and accessibility wording skill: audit error, empty, confirmation, and CTA strings for clarity, actionability, jargon, tone consistency, and length bounds; suggest crisp bilingual replacements.",
+  "summary_zh": "产品 UX 微文案与无障碍用语审查技能包：审计报错、空状态、确认框与按钮文案的清晰度、可执行性、术语、语气一致性与长度限制，并给出简洁中英替换建议。",
+  "homepage": "https://superai.fan/plugins/ux-copy-audit-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/ux-copy-audit-skill",
+  "zero_trust_verified": true
+}

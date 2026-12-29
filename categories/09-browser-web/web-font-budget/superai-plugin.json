@@ -1,0 +1,30 @@
+{
+  "id": "superai-web-font-budget",
+  "slug": "web-font-budget",
+  "name_en": "Web Font Budget",
+  "name_zh": "Web 字体预算审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "web-fonts",
+    "font-face",
+    "font-display",
+    "woff2",
+    "performance",
+    "字体优化",
+    "字体预算",
+    "首屏渲染"
+  ],
+  "summary_en": "Audit CSS @font-face declarations and HTML font preload hints for WOFF2 coverage, font-display policy, unicode-range subsetting, preload balance, and FOIT/FOUT risk.",
+  "summary_zh": "离线审计 CSS @font-face 声明与 HTML 字体预加载，检查 WOFF2 格式、font-display 策略、unicode-range 子集化、预加载数量与 FOIT/FOUT 风险。",
+  "homepage": "https://superai.fan/plugins/web-font-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/web-font-budget",
+  "zero_trust_verified": true
+}

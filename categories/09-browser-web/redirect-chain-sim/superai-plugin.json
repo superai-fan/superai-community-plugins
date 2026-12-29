@@ -1,0 +1,30 @@
+{
+  "id": "superai-redirect-chain-sim",
+  "slug": "redirect-chain-sim",
+  "name_en": "HTTP Redirect Chain Simulator",
+  "name_zh": "HTTP 重定向链模拟器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "http",
+    "redirect",
+    "301",
+    "seo",
+    "loop-detection",
+    "重定向模拟",
+    "环路检测",
+    "规则审计"
+  ],
+  "summary_en": "Offline HTTP redirect chain simulator and rule auditor detecting loops, long hop chains, HTTPS-to-HTTP downgrades, shadowed rules, query drops, and flattening plans.",
+  "summary_zh": "离线 HTTP 重定向链模拟与规则审计插件，支持环路检测、多跳链追踪、HTTPS 降级识别、规则遮蔽分析、查询参数丢失检查与链扁平化。",
+  "homepage": "https://superai.fan/plugins/redirect-chain-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/redirect-chain-sim",
+  "zero_trust_verified": true
+}

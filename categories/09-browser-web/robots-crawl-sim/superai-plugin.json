@@ -1,0 +1,30 @@
+{
+  "id": "superai-robots-crawl-sim",
+  "slug": "robots-crawl-sim",
+  "name_en": "Robots.txt Crawl Simulator",
+  "name_zh": "Robots 抓取规则模拟器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "robots-txt",
+    "rfc-9309",
+    "seo",
+    "crawler",
+    "sitemap",
+    "爬虫规则",
+    "robots解析",
+    "抓取模拟"
+  ],
+  "summary_en": "RFC 9309 robots.txt parser, validator, and crawl simulator supporting user-agent precedence, wildcard matching, conflict detection, batch URL testing, and generation.",
+  "summary_zh": "RFC 9309 robots.txt 解析、校验与抓取模拟插件，支持 UA 优先级、通配符最长匹配、冲突规则检测、批量 URL 测试及规范文件生成。",
+  "homepage": "https://superai.fan/plugins/robots-crawl-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/robots-crawl-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-segment-tree-rng",
+  "slug": "segment-tree-rng",
+  "name_en": "Segment Tree Range Engine",
+  "name_zh": "线段树区间查询引擎",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "segment-tree",
+    "fenwick-tree",
+    "range-query",
+    "lazy-propagation",
+    "prefix-search",
+    "线段树",
+    "树状数组",
+    "区间查询"
+  ],
+  "summary_en": "Pure-Python Segment Tree and Fenwick/BIT range-query engine for memory timelines. Supports point and lazy range-add updates, sum/min/max/GCD interval queries, O(log N) prefix-sum binary lifting, and complexity benchmarks.",
+  "summary_zh": "纯 Python 线段树与树状数组（Fenwick/BIT）区间查询引擎，支持单点与懒标记区间更新、求和/最值/最大公约数查询、对数级前缀和二分及复杂度对比。",
+  "homepage": "https://superai.fan/plugins/segment-tree-rng",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/segment-tree-rng",
+  "zero_trust_verified": true
+}

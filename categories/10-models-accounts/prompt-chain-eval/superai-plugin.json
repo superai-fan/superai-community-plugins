@@ -1,0 +1,31 @@
+{
+  "id": "superai-prompt-chain-eval",
+  "slug": "prompt-chain-eval",
+  "name_en": "Prompt Chain Evaluator",
+  "name_zh": "提示词链评估器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-chain",
+    "pipeline-sim",
+    "truncation",
+    "latency-cost",
+    "contract-qa",
+    "提示词链",
+    "流水线仿真",
+    "截断损耗",
+    "成本瀑布"
+  ],
+  "summary_en": "Offline multi-step prompt-chain pipeline simulator that verifies intermediate variable contracts, models error propagation, quantifies cumulative truncation loss, and builds step latency/cost waterfalls.",
+  "summary_zh": "离线多步提示词链流水线仿真器，支持中间变量契约校验、错误传播建模、累计截断损耗分析与步骤耗时/成本瀑布图计算。",
+  "homepage": "https://superai.fan/plugins/prompt-chain-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-chain-eval",
+  "zero_trust_verified": true
+}

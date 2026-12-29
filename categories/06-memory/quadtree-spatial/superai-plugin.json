@@ -1,0 +1,30 @@
+{
+  "id": "superai-quadtree-spatial",
+  "slug": "quadtree-spatial",
+  "name_en": "Quadtree Spatial Memory Index",
+  "name_zh": "四叉树空间记忆索引",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quadtree",
+    "spatial-index",
+    "knn-search",
+    "range-query",
+    "density-clustering",
+    "四叉树",
+    "空间索引",
+    "近邻检索"
+  ],
+  "summary_en": "Pure-Python 2D Quadtree spatial memory index supporting point and bounding-box insertion, pruned range and circle queries, heap-based k-NN search, split-depth telemetry, and dense-cell clustering.",
+  "summary_zh": "纯 Python 二维四叉树空间记忆索引，支持点与包围盒插入、剪枝矩形/圆形范围查询、优先队列 k 近邻检索、分裂深度遥测与高密度区域聚类。",
+  "homepage": "https://superai.fan/plugins/quadtree-spatial",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/quadtree-spatial",
+  "zero_trust_verified": true
+}

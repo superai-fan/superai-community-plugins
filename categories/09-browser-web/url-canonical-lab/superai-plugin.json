@@ -1,0 +1,30 @@
+{
+  "id": "superai-url-canonical-lab",
+  "slug": "url-canonical-lab",
+  "name_en": "URL Canonicalizer Lab",
+  "name_zh": "URL 规范化实验室",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "url",
+    "canonical",
+    "tracking-params",
+    "hreflang",
+    "seo",
+    "URL规范化",
+    "去追踪参数",
+    "重复URL检测"
+  ],
+  "summary_en": "Offline URL canonicalizer, query-param sanitizer, and tracking-stripper with percent-encoding normalization, duplicate grouping, and hreflang set validation.",
+  "summary_zh": "离线 URL 规范化与追踪参数清理插件，支持默认端口/点段/百分号编码归一化、utm 等参数剥离、重复 URL 聚类及 hreflang 校验。",
+  "homepage": "https://superai.fan/plugins/url-canonical-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/url-canonical-lab",
+  "zero_trust_verified": true
+}

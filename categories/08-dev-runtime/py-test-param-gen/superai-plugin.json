@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-test-param-gen",
+  "slug": "py-test-param-gen",
+  "name_en": "Pytest Parametrize Skeleton Generator",
+  "name_zh": "Pytest 参数化边界用例生成器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pytest",
+    "parametrize",
+    "test-generation",
+    "ast",
+    "boundary-cases",
+    "python",
+    "参数化测试",
+    "边界值生成",
+    "测试骨架",
+    "代码生成"
+  ],
+  "summary_en": "Pure-Python AST generator converting function signatures and type annotations into pytest.mark.parametrize boundary-test skeletons with null, empty, numeric edge, and combinatorial cases.",
+  "summary_zh": "纯 Python AST 参数化测试骨架生成插件，根据函数签名与类型注解自动推导空值、空集合、数值极值与组合边界 pytest.mark.parametrize 用例。",
+  "homepage": "https://superai.fan/plugins/py-test-param-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-test-param-gen",
+  "zero_trust_verified": true
+}

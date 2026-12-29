@@ -1,0 +1,30 @@
+{
+  "id": "superai-search-rank-skill",
+  "slug": "search-rank-skill",
+  "name_en": "Search & Ranking Architecture Review Skill",
+  "name_zh": "搜索与排序架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "search-ranking",
+    "retrieval-funnel",
+    "query-rewriting",
+    "cold-start",
+    "interleaving-ab",
+    "latency-budget",
+    "搜索排序",
+    "召回精排"
+  ],
+  "summary_en": "Search and ranking architecture review skill auditing recall and precision funnels, query rewriting, cold-start handling, online interleaving A/B tests, and latency budgets.",
+  "summary_zh": "搜索与排序架构评审技能包：审计召回与精排漏斗、查询改写保护、冷启动策略、在线交叉（Interleaving）A/B 实验及延迟预算检查表。",
+  "homepage": "https://superai.fan/plugins/search-rank-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/search-rank-skill",
+  "zero_trust_verified": true
+}

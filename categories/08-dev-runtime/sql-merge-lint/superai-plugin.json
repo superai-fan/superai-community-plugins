@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-merge-lint",
+  "slug": "sql-merge-lint",
+  "name_en": "SQL Upsert & Merge Linter",
+  "name_zh": "SQL Upsert 与 Merge 幂等审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "upsert",
+    "merge",
+    "idempotency",
+    "on-conflict",
+    "lint",
+    "幂等性检查",
+    "合并写入",
+    "冲突处理",
+    "SQL审计"
+  ],
+  "summary_en": "Offline SQL UPSERT, MERGE, and INSERT ... ON CONFLICT linter flagging non-unique conflict targets, nullable match keys, self-overwrite bugs, missing updated_at timestamps, and non-idempotent updates.",
+  "summary_zh": "离线 SQL UPSERT/MERGE/ON CONFLICT 幂等审计插件，识别非唯一冲突键、可空匹配键、自覆盖误写、缺失 updated_at 更新与非幂等累加子句。",
+  "homepage": "https://superai.fan/plugins/sql-merge-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-merge-lint",
+  "zero_trust_verified": true
+}

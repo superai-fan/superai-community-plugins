@@ -1,0 +1,30 @@
+{
+  "id": "superai-prompt-template-qa",
+  "slug": "prompt-template-qa",
+  "name_en": "Prompt Template Static QA",
+  "name_zh": "多格式提示词模板检查器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-lint",
+    "template-qa",
+    "placeholders",
+    "brace-balance",
+    "token-estimate",
+    "模板检查",
+    "占位符校验",
+    "括号平衡"
+  ],
+  "summary_en": "Multi-format prompt-template linter supporting {var}, {{var}}, and $var syntax to check brace balance, unused or missing variables, unescaped slots, and duplicate directives.",
+  "summary_zh": "多格式提示词模板检查器，兼容 {var}、{{var}} 与 $var 语法，检测括号失衡、缺失或冗余变量、未转义输入槽位、重复指令并估算 Token 预算。",
+  "homepage": "https://superai.fan/plugins/prompt-template-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-template-qa",
+  "zero_trust_verified": true
+}

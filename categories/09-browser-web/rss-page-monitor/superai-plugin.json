@@ -1,0 +1,30 @@
+{
+  "id": "superai-rss-page-monitor",
+  "slug": "rss-page-monitor",
+  "name_en": "RSS Page Monitor",
+  "name_zh": "RSS 与网页变更监控",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rss-parser",
+    "atom-feed",
+    "page-diff",
+    "content-hash",
+    "RSS订阅解析",
+    "Atom解析",
+    "网页变更检测",
+    "条目去重过滤"
+  ],
+  "summary_en": "Offline RSS 2.0 and Atom XML feed parser with entry deduplication, keyword filtering, and HTML/text page content-hash diff monitoring via pluggable fetch callback.",
+  "summary_zh": "离线 RSS 2.0 与 Atom XML 订阅解析器，支持条目去重、关键词过滤，以及基于可插拔抓取回调的网页内容哈希变更比对。",
+  "homepage": "https://superai.fan/plugins/rss-page-monitor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/rss-page-monitor",
+  "zero_trust_verified": true
+}

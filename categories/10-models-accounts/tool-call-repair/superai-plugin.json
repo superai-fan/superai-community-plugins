@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-call-repair",
+  "slug": "tool-call-repair",
+  "name_en": "Tool Call JSON Repair",
+  "name_zh": "工具调用 JSON 修复器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-repair",
+    "tool-call",
+    "llm",
+    "schema-validation",
+    "coercion",
+    "JSON修复",
+    "工具调用",
+    "参数校验"
+  ],
+  "summary_en": "Offline LLM JSON and tool-call argument repair engine that strips markdown fences, fixes common syntax defects, coerces types per JSON Schema, and emits repair logs.",
+  "summary_zh": "离线大模型 JSON 与工具调用参数修复引擎，支持剥离代码块围栏、修复常见语法缺陷、按 JSON Schema 强转类型并输出修复日志与差异说明。",
+  "homepage": "https://superai.fan/plugins/tool-call-repair",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/tool-call-repair",
+  "zero_trust_verified": true
+}

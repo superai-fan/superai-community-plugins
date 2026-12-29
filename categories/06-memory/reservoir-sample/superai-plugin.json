@@ -1,0 +1,30 @@
+{
+  "id": "superai-reservoir-sample",
+  "slug": "reservoir-sample",
+  "name_en": "Reservoir Sample",
+  "name_zh": "流式蓄水池与分层采样器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "sampling",
+    "reservoir",
+    "stratified",
+    "drift-check",
+    "蓄水池采样",
+    "分层抽样",
+    "分布漂移"
+  ],
+  "summary_en": "Pure-Python streaming Reservoir Sampling (Algorithm R and weighted A-Res), Stratified Sampling, and approximate frequency summaries with KS-lite distribution-drift checks.",
+  "summary_zh": "纯 Python 流式蓄水池采样（Algorithm R 与加权 A-Res）、分层抽样与近似频次摘要工具，支持确定性种子与 KS-lite 分布漂移检测。",
+  "homepage": "https://superai.fan/plugins/reservoir-sample",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/reservoir-sample",
+  "zero_trust_verified": true
+}

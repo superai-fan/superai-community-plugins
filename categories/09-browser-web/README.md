@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/09-browser-web/`).
 
-- **Official Category ID**: `browser-web`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `browser-web`
+- **Live Plugins / 收录插件数**: `77` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (77)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`bookmark-smart-dedup`](./bookmark-smart-dedup/) | 书签智能去重与分类 / Bookmark Smart Dedup | `local_bridge` | `MIT` | 支持 Netscape HTML 与 JSON 格式的书签解析器，具备 URL 规范化（剥离追踪参数）、重复项合并、按域名自动分类及多格 |
 | [`cookie-samesite-lab`](./cookie-samesite-lab/) | Cookie 与 SameSite 安全实验室 / Cookie & SameSite Lab | `cloud_mcp` | `MIT` | 离线 HTTP Set-Cookie 解析与安全审计插件，支持 __Host-/__Secure- 前缀校验、SameSite 跨站发送 |
@@ -62,3 +62,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`http-link-header`](./http-link-header/) | HTTP Link 响应头工具集 / HTTP Link Header Toolkit | `cloud_mcp` | `MIT` | 离线 RFC 8288 HTTP Link 响应头解析、校验、筛选与构建插件，支持分页、规范链接、预加载与描述关系及参数往返格式化。 |
 | [`http-permissions`](./http-permissions/) | HTTP Permissions-Policy 权限头审计器 / HTTP Permissions-Policy Auditor | `cloud_mcp` | `MIT` | 离线解析并审计 HTTP Permissions-Policy 结构化响应头，检测通配符授权、高危浏览器能力暴露，生成预设并校验嵌入 a |
 | [`http-range-parser`](./http-range-parser/) | HTTP 字节范围解析与规划器 / HTTP Byte-Range Parser & Planner | `cloud_mcp` | `MIT` | 离线 RFC 9110 HTTP Range、Content-Range 与 If-Range 解析器，判定 206/416 可满足性、 |
+| [`http-sec-fetch`](./http-sec-fetch/) | HTTP Sec-Fetch 隔离策略模拟器 / HTTP Sec-Fetch Policy Simulator | `cloud_mcp` | `MIT` | 离线模拟 W3C Sec-Fetch-* 元数据隔离策略（Site/Mode/Dest/User），批量测试跨站请求、检查 Vary 缓 |
+| [`http-status-guide`](./http-status-guide/) | HTTP 状态码语义校验器 / HTTP Status Semantics Guide | `cloud_mcp` | `MIT` | 离线 HTTP 状态码指南与 REST 响应语义校验插件，检查必需响应头、响应体约束、幂等性与重试属性及错误信封一致性。 |
+| [`http-vary-advisor`](./http-vary-advisor/) | HTTP Vary 缓存键审计器 / HTTP Vary Header Advisor | `cloud_mcp` | `MIT` | 离线审计 HTTP Vary 响应头与 CDN 缓存键膨胀风险，识别 *、User-Agent、Cookie 等高基数字段，估算变体数并 |
+| [`link-rel-security`](./link-rel-security/) | HTML 链接与资源安全审计器 / HTML Link & Rel Security Auditor | `cloud_mcp` | `MIT` | 离线 HTML 链接、表单与外部资源审计插件，检查 noopener、混合内容、不安全协议、SRI 完整性覆盖率及链接无障碍文本。 |
+| [`media-query-lab`](./media-query-lab/) | CSS 媒体查询实验室 / CSS Media Query Lab | `cloud_mcp` | `MIT` | 离线 CSS @media 媒体查询解析与断点审计插件，检测混合移动/桌面优先策略、断点空隙与重叠冲突并模拟多视口矩阵。 |
+| [`opengraph-card-sim`](./opengraph-card-sim/) | 社交预览卡片模拟器 / OpenGraph Card Simulator | `cloud_mcp` | `MIT` | 离线社交链接预览卡片模拟插件，支持 OpenGraph 与 Twitter/X 标签解析、多平台截断与宽高比校验、回退链路分析及代码片段 |
+| [`pagination-seo-lab`](./pagination-seo-lab/) | 分页与筛选 SEO 审计器 / Pagination & Facet SEO Lab | `cloud_mcp` | `MIT` | 离线网页分页与分面筛选抓取预算审计插件，校验 canonical、rel prev/next、noindex 与参数组合爆炸并生成规范链 |
+| [`preload-hint-lab`](./preload-hint-lab/) | 资源提示与 Preload 优化器 / Resource Hint & Preload Optimizer | `cloud_mcp` | `MIT` | 离线 HTML 资源提示优化插件，审计 preload、prefetch、preconnect、dns-prefetch 与 modul |
+| [`redirect-chain-sim`](./redirect-chain-sim/) | HTTP 重定向链模拟器 / HTTP Redirect Chain Simulator | `cloud_mcp` | `MIT` | 离线 HTTP 重定向链模拟与规则审计插件，支持环路检测、多跳链追踪、HTTPS 降级识别、规则遮蔽分析、查询参数丢失检查与链扁平化。 |
+| [`robots-crawl-sim`](./robots-crawl-sim/) | Robots 抓取规则模拟器 / Robots.txt Crawl Simulator | `cloud_mcp` | `MIT` | RFC 9309 robots.txt 解析、校验与抓取模拟插件，支持 UA 优先级、通配符最长匹配、冲突规则检测、批量 URL 测试及 |
+| [`rss-page-monitor`](./rss-page-monitor/) | RSS 与网页变更监控 / RSS Page Monitor | `hybrid` | `MIT` | 离线 RSS 2.0 与 Atom XML 订阅解析器，支持条目去重、关键词过滤，以及基于可插拔抓取回调的网页内容哈希变更比对。 |
+| [`rss-podcast-audit`](./rss-podcast-audit/) | 播客 RSS 订阅源审计器 / Podcast RSS Feed Auditor | `cloud_mcp` | `MIT` | 离线播客 RSS/iTunes XML 订阅源校验插件，检查音频 enclosure、itunes:duration、GUID 唯一性、 |
+| [`schema-org-auditor`](./schema-org-auditor/) | 结构化数据审计器 / Schema.org Structured Data Auditor | `cloud_mcp` | `MIT` | 离线 HTML 结构化数据提取与校验插件，支持 JSON-LD、OpenGraph 与 Twitter 元标签解析，覆盖六类富摘要 Sc |
+| [`seo-hreflang-lab`](./seo-hreflang-lab/) | 多语言 SEO Hreflang 实验室 / International SEO Hreflang Lab | `cloud_mcp` | `MIT` | 离线多语言 SEO hreflang 聚类校验插件，验证 BCP 47 标签、自引用、x-default 与双向互指关系并生成 XML  |
+| [`seo-meta-inspector`](./seo-meta-inspector/) | SEO 与元数据体检器 / SEO Meta Inspector | `cloud_mcp` | `MIT` | HTML SEO、OpenGraph、Twitter Card 与 JSON-LD 结构化数据审计工具，支持标题层级检查、图片 alt  |
+| [`sitemap-link-audit`](./sitemap-link-audit/) | 站点地图与链接体检 / Sitemap Link Audit | `cloud_mcp` | `MIT` | 离线 XML 站点地图与 HTML 链接审计工具，可检测失效、重复、缺失锚点及非 HTTPS 链接，分析重定向链路、抓取深度分布并匹配  |
+| [`sri-hash-checker`](./sri-hash-checker/) | SRI 完整性哈希校验器 / SRI Hash Generator & Checker | `local_bridge` | `MIT` | 离线子资源完整性（SRI）哈希生成、校验与 HTML 标签审计插件，支持 sha256/sha384/sha512 摘要与未锁定外部资源 |
+| [`svg-sprite-audit`](./svg-sprite-audit/) | SVG 图标雪碧图审计器 / SVG Sprite Bundle Auditor | `cloud_mcp` | `MIT` | 离线 SVG 图标雪碧图审计插件，解析 symbol 与 defs 树，检测重复 ID、缺失 viewBox、硬编码填充色、未用定义与体 |
+| [`url-canonical-lab`](./url-canonical-lab/) | URL 规范化实验室 / URL Canonicalizer Lab | `cloud_mcp` | `MIT` | 离线 URL 规范化与追踪参数清理插件，支持默认端口/点段/百分号编码归一化、utm 等参数剥离、重复 URL 聚类及 hreflang |
+| [`web-font-budget`](./web-font-budget/) | Web 字体预算审计器 / Web Font Budget | `cloud_mcp` | `MIT` | 离线审计 CSS @font-face 声明与 HTML 字体预加载，检查 WOFF2 格式、font-display 策略、unico |
+| [`web-manifest-audit`](./web-manifest-audit/) | PWA 清单审计器 / PWA Web Manifest Auditor | `cloud_mcp` | `MIT` | 离线 PWA manifest.webmanifest 校验与生成插件，检查可安装性阻塞项、图标尺寸与 maskable 用途、作用域包 |
+| [`web-perf-budget`](./web-perf-budget/) | 前端性能预算门禁 / Web Performance Budget Gate | `cloud_mcp` | `MIT` | 离线前端 Core Web Vitals 与资源预算门禁插件，评估 LCP/INP/CLS/TTFB 与分包体积，对比基线回归并输出前三 |
+| [`web-storage-audit`](./web-storage-audit/) | 浏览器存储配额与卫生审计器 / Web Storage Quota & Hygiene Auditor | `cloud_mcp` | `MIT` | 离线浏览器存储审计插件，估算 UTF-16 字节配额占用，检测风险键名、缺失 TTL 与版本前缀并输出清理优化方案。 |
+| [`web-table-extract`](./web-table-extract/) | 网页表格智能提取 / Web Table Extract | `cloud_mcp` | `MIT` | 健壮的纯标准库 HTML 表格提取器，支持 colspan/rowspan 合并单元格展开、表头规范化、列类型推断以及安全的 CSV/J |
+| [`xml-xpath-lite`](./xml-xpath-lite/) | XML 与 XPath 查询工作台 / XML & XPath-Lite Workbench | `cloud_mcp` | `MIT` | 纯标准库安全 XML 解析与 XPath 精简查询插件，阻断 DTD/ENTITY 实体声明，支持属性谓词检索、美化压缩、树差异对比与结 |

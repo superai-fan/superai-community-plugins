@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-temporal-lint",
+  "slug": "sql-temporal-lint",
+  "name_en": "SQL Temporal & SCD-2 Linter",
+  "name_zh": "SQL 时间查询与拉链表审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-temporal",
+    "time-series",
+    "scd-type2",
+    "timezone-lint",
+    "时间查询",
+    "时区陷阱",
+    "拉链表校验",
+    "SQL审计"
+  ],
+  "summary_en": "Offline SQL temporal and time-series query linter: flags inclusive BETWEEN timestamp traps, naive NOW()/LOCALTIMESTAMP timezone ambiguity, DST interval risks, and SCD Type-2 range overlaps.",
+  "summary_zh": "离线 SQL 时间与时序查询审计器：检测时间戳 BETWEEN 闭区间边界漏洞、无时区 NOW/LOCALTIMESTAMP 风险、夏令时跨度隐患及 SCD Type-2 拉链表区间重叠。",
+  "homepage": "https://superai.fan/plugins/sql-temporal-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-temporal-lint",
+  "zero_trust_verified": true
+}

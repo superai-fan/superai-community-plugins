@@ -1,0 +1,30 @@
+{
+  "id": "superai-prompt-var-binder",
+  "slug": "prompt-var-binder",
+  "name_en": "Prompt Variable Binder",
+  "name_zh": "提示词变量绑定校验器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-template",
+    "variable-binding",
+    "typed-slots",
+    "escaping",
+    "validation",
+    "提示词模板",
+    "变量绑定",
+    "类型校验"
+  ],
+  "summary_en": "Typed prompt-template registry and variable-binding validator checking str/int/list/enum/max_len slots, deterministic escaping, and unused or missing placeholders.",
+  "summary_zh": "强类型提示词模板注册表与变量绑定校验器，支持 str/int/list/enum/max_len 槽位约束、确定性转义以及缺失或未使用占位符检测。",
+  "homepage": "https://superai.fan/plugins/prompt-var-binder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-var-binder",
+  "zero_trust_verified": true
+}

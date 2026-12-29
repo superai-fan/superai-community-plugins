@@ -1,0 +1,31 @@
+{
+  "id": "superai-prompt-inject-vec",
+  "slug": "prompt-inject-vec",
+  "name_en": "LLM Defense Coverage Scorecard",
+  "name_zh": "LLM 防御覆盖率评分器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "owasp-llm",
+    "guardrails",
+    "defense-coverage",
+    "qa-checklist",
+    "robustness",
+    "防御覆盖率",
+    "护栏审计",
+    "安全清单",
+    "鲁棒性评测"
+  ],
+  "summary_en": "Offline defensive OWASP-LLM-style robustness control catalog and defense-coverage scorecard that evaluates guardrail configurations, identifies missing layers, and generates QA verification checklists with zero exploit payloads.",
+  "summary_zh": "离线防御型 OWASP-LLM 鲁棒性控制项目录与防御覆盖率评分器，仅提供防御清单与配置审计（零攻击载荷），用于识别缺失护栏层并生成 QA 验证清单。",
+  "homepage": "https://superai.fan/plugins/prompt-inject-vec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-inject-vec",
+  "zero_trust_verified": true
+}

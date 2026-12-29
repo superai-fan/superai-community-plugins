@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-status-guide",
+  "slug": "http-status-guide",
+  "name_en": "HTTP Status Semantics Guide",
+  "name_zh": "HTTP 状态码语义校验器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "http-status",
+    "rest-api",
+    "rfc-9110",
+    "headers",
+    "semantics",
+    "状态码",
+    "REST规范",
+    "响应校验"
+  ],
+  "summary_en": "Offline HTTP status code guide and REST response-semantics validator checking required headers, body rules, idempotency, retryability, and error envelopes.",
+  "summary_zh": "离线 HTTP 状态码指南与 REST 响应语义校验插件，检查必需响应头、响应体约束、幂等性与重试属性及错误信封一致性。",
+  "homepage": "https://superai.fan/plugins/http-status-guide",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-status-guide",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-web-perf-budget",
+  "slug": "web-perf-budget",
+  "name_en": "Web Performance Budget Gate",
+  "name_zh": "前端性能预算门禁",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "core-web-vitals",
+    "lcp",
+    "cls",
+    "inp",
+    "perf-budget",
+    "性能预算",
+    "网页指标",
+    "回归门禁"
+  ],
+  "summary_en": "Offline Core Web Vitals and frontend asset budget gate evaluating LCP/INP/CLS/TTFB and bundle bytes against presets, diffing baselines, and ranking top-3 levers.",
+  "summary_zh": "离线前端 Core Web Vitals 与资源预算门禁插件，评估 LCP/INP/CLS/TTFB 与分包体积，对比基线回归并输出前三项优化杠杆。",
+  "homepage": "https://superai.fan/plugins/web-perf-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/web-perf-budget",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-spec-migrate",
+  "slug": "tool-spec-migrate",
+  "name_en": "Multi-Vendor Tool Schema Converter",
+  "name_zh": "跨厂商工具规范转换器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-schema",
+    "mcp",
+    "openai-tools",
+    "anthropic-tools",
+    "gemini",
+    "规范转换",
+    "工具定义",
+    "多厂商兼容"
+  ],
+  "summary_en": "Multi-vendor tool-schema converter translating between OpenAI Chat/Responses, Anthropic Tools, Gemini FunctionDeclarations, and MCP TOOL_SPEC while preserving constraints.",
+  "summary_zh": "多厂商工具定义转换器，在 OpenAI Chat/Responses、Anthropic Tools、Gemini FunctionDeclarations 与 MCP TOOL_SPEC 间无损转换并报告兼容性差异。",
+  "homepage": "https://superai.fan/plugins/tool-spec-migrate",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/tool-spec-migrate",
+  "zero_trust_verified": true
+}

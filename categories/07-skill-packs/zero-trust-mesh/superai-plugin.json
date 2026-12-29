@@ -1,0 +1,30 @@
+{
+  "id": "superai-zero-trust-mesh",
+  "slug": "zero-trust-mesh",
+  "name_en": "Zero-Trust Service-Mesh Review Skill",
+  "name_zh": "零信任服务网格评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "service-mesh",
+    "zero-trust-mtls",
+    "workload-identity",
+    "outlier-ejection",
+    "traffic-splitting",
+    "sidecar-overhead",
+    "服务网格",
+    "东西向mTLS"
+  ],
+  "summary_en": "Service-mesh and east-west mTLS review skill auditing workload identity, retries and timeouts, traffic splitting, outlier ejection, sidecar resource overhead, and rollout checklists.",
+  "summary_zh": "零信任服务网格与东西向 mTLS 评审技能包：审计工作负载身份、重试与超时、流量切分、异常实例摘除、Sidecar 资源开销及灰度迁移清单。",
+  "homepage": "https://superai.fan/plugins/zero-trust-mesh",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/zero-trust-mesh",
+  "zero_trust_verified": true
+}

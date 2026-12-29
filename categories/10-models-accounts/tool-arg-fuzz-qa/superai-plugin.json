@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-arg-fuzz-qa",
+  "slug": "tool-arg-fuzz-qa",
+  "name_en": "MCP Tool Boundary QA Generator",
+  "name_zh": "工具参数边界测试生成器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-testing",
+    "boundary-tests",
+    "negative-cases",
+    "json-schema",
+    "mcp-qa",
+    "边界测试",
+    "参数用例",
+    "合规校验"
+  ],
+  "summary_en": "MCP TOOL_SPEC JSON-Schema boundary and negative test-case generator synthesizing valid, missing-required, wrong-type, enum-invalid, and range-edge payloads plus QA scoring.",
+  "summary_zh": "MCP 工具参数 JSON Schema 边界与负向测试用例生成器，自动合成合法、缺必填、错类型、枚举越界及数值边界载荷，并评估处理器报错合规率。",
+  "homepage": "https://superai.fan/plugins/tool-arg-fuzz-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/tool-arg-fuzz-qa",
+  "zero_trust_verified": true
+}

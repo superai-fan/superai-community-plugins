@@ -1,0 +1,30 @@
+{
+  "id": "superai-summary-tree-index",
+  "slug": "summary-tree-index",
+  "name_en": "Summary Tree Index",
+  "name_zh": "分层摘要树记忆索引器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "raptor",
+    "summarization",
+    "hierarchical",
+    "retrieval",
+    "分层摘要",
+    "树状索引",
+    "长文本检索"
+  ],
+  "summary_en": "Hierarchical RAPTOR-style document and memory summary tree builder organizing text into leaf chunks and multi-level extractive summaries with keyword rollups and top-down coarse-to-fine retrieval under a strict token budget.",
+  "summary_zh": "类 RAPTOR 分层摘要树记忆索引器，将长文本组织为叶节点与多层抽取式摘要及关键词聚合，支持严格 token 预算下的自顶向下由粗到细检索。",
+  "homepage": "https://superai.fan/plugins/summary-tree-index",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/summary-tree-index",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-release-train-kit",
+  "slug": "release-train-kit",
+  "name_en": "Release-Train Coordination Kit",
+  "name_zh": "发布列车协同治理技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-train",
+    "cherry-pick-gate",
+    "code-freeze",
+    "bake-criteria",
+    "go-no-go",
+    "stakeholder-signoff",
+    "发布列车",
+    "发版门禁"
+  ],
+  "summary_en": "Release-train coordination skill validating cut dates, freeze exceptions, cherry-pick gates, bake criteria, and go/no-go stakeholder sign-off checklists.",
+  "summary_zh": "发布列车协同治理技能包：核验切分支时间表、代码冻结豁免、Cherry-Pick 门禁、灰度观察指标（Bake）及 Go/No-Go 干系人签核清单。",
+  "homepage": "https://superai.fan/plugins/release-train-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/release-train-kit",
+  "zero_trust_verified": true
+}

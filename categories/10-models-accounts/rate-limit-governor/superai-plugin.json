@@ -1,0 +1,32 @@
+{
+  "id": "superai-rate-limit-governor",
+  "slug": "rate-limit-governor",
+  "name_en": "Rate Limit Governor",
+  "name_zh": "双维 RPM/TPM 限流与公平调度器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rate-limit",
+    "rpm",
+    "tpm",
+    "token-bucket",
+    "sliding-window",
+    "限流",
+    "令牌桶",
+    "滑动窗口",
+    "租户配额",
+    "公平性"
+  ],
+  "summary_en": "Dual RPM and TPM token-bucket plus sliding-window rate limiter with tenant quotas, burst control, retry-after calculation, and Jain fairness metrics.",
+  "summary_zh": "双维 RPM 与 TPM 令牌桶/滑动窗口限流控制器，支持租户配额、突发控制、Retry-After 计算与 Jain 公平性指标。",
+  "homepage": "https://superai.fan/plugins/rate-limit-governor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/rate-limit-governor",
+  "zero_trust_verified": true
+}

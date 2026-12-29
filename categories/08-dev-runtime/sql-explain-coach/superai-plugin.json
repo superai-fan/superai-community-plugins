@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-explain-coach",
+  "slug": "sql-explain-coach",
+  "name_en": "SQL Explain Plan Coach",
+  "name_zh": "SQL 执行计划诊断与索引顾问",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "explain",
+    "query-plan",
+    "indexing",
+    "postgres",
+    "sqlite",
+    "执行计划",
+    "索引优化",
+    "慢查询诊断",
+    "数据库调优"
+  ],
+  "summary_en": "Offline SQLite, PostgreSQL, and MySQL EXPLAIN query plan parser and index advisor detecting sequential scans, expensive nested loops, temp sorts, row misestimates, and recommending composite B-tree indexes.",
+  "summary_zh": "离线 SQLite/PostgreSQL/MySQL 执行计划（EXPLAIN）解析与索引顾问，识别全表扫描、高开销嵌套循环、临时排序、行数误估，并按 ESR 原则推荐复合 B-tree 索引。",
+  "homepage": "https://superai.fan/plugins/sql-explain-coach",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-explain-coach",
+  "zero_trust_verified": true
+}

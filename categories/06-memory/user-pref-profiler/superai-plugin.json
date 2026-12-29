@@ -1,0 +1,29 @@
+{
+  "id": "superai-user-pref-profiler",
+  "slug": "user-pref-profiler",
+  "name_en": "User Preference Profiler",
+  "name_zh": "用户偏好画像器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "user-profile",
+    "preferences",
+    "conflict-resolution",
+    "recency-decay",
+    "memory",
+    "偏好提取",
+    "画像合成"
+  ],
+  "summary_en": "User preference extractor, conflict resolver, recency decay scorer, and structured profile synthesizer.",
+  "summary_zh": "用户偏好信号提取、冲突消解、时间衰减评分与结构化用户画像合成工具。",
+  "homepage": "https://superai.fan/plugins/user-pref-profiler",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/user-pref-profiler",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-cte-material",
+  "slug": "sql-cte-material",
+  "name_en": "SQL Query Complexity & Join QA",
+  "name_zh": "SQL 查询复杂度与连接风险分析器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-complexity",
+    "join-risk",
+    "query-tuning",
+    "cte-advisor",
+    "SQL复杂度",
+    "连接风险",
+    "查询优化",
+    "物化建议"
+  ],
+  "summary_en": "Offline SQL query complexity and join-risk analyzer: detects cartesian joins, fan-out join chains, non-sargable predicates, deep subquery nesting, and CTE materialization opportunities.",
+  "summary_zh": "离线 SQL 查询复杂度与连接风险分析器：识别笛卡尔积连接、多表扇出风险、不可下推谓词、深层子查询嵌套及 CTE 物化建议。",
+  "homepage": "https://superai.fan/plugins/sql-cte-material",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-cte-material",
+  "zero_trust_verified": true
+}

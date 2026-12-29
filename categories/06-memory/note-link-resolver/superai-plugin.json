@@ -1,0 +1,30 @@
+{
+  "id": "superai-note-link-resolver",
+  "slug": "note-link-resolver",
+  "name_en": "Note Link Resolver",
+  "name_zh": "Markdown 双向链接解析器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "markdown",
+    "wikilinks",
+    "backlinks",
+    "knowledge-base",
+    "双向链接",
+    "笔记图谱",
+    "断链检测"
+  ],
+  "summary_en": "Markdown wiki-link and backlink index builder that extracts outgoing links, anchors, and inline tags, computes backlinks, detects broken links, orphan notes, and ambiguous titles, suggests auto-links, and reports graph stats.",
+  "summary_zh": "Markdown 双链与反向链接索引插件，提取笔记外链、锚点与标签，计算反向链接，检测断链、孤立笔记与重名歧义，推荐自动补链并输出知识图谱统计。",
+  "homepage": "https://superai.fan/plugins/note-link-resolver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/note-link-resolver",
+  "zero_trust_verified": true
+}

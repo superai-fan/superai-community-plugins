@@ -1,0 +1,30 @@
+{
+  "id": "superai-r-tree-spatial",
+  "slug": "r-tree-spatial",
+  "name_en": "R-Tree Spatial BBox Index",
+  "name_zh": "R树空间包围盒索引",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "r-tree",
+    "guttman-split",
+    "spatial-bbox",
+    "mbr-overlap",
+    "nearest-bbox",
+    "R树索引",
+    "包围盒检索",
+    "重叠审计"
+  ],
+  "summary_en": "Pure-Python 2D R-Tree spatial bounding-box memory index implementing Guttman quadratic node splits, intersection range queries, best-first nearest-bbox search, MBR overlap audits, and exact-recall query benchmarks.",
+  "summary_zh": "纯 Python 二维 R 树空间包围盒记忆索引，实现 Guttman 二次分裂算法、相交范围查询、优先队列最近包围盒检索、MBR 重叠度审计与召回对比基准。",
+  "homepage": "https://superai.fan/plugins/r-tree-spatial",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/r-tree-spatial",
+  "zero_trust_verified": true
+}

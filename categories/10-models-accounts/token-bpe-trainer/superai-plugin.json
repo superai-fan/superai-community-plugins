@@ -1,0 +1,31 @@
+{
+  "id": "superai-token-bpe-trainer",
+  "slug": "token-bpe-trainer",
+  "name_en": "Token BPE Trainer",
+  "name_zh": "BPE 分词器训练与评测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bpe",
+    "tokenizer",
+    "fertility",
+    "compression",
+    "vocab-sizing",
+    "分词器",
+    "字节对编码",
+    "词表评估",
+    "压缩率"
+  ],
+  "summary_en": "Offline pure-Python byte-level BPE tokenizer trainer, encoder, and decoder that learns deterministic merge rules from sample corpora, measures fertility/compression, and compares vocabulary sizes.",
+  "summary_zh": "离线纯 Python 字节级 BPE 分词器训练与编解码工具，可从样例语料学习合并规则、评估分词肥力与压缩率，并对比不同词表规模效果。",
+  "homepage": "https://superai.fan/plugins/token-bpe-trainer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/token-bpe-trainer",
+  "zero_trust_verified": true
+}

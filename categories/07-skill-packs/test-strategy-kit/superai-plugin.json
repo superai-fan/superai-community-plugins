@@ -1,0 +1,30 @@
+{
+  "id": "superai-test-strategy-kit",
+  "slug": "test-strategy-kit",
+  "name_en": "QA Test Strategy Skill Kit",
+  "name_zh": "测试策略规划技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "test-strategy",
+    "test-pyramid",
+    "qa-gates",
+    "risk-matrix",
+    "release-qa",
+    "测试策略",
+    "测试金字塔",
+    "质量门禁"
+  ],
+  "summary_en": "Release QA test-strategy planning skill: balance unit, integration, contract, and e2e test pyramids; map risk-based matrices; evaluate flake and coverage gates; and emit structured test plan Markdown.",
+  "summary_zh": "发布 QA 测试策略规划技能包：评估单测/集成/契约/E2E 测试金字塔配比，构建风险驱动测试矩阵，判定稳定性与覆盖率门禁并输出结构化 Markdown 测试计划。",
+  "homepage": "https://superai.fan/plugins/test-strategy-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/test-strategy-kit",
+  "zero_trust_verified": true
+}

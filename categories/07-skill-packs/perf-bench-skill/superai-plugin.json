@@ -1,0 +1,30 @@
+{
+  "id": "superai-perf-bench-skill",
+  "slug": "perf-bench-skill",
+  "name_en": "Benchmark & Load-Testing Review Skill",
+  "name_zh": "基准测试与压测方法评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "perf-benchmark",
+    "load-testing",
+    "coordinated-omission",
+    "latency-variance",
+    "regression-gate",
+    "open-loop-load",
+    "性能压测",
+    "基准测试"
+  ],
+  "summary_en": "Micro-benchmark and load-testing methodology review skill auditing warm-up phases, variance and outliers, open- vs closed-loop generators, traffic mix, and regression gates.",
+  "summary_zh": "微基准测试与压测方法论评审技能包：审计预热阶段、延迟方差与离群值、开环/闭环发压模型、真实流量配比及性能回归门禁。",
+  "homepage": "https://superai.fan/plugins/perf-bench-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/perf-bench-skill",
+  "zero_trust_verified": true
+}

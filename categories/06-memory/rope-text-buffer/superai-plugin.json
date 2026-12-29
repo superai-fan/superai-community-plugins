@@ -1,0 +1,30 @@
+{
+  "id": "superai-rope-text-buffer",
+  "slug": "rope-text-buffer",
+  "name_en": "Rope Balanced Text Buffer",
+  "name_zh": "绳索树长文本缓冲区",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rope-buffer",
+    "text-tree",
+    "split-concat",
+    "undo-snapshots",
+    "long-document",
+    "绳索树",
+    "文本缓冲",
+    "快照回滚"
+  ],
+  "summary_en": "Pure-Python Rope balanced-tree text buffer supporting O(log n) insert, delete, replace, split, concat, slice extraction, persistent undo snapshots, and tree-balance telemetry for long agent documents.",
+  "summary_zh": "纯 Python 绳索树（Rope）平衡长文本缓冲区，支持对数级插入、删除、替换、分裂、拼接、切片提取、撤销快照与树平衡度遥测分析。",
+  "homepage": "https://superai.fan/plugins/rope-text-buffer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/rope-text-buffer",
+  "zero_trust_verified": true
+}

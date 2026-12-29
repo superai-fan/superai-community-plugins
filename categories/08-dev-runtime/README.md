@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/08-dev-runtime/`).
 
-- **Official Category ID**: `dev-runtime`
-- **Live Plugins in This Category**: `53` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `dev-runtime`
+- **Live Plugins / 收录插件数**: `78` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (53)
+## Included Plugins / 本分类插件清单 (78)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`api-mock-sandbox`](./api-mock-sandbox/) | 离线 API Mock 沙箱引擎 / API Mock Sandbox | `local_bridge` | `MIT` | 离线声明式 HTTP API Mock 路由匹配器、路径参数提取器、响应模板渲染引擎及延迟/状态码规则模拟器（零网络套接字）。 |
 | [`ast-clone-detect`](./ast-clone-detect/) | AST 结构化重复代码检测器 / AST Code Clone Detector | `local_bridge` | `MIT` | 纯 Python AST Type-1/Type-2 结构化代码克隆检测器：归一化标识符与字面量、哈希函数与代码块子树、聚类重复逻辑并给 |
@@ -62,4 +62,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`py-regex-gen-safe`](./py-regex-gen-safe/) | 安全正则生成器与测试套件 / Safe Regex Builder & Harness | `cloud_mcp` | `MIT` | 可验证的安全正则生成器与测试套件：基于内置规范生成锚定、无灾难回溯的 email/slug/SemVer/ISO日期/UUID/十六进制 |
 | [`py-regex-perf-lint`](./py-regex-perf-lint/) | Python 正则回溯与 ReDoS 审计器 / Python Regex Performance & ReDoS Linter | `local_bridge` | `MIT` | 离线 Python 正则表达式回溯与 ReDoS 静态审计插件，识别嵌套量词、重叠分支、无界通配与内联标志陷阱，并提供安全改写建议。 |
 | [`py-security-lint`](./py-security-lint/) | Python 防御式安全编码检查器 / Python Defensive Coding Linter | `local_bridge` | `MIT` | 纯 Python AST 防御式安全编码检查器：识别用于鉴权的 assert、弱摘要算法、临时文件竞态、过宽异常捕获、不安全 XML 解 |
+| [`py-state-mach-ast`](./py-state-mach-ast/) | Python 隐式状态机提取器 / Python Implicit State Machine AST | `local_bridge` | `MIT` | 纯 Python AST 隐式状态机提取器：识别类中缠绕的 is_*/has_* 布尔标志组合，推导状态迁移候选并生成显式 Enum 状 |
+| [`py-test-param-gen`](./py-test-param-gen/) | Pytest 参数化边界用例生成器 / Pytest Parametrize Skeleton Generator | `local_bridge` | `MIT` | 纯 Python AST 参数化测试骨架生成插件，根据函数签名与类型注解自动推导空值、空集合、数值极值与组合边界 pytest.mark |
+| [`py-type-proto-gen`](./py-type-proto-gen/) | Python Protocol 接口提取器 / Python Protocol Stub Extractor | `local_bridge` | `MIT` | 纯 Python AST 鸭子类型与 typing.Protocol 接口提取器：从跨模块参数使用中推导所需属性、方法与下标契约，并生成 |
+| [`py-type-stub-audit`](./py-type-stub-audit/) | Python 类型注解与存根审计器 / Python Type & Stub Auditor | `local_bridge` | `MIT` | 纯 Python AST 类型注解覆盖率与文档字符串审计插件，识别裸 Any 与未标注公共 API，校验模块阈值门禁，并生成 .pyi  |
+| [`py-typing-strict`](./py-typing-strict/) | Python 严格类型检查就绪度审计 / Python Strict Typing Readiness | `local_bridge` | `MIT` | 纯 Python AST mypy/pyright 严格类型就绪度检查器：识别未标注函数、裸泛型容器、# type: ignore 注释 |
+| [`runtime-env-doctor`](./runtime-env-doctor/) | 运行时环境诊断医生 / Runtime Env Doctor | `local_bridge` | `MIT` | 离线运行时快照健康检查工具，提供版本兼容矩阵校验、PATH 重复/缺失条目分析以及编码与区域设置诊断。 |
+| [`sql-anti-pattern`](./sql-anti-pattern/) | SQL 查询反模式与索引破坏审计器 / SQL Query Anti-Pattern Linter | `cloud_mcp` | `MIT` | 离线 SQL 查询性能与正确性反模式审计插件，识别前导通配 LIKE、NOT IN 子查询陷阱、列上函数导致索引失效、SELECT DI |
+| [`sql-cte-flatten`](./sql-cte-flatten/) | SQL CTE 清理与可读性审计器 / SQL CTE & Alias Cleaner | `cloud_mcp` | `MIT` | 离线 SQL 查询规范化与静态清理工具：识别未使用 CTE、重复连接、未引用表别名、冗余 DISTINCT/ORDER 组合，并生成可读 |
+| [`sql-cte-material`](./sql-cte-material/) | SQL 查询复杂度与连接风险分析器 / SQL Query Complexity & Join QA | `cloud_mcp` | `MIT` | 离线 SQL 查询复杂度与连接风险分析器：识别笛卡尔积连接、多表扇出风险、不可下推谓词、深层子查询嵌套及 CTE 物化建议。 |
+| [`sql-cte-recursive`](./sql-cte-recursive/) | SQL 递归 CTE 安全与环路审计器 / SQL Recursive CTE Safety Linter | `cloud_mcp` | `MIT` | 离线 SQL WITH RECURSIVE 递归查询安全与环路审计器：校验锚点与递归成员结构、终止深度守卫、UNION/UNION AL |
+| [`sql-cte-refactor`](./sql-cte-refactor/) | SQL 子查询与 CTE 可读性重构器 / SQL CTE Readability Refactorer | `cloud_mcp` | `MIT` | 离线 SQL 子查询与 CTE 可读性重构插件，识别深层嵌套子查询、重复派生表、缺失别名与未使用 CTE，计算可维护性评分并生成 WIT |
+| [`sql-ddl-diff-kit`](./sql-ddl-diff-kit/) | SQL 表结构差异与安全迁移工具 / SQL DDL Schema Diff Kit | `cloud_mcp` | `MIT` | 离线 SQL CREATE TABLE DDL 结构差异对比插件，比较 v1/v2 表、列类型、可空性、默认值与索引变化，警示破坏性改动 |
+| [`sql-deadlock-lint`](./sql-deadlock-lint/) | SQL 事务锁顺序死锁检测器 / SQL Deadlock Order Linter | `cloud_mcp` | `MIT` | 多事务 SQL 锁顺序与死锁风险静态分析器：构建跨事务的表/行锁获取顺序图，检测反向加锁与环路死锁风险，并推荐统一规范的加锁顺序。 |
+| [`sql-explain-coach`](./sql-explain-coach/) | SQL 执行计划诊断与索引顾问 / SQL Explain Plan Coach | `local_bridge` | `MIT` | 离线 SQLite/PostgreSQL/MySQL 执行计划（EXPLAIN）解析与索引顾问，识别全表扫描、高开销嵌套循环、临时排序、 |
+| [`sql-grant-auditor`](./sql-grant-auditor/) | SQL 权限与角色审计器 / SQL Grant Privilege Auditor | `cloud_mcp` | `MIT` | 离线 SQL GRANT/REVOKE/ROLE 权限静态审计器：检测 PUBLIC 授权、WITH GRANT OPTION、通配符库 |
+| [`sql-merge-lint`](./sql-merge-lint/) | SQL Upsert 与 Merge 幂等审计器 / SQL Upsert & Merge Linter | `cloud_mcp` | `MIT` | 离线 SQL UPSERT/MERGE/ON CONFLICT 幂等审计插件，识别非唯一冲突键、可空匹配键、自覆盖误写、缺失 updat |
+| [`sql-partition-qa`](./sql-partition-qa/) | SQL 分区与裁剪顾问 / SQL Partition & Pruning QA | `cloud_mcp` | `MIT` | 离线 SQL 表分区与裁剪静态顾问：评估 RANGE/LIST/HASH 分区键、检测分区倾斜比、识别缺少分区裁剪条件的查询，并生成过期 |
+| [`sql-rls-auditor`](./sql-rls-auditor/) | SQL 行级安全策略审计器 / SQL Row-Level Security Auditor | `cloud_mcp` | `MIT` | 离线 PostgreSQL 风格行级安全（RLS）审计器：检查 ENABLE/FORCE RLS 与 CREATE POLICY，识别  |
+| [`sql-schema-normalize`](./sql-schema-normalize/) | SQL 表结构范式与反模式顾问 / SQL Schema Normalizer & Advisor | `cloud_mcp` | `MIT` | 离线关系型 DDL 范式与反模式审计插件，解析 CREATE TABLE 语句，识别缺失主键、未建索引外键、过宽表、EAV/多值列、可空 |
+| [`sql-seed-generator`](./sql-seed-generator/) | SQL 确定性测试数据生成器 / SQL Seed Fixture Generator | `local_bridge` | `MIT` | 离线确定性 SQL 测试数据生成插件，解析 CREATE TABLE DDL 中的列类型、PK/FK/UNIQUE/CHECK/ENUM |
+| [`sql-temporal-lint`](./sql-temporal-lint/) | SQL 时间查询与拉链表审计器 / SQL Temporal & SCD-2 Linter | `cloud_mcp` | `MIT` | 离线 SQL 时间与时序查询审计器：检测时间戳 BETWEEN 闭区间边界漏洞、无时区 NOW/LOCALTIMESTAMP 风险、夏令 |
+| [`sql-type-safety`](./sql-type-safety/) | SQL 字段类型安全审计器 / SQL Type Safety Linter | `cloud_mcp` | `MIT` | 离线 SQL 表结构与查询类型安全静态检查器：识别金额使用 FLOAT、INT 主键溢出风险、过窄 VARCHAR、无时区时间戳及隐式  |
+| [`sql-view-lineage`](./sql-view-lineage/) | SQL 视图血缘与刷新顺序分析器 / SQL View Lineage DAG | `cloud_mcp` | `MIT` | 离线 SQL VIEW 与物化视图依赖 DAG 分析器：提取视图血缘链、识别深度与扇入热点、检测循环引用，并计算拓扑刷新重建顺序。 |
+| [`sql-window-lint`](./sql-window-lint/) | SQL 窗口函数与排序索引审计器 / SQL Window Function Linter | `cloud_mcp` | `MIT` | 离线 SQL 窗口函数分析插件，解析 OVER 子句中的分区/排序/窗口框架，识别缺失 ORDER BY、RANGE 隐式并列陷阱与冗余 |
 | [`superai-persistent-terminal`](./superai-persistent-terminal/) | SuperAI 持久化终端会话管理器 / SuperAI Persistent Terminal | `local_bridge` | `MIT` | 净室工作区持久化终端状态管理器，支持高危命令拦截、敏感环境变量自动脱敏及无 shell 注入风险的 argv 安全执行。 |
+| [`test-flake-triage`](./test-flake-triage/) | CI 测试抖动分析与分诊器 / Test Flake Triage | `local_bridge` | `MIT` | 离线 CI 测试抖动分析插件，解析 JUnit XML 与 pytest 报告，计算翻转率、失败熵、突发性、耗时离群值（MAD/z-sc |

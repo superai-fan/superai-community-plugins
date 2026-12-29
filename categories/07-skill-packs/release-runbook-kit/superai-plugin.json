@@ -1,0 +1,30 @@
+{
+  "id": "superai-release-runbook-kit",
+  "slug": "release-runbook-kit",
+  "name_en": "Release Runbook Kit",
+  "name_zh": "发布清单与回滚手册技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release",
+    "runbook",
+    "canary",
+    "rollback",
+    "slo-gates",
+    "发布清单",
+    "灰度发布",
+    "回滚手册"
+  ],
+  "summary_en": "Production release checklist and rollback runbook builder: generate pre-flight, canary, promote, and rollback checklists; verify SLO bake gates and sign-offs; score blast radius; and export Markdown runbooks.",
+  "summary_zh": "生产发布清单与回滚手册技能包：生成预检、灰度、全量与回滚检查表，校验 SLO 观察期门禁与审批签字，计算爆炸半径评分并导出规范 Markdown 手册。",
+  "homepage": "https://superai.fan/plugins/release-runbook-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/release-runbook-kit",
+  "zero_trust_verified": true
+}

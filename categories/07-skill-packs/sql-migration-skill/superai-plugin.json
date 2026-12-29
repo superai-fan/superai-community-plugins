@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-migration-skill",
+  "slug": "sql-migration-skill",
+  "name_en": "SQL Migration Skill",
+  "name_zh": "零停机 SQL 迁移技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-migration",
+    "zero-downtime",
+    "expand-contract",
+    "ddl-lint",
+    "rollback",
+    "数据库迁移",
+    "零停机变更",
+    "DDL审查"
+  ],
+  "summary_en": "Zero-downtime SQL schema migration planner and reviewer: generate expand-contract checklists, detect locking or destructive DDL, synthesize rollback scripts, score risk, and emit runbooks.",
+  "summary_zh": "零停机 SQL Schema 迁移规划与审查技能包：生成 Expand-Contract 清单、检测锁表与破坏性 DDL、生成回滚脚本、评估迁移风险并输出执行手册。",
+  "homepage": "https://superai.fan/plugins/sql-migration-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/sql-migration-skill",
+  "zero_trust_verified": true
+}

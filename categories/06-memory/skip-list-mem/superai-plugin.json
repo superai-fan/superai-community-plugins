@@ -1,0 +1,30 @@
+{
+  "id": "superai-skip-list-mem",
+  "slug": "skip-list-mem",
+  "name_en": "Skip List Ordered Memory Store",
+  "name_zh": "跳表有序记忆存储",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "skip-list",
+    "ordered-index",
+    "range-scan",
+    "predecessor-search",
+    "level-distribution",
+    "跳表索引",
+    "有序存储",
+    "范围扫描"
+  ],
+  "summary_en": "Pure-Python probabilistic Skip List ordered key-value memory store supporting seeded insert, search, delete, range scans, predecessor/successor queries, level-distribution stats, and comparison benchmarks.",
+  "summary_zh": "纯 Python 概率跳表有序键值记忆存储，支持可复现随机种子下的插入、查找、删除、区间扫描、前驱后继查询、层级分布统计与比较次数基准。",
+  "homepage": "https://superai.fan/plugins/skip-list-mem",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/skip-list-mem",
+  "zero_trust_verified": true
+}

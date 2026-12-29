@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-view-lineage",
+  "slug": "sql-view-lineage",
+  "name_en": "SQL View Lineage DAG",
+  "name_zh": "SQL 视图血缘与刷新顺序分析器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-lineage",
+    "view-dag",
+    "materialized-view",
+    "refresh-order",
+    "SQL血缘",
+    "视图依赖",
+    "物化视图",
+    "刷新顺序"
+  ],
+  "summary_en": "Offline SQL VIEW and materialized-view dependency DAG builder: extracts view chains, finds depth and fan-in hotspots, detects circular references, and computes topological refresh order.",
+  "summary_zh": "离线 SQL VIEW 与物化视图依赖 DAG 分析器：提取视图血缘链、识别深度与扇入热点、检测循环引用，并计算拓扑刷新重建顺序。",
+  "homepage": "https://superai.fan/plugins/sql-view-lineage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-view-lineage",
+  "zero_trust_verified": true
+}

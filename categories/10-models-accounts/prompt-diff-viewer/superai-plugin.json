@@ -1,0 +1,30 @@
+{
+  "id": "superai-prompt-diff-viewer",
+  "slug": "prompt-diff-viewer",
+  "name_en": "Prompt Version Diff Viewer",
+  "name_zh": "提示词版本差异分析器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-diff",
+    "guardrail-check",
+    "versioning",
+    "llm-ops",
+    "placeholder-lint",
+    "提示词对比",
+    "护栏检测",
+    "版本风险"
+  ],
+  "summary_en": "Prompt template version differ and risk analyzer comparing revisions for constraint changes, guardrail drops, placeholder mismatches, tone shifts, and token deltas.",
+  "summary_zh": "提示词模板版本差异与风险分析器，对比前后修订中的约束增删、护栏规则丢失、变量占位符不一致、语气变化与 Token 增量。",
+  "homepage": "https://superai.fan/plugins/prompt-diff-viewer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-diff-viewer",
+  "zero_trust_verified": true
+}

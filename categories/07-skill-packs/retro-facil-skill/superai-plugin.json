@@ -1,0 +1,30 @@
+{
+  "id": "superai-retro-facil-skill",
+  "slug": "retro-facil-skill",
+  "name_en": "Sprint Retro Facilitator Skill",
+  "name_zh": "敏捷复盘主持技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retrospective",
+    "agile",
+    "smart-actions",
+    "dot-voting",
+    "team-health",
+    "敏捷复盘",
+    "迭代回顾",
+    "行动项审计"
+  ],
+  "summary_en": "Agile sprint retrospective facilitator skill: classify feedback into Start/Stop/Continue or 4Ls, tally dot-votes, lint SMART action items with owners and due dates, and render bilingual retro reports.",
+  "summary_zh": "敏捷迭代复盘主持技能包：将反馈归类为 Start/Stop/Continue 或 4Ls，统计点票结果，校验带责任人与截止日的 SMART 行动项并生成双语复盘报告。",
+  "homepage": "https://superai.fan/plugins/retro-facil-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/retro-facil-skill",
+  "zero_trust_verified": true
+}

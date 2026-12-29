@@ -1,0 +1,30 @@
+{
+  "id": "superai-rag-eval-metrics",
+  "slug": "rag-eval-metrics",
+  "name_en": "RAG Eval Metrics",
+  "name_zh": "RAG 检索与忠实度评估套件",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "rag",
+    "evaluation",
+    "ndcg",
+    "mrr",
+    "faithfulness",
+    "检索评估",
+    "召回指标"
+  ],
+  "summary_en": "Pure-Python RAG retrieval and grounding metrics suite computing Precision@K, Recall@K, MRR, NDCG@K, HitRate@K, MAP, and lexical faithfulness/overlap scores, plus A/B run comparison with deltas and win rates.",
+  "summary_zh": "纯 Python RAG 检索与忠实度评估套件，支持计算 Precision@K、Recall@K、MRR、NDCG@K、HitRate@K、MAP 及词汇忠实度得分，并提供双实验对比的差值与胜率统计。",
+  "homepage": "https://superai.fan/plugins/rag-eval-metrics",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/rag-eval-metrics",
+  "zero_trust_verified": true
+}

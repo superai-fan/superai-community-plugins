@@ -1,0 +1,30 @@
+{
+  "id": "superai-rag-chunk-rerank",
+  "slug": "rag-chunk-rerank",
+  "name_en": "RAG Chunk Reranker",
+  "name_zh": "RAG 片段重排引擎",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag",
+    "reranker",
+    "bm25",
+    "mmr",
+    "retrieval",
+    "片段重排",
+    "检索增强",
+    "相关性打分"
+  ],
+  "summary_en": "Offline RAG passage reranker combining BM25, exact phrase boost, query-term coverage, positional bias, and MMR diversity penalty with transparent score breakdowns.",
+  "summary_zh": "离线 RAG 检索片段重排引擎，融合 BM25、精确短语加权、查询词覆盖率、位置偏置与 MMR 多样性惩罚，并输出可解释的得分拆解。",
+  "homepage": "https://superai.fan/plugins/rag-chunk-rerank",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/rag-chunk-rerank",
+  "zero_trust_verified": true
+}

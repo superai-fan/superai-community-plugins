@@ -1,0 +1,30 @@
+{
+  "id": "superai-system-prompt-lint",
+  "slug": "system-prompt-lint",
+  "name_en": "System Prompt Quality Linter",
+  "name_zh": "系统提示词静态检查器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "system-prompt",
+    "prompt-lint",
+    "conflicts",
+    "boundaries",
+    "clarity",
+    "系统提示词",
+    "冲突检测",
+    "边界审计"
+  ],
+  "summary_en": "System-prompt clarity, conflict, and boundary linter detecting contradictory directives, missing output-format specs, vague hedges, delimiter gaps, and runaway length.",
+  "summary_zh": "系统提示词清晰度、冲突与边界静态检查器，检测自相矛盾指令、缺失输出格式说明、模糊措辞、不可信输入分隔缺失及过长膨胀并生成精简清单。",
+  "homepage": "https://superai.fan/plugins/system-prompt-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/system-prompt-lint",
+  "zero_trust_verified": true
+}

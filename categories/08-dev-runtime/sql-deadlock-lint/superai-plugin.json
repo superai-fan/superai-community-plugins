@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-deadlock-lint",
+  "slug": "sql-deadlock-lint",
+  "name_en": "SQL Deadlock Order Linter",
+  "name_zh": "SQL 事务锁顺序死锁检测器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-deadlock",
+    "lock-ordering",
+    "concurrency",
+    "transaction-qa",
+    "SQL死锁",
+    "锁顺序检查",
+    "并发安全",
+    "事务审计"
+  ],
+  "summary_en": "Multi-transaction SQL lock-order and deadlock-risk static analyzer: builds table/row lock acquisition graphs across transaction scripts, detects inverted update orders, and recommends canonical lock ordering.",
+  "summary_zh": "多事务 SQL 锁顺序与死锁风险静态分析器：构建跨事务的表/行锁获取顺序图，检测反向加锁与环路死锁风险，并推荐统一规范的加锁顺序。",
+  "homepage": "https://superai.fan/plugins/sql-deadlock-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-deadlock-lint",
+  "zero_trust_verified": true
+}

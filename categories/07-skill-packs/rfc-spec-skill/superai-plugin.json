@@ -1,0 +1,30 @@
+{
+  "id": "superai-rfc-spec-skill",
+  "slug": "rfc-spec-skill",
+  "name_en": "Technical RFC Spec Skill",
+  "name_zh": "技术 RFC 方案技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc",
+    "design-doc",
+    "tech-spec",
+    "engineering-review",
+    "open-questions",
+    "技术方案",
+    "RFC评审",
+    "设计文档"
+  ],
+  "summary_en": "Technical RFC and Design Doc workflow toolkit: scaffold structured RFCs with goals, non-goals, alternatives, rollout, and security; lint completeness; track open questions; score review readiness; and build decision summary tables.",
+  "summary_zh": "技术 RFC 与设计文档全流程技能包：生成含目标/非目标/备选方案/灰度与安全章节的标准 RFC，检查完整度与待决问题，评估评审就绪度并生成决策汇总表。",
+  "homepage": "https://superai.fan/plugins/rfc-spec-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/rfc-spec-skill",
+  "zero_trust_verified": true
+}

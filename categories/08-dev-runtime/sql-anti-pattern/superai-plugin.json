@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-anti-pattern",
+  "slug": "sql-anti-pattern",
+  "name_en": "SQL Query Anti-Pattern Linter",
+  "name_zh": "SQL 查询反模式与索引破坏审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "anti-patterns",
+    "query-tuning",
+    "sargable",
+    "lint",
+    "database",
+    "查询反模式",
+    "索引失效",
+    "慢查询审计",
+    "SQL规范"
+  ],
+  "summary_en": "Offline SQL query performance and correctness linter detecting leading-wildcard LIKE, NOT IN subqueries, index-breaking OR filters, function-on-column predicates, SELECT DISTINCT smells, and OFFSET pagination.",
+  "summary_zh": "离线 SQL 查询性能与正确性反模式审计插件，识别前导通配 LIKE、NOT IN 子查询陷阱、列上函数导致索引失效、SELECT DISTINCT 掩盖重复及深分页 OFFSET。",
+  "homepage": "https://superai.fan/plugins/sql-anti-pattern",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-anti-pattern",
+  "zero_trust_verified": true
+}

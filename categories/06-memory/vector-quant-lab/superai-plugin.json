@@ -1,0 +1,30 @@
+{
+  "id": "superai-vector-quant-lab",
+  "slug": "vector-quant-lab",
+  "name_en": "Vector Quant Lab",
+  "name_zh": "向量相似度与量化基准器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "vectors",
+    "quantization",
+    "int8",
+    "binary-hash",
+    "向量检索",
+    "标量量化",
+    "压缩基准"
+  ],
+  "summary_en": "Pure-Python float vector similarity and quantization benchmark supporting cosine, dot, and L2 top-K search, int8 scalar quantization, and 1-bit binary sign hashing with recall@K drop, compression ratio, and MSE reconstruction error.",
+  "summary_zh": "纯 Python 向量相似度与量化基准工具，支持余弦、点积与 L2 Top-K 检索、int8 标量量化与 1-bit 符号二值量化，并评估 Recall@K 损失、压缩比与 MSE 重建误差。",
+  "homepage": "https://superai.fan/plugins/vector-quant-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/vector-quant-lab",
+  "zero_trust_verified": true
+}

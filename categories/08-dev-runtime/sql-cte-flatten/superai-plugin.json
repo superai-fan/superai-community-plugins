@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-cte-flatten",
+  "slug": "sql-cte-flatten",
+  "name_en": "SQL CTE & Alias Cleaner",
+  "name_zh": "SQL CTE 清理与可读性审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-cleanup",
+    "cte-refactor",
+    "alias-lint",
+    "readability",
+    "SQL清理",
+    "CTE重构",
+    "别名检查",
+    "可读性评分"
+  ],
+  "summary_en": "Offline SQL query normalizer and static cleaner: detects unused CTEs, duplicate joins, unreferenced table aliases, redundant DISTINCT/ORDER combinations, and outputs a readability scorecard.",
+  "summary_zh": "离线 SQL 查询规范化与静态清理工具：识别未使用 CTE、重复连接、未引用表别名、冗余 DISTINCT/ORDER 组合，并生成可读性评分卡。",
+  "homepage": "https://superai.fan/plugins/sql-cte-flatten",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-cte-flatten",
+  "zero_trust_verified": true
+}

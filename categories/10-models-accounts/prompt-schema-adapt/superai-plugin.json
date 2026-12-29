@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-schema-adapt",
+  "slug": "prompt-schema-adapt",
+  "name_en": "Prompt Schema Adapter",
+  "name_zh": "多厂商提示词与工具调用协议适配器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "schema-adapter",
+    "openai",
+    "anthropic",
+    "gemini",
+    "tool-calling",
+    "协议转换",
+    "提示词适配",
+    "工具调用",
+    "参数裁剪",
+    "安全校验"
+  ],
+  "summary_en": "Multi-provider message and tool-call payload translator across OpenAI, Anthropic, Gemini, and normalized schemas with parameter clamping and safety validation.",
+  "summary_zh": "跨 OpenAI、Anthropic、Gemini 与归一化协议的消息及工具调用载荷转换器，内置参数裁剪与安全校验。",
+  "homepage": "https://superai.fan/plugins/prompt-schema-adapt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-schema-adapt",
+  "zero_trust_verified": true
+}

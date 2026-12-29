@@ -1,0 +1,30 @@
+{
+  "id": "superai-seo-meta-inspector",
+  "slug": "seo-meta-inspector",
+  "name_en": "SEO Meta Inspector",
+  "name_zh": "SEO 与元数据体检器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "seo-audit",
+    "opengraph",
+    "twitter-card",
+    "json-ld",
+    "SEO元数据检测",
+    "标题层级检查",
+    "图片Alt覆盖率",
+    "结构化数据校验"
+  ],
+  "summary_en": "HTML SEO, OpenGraph, Twitter Card, and JSON-LD metadata auditor with heading hierarchy checks, image alt coverage scoring, and prioritized actionable recommendations.",
+  "summary_zh": "HTML SEO、OpenGraph、Twitter Card 与 JSON-LD 结构化数据审计工具，支持标题层级检查、图片 alt 覆盖率评分及可落地的优化建议报告。",
+  "homepage": "https://superai.fan/plugins/seo-meta-inspector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/seo-meta-inspector",
+  "zero_trust_verified": true
+}

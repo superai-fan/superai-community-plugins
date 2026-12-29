@@ -1,0 +1,30 @@
+{
+  "id": "superai-sec-threat-skill",
+  "slug": "sec-threat-skill",
+  "name_en": "Security Design Review Skill",
+  "name_zh": "安全架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "security-review",
+    "owasp",
+    "zero-trust",
+    "controls",
+    "signoff",
+    "安全评审",
+    "零信任架构",
+    "控制矩阵"
+  ],
+  "summary_en": "Security architecture design-review skill: guide OWASP and zero-trust checklists across six control domains, score coverage, flag missing mitigations, evaluate gates, and emit sign-off memos.",
+  "summary_zh": "安全架构设计评审技能包：提供覆盖六大控制域的 OWASP/零信任评审清单、控制覆盖率评分、缺失缓解措施识别、门禁判定与安全签核备忘录生成。",
+  "homepage": "https://superai.fan/plugins/sec-threat-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/sec-threat-skill",
+  "zero_trust_verified": true
+}

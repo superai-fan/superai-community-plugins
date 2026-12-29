@@ -1,0 +1,31 @@
+{
+  "id": "superai-tool-param-infer",
+  "slug": "tool-param-infer",
+  "name_en": "Tool Parameter Inferrer",
+  "name_zh": "工具参数槽位推断器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slot-filling",
+    "param-infer",
+    "entity-extract",
+    "clarification",
+    "mcp-args",
+    "槽位填充",
+    "参数推断",
+    "实体抽取",
+    "追问提示"
+  ],
+  "summary_en": "Offline natural-language utterance-to-structured-MCP-argument slot filler using deterministic regex, entity, date, number, boolean, and enum extractors with confidence scores and missing-field prompts.",
+  "summary_zh": "离线自然语言到结构化 MCP 参数的槽位填充器，基于确定性正则、实体、日期、数值、布尔与枚举规则抽取参数，并输出置信度与缺失必填项追问提示。",
+  "homepage": "https://superai.fan/plugins/tool-param-infer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/tool-param-infer",
+  "zero_trust_verified": true
+}

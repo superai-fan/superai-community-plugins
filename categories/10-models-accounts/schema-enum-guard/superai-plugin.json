@@ -1,0 +1,30 @@
+{
+  "id": "superai-schema-enum-guard",
+  "slug": "schema-enum-guard",
+  "name_en": "Schema Enum Value Guard",
+  "name_zh": "枚举与受限值规范化器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "enum-guard",
+    "canonicalize",
+    "fuzzy-match",
+    "hallucination",
+    "schema",
+    "枚举校验",
+    "值规范化",
+    "幻觉拦截"
+  ],
+  "summary_en": "LLM constrained-value and enum canonicalizer validating extracted values against allowed enums, regexes, and aliases with fuzzy typo mapping and hallucination flags.",
+  "summary_zh": "大模型受限值与枚举规范化器，校验提取字段是否满足允许枚举、正则与别名映射，支持大小写与拼写漂移模糊归并并标记域外幻觉值。",
+  "homepage": "https://superai.fan/plugins/schema-enum-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/schema-enum-guard",
+  "zero_trust_verified": true
+}

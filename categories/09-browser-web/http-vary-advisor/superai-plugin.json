@@ -1,0 +1,30 @@
+{
+  "id": "superai-http-vary-advisor",
+  "slug": "http-vary-advisor",
+  "name_en": "HTTP Vary Header Advisor",
+  "name_zh": "HTTP Vary 缓存键审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "http-vary",
+    "cdn-cache",
+    "cache-key",
+    "edge-caching",
+    "http-headers",
+    "缓存优化",
+    "CDN缓存",
+    "响应头审计"
+  ],
+  "summary_en": "Audit HTTP Vary response headers for CDN cache-key explosion risks such as *, User-Agent, Cookie, or Accept-Language, estimate variant cardinality, and suggest normalized edge headers.",
+  "summary_zh": "离线审计 HTTP Vary 响应头与 CDN 缓存键膨胀风险，识别 *、User-Agent、Cookie 等高基数字段，估算变体数并给出标准化边缘缓存建议。",
+  "homepage": "https://superai.fan/plugins/http-vary-advisor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/http-vary-advisor",
+  "zero_trust_verified": true
+}

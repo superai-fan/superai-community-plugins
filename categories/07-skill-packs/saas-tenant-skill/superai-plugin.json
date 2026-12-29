@@ -1,0 +1,30 @@
+{
+  "id": "superai-saas-tenant-skill",
+  "slug": "saas-tenant-skill",
+  "name_en": "Multi-Tenant SaaS Isolation Skill",
+  "name_zh": "多租户 SaaS 隔离架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multi-tenant",
+    "saas-isolation",
+    "row-level-security",
+    "noisy-neighbor",
+    "tenant-export",
+    "silo-bridge-pool",
+    "多租户架构",
+    "租户隔离"
+  ],
+  "summary_en": "Multi-tenant SaaS isolation review skill auditing pool, bridge, and silo models, tenant-key RLS, noisy-neighbor quotas, per-tenant export and backup recovery, and sign-off.",
+  "summary_zh": "多租户 SaaS 隔离架构评审技能包：审计池化/桥接/独享隔离模型、行级安全（RLS）、吵闹邻居配额、单租户导出备份恢复及上线签核报告。",
+  "homepage": "https://superai.fan/plugins/saas-tenant-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/saas-tenant-skill",
+  "zero_trust_verified": true
+}

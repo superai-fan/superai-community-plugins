@@ -1,0 +1,30 @@
+{
+  "id": "superai-link-rel-security",
+  "slug": "link-rel-security",
+  "name_en": "HTML Link & Rel Security Auditor",
+  "name_zh": "HTML 链接与资源安全审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html",
+    "links",
+    "noopener",
+    "sri",
+    "mixed-content",
+    "链接安全",
+    "SRI校验",
+    "混合内容"
+  ],
+  "summary_en": "Offline HTML anchor, form, and external resource auditor checking target=_blank noopener, mixed content, unsafe schemes, SRI integrity coverage, and link accessibility.",
+  "summary_zh": "离线 HTML 链接、表单与外部资源审计插件，检查 noopener、混合内容、不安全协议、SRI 完整性覆盖率及链接无障碍文本。",
+  "homepage": "https://superai.fan/plugins/link-rel-security",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/link-rel-security",
+  "zero_trust_verified": true
+}

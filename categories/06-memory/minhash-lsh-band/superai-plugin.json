@@ -1,0 +1,30 @@
+{
+  "id": "superai-minhash-lsh-band",
+  "slug": "minhash-lsh-band",
+  "name_en": "MinHash LSH Banding Optimizer",
+  "name_zh": "MinHash分带LSH调优器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "minhash-lsh",
+    "lsh-banding",
+    "s-curve",
+    "near-duplicate",
+    "jaccard-tuning",
+    "分带调优",
+    "近似去重",
+    "碰撞曲线"
+  ],
+  "summary_en": "Pure-Python MinHash LSH banding (b x r S-curve) optimizer supporting collision probability curves, FP/FN threshold tuning, universal-hash MinHash signatures, and empirical candidate-pair recall evaluation.",
+  "summary_zh": "纯 Python MinHash LSH 分带（b×r S 曲线）调优工具，支持碰撞概率曲线计算、假阳/假阴性阈值寻优、通用哈希签名生成以及近重复候选对召回与精确率实测。",
+  "homepage": "https://superai.fan/plugins/minhash-lsh-band",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/minhash-lsh-band",
+  "zero_trust_verified": true
+}

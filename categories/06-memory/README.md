@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/06-memory/`).
 
-- **Official Category ID**: `memory`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `memory`
+- **Live Plugins / 收录插件数**: `78` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (78)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`b-tree-page-sim`](./b-tree-page-sim/) | B+树与LSM存储模拟器 / B+-Tree vs LSM Storage Simulator | `local_bridge` | `MIT` | 纯 Python B+ 树与 LSM 树存储引擎模拟器，支持页分裂模拟、分层与分级合并、写/读/空间放大分析、参数扫描与基于负载特征的选 |
 | [`bkt-mastery-sim`](./bkt-mastery-sim/) | 贝叶斯知识追踪器 / BKT Skill Mastery Estimator | `cloud_mcp` | `MIT` | 贝叶斯知识追踪（BKT）技能掌握度评估工具，支持作答序列后验更新、达标练习次数预测、网格搜索参数拟合、拟合优度评估与多技能练习看板。 |
@@ -62,3 +62,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`memory-pin-policy`](./memory-pin-policy/) | 置顶记忆治理评估器 / Memory Pin Governance Policy | `local_bridge` | `MIT` | 置顶记忆治理与预算评估工具，支持数量、Token 与受保护上下文占比约束检查，检测过期与被取代置顶项，排序取消置顶候选并生成合规置顶集合 |
 | [`memory-privacy-acl`](./memory-privacy-acl/) | 记忆隐私与权限审计器 / Memory Privacy ACL Auditor | `local_bridge` | `MIT` | 多租户与多智能体记忆访问控制及被遗忘权审计工具，支持命名空间与标签谓词校验、跨租户泄露检测、策略覆盖分析与级联删除清单规划。 |
 | [`memory-shard-router`](./memory-shard-router/) | 多租户记忆分片路由器 / Memory Shard Router | `hybrid` | `MIT` | 多租户与命名空间记忆分片路由规划插件，支持一致性哈希环路由、虚拟节点调优、负载偏斜度指标、重平衡迁移计划与命名空间隔离检查。 |
+| [`memory-sync-pack`](./memory-sync-pack/) | 跨设备记忆同步包 / Memory Sync Pack | `local_bridge` | `MIT` | 跨设备记忆同步包导出与导入工具，内置 SHA-256 完整性校验清单与确定性三方合并算法。 |
+| [`minhash-lsh-band`](./minhash-lsh-band/) | MinHash分带LSH调优器 / MinHash LSH Banding Optimizer | `cloud_mcp` | `MIT` | 纯 Python MinHash LSH 分带（b×r S 曲线）调优工具，支持碰撞概率曲线计算、假阳/假阴性阈值寻优、通用哈希签名生成 |
+| [`note-link-resolver`](./note-link-resolver/) | Markdown 双向链接解析器 / Note Link Resolver | `local_bridge` | `MIT` | Markdown 双链与反向链接索引插件，提取笔记外链、锚点与标签，计算反向链接，检测断链、孤立笔记与重名歧义，推荐自动补链并输出知识图 |
+| [`project-kg-builder`](./project-kg-builder/) | 项目知识图谱构建器 / Project Knowledge Graph Builder | `local_bridge` | `MIT` | 基于 SQLite/JSON 的实体关系知识图谱存储工具，支持三元组写入、BFS 多跳查询与 Mermaid 流程图导出。 |
+| [`quadtree-spatial`](./quadtree-spatial/) | 四叉树空间记忆索引 / Quadtree Spatial Memory Index | `local_bridge` | `MIT` | 纯 Python 二维四叉树空间记忆索引，支持点与包围盒插入、剪枝矩形/圆形范围查询、优先队列 k 近邻检索、分裂深度遥测与高密度区域聚 |
+| [`r-tree-spatial`](./r-tree-spatial/) | R树空间包围盒索引 / R-Tree Spatial BBox Index | `local_bridge` | `MIT` | 纯 Python 二维 R 树空间包围盒记忆索引，实现 Guttman 二次分裂算法、相交范围查询、优先队列最近包围盒检索、MBR 重叠 |
+| [`radix-trie-mem`](./radix-trie-mem/) | 基数树压缩记忆库 / Radix Trie Memory Store | `local_bridge` | `MIT` | 纯 Python 压缩基数树（Radix/Patricia Trie）键值记忆存储，支持插入、查找、删除、前缀扫描、最长前缀匹配、通配分 |
+| [`rag-eval-metrics`](./rag-eval-metrics/) | RAG 检索与忠实度评估套件 / RAG Eval Metrics | `cloud_mcp` | `MIT` | 纯 Python RAG 检索与忠实度评估套件，支持计算 Precision@K、Recall@K、MRR、NDCG@K、HitRate |
+| [`reservoir-sample`](./reservoir-sample/) | 流式蓄水池与分层采样器 / Reservoir Sample | `local_bridge` | `MIT` | 纯 Python 流式蓄水池采样（Algorithm R 与加权 A-Res）、分层抽样与近似频次摘要工具，支持确定性种子与 KS-li |
+| [`roaring-bitset-sim`](./roaring-bitset-sim/) | Roaring压缩位图引擎 / Roaring Compressed Bitmap Engine | `local_bridge` | `MIT` | 纯 Python 仿 Roaring 压缩位图引擎，支持 array/bitmap/run 三种容器自动选择、AND/OR/XOR/AN |
+| [`rope-pos-budget`](./rope-pos-budget/) | 位置衰减与重排规划器 / RoPE Position Budget Planner | `cloud_mcp` | `MIT` | 面向长上下文的距离感知位置预算与分块重排规划工具，模拟 RoPE 与 U 型注意力衰减曲线，将高显著度片段锚定至首尾高权重区域并审计中间 |
+| [`rope-text-buffer`](./rope-text-buffer/) | 绳索树长文本缓冲区 / Rope Balanced Text Buffer | `local_bridge` | `MIT` | 纯 Python 绳索树（Rope）平衡长文本缓冲区，支持对数级插入、删除、替换、分裂、拼接、切片提取、撤销快照与树平衡度遥测分析。 |
+| [`segment-tree-rng`](./segment-tree-rng/) | 线段树区间查询引擎 / Segment Tree Range Engine | `local_bridge` | `MIT` | 纯 Python 线段树与树状数组（Fenwick/BIT）区间查询引擎，支持单点与懒标记区间更新、求和/最值/最大公约数查询、对数级前 |
+| [`skip-list-mem`](./skip-list-mem/) | 跳表有序记忆存储 / Skip List Ordered Memory Store | `local_bridge` | `MIT` | 纯 Python 概率跳表有序键值记忆存储，支持可复现随机种子下的插入、查找、删除、区间扫描、前驱后继查询、层级分布统计与比较次数基准。 |
+| [`spaced-review-deck`](./spaced-review-deck/) | 间隔重复记忆调度器 / Spaced Review Deck | `local_bridge` | `MIT` | 基于 SM-2 与类 FSRS 模型的间隔重复记忆调度插件，计算复习间隔、简易度、稳定性与可提取度，支持每日预算队列、N 天复习负载预测 |
+| [`splay-tree-mem`](./splay-tree-mem/) | 伸展树自适应记忆索引 / Splay Tree Self-Adjusting Index | `local_bridge` | `MIT` | 纯 Python 自适应伸展树（Splay Tree）记忆索引，实现 zig/zig-zig/zig-zag 旋转、分裂与连接、闭区间查 |
+| [`sqlite-vec-memory`](./sqlite-vec-memory/) | SQLite 向量混合记忆库 / SQLite Vector Memory | `local_bridge` | `MIT` | 基于本地 SQLite 与 TF-IDF 余弦相似度的混合长期记忆库，支持 RRF 融合排序、标签过滤与 TTL 过期清理。 |
+| [`suffix-array-idx`](./suffix-array-idx/) | 后缀数组子串索引器 / Suffix Array Substring Index | `local_bridge` | `MIT` | 纯 Python 后缀数组与 Kasai LCP 数组子串索引工具，支持多文档精确短语检索、最长重复子串挖掘、不同子串统计与上下文片段提 |
+| [`summary-tree-index`](./summary-tree-index/) | 分层摘要树记忆索引器 / Summary Tree Index | `cloud_mcp` | `MIT` | 类 RAPTOR 分层摘要树记忆索引器，将长文本组织为叶节点与多层抽取式摘要及关键词聚合，支持严格 token 预算下的自顶向下由粗到细 |
+| [`taxonomy-tree-sync`](./taxonomy-tree-sync/) | 记忆标签层级树管理器 / Taxonomy Tree Sync | `local_bridge` | `MIT` | 层级标签与记忆分类树管理插件，支持环路、孤立节点、深度越界与重名校验，提供最近公共祖先 (LCA)、子树聚合统计、合并与重挂操作及缩进/ |
+| [`temporal-fact-log`](./temporal-fact-log/) | 双时态事实账本 / Temporal Fact Log | `local_bridge` | `MIT` | 双时态事实账本插件，管理事实的有效期区间与记录时间，支持任意时间点 as_of 查询、区间重叠与断档检测、实体时间线回溯及跨日期知识快照 |
+| [`treap-order-mem`](./treap-order-mem/) | 随机树堆有序统计库 / Randomized Treap Order Store | `local_bridge` | `MIT` | 纯 Python 随机树堆（Treap）有序记忆结构，支持固定种子可复现增删、按枢轴分裂与合并、第 k 小顺序统计、排名查询以及基于子树 |
+| [`trie-fst-compact`](./trie-fst-compact/) | DAWG最小化词典压缩器 / DAWG / FST Compact Dictionary | `local_bridge` | `MIT` | 纯 Python 最小化 DAWG/FST 轻量压缩词典，基于 Daciuk 算法实现前缀与后缀共享，支持精确查词、前缀枚举、自动机编辑 |
+| [`union-find-cluster`](./union-find-cluster/) | 并查集等价链接器 / Union-Find Equivalence Linker | `local_bridge` | `MIT` | 纯 Python 加权按秩并查集（DSU）等价实体链接器，支持路径压缩、快照回滚、连通分量统计、巨型簇过度合并预警以及最短合并解释链输出 |
+| [`user-pref-profiler`](./user-pref-profiler/) | 用户偏好画像器 / User Preference Profiler | `cloud_mcp` | `MIT` | 用户偏好信号提取、冲突消解、时间衰减评分与结构化用户画像合成工具。 |
+| [`vector-quant-lab`](./vector-quant-lab/) | 向量相似度与量化基准器 / Vector Quant Lab | `cloud_mcp` | `MIT` | 纯 Python 向量相似度与量化基准工具，支持余弦、点积与 L2 Top-K 检索、int8 标量量化与 1-bit 符号二值量化，并 |

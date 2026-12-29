@@ -1,0 +1,30 @@
+{
+  "id": "superai-spaced-review-deck",
+  "slug": "spaced-review-deck",
+  "name_en": "Spaced Review Deck",
+  "name_zh": "间隔重复记忆调度器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "spaced-repetition",
+    "sm2",
+    "fsrs",
+    "flashcards",
+    "间隔重复",
+    "记忆调度",
+    "复习计划"
+  ],
+  "summary_en": "SM-2 and FSRS-inspired spaced-repetition scheduler for long-term memory cards, computing next intervals, ease factor, stability and retrievability, budget-capped due queues, load forecasts, and deck mastery stats.",
+  "summary_zh": "基于 SM-2 与类 FSRS 模型的间隔重复记忆调度插件，计算复习间隔、简易度、稳定性与可提取度，支持每日预算队列、N 天复习负载预测及卡组掌握度统计。",
+  "homepage": "https://superai.fan/plugins/spaced-review-deck",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/spaced-review-deck",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-web-manifest-audit",
+  "slug": "web-manifest-audit",
+  "name_en": "PWA Web Manifest Auditor",
+  "name_zh": "PWA 清单审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pwa",
+    "webmanifest",
+    "manifest-json",
+    "installable",
+    "icons",
+    "PWA清单",
+    "安装性审计",
+    "图标校验"
+  ],
+  "summary_en": "Offline PWA manifest.webmanifest validator and generator checking installability blockers, icon sizes and maskable purpose, scope containment, colors, and diffs.",
+  "summary_zh": "离线 PWA manifest.webmanifest 校验与生成插件，检查可安装性阻塞项、图标尺寸与 maskable 用途、作用域包含关系、主题色及版本差异。",
+  "homepage": "https://superai.fan/plugins/web-manifest-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/web-manifest-audit",
+  "zero_trust_verified": true
+}

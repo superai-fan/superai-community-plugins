@@ -1,0 +1,30 @@
+{
+  "id": "superai-trie-fst-compact",
+  "slug": "trie-fst-compact",
+  "name_en": "DAWG / FST Compact Dictionary",
+  "name_zh": "DAWG最小化词典压缩器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dawg-automaton",
+    "fst-dictionary",
+    "suffix-sharing",
+    "edit-distance",
+    "prefix-lookup",
+    "最小自动机",
+    "前后缀共享",
+    "模糊词典"
+  ],
+  "summary_en": "Pure-Python minimal DAWG/FST-lite memory dictionary implementing prefix and suffix sharing via Daciuk minimization, exact lookup, prefix enumeration, automaton-guided edit-1 fuzzy search, and compression benchmarks.",
+  "summary_zh": "纯 Python 最小化 DAWG/FST 轻量压缩词典，基于 Daciuk 算法实现前缀与后缀共享，支持精确查词、前缀枚举、自动机编辑距离 1 模糊检索与压缩率基准分析。",
+  "homepage": "https://superai.fan/plugins/trie-fst-compact",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/trie-fst-compact",
+  "zero_trust_verified": true
+}

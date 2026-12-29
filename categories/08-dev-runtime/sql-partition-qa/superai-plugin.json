@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-partition-qa",
+  "slug": "sql-partition-qa",
+  "name_en": "SQL Partition & Pruning QA",
+  "name_zh": "SQL 分区与裁剪顾问",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-partition",
+    "partition-pruning",
+    "database-tuning",
+    "data-retention",
+    "SQL分区",
+    "分区裁剪",
+    "数据库调优",
+    "数据保留"
+  ],
+  "summary_en": "Offline SQL table-partitioning and pruning advisor: evaluates range/list/hash keys, detects partition skew ratios, flags queries missing pruning predicates, and generates retention drop plans.",
+  "summary_zh": "离线 SQL 表分区与裁剪静态顾问：评估 RANGE/LIST/HASH 分区键、检测分区倾斜比、识别缺少分区裁剪条件的查询，并生成过期分区清理计划。",
+  "homepage": "https://superai.fan/plugins/sql-partition-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-partition-qa",
+  "zero_trust_verified": true
+}

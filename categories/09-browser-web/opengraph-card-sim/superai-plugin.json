@@ -1,0 +1,30 @@
+{
+  "id": "superai-opengraph-card-sim",
+  "slug": "opengraph-card-sim",
+  "name_en": "OpenGraph Card Simulator",
+  "name_zh": "社交预览卡片模拟器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "opengraph",
+    "twitter-card",
+    "link-preview",
+    "social-meta",
+    "seo",
+    "社交卡片",
+    "预览模拟",
+    "元标签生成"
+  ],
+  "summary_en": "Offline social link-preview card simulator for OpenGraph and Twitter/X meta tags checking truncation, image aspect ratios, platform fallbacks, and generating snippets.",
+  "summary_zh": "离线社交链接预览卡片模拟插件，支持 OpenGraph 与 Twitter/X 标签解析、多平台截断与宽高比校验、回退链路分析及代码片段生成。",
+  "homepage": "https://superai.fan/plugins/opengraph-card-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/opengraph-card-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-prompt-cost-tree",
+  "slug": "prompt-cost-tree",
+  "name_en": "Prompt Cost Attribution Tree",
+  "name_zh": "提示词成本归因树",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cost-attribution",
+    "token-tree",
+    "prompt-budget",
+    "pruning",
+    "agent-cost",
+    "成本归因",
+    "Token分摊",
+    "预算树",
+    "剪枝优化"
+  ],
+  "summary_en": "Offline hierarchical prompt and agent token/cost attribution tree rolling up system, tools, RAG, subagent, and retry tokens into budget shares and top-cost pruning levers.",
+  "summary_zh": "离线层级化提示词与智能体 Token/成本归因树，按系统提示、工具定义、RAG、子智能体与重试汇总成本占比并输出高收益剪枝杠杆。",
+  "homepage": "https://superai.fan/plugins/prompt-cost-tree",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-cost-tree",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-radix-trie-mem",
+  "slug": "radix-trie-mem",
+  "name_en": "Radix Trie Memory Store",
+  "name_zh": "基数树压缩记忆库",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "radix-trie",
+    "patricia-tree",
+    "prefix-scan",
+    "longest-prefix",
+    "wildcard-match",
+    "基数树",
+    "前缀检索",
+    "路径压缩"
+  ],
+  "summary_en": "Pure-Python compressed Radix/Patricia Trie key-value memory store supporting insert, lookup, delete, prefix scans, longest-prefix matching, wildcard segment queries, and node-compression telemetry vs naive tries.",
+  "summary_zh": "纯 Python 压缩基数树（Radix/Patricia Trie）键值记忆存储，支持插入、查找、删除、前缀扫描、最长前缀匹配、通配分段检索以及相对普通字典树的压缩率统计。",
+  "homepage": "https://superai.fan/plugins/radix-trie-mem",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/radix-trie-mem",
+  "zero_trust_verified": true
+}

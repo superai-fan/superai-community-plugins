@@ -1,0 +1,31 @@
+{
+  "id": "superai-rag-chunk-eval",
+  "slug": "rag-chunk-eval",
+  "name_en": "RAG Chunking Evaluator",
+  "name_zh": "RAG 分块策略评测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag",
+    "chunking",
+    "span-integrity",
+    "overlap",
+    "context-bloat",
+    "RAG分块",
+    "跨段完整性",
+    "重叠调优",
+    "上下文膨胀"
+  ],
+  "summary_en": "Offline RAG chunking-strategy benchmark evaluating answer-span integrity, boundary-split rates, overlap context bloat, and optimal chunk/overlap sizing across fixed, sentence, and paragraph splitters.",
+  "summary_zh": "离线 RAG 分块策略评测基准，支持评估答案片段完整性、边界截断率、重叠上下文膨胀度，并对比固定长度、句子与段落分块以推荐最优窗口与重叠参数。",
+  "homepage": "https://superai.fan/plugins/rag-chunk-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/rag-chunk-eval",
+  "zero_trust_verified": true
+}

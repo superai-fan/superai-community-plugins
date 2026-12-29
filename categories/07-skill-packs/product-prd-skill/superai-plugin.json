@@ -1,0 +1,31 @@
+{
+  "id": "superai-product-prd-skill",
+  "slug": "product-prd-skill",
+  "name_en": "Product PRD & RICE Skill",
+  "name_zh": "产品 PRD 与优先级技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prd-drafter",
+    "rice-scoring",
+    "user-stories",
+    "edge-cases",
+    "product-management",
+    "PRD文档",
+    "RICE优先级",
+    "验收标准",
+    "边界用例"
+  ],
+  "summary_en": "Structured product requirement document (PRD) skill with user stories, acceptance criteria, RICE feature prioritization, and edge-case checklist generation.",
+  "summary_zh": "结构化产品需求文档（PRD）技能包，支持目标与验收标准起草、RICE 优先级排序与边界异常用例清单生成。",
+  "homepage": "https://superai.fan/plugins/product-prd-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/product-prd-skill",
+  "zero_trust_verified": true
+}

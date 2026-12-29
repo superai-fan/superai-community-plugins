@@ -1,0 +1,29 @@
+{
+  "id": "superai-project-kg-builder",
+  "slug": "project-kg-builder",
+  "name_en": "Project Knowledge Graph Builder",
+  "name_zh": "项目知识图谱构建器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "knowledge-graph",
+    "triple-store",
+    "bfs",
+    "mermaid",
+    "sqlite",
+    "知识图谱",
+    "关系查询"
+  ],
+  "summary_en": "Entity-relation knowledge graph store (SQLite/JSON) with triple upsert, BFS multi-hop query, and Mermaid export.",
+  "summary_zh": "基于 SQLite/JSON 的实体关系知识图谱存储工具，支持三元组写入、BFS 多跳查询与 Mermaid 流程图导出。",
+  "homepage": "https://superai.fan/plugins/project-kg-builder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/project-kg-builder",
+  "zero_trust_verified": true
+}

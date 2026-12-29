@@ -1,0 +1,30 @@
+{
+  "id": "superai-provider-error-map",
+  "slug": "provider-error-map",
+  "name_en": "Provider Error Classifier",
+  "name_zh": "模型错误映射与重试器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "error-handling",
+    "retry-strategy",
+    "rate-limit",
+    "llm-gateway",
+    "fallback",
+    "错误分类",
+    "重试策略",
+    "限流退避"
+  ],
+  "summary_en": "Unified LLM provider HTTP and API error classifier that normalizes OpenAI, Anthropic, Gemini, and local errors, parses Retry-After headers, and plans retry or fallback actions.",
+  "summary_zh": "统一大模型服务商 HTTP 与 API 错误分类器，支持归一化 OpenAI、Anthropic、Gemini 与本地服务错误载荷，解析 Retry-After 并生成安全提示与重试回退策略。",
+  "homepage": "https://superai.fan/plugins/provider-error-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/provider-error-map",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-streaming-arch-kit",
+  "slug": "streaming-arch-kit",
+  "name_en": "Event-Streaming Platform Review Kit",
+  "name_zh": "流式平台架构评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "event-streaming",
+    "kafka-architecture",
+    "partition-keys",
+    "consumer-groups",
+    "log-compaction",
+    "rebalancing",
+    "流式平台",
+    "分区治理"
+  ],
+  "summary_en": "Event-streaming platform review skill auditing partition keys, consumer groups, retention and compaction policies, schema registry, rebalancing, and consumer-lag alerts.",
+  "summary_zh": "事件流式平台架构评审技能包：审计分区键与副本因子、消费组再均衡策略、保留与日志压缩配置、Schema 注册中心、积压告警与容量测算。",
+  "homepage": "https://superai.fan/plugins/streaming-arch-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/streaming-arch-kit",
+  "zero_trust_verified": true
+}

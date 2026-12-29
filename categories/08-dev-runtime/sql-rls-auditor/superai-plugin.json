@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-rls-auditor",
+  "slug": "sql-rls-auditor",
+  "name_en": "SQL Row-Level Security Auditor",
+  "name_zh": "SQL 行级安全策略审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-rls",
+    "postgresql",
+    "multi-tenant",
+    "security-audit",
+    "行级安全",
+    "多租户隔离",
+    "策略审计",
+    "数据库安全"
+  ],
+  "summary_en": "Offline PostgreSQL-style Row-Level Security (RLS) linter: audits ENABLE/FORCE RLS and CREATE POLICY rules, flags USING (true) bypasses, missing tenant predicates, and cross-tenant leak risks.",
+  "summary_zh": "离线 PostgreSQL 风格行级安全（RLS）审计器：检查 ENABLE/FORCE RLS 与 CREATE POLICY，识别 USING (true) 绕过、缺失租户隔离谓词与跨租户泄露风险。",
+  "homepage": "https://superai.fan/plugins/sql-rls-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-rls-auditor",
+  "zero_trust_verified": true
+}

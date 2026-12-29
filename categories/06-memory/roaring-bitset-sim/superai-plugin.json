@@ -1,0 +1,30 @@
+{
+  "id": "superai-roaring-bitset-sim",
+  "slug": "roaring-bitset-sim",
+  "name_en": "Roaring Compressed Bitmap Engine",
+  "name_zh": "Roaring压缩位图引擎",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "roaring-bitmap",
+    "compressed-bitset",
+    "set-algebra",
+    "run-container",
+    "inverted-filter",
+    "压缩位图",
+    "集合代数",
+    "基数统计"
+  ],
+  "summary_en": "Pure-Python Roaring-inspired compressed bitmap engine with array, bitmap, and run containers. Supports AND/OR/XOR/ANDNOT algebra, rank/select queries, runOptimize conversion, and memory-ratio benchmarks.",
+  "summary_zh": "纯 Python 仿 Roaring 压缩位图引擎，支持 array/bitmap/run 三种容器自动选择、AND/OR/XOR/ANDNOT 集合代数、rank/select 查询、runOptimize 压缩及内存对比基准。",
+  "homepage": "https://superai.fan/plugins/roaring-bitset-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/roaring-bitset-sim",
+  "zero_trust_verified": true
+}

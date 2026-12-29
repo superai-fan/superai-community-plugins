@@ -1,0 +1,32 @@
+{
+  "id": "superai-test-flake-triage",
+  "slug": "test-flake-triage",
+  "name_en": "Test Flake Triage",
+  "name_zh": "CI 测试抖动分析与分诊器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "testing",
+    "flaky-tests",
+    "ci",
+    "junit",
+    "pytest",
+    "triage",
+    "测试抖动",
+    "CI分析",
+    "故障聚类",
+    "隔离建议"
+  ],
+  "summary_en": "Offline CI test flakiness analyzer parsing JUnit XML and pytest reports to compute flip rates, entropy, burstiness, MAD/z-score outliers, failure signature clusters, quarantine rankings, and remediation categories.",
+  "summary_zh": "离线 CI 测试抖动分析插件，解析 JUnit XML 与 pytest 报告，计算翻转率、失败熵、突发性、耗时离群值（MAD/z-score）、失败签名聚类与隔离优先级建议。",
+  "homepage": "https://superai.fan/plugins/test-flake-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/test-flake-triage",
+  "zero_trust_verified": true
+}

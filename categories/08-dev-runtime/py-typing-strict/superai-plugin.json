@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-typing-strict",
+  "slug": "py-typing-strict",
+  "name_en": "Python Strict Typing Readiness",
+  "name_zh": "Python 严格类型检查就绪度审计",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-typing",
+    "mypy-strict",
+    "pyright",
+    "ast-analysis",
+    "类型检查",
+    "严格模式",
+    "静态分析",
+    "代码质量"
+  ],
+  "summary_en": "Pure-Python AST strict-typing readiness checker for mypy and pyright: flags untyped definitions, bare generic containers, # type: ignore comments, Optional dereference hazards, and builds a rollout plan.",
+  "summary_zh": "纯 Python AST mypy/pyright 严格类型就绪度检查器：识别未标注函数、裸泛型容器、# type: ignore 注释及 Optional 风险，并生成分阶段启用计划。",
+  "homepage": "https://superai.fan/plugins/py-typing-strict",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-typing-strict",
+  "zero_trust_verified": true
+}

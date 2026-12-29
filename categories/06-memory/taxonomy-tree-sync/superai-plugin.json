@@ -1,0 +1,30 @@
+{
+  "id": "superai-taxonomy-tree-sync",
+  "slug": "taxonomy-tree-sync",
+  "name_en": "Taxonomy Tree Sync",
+  "name_zh": "记忆标签层级树管理器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "taxonomy",
+    "hierarchy",
+    "tags",
+    "tree",
+    "分类体系",
+    "标签树",
+    "层级同步"
+  ],
+  "summary_en": "Hierarchical tag and memory taxonomy manager that validates parent-child trees for cycles, orphans, max depth, and duplicate labels, computes lowest common ancestors and subtree rollups, applies merge/reparent ops, and exports indented or JSON trees.",
+  "summary_zh": "层级标签与记忆分类树管理插件，支持环路、孤立节点、深度越界与重名校验，提供最近公共祖先 (LCA)、子树聚合统计、合并与重挂操作及缩进/JSON 树导出。",
+  "homepage": "https://superai.fan/plugins/taxonomy-tree-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/taxonomy-tree-sync",
+  "zero_trust_verified": true
+}

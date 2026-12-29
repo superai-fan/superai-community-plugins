@@ -1,0 +1,30 @@
+{
+  "id": "superai-prompt-minify-kit",
+  "slug": "prompt-minify-kit",
+  "name_en": "Prompt & Schema Minifier",
+  "name_zh": "提示词与 Schema 精简器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-minify",
+    "schema-compact",
+    "token-savings",
+    "whitespace",
+    "lossless",
+    "提示词精简",
+    "Schema压缩",
+    "节省Token"
+  ],
+  "summary_en": "Lossless and near-lossless prompt and JSON Schema compactor that strips redundant whitespace, comments, and Markdown noise while reporting exact token savings.",
+  "summary_zh": "无损/近无损提示词与 JSON Schema 精简器，去除冗余空白、注释与装饰性 Markdown 噪声，并输出精确 Token 与字节节省统计。",
+  "homepage": "https://superai.fan/plugins/prompt-minify-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-minify-kit",
+  "zero_trust_verified": true
+}

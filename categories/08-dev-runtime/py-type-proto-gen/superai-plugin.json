@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-type-proto-gen",
+  "slug": "py-type-proto-gen",
+  "name_en": "Python Protocol Stub Extractor",
+  "name_zh": "Python Protocol 接口提取器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python-ast",
+    "typing-protocol",
+    "duck-typing",
+    "stub-generator",
+    "协议类型",
+    "鸭子类型",
+    "接口抽取",
+    "类型标注"
+  ],
+  "summary_en": "Pure-Python AST duck-typing and typing.Protocol interface extractor: infers required attributes, methods, and subscript usage on untyped parameters across modules and emits Protocol stubs.",
+  "summary_zh": "纯 Python AST 鸭子类型与 typing.Protocol 接口提取器：从跨模块参数使用中推导所需属性、方法与下标契约，并生成 Protocol 桩代码。",
+  "homepage": "https://superai.fan/plugins/py-type-proto-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-type-proto-gen",
+  "zero_trust_verified": true
+}

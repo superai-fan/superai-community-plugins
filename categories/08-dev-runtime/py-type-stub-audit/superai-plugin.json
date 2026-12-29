@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-type-stub-audit",
+  "slug": "py-type-stub-audit",
+  "name_en": "Python Type & Stub Auditor",
+  "name_zh": "Python 类型注解与存根审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "typing",
+    "annotations",
+    "pyi-stub",
+    "ast",
+    "docstrings",
+    "quality-gate",
+    "类型注解",
+    "存根生成",
+    "文档字符串",
+    "代码质量"
+  ],
+  "summary_en": "Pure-Python AST type-annotation coverage and docstring quality auditor flagging bare Any, untyped public APIs, enforcing threshold gates, and generating .pyi stub skeletons.",
+  "summary_zh": "纯 Python AST 类型注解覆盖率与文档字符串审计插件，识别裸 Any 与未标注公共 API，校验模块阈值门禁，并生成 .pyi 类型存根骨架。",
+  "homepage": "https://superai.fan/plugins/py-type-stub-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/py-type-stub-audit",
+  "zero_trust_verified": true
+}

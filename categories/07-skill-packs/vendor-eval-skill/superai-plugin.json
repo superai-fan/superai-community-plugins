@@ -1,0 +1,30 @@
+{
+  "id": "superai-vendor-eval-skill",
+  "slug": "vendor-eval-skill",
+  "name_en": "Vendor Evaluation & Build-vs-Buy Skill",
+  "name_zh": "供应商评估与自建采购决策技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "vendor-evaluation",
+    "build-vs-buy",
+    "RFP-matrix",
+    "TCO-calculator",
+    "saas-procurement",
+    "compliance-gate",
+    "供应商评估",
+    "采购决策"
+  ],
+  "summary_en": "Build-vs-buy and SaaS vendor evaluation skill providing weighted RFP scoring matrices, security and compliance gates, 3-year TCO calculators, and executive decision memos.",
+  "summary_zh": "自建与采购（Build-vs-Buy）及 SaaS 供应商评估技能包：提供加权 RFP 评分矩阵、安全合规准入门禁、三年 TCO 计算器与高管决策备忘录。",
+  "homepage": "https://superai.fan/plugins/vendor-eval-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/vendor-eval-skill",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-desc-optimizer",
+  "slug": "tool-desc-optimizer",
+  "name_en": "MCP Tool Spec Optimizer",
+  "name_zh": "工具描述清晰度优化器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-spec",
+    "mcp",
+    "prompt-efficiency",
+    "disambiguation",
+    "schema-lint",
+    "工具描述",
+    "Schema优化",
+    "歧义检测"
+  ],
+  "summary_en": "MCP TOOL_SPEC description and schema clarity linter that detects vague phrasing, verbose bloat, missing type/enum hints, and cross-tool confusion with token-saving rewrites.",
+  "summary_zh": "MCP 工具描述与参数 Schema 清晰度检查器，检测模糊措辞、冗余膨胀、缺失类型/枚举说明与跨工具词法混淆，并生成节省 Token 的精简改写。",
+  "homepage": "https://superai.fan/plugins/tool-desc-optimizer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/tool-desc-optimizer",
+  "zero_trust_verified": true
+}

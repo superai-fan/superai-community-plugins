@@ -1,0 +1,30 @@
+{
+  "id": "superai-rope-pos-budget",
+  "slug": "rope-pos-budget",
+  "name_en": "RoPE Position Budget Planner",
+  "name_zh": "位置衰减与重排规划器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rope-decay",
+    "context-reorder",
+    "lost-in-middle",
+    "attention-budget",
+    "salience-anchor",
+    "位置编码衰减",
+    "上下文重排",
+    "首尾锚点"
+  ],
+  "summary_en": "Distance-aware context-position and chunk-reordering planner that models RoPE and U-shaped attention-decay curves, anchors high-salience passages at head and tail slots, allocates token budgets, and audits lost-in-the-middle risk.",
+  "summary_zh": "面向长上下文的距离感知位置预算与分块重排规划工具，模拟 RoPE 与 U 型注意力衰减曲线，将高显著度片段锚定至首尾高权重区域并审计中间遗失风险。",
+  "homepage": "https://superai.fan/plugins/rope-pos-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/rope-pos-budget",
+  "zero_trust_verified": true
+}

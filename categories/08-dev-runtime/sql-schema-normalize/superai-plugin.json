@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-schema-normalize",
+  "slug": "sql-schema-normalize",
+  "name_en": "SQL Schema Normalizer & Advisor",
+  "name_zh": "SQL 表结构范式与反模式顾问",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "normalization",
+    "ddl",
+    "database-design",
+    "anti-patterns",
+    "schema-audit",
+    "范式检查",
+    "表结构设计",
+    "反模式检测",
+    "数据库规范"
+  ],
+  "summary_en": "Offline relational DDL normalization and anti-pattern advisor parsing CREATE TABLE schemas to flag missing PKs, unindexed FKs, wide tables, EAV/CSV-in-column smells, nullable join keys, and float-for-money types.",
+  "summary_zh": "离线关系型 DDL 范式与反模式审计插件，解析 CREATE TABLE 语句，识别缺失主键、未建索引外键、过宽表、EAV/多值列、可空关联键与浮点金额类型并评分 1NF-3NF。",
+  "homepage": "https://superai.fan/plugins/sql-schema-normalize",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-schema-normalize",
+  "zero_trust_verified": true
+}

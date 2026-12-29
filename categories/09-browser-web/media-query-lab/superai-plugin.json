@@ -1,0 +1,30 @@
+{
+  "id": "superai-media-query-lab",
+  "slug": "media-query-lab",
+  "name_en": "CSS Media Query Lab",
+  "name_zh": "CSS 媒体查询实验室",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css",
+    "media-query",
+    "responsive",
+    "breakpoints",
+    "mobile-first",
+    "媒体查询",
+    "响应式断点",
+    "视口模拟"
+  ],
+  "summary_en": "Offline CSS @media query parser and breakpoint auditor detecting mixed mobile/desktop-first cascades, gaps, overlaps, conflicts, and simulating viewport matrices.",
+  "summary_zh": "离线 CSS @media 媒体查询解析与断点审计插件，检测混合移动/桌面优先策略、断点空隙与重叠冲突并模拟多视口矩阵。",
+  "homepage": "https://superai.fan/plugins/media-query-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/media-query-lab",
+  "zero_trust_verified": true
+}

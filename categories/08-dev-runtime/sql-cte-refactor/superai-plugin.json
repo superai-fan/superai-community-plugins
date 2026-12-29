@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-cte-refactor",
+  "slug": "sql-cte-refactor",
+  "name_en": "SQL CTE Readability Refactorer",
+  "name_zh": "SQL 子查询与 CTE 可读性重构器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "cte",
+    "refactoring",
+    "subqueries",
+    "readability",
+    "code-quality",
+    "SQL重构",
+    "公用表表达式",
+    "子查询分析",
+    "可读性评分"
+  ],
+  "summary_en": "Offline SQL subquery-to-CTE readability analyzer detecting deeply nested subqueries, repeated derived tables, missing aliases, unused CTEs, and generating refactored WITH outlines.",
+  "summary_zh": "离线 SQL 子查询与 CTE 可读性重构插件，识别深层嵌套子查询、重复派生表、缺失别名与未使用 CTE，计算可维护性评分并生成 WITH 重构骨架。",
+  "homepage": "https://superai.fan/plugins/sql-cte-refactor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-cte-refactor",
+  "zero_trust_verified": true
+}

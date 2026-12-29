@@ -1,0 +1,30 @@
+{
+  "id": "superai-tech-debt-skill",
+  "slug": "tech-debt-skill",
+  "name_en": "Tech Debt Register Skill",
+  "name_zh": "技术债台账技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tech-debt",
+    "wsjf",
+    "ice-score",
+    "sprint-planning",
+    "refactoring",
+    "技术债管理",
+    "WSJF排序",
+    "偿还规划"
+  ],
+  "summary_en": "Technical debt register and prioritization skill: score items using WSJF, ICE, or interest-rate formulas; group by module and risk; plan sprint paydown allocations; and emit quarterly debt reports.",
+  "summary_zh": "技术债台账与优先级规划技能包：支持 WSJF、ICE 与利息率模型评分，按模块与风险聚合热点，规划迭代偿还额度并输出季度技术债报告。",
+  "homepage": "https://superai.fan/plugins/tech-debt-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/tech-debt-skill",
+  "zero_trust_verified": true
+}

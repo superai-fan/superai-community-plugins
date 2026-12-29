@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-ddl-diff-kit",
+  "slug": "sql-ddl-diff-kit",
+  "name_en": "SQL DDL Schema Diff Kit",
+  "name_zh": "SQL 表结构差异与安全迁移工具",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "ddl-diff",
+    "schema-migration",
+    "database",
+    "breaking-changes",
+    "indexes",
+    "结构差异",
+    "迁移脚本",
+    "破坏性变更",
+    "DDL对比"
+  ],
+  "summary_en": "Offline SQL CREATE TABLE DDL schema differ comparing v1 vs v2 tables, columns, types, nullability, defaults, and indexes to flag destructive changes and draft safe migration steps.",
+  "summary_zh": "离线 SQL CREATE TABLE DDL 结构差异对比插件，比较 v1/v2 表、列类型、可空性、默认值与索引变化，警示破坏性改动并生成安全迁移步骤。",
+  "homepage": "https://superai.fan/plugins/sql-ddl-diff-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-ddl-diff-kit",
+  "zero_trust_verified": true
+}

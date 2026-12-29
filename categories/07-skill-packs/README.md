@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/07-skill-packs/`).
 
-- **Official Category ID**: `skill-packs`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `skill-packs`
+- **Live Plugins / 收录插件数**: `77` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (77)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`accessibility-skill`](./accessibility-skill/) | 无障碍 WCAG 评审技能包 / WCAG Accessibility Review Skill | `skill_md` | `MIT` | WCAG 2.2 AA/AAA 产品与研发无障碍评审技能包：覆盖键盘导航、读屏语义、颜色对比度、减少动画、重排布局与焦点可见性审计及整改 |
 | [`adr-arch-skill`](./adr-arch-skill/) | 架构决策记录技能包 / Architecture Decision Record Skill | `skill_md` | `MIT` | 架构决策记录（ADR）全流程技能包：创建带编号与生命周期状态的 MADR/Nygard ADR、校验必填章节与权衡矩阵、审计替代关系图并 |
@@ -62,3 +62,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`onboarding-doc-kit`](./onboarding-doc-kit/) | 入职与上手指南技能包 / Onboarding Guide Skill Kit | `skill_md` | `MIT` | 开发者与用户上手指南生成与审计技能包：校验前置依赖、Day-1/Week-1 里程碑、本地环境自检、术语表与排障条目，评估完整度并生成中 |
 | [`oncall-handoff-kit`](./oncall-handoff-kit/) | 值班交接技能包 / On-Call Handoff Skill Kit | `skill_md` | `MIT` | SRE 值班交接与应急就绪技能包：结构化梳理活跃告警、降级组件、待推进发布、噪声监控与跟进项，校验责任人完整性并计算值班风险等级。 |
 | [`payments-pci-kit`](./payments-pci-kit/) | 支付结算与 PCI-DSS 合规评审技能包 / Payments Checkout & PCI-DSS Review Kit | `skill_md` | `MIT` | 支付结算与 PCI-DSS 评审技能包：审计卡号令牌化、扣款幂等性、3DS/SCA 强认证、Webhook 异步对账、退款控制与拒付（C |
+| [`perf-bench-skill`](./perf-bench-skill/) | 基准测试与压测方法评审技能包 / Benchmark & Load-Testing Review Skill | `skill_md` | `MIT` | 微基准测试与压测方法论评审技能包：审计预热阶段、延迟方差与离群值、开环/闭环发压模型、真实流量配比及性能回归门禁。 |
+| [`perf-triage-skill`](./perf-triage-skill/) | 性能排障技能包 / Performance Triage Skill | `skill_md` | `MIT` | 延迟与吞吐性能排障技能包：提供 USE/RED 诊断清单、瓶颈假设排序、基准测试对比、完整度评分与结构化 Markdown 排障备忘录导 |
+| [`pr-review-checklist`](./pr-review-checklist/) | 代码评审清单技能包 / PR Review Checklist Skill | `skill_md` | `MIT` | 代码评审与 PR 检查清单技能包：评估改动范围、测试比例、变更风险、破坏性改动与发布说明，识别缺失项、评分评审就绪度并生成结构化评审评语 |
+| [`privacy-dpia-skill`](./privacy-dpia-skill/) | 隐私影响评估技能包 / Privacy DPIA Workflow Skill | `skill_md` | `MIT` | 数据保护影响评估（DPIA）工作流技能包：梳理数据主体、字段与处理方，计算可能性×影响风险矩阵，校验安全保障措施，判定审批门禁并生成 D |
+| [`product-prd-skill`](./product-prd-skill/) | 产品 PRD 与优先级技能包 / Product PRD & RICE Skill | `skill_md` | `MIT` | 结构化产品需求文档（PRD）技能包，支持目标与验收标准起草、RICE 优先级排序与边界异常用例清单生成。 |
+| [`realtime-rtc-kit`](./realtime-rtc-kit/) | 实时通信与 WebSocket/RTC 评审技能包 / Real-Time Sync & RTC Review Kit | `skill_md` | `MIT` | 实时 WebSocket/WebRTC/SSE 同步架构评审技能包：审计重连抖动、心跳超时、消息序号断层补齐、慢消费背压策略与在线状态（ |
+| [`release-runbook-kit`](./release-runbook-kit/) | 发布清单与回滚手册技能包 / Release Runbook Kit | `skill_md` | `MIT` | 生产发布清单与回滚手册技能包：生成预检、灰度、全量与回滚检查表，校验 SLO 观察期门禁与审批签字，计算爆炸半径评分并导出规范 Mark |
+| [`release-train-kit`](./release-train-kit/) | 发布列车协同治理技能包 / Release-Train Coordination Kit | `skill_md` | `MIT` | 发布列车协同治理技能包：核验切分支时间表、代码冻结豁免、Cherry-Pick 门禁、灰度观察指标（Bake）及 Go/No-Go 干系 |
+| [`retro-facil-skill`](./retro-facil-skill/) | 敏捷复盘主持技能包 / Sprint Retro Facilitator Skill | `skill_md` | `MIT` | 敏捷迭代复盘主持技能包：将反馈归类为 Start/Stop/Continue 或 4Ls，统计点票结果，校验带责任人与截止日的 SMAR |
+| [`rfc-spec-skill`](./rfc-spec-skill/) | 技术 RFC 方案技能包 / Technical RFC Spec Skill | `skill_md` | `MIT` | 技术 RFC 与设计文档全流程技能包：生成含目标/非目标/备选方案/灰度与安全章节的标准 RFC，检查完整度与待决问题，评估评审就绪度并 |
+| [`saas-tenant-skill`](./saas-tenant-skill/) | 多租户 SaaS 隔离架构评审技能包 / Multi-Tenant SaaS Isolation Skill | `skill_md` | `MIT` | 多租户 SaaS 隔离架构评审技能包：审计池化/桥接/独享隔离模型、行级安全（RLS）、吵闹邻居配额、单租户导出备份恢复及上线签核报告。 |
+| [`sdk-design-skill`](./sdk-design-skill/) | 公共 SDK 与客户端库评审技能包 / Public SDK Ergonomics Review Skill | `skill_md` | `MIT` | 公共 SDK 与客户端库人体工学评审技能包：审计命名一致性、类型化错误层次、重试与取消语义、分页迭代器、SemVer 稳定性及快速上手文 |
+| [`search-rank-skill`](./search-rank-skill/) | 搜索与排序架构评审技能包 / Search & Ranking Architecture Review Skill | `skill_md` | `MIT` | 搜索与排序架构评审技能包：审计召回与精排漏斗、查询改写保护、冷启动策略、在线交叉（Interleaving）A/B 实验及延迟预算检查表 |
+| [`sec-threat-skill`](./sec-threat-skill/) | 安全架构评审技能包 / Security Design Review Skill | `skill_md` | `MIT` | 安全架构设计评审技能包：提供覆盖六大控制域的 OWASP/零信任评审清单、控制覆盖率评分、缺失缓解措施识别、门禁判定与安全签核备忘录生成 |
+| [`slo-design-skill`](./slo-design-skill/) | SLI/SLO 设计技能包 / SLO Design Skill | `skill_md` | `MIT` | SRE SLI/SLO 与错误预算设计技能包：校验用户旅程 SLI、目标达成率与滚动窗口，计算错误预算与多窗口燃尽率告警阈值，评估质量并 |
+| [`sql-migration-skill`](./sql-migration-skill/) | 零停机 SQL 迁移技能包 / SQL Migration Skill | `skill_md` | `MIT` | 零停机 SQL Schema 迁移规划与审查技能包：生成 Expand-Contract 清单、检测锁表与破坏性 DDL、生成回滚脚本、 |
+| [`storage-arch-kit`](./storage-arch-kit/) | 对象/块/数据库存储架构评审技能包 / Storage Architecture Review Kit | `skill_md` | `MIT` | 对象、块与数据库存储架构评审技能包：审计分层生命周期、持久性与副本策略、热点前缀倾斜、加密保护、快照机制与出口流量成本估算。 |
+| [`streaming-arch-kit`](./streaming-arch-kit/) | 流式平台架构评审技能包 / Event-Streaming Platform Review Kit | `skill_md` | `MIT` | 事件流式平台架构评审技能包：审计分区键与副本因子、消费组再均衡策略、保留与日志压缩配置、Schema 注册中心、积压告警与容量测算。 |
+| [`tech-debt-skill`](./tech-debt-skill/) | 技术债台账技能包 / Tech Debt Register Skill | `skill_md` | `MIT` | 技术债台账与优先级规划技能包：支持 WSJF、ICE 与利息率模型评分，按模块与风险聚合热点，规划迭代偿还额度并输出季度技术债报告。 |
+| [`tender-bid-skill`](./tender-bid-skill/) | 招投标应标分析技能包 / Tender & Bid Proposal Skill | `skill_md` | `MIT` | 招投标与 RFP 应标技能包，支持关键条款提取、加权评分矩阵清单生成、标书大纲起草与响应性偏离核验。 |
+| [`test-strategy-kit`](./test-strategy-kit/) | 测试策略规划技能包 / QA Test Strategy Skill Kit | `skill_md` | `MIT` | 发布 QA 测试策略规划技能包：评估单测/集成/契约/E2E 测试金字塔配比，构建风险驱动测试矩阵，判定稳定性与覆盖率门禁并输出结构化  |
+| [`ux-copy-audit-skill`](./ux-copy-audit-skill/) | UX 文案与无障碍审查技能包 / UX Copy Audit Skill | `skill_md` | `MIT` | 产品 UX 微文案与无障碍用语审查技能包：审计报错、空状态、确认框与按钮文案的清晰度、可执行性、术语、语气一致性与长度限制，并给出简洁中 |
+| [`vector-db-skill`](./vector-db-skill/) | 向量数据库与混合检索架构技能包 / Vector-DB & Hybrid-RAG Architecture Skill | `skill_md` | `MIT` | 向量数据库与混合 RAG 架构评审技能包：审计 HNSW/IVF 索引参数、元数据预过滤与租户隔离、量化召回与内存测算以及零停机重建索引 |
+| [`vendor-eval-skill`](./vendor-eval-skill/) | 供应商评估与自建采购决策技能包 / Vendor Evaluation & Build-vs-Buy Skill | `skill_md` | `MIT` | 自建与采购（Build-vs-Buy）及 SaaS 供应商评估技能包：提供加权 RFP 评分矩阵、安全合规准入门禁、三年 TCO 计算器 |
+| [`zero-trust-mesh`](./zero-trust-mesh/) | 零信任服务网格评审技能包 / Zero-Trust Service-Mesh Review Skill | `skill_md` | `MIT` | 零信任服务网格与东西向 mTLS 评审技能包：审计工作负载身份、重试与超时、流量切分、异常实例摘除、Sidecar 资源开销及灰度迁移清 |

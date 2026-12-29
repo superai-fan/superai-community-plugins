@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-chain-budget",
+  "slug": "tool-chain-budget",
+  "name_en": "Agent Tool Chain Budgeter",
+  "name_zh": "智能体调用链预算预测器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "agent-budget",
+    "token-forecast",
+    "retry-multiplier",
+    "cost-ceiling",
+    "loop-caps",
+    "调用链预算",
+    "成本预测",
+    "循环上限"
+  ],
+  "summary_en": "Multi-step agent tool-call budget and compounding forecaster modeling step counts, per-hop token growth, retry multipliers, loop caps, and cost or latency ceiling checks.",
+  "summary_zh": "多步智能体工具调用预算与复合增长预测器，建模步数、每跳上下文膨胀、重试倍率、循环上限并执行成本与延迟封顶校验。",
+  "homepage": "https://superai.fan/plugins/tool-chain-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/tool-chain-budget",
+  "zero_trust_verified": true
+}

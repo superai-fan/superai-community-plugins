@@ -1,0 +1,30 @@
+{
+  "id": "superai-suffix-array-idx",
+  "slug": "suffix-array-idx",
+  "name_en": "Suffix Array Substring Index",
+  "name_zh": "后缀数组子串索引器",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "suffix-array",
+    "lcp-index",
+    "substring-search",
+    "phrase-lookup",
+    "repeated-pattern",
+    "后缀数组",
+    "最长重复子串",
+    "子串检索"
+  ],
+  "summary_en": "Pure-Python suffix array, Kasai LCP array, and multi-document substring search index supporting fast exact phrase lookup, longest repeated substring mining, distinct substring statistics, and snippet extraction.",
+  "summary_zh": "纯 Python 后缀数组与 Kasai LCP 数组子串索引工具，支持多文档精确短语检索、最长重复子串挖掘、不同子串统计与上下文片段提取。",
+  "homepage": "https://superai.fan/plugins/suffix-array-idx",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/suffix-array-idx",
+  "zero_trust_verified": true
+}

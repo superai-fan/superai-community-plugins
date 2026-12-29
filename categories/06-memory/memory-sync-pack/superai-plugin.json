@@ -1,0 +1,29 @@
+{
+  "id": "superai-memory-sync-pack",
+  "slug": "memory-sync-pack",
+  "name_en": "Memory Sync Pack",
+  "name_zh": "跨设备记忆同步包",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory-sync",
+    "sha256",
+    "integrity-manifest",
+    "three-way-merge",
+    "backup",
+    "跨设备同步",
+    "完整性校验"
+  ],
+  "summary_en": "Cross-device memory bundle exporter/importer with SHA-256 integrity manifest and deterministic 3-way merge.",
+  "summary_zh": "跨设备记忆同步包导出与导入工具，内置 SHA-256 完整性校验清单与确定性三方合并算法。",
+  "homepage": "https://superai.fan/plugins/memory-sync-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/memory-sync-pack",
+  "zero_trust_verified": true
+}

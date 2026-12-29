@@ -1,0 +1,31 @@
+{
+  "id": "superai-tender-bid-skill",
+  "slug": "tender-bid-skill",
+  "name_en": "Tender & Bid Proposal Skill",
+  "name_zh": "招投标应标分析技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tender-analysis",
+    "rfp-checklist",
+    "scoring-matrix",
+    "bid-outline",
+    "responsiveness",
+    "招投标",
+    "需求提取",
+    "评分矩阵",
+    "响应性检查"
+  ],
+  "summary_en": "Tender and RFP skill that extracts mandatory requirements, builds weighted scoring-matrix checklists, drafts bid outlines, and checks proposal responsiveness.",
+  "summary_zh": "招投标与 RFP 应标技能包，支持关键条款提取、加权评分矩阵清单生成、标书大纲起草与响应性偏离核验。",
+  "homepage": "https://superai.fan/plugins/tender-bid-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/tender-bid-skill",
+  "zero_trust_verified": true
+}

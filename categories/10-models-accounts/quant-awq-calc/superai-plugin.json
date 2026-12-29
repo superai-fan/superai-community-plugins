@@ -1,0 +1,31 @@
+{
+  "id": "superai-quant-awq-calc",
+  "slug": "quant-awq-calc",
+  "name_en": "Quantization Error Simulator",
+  "name_zh": "权重量化误差仿真器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quantization",
+    "int4",
+    "nf4",
+    "fp8",
+    "sqnr",
+    "权重量化",
+    "分组量化",
+    "信噪比",
+    "精度损失"
+  ],
+  "summary_en": "Offline analytical weight and KV quantization error simulator comparing RTN, group-wise INT4, NF4-lite, and FP8 (E4M3-lite) SQNR, MSE, cosine similarity, and bit-width overhead on synthetic tensors.",
+  "summary_zh": "离线权重与 KV 量化误差解析仿真器，对比 RTN、分组 INT4、NF4-lite 与 FP8（E4M3-lite）在合成分布上的 MSE、SQNR、余弦相似度与有效位宽开销。",
+  "homepage": "https://superai.fan/plugins/quant-awq-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/quant-awq-calc",
+  "zero_trust_verified": true
+}

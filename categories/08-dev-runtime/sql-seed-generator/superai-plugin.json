@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-seed-generator",
+  "slug": "sql-seed-generator",
+  "name_en": "SQL Seed Fixture Generator",
+  "name_zh": "SQL 确定性测试数据生成器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "ddl",
+    "seed-data",
+    "fixtures",
+    "testing",
+    "foreign-key",
+    "测试数据",
+    "SQL夹具",
+    "建表解析",
+    "外键拓扑"
+  ],
+  "summary_en": "Deterministic offline SQL fixture and INSERT generator parsing CREATE TABLE DDL columns, PK/FK/UNIQUE/CHECK/ENUM constraints, topologically ordering tables, and emitting reproducible seed rows.",
+  "summary_zh": "离线确定性 SQL 测试数据生成插件，解析 CREATE TABLE DDL 中的列类型、PK/FK/UNIQUE/CHECK/ENUM 约束，按外键拓扑排序并生成可复现的 INSERT 语句与边界用例。",
+  "homepage": "https://superai.fan/plugins/sql-seed-generator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-seed-generator",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-grant-auditor",
+  "slug": "sql-grant-auditor",
+  "name_en": "SQL Grant Privilege Auditor",
+  "name_zh": "SQL 权限与角色审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-security",
+    "rbac-audit",
+    "least-privilege",
+    "database-governance",
+    "SQL安全",
+    "权限审计",
+    "最小权限",
+    "角色治理"
+  ],
+  "summary_en": "Offline SQL GRANT/REVOKE/ROLE privilege linter: flags PUBLIC grants, WITH GRANT OPTION, wildcard schema access, superuser flags, role inheritance cycles, and emits least-privilege remediation diffs.",
+  "summary_zh": "离线 SQL GRANT/REVOKE/ROLE 权限静态审计器：检测 PUBLIC 授权、WITH GRANT OPTION、通配符库表授权、角色继承环路，并生成最小权限修复差异。",
+  "homepage": "https://superai.fan/plugins/sql-grant-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-grant-auditor",
+  "zero_trust_verified": true
+}

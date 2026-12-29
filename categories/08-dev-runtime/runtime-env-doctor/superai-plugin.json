@@ -1,0 +1,30 @@
+{
+  "id": "superai-runtime-env-doctor",
+  "slug": "runtime-env-doctor",
+  "name_en": "Runtime Env Doctor",
+  "name_zh": "运行时环境诊断医生",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "runtime",
+    "python",
+    "node",
+    "path",
+    "locale",
+    "encoding",
+    "环境诊断",
+    "运行时"
+  ],
+  "summary_en": "Offline runtime snapshot health checker with version compatibility matrix, PATH duplicate/missing entry analyzer, and encoding/locale diagnostics.",
+  "summary_zh": "离线运行时快照健康检查工具，提供版本兼容矩阵校验、PATH 重复/缺失条目分析以及编码与区域设置诊断。",
+  "homepage": "https://superai.fan/plugins/runtime-env-doctor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/runtime-env-doctor",
+  "zero_trust_verified": true
+}

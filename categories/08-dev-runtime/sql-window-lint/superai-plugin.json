@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-window-lint",
+  "slug": "sql-window-lint",
+  "name_en": "SQL Window Function Linter",
+  "name_zh": "SQL 窗口函数与排序索引审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "window-functions",
+    "analytics",
+    "indexing",
+    "lint",
+    "query-tuning",
+    "窗口函数",
+    "排序陷阱",
+    "索引建议",
+    "SQL审计"
+  ],
+  "summary_en": "Offline SQL window-function analyzer parsing OVER (PARTITION BY ... ORDER BY ... ROWS/RANGE ...) clauses to flag missing ORDER BY, RANGE vs ROWS traps, redundant sorts, and suggest index alignment.",
+  "summary_zh": "离线 SQL 窗口函数分析插件，解析 OVER 子句中的分区/排序/窗口框架，识别缺失 ORDER BY、RANGE 隐式并列陷阱与冗余排序，并推荐对齐索引。",
+  "homepage": "https://superai.fan/plugins/sql-window-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-window-lint",
+  "zero_trust_verified": true
+}

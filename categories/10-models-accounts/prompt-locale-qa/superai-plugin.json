@@ -1,0 +1,30 @@
+{
+  "id": "superai-prompt-locale-qa",
+  "slug": "prompt-locale-qa",
+  "name_en": "Multilingual Prompt Pack QA",
+  "name_zh": "多语言提示词包一致性检查器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n",
+    "multilingual-prompt",
+    "placeholder-parity",
+    "polarity",
+    "token-expansion",
+    "多语言提示词",
+    "占位符对齐",
+    "极性漂移"
+  ],
+  "summary_en": "Multilingual prompt-pack consistency auditor comparing EN/ZH/JA/ES/DE variants for placeholder parity, constraint polarity drift, forbidden-term leaks, and token expansion.",
+  "summary_zh": "多语言提示词包一致性审计器，对比 EN/ZH/JA/ES/DE 等变体的占位符一致性、约束否定极性漂移、禁用词泄漏与 Token 膨胀倍率。",
+  "homepage": "https://superai.fan/plugins/prompt-locale-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/prompt-locale-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-sqlite-vec-memory",
+  "slug": "sqlite-vec-memory",
+  "name_en": "SQLite Vector Memory",
+  "name_zh": "SQLite 向量混合记忆库",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "sqlite",
+    "tfidf",
+    "hybrid-search",
+    "rrf",
+    "ttl",
+    "记忆检索",
+    "混合搜索"
+  ],
+  "summary_en": "Local SQLite and TF-IDF cosine similarity hybrid long-term memory store with RRF ranking, tags, and TTL expiry.",
+  "summary_zh": "基于本地 SQLite 与 TF-IDF 余弦相似度的混合长期记忆库，支持 RRF 融合排序、标签过滤与 TTL 过期清理。",
+  "homepage": "https://superai.fan/plugins/sqlite-vec-memory",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/06-memory/sqlite-vec-memory",
+  "zero_trust_verified": true
+}

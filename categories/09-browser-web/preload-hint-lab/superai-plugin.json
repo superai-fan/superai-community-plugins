@@ -1,0 +1,30 @@
+{
+  "id": "superai-preload-hint-lab",
+  "slug": "preload-hint-lab",
+  "name_en": "Resource Hint & Preload Optimizer",
+  "name_zh": "资源提示与 Preload 优化器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "preload",
+    "preconnect",
+    "resource-hints",
+    "lcp",
+    "web-perf",
+    "预加载优化",
+    "资源提示",
+    "性能调优"
+  ],
+  "summary_en": "Offline HTML resource-hint optimizer auditing preload, prefetch, preconnect, dns-prefetch, and modulepreload tags for duplicates, unused hints, and LCP safety.",
+  "summary_zh": "离线 HTML 资源提示优化插件，审计 preload、prefetch、preconnect、dns-prefetch 与 modulepreload 的重复、未用及过度预加载风险。",
+  "homepage": "https://superai.fan/plugins/preload-hint-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/preload-hint-lab",
+  "zero_trust_verified": true
+}

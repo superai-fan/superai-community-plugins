@@ -1,0 +1,30 @@
+{
+  "id": "superai-stream-sse-parser",
+  "slug": "stream-sse-parser",
+  "name_en": "SSE Stream Delta Parser",
+  "name_zh": "SSE 流式分片解析器",
+  "version": "1.0.0",
+  "category": "models-accounts",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sse",
+    "streaming",
+    "delta-reassembly",
+    "tool-calls",
+    "llm-gateway",
+    "流式解析",
+    "分片重组",
+    "事件流"
+  ],
+  "summary_en": "Server-Sent Events (SSE) chunked stream reassembler and LLM delta normalizer that parses fragmented frames, rebuilds text and tool-call outputs, and audits stream health.",
+  "summary_zh": "Server-Sent Events (SSE) 分片流重组与大模型增量归一化器，支持解析任意拆分帧、重组文本与工具调用增量，并检测丢帧、未正常结束及统计指标。",
+  "homepage": "https://superai.fan/plugins/stream-sse-parser",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/10-models-accounts/stream-sse-parser",
+  "zero_trust_verified": true
+}

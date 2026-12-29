@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-review-checklist",
+  "slug": "pr-review-checklist",
+  "name_en": "PR Review Checklist Skill",
+  "name_zh": "代码评审清单技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "code-review",
+    "pull-request",
+    "checklist",
+    "review-rubric",
+    "risk-score",
+    "代码评审",
+    "PR规范",
+    "质量门禁"
+  ],
+  "summary_en": "Code-review rubric and PR checklist skill: evaluate scope, test coverage ratio, change risk, breaking changes, and rollout notes; flag missing items; score readiness; and emit structured review comments.",
+  "summary_zh": "代码评审与 PR 检查清单技能包：评估改动范围、测试比例、变更风险、破坏性改动与发布说明，识别缺失项、评分评审就绪度并生成结构化评审评语模板。",
+  "homepage": "https://superai.fan/plugins/pr-review-checklist",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/pr-review-checklist",
+  "zero_trust_verified": true
+}

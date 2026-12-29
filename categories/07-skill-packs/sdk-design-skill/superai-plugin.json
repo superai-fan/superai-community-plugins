@@ -1,0 +1,30 @@
+{
+  "id": "superai-sdk-design-skill",
+  "slug": "sdk-design-skill",
+  "name_en": "Public SDK Ergonomics Review Skill",
+  "name_zh": "公共 SDK 与客户端库评审技能包",
+  "version": "1.0.0",
+  "category": "skill-packs",
+  "execution_mode": "skill_md",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sdk-design",
+    "client-library",
+    "typed-errors",
+    "pagination-iterator",
+    "semver-stability",
+    "dx-quickstart",
+    "SDK评审",
+    "开发者体验"
+  ],
+  "summary_en": "Public SDK and client-library ergonomics review skill auditing naming consistency, typed errors, retries and cancellation, pagination iterators, SemVer stability, and quickstart checklists.",
+  "summary_zh": "公共 SDK 与客户端库人体工学评审技能包：审计命名一致性、类型化错误层次、重试与取消语义、分页迭代器、SemVer 稳定性及快速上手文档检查表。",
+  "homepage": "https://superai.fan/plugins/sdk-design-skill",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/07-skill-packs/sdk-design-skill",
+  "zero_trust_verified": true
+}

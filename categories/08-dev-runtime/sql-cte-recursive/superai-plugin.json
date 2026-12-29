@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-cte-recursive",
+  "slug": "sql-cte-recursive",
+  "name_en": "SQL Recursive CTE Safety Linter",
+  "name_zh": "SQL 递归 CTE 安全与环路审计器",
+  "version": "1.0.0",
+  "category": "dev-runtime",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-recursive",
+    "recursive-cte",
+    "cycle-guard",
+    "query-safety",
+    "递归CTE",
+    "环路防护",
+    "深度限制",
+    "SQL安全"
+  ],
+  "summary_en": "Offline SQL WITH RECURSIVE safety and cycle linter: checks anchor/recursive structure, termination depth guards, UNION vs UNION ALL cycle risks, CYCLE clauses, and path-string blowup.",
+  "summary_zh": "离线 SQL WITH RECURSIVE 递归查询安全与环路审计器：校验锚点与递归成员结构、终止深度守卫、UNION/UNION ALL 环路风险、CYCLE 子句与路径膨胀问题。",
+  "homepage": "https://superai.fan/plugins/sql-cte-recursive",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/08-dev-runtime/sql-cte-recursive",
+  "zero_trust_verified": true
+}

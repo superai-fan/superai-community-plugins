@@ -1,0 +1,30 @@
+{
+  "id": "superai-schema-org-auditor",
+  "slug": "schema-org-auditor",
+  "name_en": "Schema.org Structured Data Auditor",
+  "name_zh": "结构化数据审计器",
+  "version": "1.0.0",
+  "category": "browser-web",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "schema-org",
+    "json-ld",
+    "opengraph",
+    "structured-data",
+    "seo",
+    "结构化数据",
+    "SEO审计",
+    "元标签"
+  ],
+  "summary_en": "Offline HTML structured data extractor and validator for JSON-LD, OpenGraph, and Twitter meta tags covering six rich-result schema types and readiness scoring.",
+  "summary_zh": "离线 HTML 结构化数据提取与校验插件，支持 JSON-LD、OpenGraph 与 Twitter 元标签解析，覆盖六类富摘要 Schema 并输出就绪度评分。",
+  "homepage": "https://superai.fan/plugins/schema-org-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/09-browser-web/schema-org-auditor",
+  "zero_trust_verified": true
+}
