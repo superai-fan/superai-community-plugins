@@ -1,0 +1,32 @@
+{
+  "id": "superai-semver-compat-chk",
+  "slug": "semver-compat-chk",
+  "name_en": "Dependency Constraint & Lockfile Drift Auditor",
+  "name_zh": "依赖版本范围与锁文件漂移审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "semver",
+    "pep440",
+    "lockfile-drift",
+    "dependency-audit",
+    "version-constraints",
+    "依赖审计",
+    "锁文件漂移",
+    "版本约束",
+    "兼容性校验",
+    "预发布泄漏"
+  ],
+  "summary_en": "Parse SemVer and PEP 440 dependency constraints, detect incompatible range intersections, unpinned specs, prerelease leaks, and manifest-to-lockfile version drift.",
+  "summary_zh": "解析 SemVer 与 PEP 440 依赖版本范围，检测冲突约束、无上限/未锁定依赖、预发布版本泄漏与清单和锁文件间的版本漂移。",
+  "homepage": "https://superai.fan/plugins/semver-compat-chk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/semver-compat-chk",
+  "zero_trust_verified": true
+}

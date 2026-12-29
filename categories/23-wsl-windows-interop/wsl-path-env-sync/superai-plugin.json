@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-env-sync",
+  "slug": "wsl-path-env-sync",
+  "name_en": "Cross-OS Env Key & WSLENV Sync Auditor",
+  "name_zh": "跨系统环境变量键名与 WSLENV 同步审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wslenv-sync",
+    "env-parity",
+    "wsl-interop",
+    "flag-audit",
+    "path-bridge",
+    "WSLENV同步",
+    "环境变量对齐",
+    "跨系统变量",
+    "标志位审计",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits paired Windows and WSL environment manifests plus WSLENV flag specs (/p, /l, /u, /w) for missing keys, flag conflicts, duplicate entries, and path-translation mismatches.",
+  "summary_zh": "审计 Windows 与 WSL 双端环境变量清单及 WSLENV 标志位配置（/p、/l、/u、/w），检测缺失键、标志冲突、重复条目与路径转换失配。",
+  "homepage": "https://superai.fan/plugins/wsl-path-env-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-env-sync",
+  "zero_trust_verified": true
+}

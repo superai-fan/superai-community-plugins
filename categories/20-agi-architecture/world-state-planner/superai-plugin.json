@@ -1,0 +1,32 @@
+{
+  "id": "superai-world-state-planner",
+  "slug": "world-state-planner",
+  "name_en": "STRIPS / GOAP Goal-State Action Planner",
+  "name_zh": "目标导向行动规划器 GOAP",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "goap",
+    "strips-planner",
+    "astar-search",
+    "action-planning",
+    "replanning",
+    "行动规划",
+    "目标驱动",
+    "状态空间",
+    "重规划",
+    "流程图"
+  ],
+  "summary_en": "Clean-room STRIPS and GOAP symbolic planner supporting A* and BFS search with preconditions, delete/add effects, action costs, replanning diff analysis, and Mermaid trace rendering.",
+  "summary_zh": "纯标准库实现的 STRIPS / GOAP 符号行动规划器，支持带前置条件、增删效果与代价的 A*/BFS 搜索、动态重规划对比与 Mermaid 轨迹图渲染。",
+  "homepage": "https://superai.fan/plugins/world-state-planner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/world-state-planner",
+  "zero_trust_verified": true
+}

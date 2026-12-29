@@ -1,0 +1,32 @@
+{
+  "id": "superai-sql-migration-lint",
+  "slug": "sql-migration-lint",
+  "name_en": "Database Migration Safety & Lock-Risk Linter",
+  "name_zh": "数据库迁移脚本锁表风险静态审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-migration",
+    "lock-risk",
+    "ddl-linter",
+    "zero-downtime",
+    "database-safety",
+    "数据库迁移",
+    "锁表风险",
+    "DDL审计",
+    "零停机迁移",
+    "回滚检查"
+  ],
+  "summary_en": "Parse SQL DDL migration scripts to flag destructive drops, NOT NULL column adds without defaults, blocking index builds, type narrowing, and missing down-migrations.",
+  "summary_zh": "静态审计 SQL DDL 迁移脚本，识别破坏性删除、无默认值非空加列、阻塞建索引、字段变更与缺失回滚脚本风险。",
+  "homepage": "https://superai.fan/plugins/sql-migration-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/sql-migration-lint",
+  "zero_trust_verified": true
+}

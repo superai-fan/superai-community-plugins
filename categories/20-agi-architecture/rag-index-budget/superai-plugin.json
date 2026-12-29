@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-index-budget",
+  "slug": "rag-index-budget",
+  "name_en": "Vector Index Memory, Latency & Recall Lab",
+  "name_zh": "向量索引内存占用召回与分片预算器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "vector-index",
+    "hnsw-sizing",
+    "ivf-pq",
+    "shard-planning",
+    "memory-budget",
+    "向量索引",
+    "内存估算",
+    "分片规划",
+    "召回延迟",
+    "检索容量"
+  ],
+  "summary_en": "Estimate Flat, IVF-PQ, and HNSW vector index memory footprints, shard counts, quantization savings, and recall-vs-latency operating points across corpus sizes.",
+  "summary_zh": "估算 Flat、IVF-PQ 与 HNSW 向量索引的内存占用、分片数量、量化压缩收益以及召回率-延迟权衡点。",
+  "homepage": "https://superai.fan/plugins/rag-index-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-index-budget",
+  "zero_trust_verified": true
+}

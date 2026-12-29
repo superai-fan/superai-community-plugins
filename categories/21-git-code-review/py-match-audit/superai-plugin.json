@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-match-audit",
+  "slug": "py-match-audit",
+  "name_en": "Python Structural Pattern & Branch QA",
+  "name_zh": "Python 分支冗余与模式匹配静态审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "match-case",
+    "branch-audit",
+    "python-ast",
+    "dead-branch",
+    "模式匹配",
+    "分支冗余",
+    "不可达分支",
+    "静态审计"
+  ],
+  "summary_en": "AST-audits Python if/elif chains and match/case statements for duplicate conditions, shadowed or unreachable branches, missing else/wildcard fallbacks, and deep branch nesting.",
+  "summary_zh": "基于纯 AST 审计 Python if/elif 链与 match/case 模式匹配中的重复条件、不可达/被遮蔽分支、缺失 else/通配兜底及过深分支嵌套。",
+  "homepage": "https://superai.fan/plugins/py-match-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-match-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-citation-map",
+  "slug": "rag-citation-map",
+  "name_en": "Sentence-to-Source Alignment Matrix Lab",
+  "name_zh": "回答句子与检索源对齐矩阵生成器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "citation-alignment",
+    "grounding-matrix",
+    "rag-faithfulness",
+    "tfidf-overlap",
+    "hallucination-qa",
+    "引用对齐",
+    "来源矩阵",
+    "忠实度审计",
+    "幻觉检测",
+    "检索增强"
+  ],
+  "summary_en": "Map each generated answer sentence to its best-matching retrieved source chunks via TF-IDF and lexical overlap, flagging ungrounded claims and emitting matrices.",
+  "summary_zh": "通过 TF-IDF 与词法重叠将回答中的每一句话映射到最匹配的检索源切片，输出覆盖矩阵并标记无依据句子。",
+  "homepage": "https://superai.fan/plugins/rag-citation-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-citation-map",
+  "zero_trust_verified": true
+}

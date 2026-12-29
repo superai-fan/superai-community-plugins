@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-icon-size-qa",
+  "slug": "ui-icon-size-qa",
+  "name_en": "Icon-to-Text Optical Alignment & Size QA",
+  "name_zh": "图标与文字视觉尺寸对齐与基线审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "icon-alignment",
+    "optical-sizing",
+    "svg-scaling",
+    "typography-ui",
+    "baseline-grid",
+    "ui-qa",
+    "图标尺寸对齐",
+    "文字基线校验",
+    "SVG像素对齐",
+    "视觉节奏审计"
+  ],
+  "summary_en": "Validates UI icon sizes paired with font sizes and line heights, flagging vertical misalignment, fractional SVG scaling, oversized strokes, cramped gaps, and sub-pixel blur.",
+  "summary_zh": "校验 UI 图标尺寸与字号、行高的视觉配对关系，识别垂直未对齐、SVG 非整数缩放、描边过粗、间距过窄及亚像素模糊等细节问题。",
+  "homepage": "https://superai.fan/plugins/ui-icon-size-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-icon-size-qa",
+  "zero_trust_verified": true
+}

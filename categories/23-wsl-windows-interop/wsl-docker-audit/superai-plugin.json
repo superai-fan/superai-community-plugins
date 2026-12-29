@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-docker-audit",
+  "slug": "wsl-docker-audit",
+  "name_en": "WSL2 Container Compose & Volume Perf Audit",
+  "name_zh": "WSL2 容器编排与挂载卷性能审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "wsl2",
+    "docker-compose",
+    "volumes",
+    "healthcheck",
+    "containers",
+    "容器编排",
+    "挂载卷性能",
+    "端口冲突",
+    "安全审计"
+  ],
+  "summary_en": "Audits declarative container Compose specs on WSL2 for slow /mnt bind mounts, missing healthchecks, root users, unbounded logs, unpinned images, and host-port collisions.",
+  "summary_zh": "审计 WSL2 上的声明式容器编排配置，检测低效 /mnt 绑定挂载、缺失健康检查、root 用户、无界日志、未锁定镜像与宿主机端口冲突。",
+  "homepage": "https://superai.fan/plugins/wsl-docker-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-docker-audit",
+  "zero_trust_verified": true
+}

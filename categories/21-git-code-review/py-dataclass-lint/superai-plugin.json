@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-dataclass-lint",
+  "slug": "py-dataclass-lint",
+  "name_en": "Python Dataclass & Mutable-Field AST QA",
+  "name_zh": "Python Dataclass 可变字段与槽位 AST 审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dataclass",
+    "python-ast",
+    "mutable-default",
+    "slots",
+    "数据类审计",
+    "可变默认值",
+    "静态检查",
+    "哈希一致性"
+  ],
+  "summary_en": "AST-audits Python @dataclass definitions for mutable defaults missing default_factory, frozen/eq hash pitfalls, missing slots=True, untyped fields, and __post_init__ checks.",
+  "summary_zh": "基于纯 AST 审计 Python @dataclass 定义中的可变默认值、frozen/eq 哈希陷阱、缺失 slots=True、缺少类型标注及 __post_init__ 风险。",
+  "homepage": "https://superai.fan/plugins/py-dataclass-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-dataclass-lint",
+  "zero_trust_verified": true
+}

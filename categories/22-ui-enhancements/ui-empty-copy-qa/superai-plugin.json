@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-empty-copy-qa",
+  "slug": "ui-empty-copy-qa",
+  "name_en": "Bilingual Empty/404/Error Copy Linter",
+  "name_zh": "双语空态与错误页文案行动引导质检器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ux-writing",
+    "empty-state",
+    "error-copy",
+    "404-page",
+    "bilingual-qa",
+    "cta-clarity",
+    "空态文案质检",
+    "错误页文案",
+    "双语一致性",
+    "行动引导审计"
+  ],
+  "summary_en": "Audits bilingual EN/ZH empty-state, 404, and error-page copy decks verifying clear headlines, empathetic body guidance, actionable CTAs, tone safety, and translation parity.",
+  "summary_zh": "审计双语（EN/ZH）空态、404 与错误页文案库，检查标题清晰度、友善引导正文、明确行动按钮（CTA）、忌用责备语气及中英翻译一致性。",
+  "homepage": "https://superai.fan/plugins/ui-empty-copy-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-empty-copy-qa",
+  "zero_trust_verified": true
+}

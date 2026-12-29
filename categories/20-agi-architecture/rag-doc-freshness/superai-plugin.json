@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-doc-freshness",
+  "slug": "rag-doc-freshness",
+  "name_en": "Knowledge-Base Staleness & Expiry Auditor",
+  "name_zh": "知识库文档时效性与过期内容审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kb-freshness",
+    "doc-staleness",
+    "expiry-audit",
+    "reindex-queue",
+    "rag-hygiene",
+    "知识库时效",
+    "文档过期",
+    "重索引队列",
+    "废弃引用",
+    "RAG治理"
+  ],
+  "summary_en": "Audits knowledge-base document inventories by age, review cadence, deprecated-product references, and query traffic to prioritize re-indexing and content refresh queues.",
+  "summary_zh": "按文档年龄、审校周期、废弃产品引用与检索流量审计知识库清单，按风险优先级生成重索引与内容更新队列。",
+  "homepage": "https://superai.fan/plugins/rag-doc-freshness",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-doc-freshness",
+  "zero_trust_verified": true
+}

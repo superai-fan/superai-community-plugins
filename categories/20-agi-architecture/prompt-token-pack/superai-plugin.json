@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-token-pack",
+  "slug": "prompt-token-pack",
+  "name_en": "Multi-Document RAG Prompt Budget Slicer",
+  "name_zh": "多文档 RAG 提示词动态配额分配器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "token-allocation",
+    "water-filling",
+    "rag-packing",
+    "context-budget",
+    "prompt-slicer",
+    "Token配额",
+    "注水分配",
+    "上下文打包",
+    "文档裁剪",
+    "检索增强"
+  ],
+  "summary_en": "Allocate token budgets across system instructions, query, history, and retrieved RAG docs using proportional or water-filling caps with full allocation receipts.",
+  "summary_zh": "在系统指令、用户问题、历史对话与检索文档之间执行比例或注水式 Token 配额分配，并输出完整裁剪回执。",
+  "homepage": "https://superai.fan/plugins/prompt-token-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-token-pack",
+  "zero_trust_verified": true
+}

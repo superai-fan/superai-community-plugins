@@ -1,0 +1,32 @@
+{
+  "id": "superai-table-column-stat",
+  "slug": "table-column-stat",
+  "name_en": "Tabular Column Summary & Mini-Bar HTML",
+  "name_zh": "数据表列分布摘要与内联条形图生成器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "table-profiling",
+    "column-stats",
+    "inline-bars",
+    "svg-databar",
+    "zero-cdn",
+    "accessible-table",
+    "列分布摘要",
+    "内联条形图",
+    "表格数据画像",
+    "零CDN报表"
+  ],
+  "summary_en": "Computes numeric column min, median, max, mean, and null percentage across tabular rows and renders accessible zero-CDN HTML tables with inline proportional SVG data bars.",
+  "summary_zh": "计算表格数值列的最小值、中位数、最大值、均值与空值率，并渲染零外部 CDN 的无障碍 HTML 数据表与内联等比例 SVG 条形图。",
+  "homepage": "https://superai.fan/plugins/table-column-stat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/table-column-stat",
+  "zero_trust_verified": true
+}

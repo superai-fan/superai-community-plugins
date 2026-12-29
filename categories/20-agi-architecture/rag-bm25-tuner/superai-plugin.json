@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-bm25-tuner",
+  "slug": "rag-bm25-tuner",
+  "name_en": "BM25 k1/b Parameter & Stopword Tuner",
+  "name_zh": "BM25 参数 k1/b 与停用词离线调优器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bm25-tuning",
+    "ndcg-mrr",
+    "stopwords",
+    "lexical-search",
+    "rag-optimization",
+    "BM25调优",
+    "参数网格",
+    "停用词",
+    "检索指标",
+    "词法召回"
+  ],
+  "summary_en": "Grid-search BM25 (k1, b) hyperparameters and stopword filtering offline over labeled query-document corpora reporting MRR, NDCG@k, and Recall@k curves.",
+  "summary_zh": "在离线标注查询-文档语料上对 BM25 的 (k1, b) 超参数与停用词策略执行网格搜索，输出 MRR、NDCG@k 与 Recall@k 曲线。",
+  "homepage": "https://superai.fan/plugins/rag-bm25-tuner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-bm25-tuner",
+  "zero_trust_verified": true
+}

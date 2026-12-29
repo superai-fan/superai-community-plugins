@@ -1,0 +1,32 @@
+{
+  "id": "superai-semver-dep-tree",
+  "slug": "semver-dep-tree",
+  "name_en": "Transitive Dependency Tree & Diamond QA",
+  "name_zh": "传递依赖树解析与菱形冲突检测器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dependency-tree",
+    "diamond-conflict",
+    "transitive-deps",
+    "semver",
+    "upgrade-path",
+    "传递依赖",
+    "菱形冲突",
+    "依赖树",
+    "升级路径",
+    "版本解析"
+  ],
+  "summary_en": "Resolve declarative transitive package dependency graphs to detect diamond version conflicts, circular dependencies, max tree depth, and compatible upgrade paths.",
+  "summary_zh": "解析声明式传递依赖图，检测菱形版本冲突、循环依赖与最大深度，并推荐兼容的升级收敛路径。",
+  "homepage": "https://superai.fan/plugins/semver-dep-tree",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/semver-dep-tree",
+  "zero_trust_verified": true
+}

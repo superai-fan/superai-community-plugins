@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-color-states",
+  "slug": "ui-color-states",
+  "name_en": "Button Hover/Active/Focus/Disabled Forge",
+  "name_zh": "按钮悬停聚焦禁用状态色阶生成工坊",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "button-states",
+    "color-scale",
+    "wcag-contrast",
+    "focus-ring",
+    "css-variables",
+    "design-tokens",
+    "按钮状态色阶",
+    "聚焦环对比度",
+    "禁用态配色",
+    "无障碍色彩"
+  ],
+  "summary_en": "Derives perceptually consistent hover, pressed, focus-ring, and disabled button color states from base hex colors while auditing WCAG non-text (>=3:1) and text (>=4.5:1) contrast ratios.",
+  "summary_zh": "从基础十六进制色值派生一致的悬停、按下、聚焦环与禁用状态色阶，并自动校验 WCAG 非文本（>=3:1）与文本（>=4.5:1）对比度合规性。",
+  "homepage": "https://superai.fan/plugins/ui-color-states",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-color-states",
+  "zero_trust_verified": true
+}

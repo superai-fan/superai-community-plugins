@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-service-unit",
+  "slug": "wsl-service-unit",
+  "name_en": "WSL Systemd & Background Service Linter",
+  "name_zh": "WSL Systemd 服务单元配置审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "systemd",
+    "service-unit",
+    "daemon",
+    "ini-linter",
+    "ordering-cycle",
+    "服务单元",
+    "配置审计",
+    "依赖环检测",
+    "后台服务"
+  ],
+  "summary_en": "Parses and lints WSL systemd unit files offline for missing descriptions, relative ExecStart paths, restart policies, memory limits, hardening flags, and ordering cycles.",
+  "summary_zh": "离线解析并审计 WSL Systemd 服务单元文件，检测缺失描述、相对 ExecStart 路径、重启策略、内存上限、加固选项与依赖启动环。",
+  "homepage": "https://superai.fan/plugins/wsl-service-unit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-service-unit",
+  "zero_trust_verified": true
+}

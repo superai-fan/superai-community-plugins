@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-complexity-diff",
+  "slug": "py-complexity-diff",
+  "name_en": "PR Complexity-Delta & Debt Regression QA",
+  "name_zh": "PR 复杂度增量与技术债回归门禁",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "complexity-diff",
+    "cyclomatic",
+    "python-ast",
+    "debt-gate",
+    "复杂度增量",
+    "技术债门禁",
+    "嵌套深度",
+    "回归检测"
+  ],
+  "summary_en": "Compares baseline and candidate Python ASTs to flag functions with cyclomatic complexity, nesting depth, parameter count, or line-length regressions and enforce PR gates.",
+  "summary_zh": "对比新旧 Python 模块 AST，精确检测函数圈复杂度、嵌套深度、参数数量与行数回归，并支持 PR 复杂度增量门禁与 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/py-complexity-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-complexity-diff",
+  "zero_trust_verified": true
+}

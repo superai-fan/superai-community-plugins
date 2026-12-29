@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-tool-shim-qa",
+  "slug": "wsl-tool-shim-qa",
+  "name_en": "PATH Binary Shadowing & Shim Order Audit",
+  "name_zh": "跨系统同名命令遮蔽与 Shim 顺序审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "path-shadowing",
+    "shim-order",
+    "wsl-interop",
+    "binary-resolution",
+    "drvfs-audit",
+    "命令遮蔽审计",
+    "Shim顺序检查",
+    "跨系统PATH",
+    "WSL互操作",
+    "工具链诊断"
+  ],
+  "summary_en": "Analyzes ordered command-resolution manifests (python, node, git, code) across native WSL, shim, and DrvFs host layers to detect unintended binary shadowing, shim loops, and suboptimal PATH ordering.",
+  "summary_zh": "分析跨原生 WSL、Shim 目录与 DrvFs 宿主机层的有序命令解析清单（python、node、git、code），检测非预期同名命令遮蔽、Shim 循环与低效 PATH 顺序。",
+  "homepage": "https://superai.fan/plugins/wsl-tool-shim-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-tool-shim-qa",
+  "zero_trust_verified": true
+}

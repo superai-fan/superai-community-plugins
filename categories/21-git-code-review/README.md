@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/21-git-code-review/`).
 
-- **Official Category ID**: `git-code-review`
-- **Live Plugins in This Category**: `65` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `git-code-review`
+- **Live Plugins / 收录插件数**: `98` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (65)
+## Included Plugins / 本分类插件清单 (98)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`api-break-detector`](./api-break-detector/) | Python 公共 API 破坏性变更检测器 / Python Public API Breaking-Change Detector | `cloud_mcp` | `MIT` | 通过 AST 对比前后两份 Python 模块快照，检测公共符号删除、参数改名/重排、默认值收紧与类型注解变更，并推荐 SemVer 版 |
 | [`branch-hygiene-audit`](./branch-hygiene-audit/) | 分支与提交卫生审计器 / Branch Hygiene Audit | `local_bridge` | `MIT` | 离线分支与提交卫生审计工具，识别过期/已合并/孤立分支、命名规范违例与超大提交，并仅以文本建议形式输出清理命令。 |
@@ -74,4 +74,37 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`pr-size-splitter`](./pr-size-splitter/) | 超大 PR 拆分与堆叠评审规划器 / Oversized PR Slicer & Stack Planner | `cloud_mcp` | `MIT` | 解析统一 diff 补丁，评估评审体积与风险热点，按目录与依赖关系聚类文件，并规划有序可评审的堆叠 PR 拆分方案。 |
 | [`pr-stale-triage`](./pr-stale-triage/) | 积压 PR 老化冲突与催审分流看板 / Open PR Aging, Conflict & Stale Triage | `cloud_mcp` | `MIT` | 综合评估开放 PR 的老化天数、评审停滞、合并冲突、CI 状态与优先级标签，自动分流催审、变基或关闭建议并生成 Markdown 治理看 |
 | [`pr-summary-writer`](./pr-summary-writer/) | PR 摘要生成器 / PR Summary Writer | `cloud_mcp` | `MIT` | Diff 到 PR 描述自动合成工具，汇总变更模块与符号、评估风险等级和影响半径，并生成评审检查清单与测试计划 Markdown。 |
+| [`pr-template-lint`](./pr-template-lint/) | PR 描述规范与验证证据审计器 / Pull Request Description & Evidence Linter | `cloud_mcp` | `MIT` | 检查 PR 描述中的改动摘要、关联单号、测试证据、风险与回滚说明、检查清单勾选情况及破坏性变更声明。 |
+| [`pr-test-ratio-qa`](./pr-test-ratio-qa/) | 代码改动与测试改动配比门禁评估器 / Diff Src-vs-Test Ratio & Gate Evaluator | `cloud_mcp` | `MIT` | 分析 PR Diff 或文件变更统计，按模块计算业务代码与测试代码改动配比，自动豁免配置文档文件并执行测试伴随门禁校验。 |
+| [`precommit-gatekeeper`](./precommit-gatekeeper/) | 预提交门禁检查器 / Pre-commit Gatekeeper | `local_bridge` | `MIT` | 离线暂存区 Diff 与文件预提交门禁工具，拦截超大文件、模拟密钥模式、合并冲突标记、行尾空白与二进制扩展名，并输出 pass/bloc |
+| [`py-api-changelog`](./py-api-changelog/) | Python AST 公共接口变更日志生成器 / Python AST Public-API Release Notes Gen | `cloud_mcp` | `MIT` | 通过 AST 对比前后两版 Python 包快照，自动生成分为 Added/Changed/Deprecated/Removed 的公共 |
+| [`py-async-antipat`](./py-async-antipat/) | Python 异步阻塞与反模式静态审计器 / Python Asyncio Blocking & Anti-Pattern Lens | `cloud_mcp` | `MIT` | 基于 AST 审计 Python 异步代码，检测 async def 内阻塞睡眠与同步 I/O、遗漏 await 的协程调用、未保存引用 |
+| [`py-class-mro-qa`](./py-class-mro-qa/) | Python 类继承 C3 MRO 与重写静态审计器 / Python Class MRO & Override AST Auditor | `cloud_mcp` | `MIT` | 基于纯 AST 分析 Python 类继承图并计算 C3 线性化 MRO，检测基类顺序冲突、菱形继承、遗漏 super() 调用与重写签 |
+| [`py-complexity-diff`](./py-complexity-diff/) | PR 复杂度增量与技术债回归门禁 / PR Complexity-Delta & Debt Regression QA | `cloud_mcp` | `MIT` | 对比新旧 Python 模块 AST，精确检测函数圈复杂度、嵌套深度、参数数量与行数回归，并支持 PR 复杂度增量门禁与 Markdow |
+| [`py-complexity-lens`](./py-complexity-lens/) | Python 复杂度与坏味道静态评审器 / Python AST Complexity & Smell Reviewer | `cloud_mcp` | `MIT` | 基于 Python AST 静态分析圈复杂度、认知复杂度、Halstead 可维护性指数，并检测深层嵌套、过多参数、重复分支等代码坏味道 |
+| [`py-dataclass-lint`](./py-dataclass-lint/) | Python Dataclass 可变字段与槽位 AST 审计器 / Python Dataclass & Mutable-Field AST QA | `cloud_mcp` | `MIT` | 基于纯 AST 审计 Python @dataclass 定义中的可变默认值、frozen/eq 哈希陷阱、缺失 slots=True、 |
+| [`py-doc-examples`](./py-doc-examples/) | Python 文档示例语法与一致性静态审计器 / Python Docstring Doctest & Example Linter | `cloud_mcp` | `MIT` | 从 Python 文档字符串中提取 >>> doctest 与代码块示例，基于纯 AST 静态解析检查语法错误及引用符号一致性（零代码执 |
+| [`py-exception-qa`](./py-exception-qa/) | Python 异常处理层级与吞异常 AST 审计器 / Python Exception Hierarchy & Catch AST QA | `cloud_mcp` | `MIT` | 基于纯 AST 审计 Python 自定义异常命名规范、裸 except/宽泛捕获、静默吞异常、缺失 raise from 上下文链与未 |
+| [`py-func-sig-lint`](./py-func-sig-lint/) | Python 函数签名参数过多与仅关键字审计器 / Python Signature, Keyword-Only & Args QA | `cloud_mcp` | `MIT` | 基于纯 AST 审计 Python 函数与方法签名中的参数过多、连续布尔标志位、可变默认参数、缺少返回类型及仅关键字参数规范。 |
+| [`py-import-sorter`](./py-import-sorter/) | Python 导入分组排序与规范静态校验器 / PEP 8 & isort Import Grouping Validator | `cloud_mcp` | `MIT` | 通过 AST 检查 Python 导入语句是否符合 future、标准库、第三方与本地分组顺序及字母排序，识别重复导入并生成规范导入块。 |
+| [`py-lint-cognitive`](./py-lint-cognitive/) | Python 类内聚度与函数耦合度静态分析器 / Python Function Cohesion & Coupling Lens | `cloud_mcp` | `MIT` | 基于纯 AST 计算 Python 类的 LCOM 内聚度、函数的传入/传出耦合度、上帝类风险提示，并基于连通分量给出拆分重构建议。 |
+| [`py-match-audit`](./py-match-audit/) | Python 分支冗余与模式匹配静态审计器 / Python Structural Pattern & Branch QA | `cloud_mcp` | `MIT` | 基于纯 AST 审计 Python if/elif 链与 match/case 模式匹配中的重复条件、不可达/被遮蔽分支、缺失 else |
+| [`py-sec-ast-lint`](./py-sec-ast-lint/) | Python 安全编码静态 AST 审计器 / Python AST Safe-Coding Hygiene Linter | `cloud_mcp` | `MIT` | 基于 Python AST 检测裸 except、可变默认参数、遮蔽内置名、星号通配导入、生产 assert 与弱哈希算法调用。 |
+| [`py-test-smell-qa`](./py-test-smell-qa/) | Pytest 测试坏味道与弱断言 AST 审计器 / Pytest Suite Smell & Assertion AST Audit | `cloud_mcp` | `MIT` | 基于纯 AST 静态审计 pytest 测试源码中的无断言空测、弱断言 assert True、宽泛异常捕获、硬编码 sleep、重名测 |
+| [`py-typing-auditor`](./py-typing-auditor/) | Python 类型注解覆盖率与严格度审计器 / Python Type-Annotation Coverage AST Auditor | `cloud_mcp` | `MIT` | 通过 AST 审计 Python 源码的参数与返回值类型注解覆盖率、Any 过度使用、缺少 future annotations 导入与 |
+| [`py-unused-deps`](./py-unused-deps/) | Python 源码导入与依赖清单对齐审计器 / Python Imports vs Requirements Drift QA | `cloud_mcp` | `MIT` | 通过 AST 提取 Python 模块的第三方导入，与 requirements.txt 或 pyproject.toml 比对，识别缺 |
+| [`release-art-check`](./release-art-check/) | 发版产物校验和清单与元数据完整性门禁 / Release Checksum, Manifest & SBOM Gate | `cloud_mcp` | `MIT` | 校验发版产物清单中的 SHA-256 格式、版本一致性、SPDX 许可证标识、重名文件与目标平台覆盖完整性，并输出 Markdown 放 |
+| [`release-cut-audit`](./release-cut-audit/) | 发版前版本号同步与就绪审计器 / Pre-Release Readiness & Version Sync Auditor | `cloud_mcp` | `MIT` | 校验 pyproject.toml、package.json、superai-plugin.json、变更日志与 README 间的版本 |
+| [`repo-health-score`](./repo-health-score/) | 开源仓库工程卫生与治理成熟度评分器 / Open-Source Repo Hygiene & Governance QA | `cloud_mcp` | `MIT` | 围绕开源许可、文档、安全政策、CI、测试与发版规范对仓库清单加权评分，输出 A-F 等级、缺失项优先级与整改路线图 Markdown 报 |
+| [`repo-size-budget`](./repo-size-budget/) | 仓库大文件膨胀与 LFS 策略审计器 / Repo Bloat, Large-Blob & LFS Policy Audit | `cloud_mcp` | `MIT` | 基于仓库文件体积清单校验体积预算，识别超大二进制文件与误提交构建产物，并生成 Git LFS 与 .gitignore 治理规则建议。 |
+| [`review-sla-metric`](./review-sla-metric/) | 代码评审周期与瓶颈 SLA 看板 / PR Cycle-Time, Bottleneck & Review SLA Board | `cloud_mcp` | `MIT` | 计算 PR 首次评审耗时、评审轮次、p50/p90 合入延迟、SLA 违约率、评审负载基尼系数与环节瓶颈拆解。 |
+| [`schema-mig-diff`](./schema-mig-diff/) | JSON Schema 与接口契约破坏性变更门禁 / JSON-Schema & OpenAPI Breaking-Change Gate | `cloud_mcp` | `MIT` | 深度对比前后两版 JSON Schema 契约，检测删除字段、类型收紧、新增必填项、移除枚举值与边界收缩，并给出兼容性门禁结论。 |
+| [`semver-bump-plan`](./semver-bump-plan/) | 多子包联动版本升级与发布顺序规划器 / Workspace Multi-Package Linked Bump Plan | `cloud_mcp` | `MIT` | 在单仓多子包依赖图上按固定或独立模式联动传播 SemVer 版本升级，检测循环依赖并生成拓扑分波发布顺序与计划报告。 |
+| [`semver-compat-chk`](./semver-compat-chk/) | 依赖版本范围与锁文件漂移审计器 / Dependency Constraint & Lockfile Drift Auditor | `cloud_mcp` | `MIT` | 解析 SemVer 与 PEP 440 依赖版本范围，检测冲突约束、无上限/未锁定依赖、预发布版本泄漏与清单和锁文件间的版本漂移。 |
+| [`semver-dep-tree`](./semver-dep-tree/) | 传递依赖树解析与菱形冲突检测器 / Transitive Dependency Tree & Diamond QA | `cloud_mcp` | `MIT` | 解析声明式传递依赖图，检测菱形版本冲突、循环依赖与最大深度，并推荐兼容的升级收敛路径。 |
+| [`semver-release-mgr`](./semver-release-mgr/) | 语义化发版与里程碑规划器 / Conventional Commit & Release Planner | `cloud_mcp` | `MIT` | 解析 Conventional Commits 提交规范，计算含预发布的语义化版本号升级，提取破坏性变更并生成发版说明与准入检查清单。 |
+| [`sql-migration-lint`](./sql-migration-lint/) | 数据库迁移脚本锁表风险静态审计器 / Database Migration Safety & Lock-Risk Linter | `cloud_mcp` | `MIT` | 静态审计 SQL DDL 迁移脚本，识别破坏性删除、无默认值非空加列、阻塞建索引、字段变更与缺失回滚脚本风险。 |
 | [`superai-git-worktree`](./superai-git-worktree/) | SuperAI 代码变更工作树隔离管理器 / SuperAI Git Worktree | `local_bridge` | `MIT` | 净室 Git 工作树隔离管理器，支持安全创建并行特性分支工作树、汇总变更状态及清理回收集群目录。 |
+| [`test-cov-gap-map`](./test-cov-gap-map/) | 变更函数与单测覆盖缺口映射器 / Changed-Function to Unit-Test Gap Mapper | `cloud_mcp` | `MIT` | 基于 AST 将 Python 源码函数与类映射到单元测试引用，标记未覆盖的变更符号，并输出按风险加权的补测优先级清单。 |
+| [`test-flaky-triage`](./test-flaky-triage/) | CI JUnit 脆弱测试波动归因分析器 / CI JUnit XML Flaky-Test Pattern Triager | `cloud_mcp` | `MIT` | 解析多轮 CI JUnit XML 或 JSON 测试报告，计算测试波动翻转率、失败聚类、隔离候选名单与整体稳定性趋势。 |
+| [`test-pyramid-audit`](./test-pyramid-audit/) | 单元测试金字塔比例与耗时审计器 / Unit/Integration/E2E Test Pyramid Auditor | `cloud_mcp` | `MIT` | 将测试套件自动划分为单元、集成与端到端层级，评估测试金字塔比例健康度，标记慢单元测试并规划均衡的 CI 分片方案。 |

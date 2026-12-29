@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-dedup",
+  "slug": "wsl-path-dedup",
+  "name_en": "Cross-OS Duplicate File & Hash Triage Kit",
+  "name_zh": "跨系统重复文件哈希排查与清理规划器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "dedup",
+    "sha256",
+    "hardlink",
+    "storage-triage",
+    "重复文件",
+    "哈希查重",
+    "硬链接优化",
+    "空间清理"
+  ],
+  "summary_en": "Analyzes file-size and SHA-256 inventory snapshots across host and WSL trees offline to detect duplicate bloat, spot hardlink candidates, and emit safe retention plans.",
+  "summary_zh": "离线分析宿主机与 WSL 目录树的文件大小与 SHA-256 清单快照，识别重复文件膨胀、发掘硬链接候选并生成安全保留与清理计划。",
+  "homepage": "https://superai.fan/plugins/wsl-path-dedup",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-dedup",
+  "zero_trust_verified": true
+}

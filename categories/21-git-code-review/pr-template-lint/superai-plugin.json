@@ -1,0 +1,32 @@
+{
+  "id": "superai-pr-template-lint",
+  "slug": "pr-template-lint",
+  "name_en": "Pull Request Description & Evidence Linter",
+  "name_zh": "PR 描述规范与验证证据审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pr-template",
+    "pr-description",
+    "test-evidence",
+    "rollback-notes",
+    "review-hygiene",
+    "PR模板",
+    "描述规范",
+    "验证证据",
+    "回滚说明",
+    "评审质量"
+  ],
+  "summary_en": "Lint pull request descriptions for summary, linked issue, test evidence, risk and rollback notes, checklist completion, and breaking-change declarations.",
+  "summary_zh": "检查 PR 描述中的改动摘要、关联单号、测试证据、风险与回滚说明、检查清单勾选情况及破坏性变更声明。",
+  "homepage": "https://superai.fan/plugins/pr-template-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-template-lint",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-release-cut-audit",
+  "slug": "release-cut-audit",
+  "name_en": "Pre-Release Readiness & Version Sync Auditor",
+  "name_zh": "发版前版本号同步与就绪审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-audit",
+    "version-sync",
+    "readiness-gate",
+    "changelog-check",
+    "todo-scanner",
+    "发版审计",
+    "版本同步",
+    "就绪检查",
+    "变更日志",
+    "门禁报告"
+  ],
+  "summary_en": "Verify version parity across pyproject.toml, package.json, superai-plugin.json, changelog, and README, scan stale TODO/FIXME markers, and emit a go/no-go gate report.",
+  "summary_zh": "校验 pyproject.toml、package.json、superai-plugin.json、变更日志与 README 间的版本号一致性，扫描遗留 TODO/FIXME 标记并生成发版放行门禁报告。",
+  "homepage": "https://superai.fan/plugins/release-cut-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/release-cut-audit",
+  "zero_trust_verified": true
+}

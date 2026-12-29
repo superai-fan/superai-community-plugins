@@ -1,0 +1,32 @@
+{
+  "id": "superai-tool-schema-comp",
+  "slug": "tool-schema-comp",
+  "name_en": "MCP Tool Catalog Token-Footprint Compressor",
+  "name_zh": "MCP 工具清单描述精简与省 Token 器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "schema-compressor",
+    "token-footprint",
+    "mcp-catalog",
+    "lossless-minify",
+    "contract-parity",
+    "清单精简",
+    "省Token",
+    "工具压缩",
+    "无损瘦身",
+    "契约对齐"
+  ],
+  "summary_en": "Measures per-tool MCP JSON-schema token overhead, losslessly compacts verbose descriptions and redundant schema metadata, and verifies that parameter contracts remain intact.",
+  "summary_zh": "统计 MCP 工具清单的 JSON Schema Token 开销，无损精简冗长描述与冗余元数据，并自动校验压缩前后参数契约完全一致。",
+  "homepage": "https://superai.fan/plugins/tool-schema-comp",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/tool-schema-comp",
+  "zero_trust_verified": true
+}

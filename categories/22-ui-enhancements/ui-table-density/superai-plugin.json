@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-table-density",
+  "slug": "ui-table-density",
+  "name_en": "Data Table Row-Height & Scannability QA",
+  "name_zh": "数据表格行高列数与可读性密度审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "table-density",
+    "row-height",
+    "tabular-nums",
+    "sticky-columns",
+    "scannability",
+    "data-grid-ux",
+    "表格行高审计",
+    "列对齐检查",
+    "等宽数字",
+    "可读性密度"
+  ],
+  "summary_en": "Evaluates declarative data-table specs for column-count overload, row-height density comfort, right-aligned numeric consistency, tabular-nums usage, and responsive sticky-column plans.",
+  "summary_zh": "评估声明式数据表格规格，检查列数过载、行高舒适度、数值列右对齐与 tabular-nums 等宽数字使用，并生成响应式固定列与密度切换 CSS。",
+  "homepage": "https://superai.fan/plugins/ui-table-density",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-table-density",
+  "zero_trust_verified": true
+}

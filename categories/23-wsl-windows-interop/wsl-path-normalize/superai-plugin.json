@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-normalize",
+  "slug": "wsl-path-normalize",
+  "name_en": "Cross-OS Relative & Monorepo Path Linter",
+  "name_zh": "跨平台相对路径与单仓路径规范检查器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "monorepo",
+    "relative-path",
+    "path-lint",
+    "separators",
+    "portability",
+    "相对路径",
+    "单仓规范",
+    "路径清洗",
+    "跨平台兼容"
+  ],
+  "summary_en": "Audits config path fields offline for absolute-path leaks, mixed separators, redundant '..' or '.' segments, duplicate slashes, and drive prefixes, and normalizes them safely.",
+  "summary_zh": "离线审计配置中的路径字段，检测绝对路径泄漏、混合分隔符、冗余 '..' 或 '.' 片段、重复斜杠与盘符前缀，并执行安全规范化。",
+  "homepage": "https://superai.fan/plugins/wsl-path-normalize",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-normalize",
+  "zero_trust_verified": true
+}

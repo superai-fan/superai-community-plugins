@@ -1,0 +1,30 @@
+{
+  "id": "superai-precommit-gatekeeper",
+  "slug": "precommit-gatekeeper",
+  "name_en": "Pre-commit Gatekeeper",
+  "name_zh": "预提交门禁检查器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "precommit",
+    "git",
+    "gatekeeper",
+    "secrets",
+    "conflict-markers",
+    "预提交",
+    "安全门禁",
+    "代码检查"
+  ],
+  "summary_en": "Offline staged-diff and file gatekeeper that blocks oversized files, synthetic secret patterns, merge conflict markers, trailing whitespace, and binary extensions with a JSON pass/block verdict.",
+  "summary_zh": "离线暂存区 Diff 与文件预提交门禁工具，拦截超大文件、模拟密钥模式、合并冲突标记、行尾空白与二进制扩展名，并输出 pass/block JSON 裁决。",
+  "homepage": "https://superai.fan/plugins/precommit-gatekeeper",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/precommit-gatekeeper",
+  "zero_trust_verified": true
+}

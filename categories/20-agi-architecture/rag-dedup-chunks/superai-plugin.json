@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-dedup-chunks",
+  "slug": "rag-dedup-chunks",
+  "name_en": "Near-Duplicate Corpus Chunk Deduplicator",
+  "name_zh": "检索语料近似重复片段去重清洗器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag-dedup",
+    "minhash",
+    "shingling",
+    "jaccard-similarity",
+    "corpus-cleaning",
+    "语料去重",
+    "近似重复",
+    "签名去重",
+    "溯源合并",
+    "检索清洗"
+  ],
+  "summary_en": "Detect and collapse near-duplicate RAG corpus chunks using word/CJK shingling, deterministic MinHash signatures, and Jaccard similarity while preserving provenance.",
+  "summary_zh": "利用词/中文 Shingle 与确定性 MinHash + Jaccard 相似度检测并合并 RAG 语料中的近似重复切片，同时完整保留来源溯源。",
+  "homepage": "https://superai.fan/plugins/rag-dedup-chunks",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-dedup-chunks",
+  "zero_trust_verified": true
+}

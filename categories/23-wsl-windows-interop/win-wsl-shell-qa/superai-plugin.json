@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-shell-qa",
+  "slug": "win-wsl-shell-qa",
+  "name_en": "Cross-OS Env Export & Shell Quote Linter",
+  "name_zh": "跨系统环境变量导出与引号安全审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "env-exports",
+    "shell-quoting",
+    "key-collision",
+    "wsl-interop",
+    "identifier-lint",
+    "环境变量导出",
+    "引号安全审计",
+    "键名冲突检测",
+    "跨系统配置",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits declarative environment export specifications for invalid identifiers, unquoted spaces or shell metacharacters, case-insensitive Windows key collisions, and newline injection risks.",
+  "summary_zh": "审计声明式环境变量导出清单中的非法键名、未加引号的空格或元字符、Windows 大小写键名冲突及换行注入风险，并生成安全 POSIX 导出片段。",
+  "homepage": "https://superai.fan/plugins/win-wsl-shell-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-shell-qa",
+  "zero_trust_verified": true
+}

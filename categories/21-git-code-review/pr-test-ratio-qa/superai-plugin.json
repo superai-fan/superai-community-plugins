@@ -1,0 +1,30 @@
+{
+  "id": "superai-pr-test-ratio-qa",
+  "slug": "pr-test-ratio-qa",
+  "name_en": "Diff Src-vs-Test Ratio & Gate Evaluator",
+  "name_zh": "代码改动与测试改动配比门禁评估器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "test-ratio",
+    "diff-gate",
+    "pr-quality",
+    "coverage-guard",
+    "测代配比",
+    "测试门禁",
+    "PR评审",
+    "模块检查"
+  ],
+  "summary_en": "Inspects unified diffs or changed-file stats to compute source-vs-test line ratios per module, exempt config/doc files, and enforce PR test-accompaniment gates.",
+  "summary_zh": "分析 PR Diff 或文件变更统计，按模块计算业务代码与测试代码改动配比，自动豁免配置文档文件并执行测试伴随门禁校验。",
+  "homepage": "https://superai.fan/plugins/pr-test-ratio-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/pr-test-ratio-qa",
+  "zero_trust_verified": true
+}

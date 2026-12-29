@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-context-order",
+  "slug": "rag-context-order",
+  "name_en": "Lost-in-the-Middle Context Reorderer",
+  "name_zh": "防中间遗忘检索上下文重排优化器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "context-reorder",
+    "lost-in-middle",
+    "u-shaped-layout",
+    "rag-packing",
+    "attention-bias",
+    "上下文重排",
+    "中间遗忘",
+    "U型排布",
+    "位置偏置",
+    "检索增强"
+  ],
+  "summary_en": "Reorder ranked RAG chunks into U-shaped edge-heavy layouts to counter lost-in-the-middle attention decay while preserving rank provenance and scoring exposure.",
+  "summary_zh": "将已排序的 RAG 切片重排为两端高相关、中间低相关的 U 型布局以缓解中间遗忘，并保留原始排名溯源与注意力暴露度评分。",
+  "homepage": "https://superai.fan/plugins/rag-context-order",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-context-order",
+  "zero_trust_verified": true
+}

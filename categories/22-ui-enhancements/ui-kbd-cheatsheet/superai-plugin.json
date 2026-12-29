@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-kbd-cheatsheet",
+  "slug": "ui-kbd-cheatsheet",
+  "name_en": "Interactive Shortcut Cheat-Sheet HTML Gen",
+  "name_zh": "零脚本键盘快捷键速查表 HTML 生成器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "keyboard-shortcuts",
+    "cheat-sheet",
+    "keycap-html",
+    "zero-cdn",
+    "printable-ui",
+    "cross-os-keys",
+    "快捷键速查表",
+    "键盘按键徽章",
+    "跨平台键位",
+    "可打印HTML"
+  ],
+  "summary_en": "Compiles categorized keyboard shortcut JSON specs into crisp, zero-CDN printable and screen-ready HTML cheat sheets with macOS/Windows/Linux keycap glyphs and Markdown export.",
+  "summary_zh": "将分组键盘快捷键 JSON 编译为零外部 CDN、可打印且适配明暗主题的 HTML 速查表，自动转换 macOS/Windows/Linux 按键符号并支持 Markdown 导出。",
+  "homepage": "https://superai.fan/plugins/ui-kbd-cheatsheet",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-kbd-cheatsheet",
+  "zero_trust_verified": true
+}

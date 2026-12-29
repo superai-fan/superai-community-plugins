@@ -1,0 +1,32 @@
+{
+  "id": "superai-wizard-flow-lint",
+  "slug": "wizard-flow-lint",
+  "name_en": "Multi-Step Form & Onboarding Flow Linter",
+  "name_zh": "多步向导与引导流程审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wizard-flow",
+    "onboarding",
+    "multi-step-form",
+    "state-graph",
+    "mermaid",
+    "ux-audit",
+    "多步向导",
+    "引导流程",
+    "表单分支校验",
+    "流程图导出"
+  ],
+  "summary_en": "Audit multi-step form and onboarding wizard state graphs for unreachable steps, dead ends, loops, back-navigation traps, and field-load imbalance, with Mermaid flowchart export.",
+  "summary_zh": "校验多步表单与引导向导状态图中的不可达步骤、死胡同、循环、回退陷阱与字段负载失衡，枚举完整路径并导出 Mermaid 流程图。",
+  "homepage": "https://superai.fan/plugins/wizard-flow-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/wizard-flow-lint",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-async-antipat",
+  "slug": "py-async-antipat",
+  "name_en": "Python Asyncio Blocking & Anti-Pattern Lens",
+  "name_zh": "Python 异步阻塞与反模式静态审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "asyncio",
+    "async-audit",
+    "blocking-calls",
+    "python-ast",
+    "concurrency",
+    "异步审计",
+    "阻塞调用",
+    "协程反模式",
+    "事件循环",
+    "静态分析"
+  ],
+  "summary_en": "Pure-AST Python asyncio auditor detecting blocking sleep or I/O calls inside async def, unawaited sibling coroutines, bare create_task calls without stored refs, and async-for pitfalls.",
+  "summary_zh": "基于 AST 审计 Python 异步代码，检测 async def 内阻塞睡眠与同步 I/O、遗漏 await 的协程调用、未保存引用的 create_task 及反模式。",
+  "homepage": "https://superai.fan/plugins/py-async-antipat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-async-antipat",
+  "zero_trust_verified": true
+}

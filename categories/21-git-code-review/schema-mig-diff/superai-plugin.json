@@ -1,0 +1,32 @@
+{
+  "id": "superai-schema-mig-diff",
+  "slug": "schema-mig-diff",
+  "name_en": "JSON-Schema & OpenAPI Breaking-Change Gate",
+  "name_zh": "JSON Schema 与接口契约破坏性变更门禁",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "json-schema",
+    "schema-diff",
+    "breaking-changes",
+    "contract-gate",
+    "openapi",
+    "契约门禁",
+    "破坏性变更",
+    "结构对比",
+    "接口兼容",
+    "枚举变更"
+  ],
+  "summary_en": "Deep-diff two JSON Schema specifications to detect removed properties, narrowed types, added required fields, removed enum values, tightened bounds, and gate breaking changes.",
+  "summary_zh": "深度对比前后两版 JSON Schema 契约，检测删除字段、类型收紧、新增必填项、移除枚举值与边界收缩，并给出兼容性门禁结论。",
+  "homepage": "https://superai.fan/plugins/schema-mig-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/schema-mig-diff",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-env-lint",
+  "slug": "wsl-path-env-lint",
+  "name_en": "Cross-OS Script Shebang & Entrypoint Linter",
+  "name_zh": "跨系统脚本 Shebang 与入口点体检器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "shebang",
+    "entrypoint",
+    "crlf",
+    "chmod",
+    "env-portability",
+    "入口点体检",
+    "Shebang校验",
+    "换行符检查",
+    "脚本可移植"
+  ],
+  "summary_en": "Audits script entrypoints offline for CRLF shebang breakage, UTF-8 BOM headers, non-portable interpreter paths, missing execute-mode bits, and unquoted wrapper forwarding.",
+  "summary_zh": "离线审计脚本入口点的 CRLF Shebang 损坏、UTF-8 BOM 头、不可移植解释器路径、缺失可执行权限与未加引号参数透传问题。",
+  "homepage": "https://superai.fan/plugins/wsl-path-env-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-env-lint",
+  "zero_trust_verified": true
+}

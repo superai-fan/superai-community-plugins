@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-loading-budget",
+  "slug": "ui-loading-budget",
+  "name_en": "Skeleton, Spinner & Latency Threshold QA",
+  "name_zh": "加载态骨架屏与耗时阈值策略审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "loading-ux",
+    "skeleton-screen",
+    "spinner-policy",
+    "latency-budget",
+    "reduced-motion",
+    "perceived-perf",
+    "加载态策略",
+    "骨架屏审计",
+    "耗时阈值",
+    "感知性能"
+  ],
+  "summary_en": "Evaluates async UI loading specs against perceived-performance latency tiers (instant, spinner, skeleton, progress with cancel) and audits aria-busy, reduced-motion, and timeout fallbacks.",
+  "summary_zh": "按感知性能耗时分层（瞬时无感、转圈、骨架屏、可取消进度条）评估异步界面加载态规格，审计 aria-busy、减动效及超时兜底配置。",
+  "homepage": "https://superai.fan/plugins/ui-loading-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-loading-budget",
+  "zero_trust_verified": true
+}

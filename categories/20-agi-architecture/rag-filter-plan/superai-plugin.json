@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-filter-plan",
+  "slug": "rag-filter-plan",
+  "name_en": "RAG Metadata Filter & Pushdown Planner",
+  "name_zh": "RAG 元数据过滤条件与混合检索下推规划器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag-filtering",
+    "metadata-filter",
+    "query-pushdown",
+    "selectivity-est",
+    "hybrid-search",
+    "元数据过滤",
+    "检索下推",
+    "选择率估算",
+    "预过滤策略",
+    "混合检索"
+  ],
+  "summary_en": "Validate structured RAG metadata filter ASTs, estimate filter selectivity against corpus stats, and choose pre-filter, post-filter, or hybrid pushdown execution.",
+  "summary_zh": "校验结构化 RAG 元数据过滤条件 AST，基于语料统计估算选择率并规划预过滤、后过滤或混合下推执行策略。",
+  "homepage": "https://superai.fan/plugins/rag-filter-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-filter-plan",
+  "zero_trust_verified": true
+}

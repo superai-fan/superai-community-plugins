@@ -1,0 +1,32 @@
+{
+  "id": "superai-tooltip-pos-solver",
+  "slug": "tooltip-pos-solver",
+  "name_en": "Viewport-Aware Popover & Tooltip Placement",
+  "name_zh": "视口感知悬浮窗与提示框定位求解器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tooltip",
+    "popover",
+    "positioning",
+    "collision-avoidance",
+    "viewport-math",
+    "svg-diagram",
+    "悬浮窗定位",
+    "提示框避障",
+    "视口翻转",
+    "箭头偏移"
+  ],
+  "summary_en": "Compute viewport-aware top/bottom/left/right popover and tooltip coordinates with flip/shift collision avoidance, exact arrow offsets, multi-placement scoring, and SVG previews.",
+  "summary_zh": "计算视口感知的悬浮窗与提示框精确坐标，支持翻转（flip）与平移（shift）碰撞避障、箭头偏移计算、12 方位评分以及零 CDN SVG 示意预览。",
+  "homepage": "https://superai.fan/plugins/tooltip-pos-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/tooltip-pos-solver",
+  "zero_trust_verified": true
+}

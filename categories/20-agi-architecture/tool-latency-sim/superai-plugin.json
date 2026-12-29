@@ -1,0 +1,32 @@
+{
+  "id": "superai-tool-latency-sim",
+  "slug": "tool-latency-sim",
+  "name_en": "Sequential vs Parallel Agent Latency Model",
+  "name_zh": "串行与并行智能体工具链延迟模拟器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "latency-simulation",
+    "critical-path",
+    "dag-parallelism",
+    "retry-tail",
+    "agent-performance",
+    "延迟模拟",
+    "关键路径",
+    "并行加速",
+    "重试长尾",
+    "工具编排"
+  ],
+  "summary_en": "Compare serial vs DAG-parallel agent tool execution traces with deterministic retry-tail p50/p95 estimates, critical paths, and speedup ratios.",
+  "summary_zh": "对比串行与 DAG 并行智能体工具链执行耗时，计算重试长尾 p50/p95 估计、关键路径与理论加速比。",
+  "homepage": "https://superai.fan/plugins/tool-latency-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/tool-latency-sim",
+  "zero_trust_verified": true
+}

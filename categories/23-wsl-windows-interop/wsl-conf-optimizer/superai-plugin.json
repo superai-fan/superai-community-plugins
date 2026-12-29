@@ -1,0 +1,30 @@
+{
+  "id": "superai-wsl-conf-optimizer",
+  "slug": "wsl-conf-optimizer",
+  "name_en": "WSL Conf Optimizer",
+  "name_zh": "WSL 配置优化分析器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "wslconfig",
+    "wsl.conf",
+    "memory",
+    "optimizer",
+    "ini",
+    "配置优化",
+    "内存分配"
+  ],
+  "summary_en": "INI analyzer and optimizer for wsl.conf and .wslconfig that validates keys, computes host-vs-VM RAM splits, and outputs annotated configs with unified diffs.",
+  "summary_zh": "基于 INI 的 wsl.conf 与 .wslconfig 分析与优化器，校验内存/CPU/交换分区/互操作/网络等键，计算宿主机与虚拟机内存分配并输出带注释配置与 Diff。",
+  "homepage": "https://superai.fan/plugins/wsl-conf-optimizer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-conf-optimizer",
+  "zero_trust_verified": true
+}

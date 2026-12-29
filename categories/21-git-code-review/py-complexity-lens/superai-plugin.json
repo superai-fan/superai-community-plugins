@@ -1,0 +1,33 @@
+{
+  "id": "superai-py-complexity-lens",
+  "slug": "py-complexity-lens",
+  "name_en": "Python AST Complexity & Smell Reviewer",
+  "name_zh": "Python 复杂度与坏味道静态评审器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "python",
+    "ast-analysis",
+    "cyclomatic-complexity",
+    "cognitive-complexity",
+    "maintainability-index",
+    "code-smells",
+    "静态分析",
+    "圈复杂度",
+    "认知复杂度",
+    "代码坏味道",
+    "代码评审"
+  ],
+  "summary_en": "Analyze Python source via AST for McCabe cyclomatic and cognitive complexity, Halstead maintainability index, and nesting, parameter, or duplicate-branch code smells.",
+  "summary_zh": "基于 Python AST 静态分析圈复杂度、认知复杂度、Halstead 可维护性指数，并检测深层嵌套、过多参数、重复分支等代码坏味道。",
+  "homepage": "https://superai.fan/plugins/py-complexity-lens",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-complexity-lens",
+  "zero_trust_verified": true
+}

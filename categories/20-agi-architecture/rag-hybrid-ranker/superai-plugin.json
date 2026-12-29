@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-hybrid-ranker",
+  "slug": "rag-hybrid-ranker",
+  "name_en": "BM25 + Dense Score RRF Hybrid Fusion Lab",
+  "name_zh": "BM25 与向量检索 RRF 混合重排实验室",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hybrid-search",
+    "rrf-fusion",
+    "bm25-rerank",
+    "mmr-diversity",
+    "ndcg-metric",
+    "混合检索",
+    "RRF融合",
+    "重排实验",
+    "多样性重排",
+    "NDCG评测"
+  ],
+  "summary_en": "Implements Reciprocal Rank Fusion (RRF), weighted min-max and z-score fusion of BM25 and dense scores, MMR diversity reranking, and NDCG@k/MRR comparison metrics.",
+  "summary_zh": "实现 BM25 与向量得分的倒数排名融合（RRF）、加权 Min-Max / Z-Score 融合、MMR 多样性重排以及 NDCG@k 与 MRR 指标对比。",
+  "homepage": "https://superai.fan/plugins/rag-hybrid-ranker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-hybrid-ranker",
+  "zero_trust_verified": true
+}

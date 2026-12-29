@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-eval-triad",
+  "slug": "rag-eval-triad",
+  "name_en": "RAG Faithfulness, Relevance & Context QA",
+  "name_zh": "RAG 忠实度相关性与上下文覆盖评测器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag-triad",
+    "faithfulness",
+    "answer-relevance",
+    "context-precision",
+    "context-recall",
+    "RAG评测",
+    "忠实度",
+    "相关性",
+    "上下文召回",
+    "证据片段"
+  ],
+  "summary_en": "Offline RAG triad scorer measuring faithfulness, answer relevance, and context precision and recall via lexical, n-gram, and numeric overlap with supporting evidence spans.",
+  "summary_zh": "离线 RAG 三元组评测器，基于词法、n-gram 与数值重叠量化忠实度、回答相关性及上下文精确率/召回率，并标注支撑证据片段。",
+  "homepage": "https://superai.fan/plugins/rag-eval-triad",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-eval-triad",
+  "zero_trust_verified": true
+}

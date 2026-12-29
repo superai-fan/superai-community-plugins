@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-unused-deps",
+  "slug": "py-unused-deps",
+  "name_en": "Python Imports vs Requirements Drift QA",
+  "name_zh": "Python 源码导入与依赖清单对齐审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "unused-deps",
+    "missing-deps",
+    "requirements",
+    "pyproject",
+    "python-ast",
+    "依赖审计",
+    "冗余依赖",
+    "缺失依赖",
+    "导入分析",
+    "清单对齐"
+  ],
+  "summary_en": "AST-extract third-party imports across Python modules and diff them against requirements.txt or pyproject.toml to catch missing, unused, and aliased packages.",
+  "summary_zh": "通过 AST 提取 Python 模块的第三方导入，与 requirements.txt 或 pyproject.toml 比对，识别缺失、冗余及导入名映射差异依赖。",
+  "homepage": "https://superai.fan/plugins/py-unused-deps",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-unused-deps",
+  "zero_trust_verified": true
+}

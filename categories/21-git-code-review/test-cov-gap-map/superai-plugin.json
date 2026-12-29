@@ -1,0 +1,32 @@
+{
+  "id": "superai-test-cov-gap-map",
+  "slug": "test-cov-gap-map",
+  "name_en": "Changed-Function to Unit-Test Gap Mapper",
+  "name_zh": "变更函数与单测覆盖缺口映射器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "test-coverage",
+    "gap-analysis",
+    "unit-tests",
+    "python-ast",
+    "risk-ranking",
+    "覆盖缺口",
+    "测试映射",
+    "变更函数",
+    "风险优先级",
+    "AST分析"
+  ],
+  "summary_en": "AST-map Python source functions and classes to matching unit-test references, flag untested changed symbols, and rank risk-weighted test writing priorities.",
+  "summary_zh": "基于 AST 将 Python 源码函数与类映射到单元测试引用，标记未覆盖的变更符号，并输出按风险加权的补测优先级清单。",
+  "homepage": "https://superai.fan/plugins/test-cov-gap-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/test-cov-gap-map",
+  "zero_trust_verified": true
+}

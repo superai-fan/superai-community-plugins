@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-lint-rules",
+  "slug": "prompt-lint-rules",
+  "name_en": "Prompt Clarity, Contradiction & Bloat QA",
+  "name_zh": "提示词矛盾指令与冗余膨胀静态审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-lint",
+    "contradiction-qa",
+    "redundancy-check",
+    "clarity-score",
+    "prompt-bloat",
+    "矛盾指令",
+    "冗余检测",
+    "清晰度评分",
+    "提示词审计",
+    "提示工程"
+  ],
+  "summary_en": "Lint system and task prompts for contradictory directives, duplicate sentences, vague adjectives, missing output-format specs, and excessive token bloat.",
+  "summary_zh": "静态审计系统与任务提示词中的相互矛盾指令、重复句子、模糊形容词、缺失输出格式说明与 Token 冗余膨胀。",
+  "homepage": "https://superai.fan/plugins/prompt-lint-rules",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-lint-rules",
+  "zero_trust_verified": true
+}

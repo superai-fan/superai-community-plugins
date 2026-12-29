@@ -1,0 +1,32 @@
+{
+  "id": "superai-stepper-state-qa",
+  "slug": "stepper-state-qa",
+  "name_en": "Checkout & Multi-Step Progress State QA",
+  "name_zh": "分步流程状态机与校验回退审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "stepper",
+    "checkout-flow",
+    "state-machine",
+    "multi-step-ui",
+    "aria-current",
+    "accessibility",
+    "分步流程",
+    "步骤条审计",
+    "回退校验",
+    "状态机"
+  ],
+  "summary_en": "Validate linear and non-linear UI steppers for valid state transitions, editable past steps, skip rules, and ARIA current-step wiring, plus render zero-CDN HTML steppers.",
+  "summary_zh": "校验线性与非线性 UI 步骤条状态机、可编辑回退、跳过规则与 aria-current=\"step\" 标注，并生成零 CDN 的无障碍 HTML 步骤条组件。",
+  "homepage": "https://superai.fan/plugins/stepper-state-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/stepper-state-qa",
+  "zero_trust_verified": true
+}

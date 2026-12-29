@@ -1,0 +1,32 @@
+{
+  "id": "superai-ux-error-catalog",
+  "slug": "ux-error-catalog",
+  "name_en": "Actionable UI Error-State & Recovery Matrix",
+  "name_zh": "界面错误态与恢复引导文案矩阵器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "error-states",
+    "ux-writing",
+    "recovery-ux",
+    "bilingual-copy",
+    "error-matrix",
+    "accessibility",
+    "错误态文案",
+    "恢复引导",
+    "双语矩阵",
+    "非指责语气"
+  ],
+  "summary_en": "Manage and audit bilingual EN/ZH UI error-state catalogs verifying clear cause, actionable recovery step, support reference, and non-blaming tone, with MD and zero-CDN HTML exports.",
+  "summary_zh": "管理与审计中英双语界面错误态文案矩阵，核验故障原因、可执行恢复步骤、支持编号与非指责语气，并导出 Markdown 与零 CDN HTML 手册。",
+  "homepage": "https://superai.fan/plugins/ux-error-catalog",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ux-error-catalog",
+  "zero_trust_verified": true
+}

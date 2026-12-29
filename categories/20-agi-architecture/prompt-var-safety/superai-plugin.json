@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-var-safety",
+  "slug": "prompt-var-safety",
+  "name_en": "Template Slot Typing & Boundary Sanitizer",
+  "name_zh": "提示词模板插槽类型校验与边界清洗器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-template",
+    "slot-typing",
+    "boundary-escape",
+    "delimiter-safety",
+    "input-sanitizer",
+    "模板插槽",
+    "类型校验",
+    "边界清洗",
+    "定界符逃逸",
+    "提示词安全"
+  ],
+  "summary_en": "Validate runtime prompt template bindings against typed slot schemas, max-length caps, enum rules, and delimiter-escaping checks to prevent boundary breakouts.",
+  "summary_zh": "对照类型化插槽模式校验提示词模板运行时变量，执行长度上限、枚举检查与定界符逃逸清洗，防止结构越界。",
+  "homepage": "https://superai.fan/plugins/prompt-var-safety",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-var-safety",
+  "zero_trust_verified": true
+}

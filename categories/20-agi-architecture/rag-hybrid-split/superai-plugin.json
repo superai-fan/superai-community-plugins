@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-hybrid-split",
+  "slug": "rag-hybrid-split",
+  "name_en": "Parent-Child Hierarchical Document Chunker",
+  "name_zh": "父子层级文档切片与索引映射器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "parent-child-rag",
+    "hierarchical-chunk",
+    "offset-mapping",
+    "heading-paths",
+    "context-expand",
+    "父子切片",
+    "层级分块",
+    "偏移映射",
+    "标题路径",
+    "上下文扩展"
+  ],
+  "summary_en": "Produces linked parent-context and small child-retrieval chunks preserving heading paths, character offsets, and token budgets, with parent-expansion lookup for RAG hits.",
+  "summary_zh": "生成关联的父级上下文块与子级检索小块，保留完整标题路径、字符偏移量与 Token 预算，支持命中子块后按需回溯扩展父块。",
+  "homepage": "https://superai.fan/plugins/rag-hybrid-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-hybrid-split",
+  "zero_trust_verified": true
+}

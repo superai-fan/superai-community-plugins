@@ -1,0 +1,32 @@
+{
+  "id": "superai-semver-release-mgr",
+  "slug": "semver-release-mgr",
+  "name_en": "Conventional Commit & Release Planner",
+  "name_zh": "语义化发版与里程碑规划器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "semver",
+    "conventional-commits",
+    "release-planning",
+    "changelog",
+    "breaking-changes",
+    "语义化版本",
+    "规范提交",
+    "发版规划",
+    "变更日志",
+    "里程碑"
+  ],
+  "summary_en": "Parse Conventional Commits, compute SemVer bumps with prerelease support, extract breaking changes, and build release notes with readiness gate checklists.",
+  "summary_zh": "解析 Conventional Commits 提交规范，计算含预发布的语义化版本号升级，提取破坏性变更并生成发版说明与准入检查清单。",
+  "homepage": "https://superai.fan/plugins/semver-release-mgr",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/semver-release-mgr",
+  "zero_trust_verified": true
+}

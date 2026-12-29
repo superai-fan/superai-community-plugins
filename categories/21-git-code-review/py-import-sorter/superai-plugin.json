@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-import-sorter",
+  "slug": "py-import-sorter",
+  "name_en": "PEP 8 & isort Import Grouping Validator",
+  "name_zh": "Python 导入分组排序与规范静态校验器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pep8",
+    "isort",
+    "import-order",
+    "python-ast",
+    "code-style",
+    "导入排序",
+    "分组校验",
+    "重复导入",
+    "代码规范",
+    "AST分析"
+  ],
+  "summary_en": "AST-inspect Python files to verify future, stdlib, third-party, and local import block ordering, alphabetical sorting, duplicate imports, and suggest canonical import headers.",
+  "summary_zh": "通过 AST 检查 Python 导入语句是否符合 future、标准库、第三方与本地分组顺序及字母排序，识别重复导入并生成规范导入块。",
+  "homepage": "https://superai.fan/plugins/py-import-sorter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-import-sorter",
+  "zero_trust_verified": true
+}

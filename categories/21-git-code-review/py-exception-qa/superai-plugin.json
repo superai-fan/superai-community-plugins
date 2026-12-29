@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-exception-qa",
+  "slug": "py-exception-qa",
+  "name_en": "Python Exception Hierarchy & Catch AST QA",
+  "name_zh": "Python 异常处理层级与吞异常 AST 审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "exception-qa",
+    "python-ast",
+    "error-handling",
+    "code-review",
+    "异常审计",
+    "吞异常检测",
+    "异常层级",
+    "静态分析"
+  ],
+  "summary_en": "AST-audits Python exception classes and try/except handlers for naming conventions, bare or broad catches, swallowed errors, missing raise-from chaining, and unused handler variables.",
+  "summary_zh": "基于纯 AST 审计 Python 自定义异常命名规范、裸 except/宽泛捕获、静默吞异常、缺失 raise from 上下文链与未使用的异常变量。",
+  "homepage": "https://superai.fan/plugins/py-exception-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-exception-qa",
+  "zero_trust_verified": true
+}

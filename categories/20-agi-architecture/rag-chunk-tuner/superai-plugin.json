@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-chunk-tuner",
+  "slug": "rag-chunk-tuner",
+  "name_en": "RAG Chunking & Retrieval Quality Tuner",
+  "name_zh": "RAG 切片策略与检索调优器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag-chunking",
+    "retrieval-tuning",
+    "tfidf-recall",
+    "overlap-ratio",
+    "document-splitting",
+    "RAG切片",
+    "检索调优",
+    "召回评测",
+    "分块策略",
+    "文本分割"
+  ],
+  "summary_en": "Compares fixed-window, sentence, heading, and sliding-window RAG chunkers, measures token variance, boundary integrity, and overlap ratio, and benchmarks TF-IDF recall@k on sample queries.",
+  "summary_zh": "对比定长、按句、按标题与滑动窗口 RAG 切片策略，量化 Token 方差、边界完整性与重叠率，并在样本查询上评测 TF-IDF recall@k 与 MRR。",
+  "homepage": "https://superai.fan/plugins/rag-chunk-tuner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-chunk-tuner",
+  "zero_trust_verified": true
+}

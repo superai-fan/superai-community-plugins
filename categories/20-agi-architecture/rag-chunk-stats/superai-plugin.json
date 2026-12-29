@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-chunk-stats",
+  "slug": "rag-chunk-stats",
+  "name_en": "Corpus Chunk Length & Vocabulary Profiler",
+  "name_zh": "语料切片长度分布与词汇覆盖剖析器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag-profiling",
+    "chunk-stats",
+    "vocabulary-ttr",
+    "language-mix",
+    "corpus-qa",
+    "切片统计",
+    "长度分布",
+    "词汇覆盖",
+    "语种占比",
+    "语料质检"
+  ],
+  "summary_en": "Profile RAG chunk corpora with token/char percentiles, histograms, outlier slices, type-token vocabulary richness, CJK/Latin language mix, and noise detection.",
+  "summary_zh": "剖析 RAG 语料切片的 Token/字符分位分布、直方图、异常过长或过短块、词型丰富度（TTR）、中英占比及空白噪声切片。",
+  "homepage": "https://superai.fan/plugins/rag-chunk-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-chunk-stats",
+  "zero_trust_verified": true
+}

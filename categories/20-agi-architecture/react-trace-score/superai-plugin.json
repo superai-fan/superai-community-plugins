@@ -1,0 +1,32 @@
+{
+  "id": "superai-react-trace-score",
+  "slug": "react-trace-score",
+  "name_en": "ReAct Thought-Action-Observation Grader",
+  "name_zh": "ReAct 推理行动轨迹质量评分器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "react-trace",
+    "grounding-check",
+    "agent-grader",
+    "hallucinated-tool",
+    "step-efficiency",
+    "轨迹评分",
+    "证据对齐",
+    "幻觉检测",
+    "步效分析",
+    "推理质检"
+  ],
+  "summary_en": "Grades ReAct Thought-Action-Observation traces for observation grounding, duplicate tool calls, hallucinated tool names, unverified final claims, and step efficiency.",
+  "summary_zh": "对 ReAct 思考-行动-观察轨迹进行多维评分，检测观察证据支撑度、重复工具调用、幻觉工具名、未验证结论与步数效率并输出体检报告。",
+  "homepage": "https://superai.fan/plugins/react-trace-score",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/react-trace-score",
+  "zero_trust_verified": true
+}

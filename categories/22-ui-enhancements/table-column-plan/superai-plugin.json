@@ -1,0 +1,32 @@
+{
+  "id": "superai-table-column-plan",
+  "slug": "table-column-plan",
+  "name_en": "Responsive Data Table Column Planner",
+  "name_zh": "响应式数据表列宽与折叠规划器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-table",
+    "responsive-table",
+    "column-width",
+    "sticky-columns",
+    "accessibility",
+    "html-scaffold",
+    "响应式表格",
+    "列宽规划",
+    "列折叠",
+    "固定列偏移"
+  ],
+  "summary_en": "Plan optimal data table column widths, priority-based breakpoint hiding, sticky column CSS offsets, truncation hints, and accessible zero-CDN HTML5 table scaffolds.",
+  "summary_zh": "基于表头与采样数据规划响应式表格列宽、按优先级分配断点折叠策略、计算固定列 sticky 偏移，并生成零 CDN 的无障碍 HTML5 表格骨架。",
+  "homepage": "https://superai.fan/plugins/table-column-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/table-column-plan",
+  "zero_trust_verified": true
+}

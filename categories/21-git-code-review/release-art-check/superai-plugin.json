@@ -1,0 +1,30 @@
+{
+  "id": "superai-release-art-check",
+  "slug": "release-art-check",
+  "name_en": "Release Checksum, Manifest & SBOM Gate",
+  "name_zh": "发版产物校验和清单与元数据完整性门禁",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-artifacts",
+    "sha256",
+    "sbom",
+    "checksum-gate",
+    "发版产物",
+    "校验和门禁",
+    "清单审计",
+    "平台完整性"
+  ],
+  "summary_en": "Validates release artifact manifests for SHA-256 checksum syntax, version parity, SPDX license identifiers, duplicate filenames, and required platform coverage.",
+  "summary_zh": "校验发版产物清单中的 SHA-256 格式、版本一致性、SPDX 许可证标识、重名文件与目标平台覆盖完整性，并输出 Markdown 放行报告。",
+  "homepage": "https://superai.fan/plugins/release-art-check",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/release-art-check",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-test-flaky-triage",
+  "slug": "test-flaky-triage",
+  "name_en": "CI JUnit XML Flaky-Test Pattern Triager",
+  "name_zh": "CI JUnit 脆弱测试波动归因分析器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "flaky-tests",
+    "junit-xml",
+    "ci-triage",
+    "quarantine",
+    "test-stability",
+    "脆弱测试",
+    "CI波动",
+    "隔离建议",
+    "稳定性趋势",
+    "测试归因"
+  ],
+  "summary_en": "Parse multi-run JUnit XML or JSON test reports to compute flakiness flip rates, failure clusters, quarantine candidates, and CI suite stability trends.",
+  "summary_zh": "解析多轮 CI JUnit XML 或 JSON 测试报告，计算测试波动翻转率、失败聚类、隔离候选名单与整体稳定性趋势。",
+  "homepage": "https://superai.fan/plugins/test-flaky-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/test-flaky-triage",
+  "zero_trust_verified": true
+}

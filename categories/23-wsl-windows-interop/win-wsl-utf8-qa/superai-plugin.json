@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-utf8-qa",
+  "slug": "win-wsl-utf8-qa",
+  "name_en": "Cross-OS Encoding, UTF-8 & Locale Auditor",
+  "name_zh": "跨系统文件编码 UTF-8 与区域设置审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "utf8-audit",
+    "locale-parity",
+    "encoding-check",
+    "wsl-interop",
+    "pythonutf8",
+    "UTF8编码审计",
+    "区域设置检查",
+    "BOM检测",
+    "跨系统编码",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits declarative locale and encoding manifests plus hex/base64 byte samples for invalid UTF-8 sequences, UTF-16/UTF-8 BOM hazards, and LANG/LC_ALL/PYTHONUTF8 parity across Windows and WSL.",
+  "summary_zh": "审计声明式区域设置与编码清单及字节样本中的非法 UTF-8 序列、UTF-16/UTF-8 BOM 隐患，并检查 Windows 与 WSL 的 LANG/LC_ALL/PYTHONUTF8 一致性。",
+  "homepage": "https://superai.fan/plugins/win-wsl-utf8-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-utf8-qa",
+  "zero_trust_verified": true
+}

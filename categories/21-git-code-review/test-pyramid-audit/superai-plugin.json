@@ -1,0 +1,32 @@
+{
+  "id": "superai-test-pyramid-audit",
+  "slug": "test-pyramid-audit",
+  "name_en": "Unit/Integration/E2E Test Pyramid Auditor",
+  "name_zh": "单元测试金字塔比例与耗时审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "test-pyramid",
+    "ci-sharding",
+    "test-duration",
+    "unit-tests",
+    "e2e-balance",
+    "测试金字塔",
+    "分片调度",
+    "慢测试检测",
+    "耗时均衡",
+    "CI优化"
+  ],
+  "summary_en": "Classify test suites into unit, integration, and E2E tiers, score test pyramid balance, flag slow unit tests, and compute balanced CI sharding splits.",
+  "summary_zh": "将测试套件自动划分为单元、集成与端到端层级，评估测试金字塔比例健康度，标记慢单元测试并规划均衡的 CI 分片方案。",
+  "homepage": "https://superai.fan/plugins/test-pyramid-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/test-pyramid-audit",
+  "zero_trust_verified": true
+}

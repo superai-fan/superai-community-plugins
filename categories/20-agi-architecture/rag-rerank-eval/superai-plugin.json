@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-rerank-eval",
+  "slug": "rag-rerank-eval",
+  "name_en": "Retrieval Top-K Cutoff & Threshold Tuner",
+  "name_zh": "检索 Top-K 截断与相关性阈值调优器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "topk-cutoff",
+    "threshold-tuner",
+    "rag-precision",
+    "f1-curve",
+    "token-efficiency",
+    "阈值调优",
+    "截断策略",
+    "精确召回",
+    "浪费Token",
+    "重排评测"
+  ],
+  "summary_en": "Sweeps similarity score cutoffs and top-K values over labeled retrieval logs, computing precision, recall, F1 curves, wasted context tokens, and optimal operating thresholds.",
+  "summary_zh": "在标注检索日志上扫描相似度阈值与 Top-K 截断组合，计算精确率/召回率/F1 曲线、冗余上下文 Token 开销并推荐最优工作点。",
+  "homepage": "https://superai.fan/plugins/rag-rerank-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-rerank-eval",
+  "zero_trust_verified": true
+}

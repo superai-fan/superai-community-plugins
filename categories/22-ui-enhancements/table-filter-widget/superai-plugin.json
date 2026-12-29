@@ -1,0 +1,30 @@
+{
+  "id": "superai-table-filter-widget",
+  "slug": "table-filter-widget",
+  "name_en": "Interactive Table & Sparkline Widget",
+  "name_zh": "交互式表格筛选与迷你图组件",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "table",
+    "filter",
+    "sort",
+    "pagination",
+    "sparkline",
+    "表格组件",
+    "筛选排序",
+    "分页"
+  ],
+  "summary_en": "Structured dataset-to-HTML/Markdown table widget builder with column sort and filter metadata, inline SVG numeric bar sparklines, and pagination planning.",
+  "summary_zh": "结构化数据到 HTML/Markdown 表格组件构建器，支持列排序与筛选元数据、内联 SVG 数值条形迷你图与分页规划。",
+  "homepage": "https://superai.fan/plugins/table-filter-widget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/table-filter-widget",
+  "zero_trust_verified": true
+}

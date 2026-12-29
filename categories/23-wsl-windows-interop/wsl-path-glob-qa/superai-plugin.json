@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-glob-qa",
+  "slug": "wsl-path-glob-qa",
+  "name_en": "Cross-OS Build/Test Glob Pattern Tester",
+  "name_zh": "跨系统构建与测试文件 Glob 匹配验证器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "glob-patterns",
+    "case-sensitivity",
+    "wsl-interop",
+    "build-configs",
+    "file-matching",
+    "Glob匹配验证",
+    "大小写漂移",
+    "构建配置审计",
+    "跨系统路径",
+    "WSL互操作"
+  ],
+  "summary_en": "Tests declarative build and test glob patterns (**, *, ?, [abc]) against POSIX case-sensitive and Windows case-insensitive file lists to catch missed files, dead patterns, and OS-case drift.",
+  "summary_zh": "在 POSIX 区分大小写与 Windows 不区分大小写的文件清单上测试声明式构建/测试 Glob 模式（**、*、?、[abc]），检测漏匹配、失效规则与大小写漂移。",
+  "homepage": "https://superai.fan/plugins/wsl-path-glob-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-glob-qa",
+  "zero_trust_verified": true
+}

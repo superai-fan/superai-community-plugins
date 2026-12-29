@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-net-diag-plan",
+  "slug": "wsl-net-diag-plan",
+  "name_en": "WSL2 DNS, Proxy & MTU Config Diagnostics",
+  "name_zh": "WSL2 DNS 代理与 MTU 配置诊断规划器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "wsl2",
+    "dns",
+    "resolv-conf",
+    "mtu",
+    "proxy",
+    "网络诊断",
+    "DNS配置",
+    "MTU调优",
+    "代理排查"
+  ],
+  "summary_en": "Audits declarative WSL2 resolv.conf, proxy variables, and MTU settings offline, flags blackhole/fragmentation risks, and outputs clean DNS and wsl.conf network templates.",
+  "summary_zh": "离线审计 WSL2 的 resolv.conf、代理环境变量与 MTU 参数，识别解析失效与分片风险并输出规范化 DNS 与 wsl.conf 网络模板。",
+  "homepage": "https://superai.fan/plugins/wsl-net-diag-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-net-diag-plan",
+  "zero_trust_verified": true
+}

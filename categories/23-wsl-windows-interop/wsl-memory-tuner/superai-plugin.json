@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-memory-tuner",
+  "slug": "wsl-memory-tuner",
+  "name_en": "WSL2 Memory, Swap & CPU Resource Calculator",
+  "name_zh": "WSL2 内存交换区与核数配额计算器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "wsl2",
+    "wslconfig",
+    "memory",
+    "swap",
+    "cpu-quota",
+    "内存配额",
+    "交换区计算",
+    "核数分配",
+    "性能调优"
+  ],
+  "summary_en": "Calculates safe wslconfig memory, swap, and processor limits from host RAM and workload profiles, checks OOM headroom, and renders validated INI config templates.",
+  "summary_zh": "根据宿主机内存与工作负载画像计算安全的 wslconfig 内存、交换区与 CPU 核数配额，评估 OOM 余量并生成校验后的 INI 配置模板。",
+  "homepage": "https://superai.fan/plugins/wsl-memory-tuner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-memory-tuner",
+  "zero_trust_verified": true
+}

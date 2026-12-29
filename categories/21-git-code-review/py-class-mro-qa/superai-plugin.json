@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-class-mro-qa",
+  "slug": "py-class-mro-qa",
+  "name_en": "Python Class MRO & Override AST Auditor",
+  "name_zh": "Python 类继承 C3 MRO 与重写静态审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "c3-mro",
+    "inheritance",
+    "python-ast",
+    "method-override",
+    "继承层级",
+    "多重继承",
+    "重写审计",
+    "静态分析"
+  ],
+  "summary_en": "AST-analyzes Python class hierarchies, computes C3 linearization MROs, detects inconsistent base ordering, diamond inheritance, missing super() calls, and override signature drift.",
+  "summary_zh": "基于纯 AST 分析 Python 类继承图并计算 C3 线性化 MRO，检测基类顺序冲突、菱形继承、遗漏 super() 调用与重写签名漂移。",
+  "homepage": "https://superai.fan/plugins/py-class-mro-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-class-mro-qa",
+  "zero_trust_verified": true
+}

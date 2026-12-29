@@ -1,0 +1,32 @@
+{
+  "id": "superai-tool-route-bench",
+  "slug": "tool-route-bench",
+  "name_en": "Intent-to-Tool Router Accuracy Benchmarker",
+  "name_zh": "意图到工具路由准确率评测基准器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-routing",
+    "intent-matching",
+    "bm25-router",
+    "mrr-benchmark",
+    "confusion-matrix",
+    "工具路由",
+    "意图匹配",
+    "准确率评测",
+    "混淆矩阵",
+    "排序基准"
+  ],
+  "summary_en": "Benchmarks keyword, BM25, and TF-IDF intent-to-tool routers against labeled query sets, reporting top-1 and top-k accuracy, MRR, confusion matrices, and overlapping tool descriptions.",
+  "summary_zh": "在标注查询集上评测关键词、BM25 与 TF-IDF 意图到工具路由策略，输出 Top-1/Top-K 准确率、MRR、混淆矩阵与语义重叠工具提示。",
+  "homepage": "https://superai.fan/plugins/tool-route-bench",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/tool-route-bench",
+  "zero_trust_verified": true
+}

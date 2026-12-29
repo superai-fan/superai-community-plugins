@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-typing-auditor",
+  "slug": "py-typing-auditor",
+  "name_en": "Python Type-Annotation Coverage AST Auditor",
+  "name_zh": "Python 类型注解覆盖率与严格度审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "type-annotations",
+    "typing-coverage",
+    "python-ast",
+    "strict-typing",
+    "any-audit",
+    "类型注解",
+    "类型覆盖率",
+    "严格度审计",
+    "Any滥用",
+    "AST分析"
+  ],
+  "summary_en": "Audit Python source via AST for parameter and return type-annotation coverage, Any overuse, missing future annotations imports, and per-module strictness grades.",
+  "summary_zh": "通过 AST 审计 Python 源码的参数与返回值类型注解覆盖率、Any 过度使用、缺少 future annotations 导入与模块严格度等级。",
+  "homepage": "https://superai.fan/plugins/py-typing-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-typing-auditor",
+  "zero_trust_verified": true
+}

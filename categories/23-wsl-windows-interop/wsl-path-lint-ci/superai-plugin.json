@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-lint-ci",
+  "slug": "wsl-path-lint-ci",
+  "name_en": "Cross-OS CI Script Path & Quote Auditor",
+  "name_zh": "跨平台 CI 脚本路径与引号安全审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "ci-cd",
+    "path-lint",
+    "shell-quoting",
+    "portability",
+    "script-audit",
+    "CI脚本",
+    "路径审计",
+    "引号安全",
+    "跨平台检查"
+  ],
+  "summary_en": "Audits CI shell commands offline for unquoted variable paths, spaces in paths, hardcoded /mnt or drive prefixes, backslash joins, CRLF endings, and unsafe rm patterns.",
+  "summary_zh": "离线审计 CI Shell 命令中的未加引号路径变量、含空格路径、硬编码 /mnt 或盘符前缀、反斜杠拼接、CRLF 换行与危险删除模式。",
+  "homepage": "https://superai.fan/plugins/wsl-path-lint-ci",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-lint-ci",
+  "zero_trust_verified": true
+}

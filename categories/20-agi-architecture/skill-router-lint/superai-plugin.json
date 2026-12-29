@@ -1,0 +1,32 @@
+{
+  "id": "superai-skill-router-lint",
+  "slug": "skill-router-lint",
+  "name_en": "Multi-Skill Trigger & Collision Auditor",
+  "name_zh": "多技能触发词与路由冲突审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "skill-router",
+    "trigger-collision",
+    "intent-tags",
+    "synonym-overlap",
+    "coverage-audit",
+    "技能路由",
+    "触发词冲突",
+    "同义词重叠",
+    "意图覆盖",
+    "插件审计"
+  ],
+  "summary_en": "Audits skill and plugin intent_tags registries for exact trigger collisions, synonym overlap, uncovered user intents, and estimated routing precision.",
+  "summary_zh": "审计技能与插件的 intent_tags 触发词注册表，检测精确冲突、同义词重叠、未覆盖用户意图并估算路由精确率。",
+  "homepage": "https://superai.fan/plugins/skill-router-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/skill-router-lint",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-var-linter",
+  "slug": "prompt-var-linter",
+  "name_en": "Prompt Template Variable & Schema Linter",
+  "name_zh": "提示词模板变量与槽位契约质检器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-template",
+    "variable-linter",
+    "slot-schema",
+    "brace-check",
+    "safe-render",
+    "模板质检",
+    "变量校验",
+    "槽位契约",
+    "花括号检查",
+    "安全渲染"
+  ],
+  "summary_en": "Audits {{var}} and {var} prompt templates for undeclared or unused variables, unescaped braces, missing defaults, and generates required-input JSON schemas with safe rendering.",
+  "summary_zh": "审计 {{var}} 与 {var} 提示词模板中的未声明/未使用变量、未转义花括号与缺失默认值问题，自动生成输入 JSON Schema 并支持安全渲染。",
+  "homepage": "https://superai.fan/plugins/prompt-var-linter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-var-linter",
+  "zero_trust_verified": true
+}

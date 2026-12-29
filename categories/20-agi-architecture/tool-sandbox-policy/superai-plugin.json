@@ -1,0 +1,32 @@
+{
+  "id": "superai-tool-sandbox-policy",
+  "slug": "tool-sandbox-policy",
+  "name_en": "Agent Tool Capability & Sandbox Planner",
+  "name_zh": "智能体工具权限与沙箱策略引擎",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sandbox-policy",
+    "least-privilege",
+    "taint-analysis",
+    "hitl-approval",
+    "capability-scopes",
+    "工具权限",
+    "沙箱策略",
+    "最小权限",
+    "污点传播",
+    "人工审批"
+  ],
+  "summary_en": "Evaluates least-privilege tool capability scopes, detects multi-step tool-chain taint propagation and privilege escalation, generates HITL approval checklists, and diffs sandbox policies.",
+  "summary_zh": "评估智能体工具的最小权限能力范围，检测多步工具链的污点传播与提权风险，生成人机协同审批清单，并对比策略变更引起的权限膨胀。",
+  "homepage": "https://superai.fan/plugins/tool-sandbox-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/tool-sandbox-policy",
+  "zero_trust_verified": true
+}

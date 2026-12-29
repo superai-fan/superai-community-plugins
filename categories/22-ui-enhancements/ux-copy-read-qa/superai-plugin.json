@@ -1,0 +1,32 @@
+{
+  "id": "superai-ux-copy-read-qa",
+  "slug": "ux-copy-read-qa",
+  "name_en": "UI Microcopy Clarity, Jargon & Tone Linter",
+  "name_zh": "界面微文案清晰度术语与语气审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ux-writing",
+    "microcopy",
+    "readability",
+    "plain-language",
+    "jargon-lint",
+    "casing-check",
+    "微文案审计",
+    "清晰度评分",
+    "术语替换",
+    "大小写一致"
+  ],
+  "summary_en": "Audit UI strings for passive voice, jargon, ambiguous buttons, exclamation overuse, and inconsistent capitalization; compute Flesch readability grades and suggest plain-language rewrites.",
+  "summary_zh": "审计界面微文案中的被动语态、晦涩术语、含糊按钮、感叹号滥用与大小写不一致问题，计算可读性等级并提供平实语言改写建议。",
+  "homepage": "https://superai.fan/plugins/ux-copy-read-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ux-copy-read-qa",
+  "zero_trust_verified": true
+}

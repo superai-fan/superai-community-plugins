@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-spacing-audit",
+  "slug": "ui-spacing-audit",
+  "name_en": "CSS Spacing-Scale & Off-Grid Pixel Linter",
+  "name_zh": "CSS 间距尺度与非栅格像素值审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "css-spacing",
+    "design-tokens",
+    "grid-rhythm",
+    "off-grid",
+    "css-linter",
+    "refactor",
+    "间距审计",
+    "非栅格像素",
+    "设计令牌",
+    "样式整理"
+  ],
+  "summary_en": "Scan CSS margin, padding, and gap declarations against a 4px or 8px spacing scale, detect off-grid magic values, compute value histograms, and rewrite to snapped tokens.",
+  "summary_zh": "扫描 CSS 中的 margin、padding 与 gap 声明，对照 4px/8px 间距阶梯识别非栅格魔数像素，输出频率直方图并支持吸附替换为设计令牌。",
+  "homepage": "https://superai.fan/plugins/ui-spacing-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-spacing-audit",
+  "zero_trust_verified": true
+}

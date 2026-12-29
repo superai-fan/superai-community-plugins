@@ -1,0 +1,29 @@
+{
+  "id": "superai-self-reflect-loop",
+  "slug": "self-reflect-loop",
+  "name_en": "Self-Reflect Loop",
+  "name_zh": "自我反思迭代环",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "self-reflection",
+    "critique",
+    "revise",
+    "rubric-gate",
+    "convergence",
+    "自我反思",
+    "迭代优化"
+  ],
+  "summary_en": "Iterative draft-critique-revise self-reflection loop engine with weighted rubric gates, plateau and convergence detection, unified diff tracking, and max-step budget guards.",
+  "summary_zh": "草稿-批判-修订自我反思迭代引擎，内置加权量规闸门、收敛与平台期检测、文本差异追踪及最大步数预算保护。",
+  "homepage": "https://superai.fan/plugins/self-reflect-loop",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/self-reflect-loop",
+  "zero_trust_verified": true
+}

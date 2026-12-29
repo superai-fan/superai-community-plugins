@@ -1,0 +1,32 @@
+{
+  "id": "superai-prompt-token-diff",
+  "slug": "prompt-token-diff",
+  "name_en": "Prompt Edit Token-Delta & Cache-Break QA",
+  "name_zh": "提示词修改 Token 增量与缓存失效审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-delta",
+    "cache-break",
+    "token-diff",
+    "prefix-offset",
+    "cost-impact",
+    "提示词增量",
+    "缓存失效",
+    "前缀断点",
+    "Token对比",
+    "成本影响"
+  ],
+  "summary_en": "Compares v1 and v2 system prompts to pinpoint the exact character and token offset where prefix caching breaks, quantifies token delta, and models cache-invalidation cost.",
+  "summary_zh": "对比 v1 与 v2 系统提示词，精确定位前缀缓存失效的字符与 Token 偏移位置，量化 Token 增减并测算缓存击穿成本。",
+  "homepage": "https://superai.fan/plugins/prompt-token-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/prompt-token-diff",
+  "zero_trust_verified": true
+}

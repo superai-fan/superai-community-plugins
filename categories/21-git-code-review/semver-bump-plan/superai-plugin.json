@@ -1,0 +1,30 @@
+{
+  "id": "superai-semver-bump-plan",
+  "slug": "semver-bump-plan",
+  "name_en": "Workspace Multi-Package Linked Bump Plan",
+  "name_zh": "多子包联动版本升级与发布顺序规划器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "semver",
+    "monorepo",
+    "release-wave",
+    "dependency-graph",
+    "联动升级",
+    "多子包发版",
+    "拓扑排序",
+    "版本规划"
+  ],
+  "summary_en": "Propagates SemVer bumps across monorepo workspace dependency graphs in fixed or independent modes, detects dependency cycles, and schedules topological release waves.",
+  "summary_zh": "在单仓多子包依赖图上按固定或独立模式联动传播 SemVer 版本升级，检测循环依赖并生成拓扑分波发布顺序与计划报告。",
+  "homepage": "https://superai.fan/plugins/semver-bump-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/semver-bump-plan",
+  "zero_trust_verified": true
+}

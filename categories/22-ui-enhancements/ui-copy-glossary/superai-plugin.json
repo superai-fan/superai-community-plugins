@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-copy-glossary",
+  "slug": "ui-copy-glossary",
+  "name_en": "Product UI Terminology & Button-Verb QA",
+  "name_zh": "产品界面术语与按钮动词一致性审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ui-glossary",
+    "terminology",
+    "button-verbs",
+    "bilingual-qa",
+    "ux-writing",
+    "styleguide",
+    "界面术语",
+    "按钮动词",
+    "双语一致性",
+    "文案规范"
+  ],
+  "summary_en": "Audit product UI string dictionaries against canonical EN/ZH terminology glossaries, check button-verb style and punctuation consistency, and export Markdown styleguides.",
+  "summary_zh": "对照标准产品中英术语表审计界面文案字典，校验按钮动词风格、中英文标点规范与双语一致性，并导出 Markdown 术语指南。",
+  "homepage": "https://superai.fan/plugins/ui-copy-glossary",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-copy-glossary",
+  "zero_trust_verified": true
+}

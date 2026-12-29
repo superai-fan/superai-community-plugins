@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-mount-auditor",
+  "slug": "wsl-mount-auditor",
+  "name_en": "Cross-OS Mount & DrvFs Policy Auditor",
+  "name_zh": "跨系统挂载与 DrvFs 权限配置审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "drvfs",
+    "fstab",
+    "mount-options",
+    "permissions",
+    "wsl-conf",
+    "挂载配置",
+    "权限审计",
+    "跨系统挂载",
+    "性能优化"
+  ],
+  "summary_en": "Audits WSL /etc/fstab and DrvFs mount option specs (metadata, umask, fmask, dmask, case, noatime), catches permission pitfalls, and renders clean config templates.",
+  "summary_zh": "审计 WSL 的 fstab 与 DrvFs 挂载选项（metadata、umask、fmask、dmask、case、noatime），检测权限风险并生成规范化配置模板。",
+  "homepage": "https://superai.fan/plugins/wsl-mount-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-mount-auditor",
+  "zero_trust_verified": true
+}

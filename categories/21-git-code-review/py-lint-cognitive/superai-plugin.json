@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-lint-cognitive",
+  "slug": "py-lint-cognitive",
+  "name_en": "Python Function Cohesion & Coupling Lens",
+  "name_zh": "Python 类内聚度与函数耦合度静态分析器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cohesion",
+    "coupling",
+    "lcom",
+    "python-ast",
+    "内聚度分析",
+    "耦合度检查",
+    "上帝类检测",
+    "重构建议"
+  ],
+  "summary_en": "AST-computes LCOM-style class cohesion, function afferent/efferent coupling, god-class warnings, and connected-component split recommendations for Python modules.",
+  "summary_zh": "基于纯 AST 计算 Python 类的 LCOM 内聚度、函数的传入/传出耦合度、上帝类风险提示，并基于连通分量给出拆分重构建议。",
+  "homepage": "https://superai.fan/plugins/py-lint-cognitive",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-lint-cognitive",
+  "zero_trust_verified": true
+}

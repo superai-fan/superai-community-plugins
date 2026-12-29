@@ -1,0 +1,32 @@
+{
+  "id": "superai-toast-queue-sim",
+  "slug": "toast-queue-sim",
+  "name_en": "Notification Toast Queue & Focus-Safe Simulator",
+  "name_zh": "消息气泡队列与焦点安全模拟器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "toast-queue",
+    "notifications",
+    "aria-live",
+    "focus-safety",
+    "accessibility",
+    "ui-simulation",
+    "消息气泡",
+    "队列模拟",
+    "焦点安全",
+    "无障碍通知"
+  ],
+  "summary_en": "Simulate concurrent notification toast stacking, deduplication, auto-dismiss timers, hover-pause windows, WCAG ARIA live-region policies, and render zero-CDN SVG timelines.",
+  "summary_zh": "模拟并发消息气泡的堆叠上限、去重合并、自动关闭计时、悬停暂停、ARIA live-region 礼貌等级与焦点安全审计，并导出零 CDN SVG 时间轴。",
+  "homepage": "https://superai.fan/plugins/toast-queue-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/toast-queue-sim",
+  "zero_trust_verified": true
+}

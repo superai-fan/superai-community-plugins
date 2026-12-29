@@ -1,0 +1,29 @@
+{
+  "id": "superai-task-decomp-tree",
+  "slug": "task-decomp-tree",
+  "name_en": "Task Decomp Tree",
+  "name_zh": "任务分解树构建器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "htn",
+    "task-tree",
+    "critical-path",
+    "dependencies",
+    "mermaid",
+    "任务分解",
+    "关键路径"
+  ],
+  "summary_en": "Goal-to-subtask HTN decomposition tree builder that validates dependencies, detects cycles and orphans, computes critical paths and effort rollups, and exports Markdown outlines and Mermaid graphs.",
+  "summary_zh": "目标到子任务的 HTN 分解树构建器，校验依赖关系、检测循环与孤儿节点、计算关键路径与工时汇总，并导出 Markdown 大纲与 Mermaid 流程图。",
+  "homepage": "https://superai.fan/plugins/task-decomp-tree",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/task-decomp-tree",
+  "zero_trust_verified": true
+}

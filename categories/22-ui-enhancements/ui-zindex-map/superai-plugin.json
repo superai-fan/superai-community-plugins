@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-zindex-map",
+  "slug": "ui-zindex-map",
+  "name_en": "CSS Stacking-Context & Z-Index Scale Map",
+  "name_zh": "CSS 层叠上下文与 Z-Index 标尺映射器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "z-index",
+    "stacking-context",
+    "css-layers",
+    "ui-architecture",
+    "layer-collision",
+    "z-index-scale",
+    "层叠上下文",
+    "Z-Index标尺",
+    "层级冲突检测",
+    "CSS层级审计"
+  ],
+  "summary_en": "Extracts CSS z-index declarations and stacking-context triggers such as transform, opacity below 1, and isolation to flag magic numbers, collisions, and trap contexts with a scale map.",
+  "summary_zh": "提取 CSS 中的 z-index 声明与 transform、opacity<1、isolation 等层叠上下文触发属性，识别魔法数值、层级冲突与隔离陷阱并生成规范化 Z-Index 标尺映射。",
+  "homepage": "https://superai.fan/plugins/ui-zindex-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-zindex-map",
+  "zero_trust_verified": true
+}

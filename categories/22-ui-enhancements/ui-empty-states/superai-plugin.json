@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-empty-states",
+  "slug": "ui-empty-states",
+  "name_en": "Zero-Data, First-Run & Search-Miss Matrix",
+  "name_zh": "无数据首次使用与搜索无结果态矩阵器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "empty-states",
+    "first-run",
+    "zero-data",
+    "ux-matrix",
+    "bilingual-copy",
+    "html-preview",
+    "空态矩阵",
+    "首次使用",
+    "无结果态",
+    "界面覆盖审计"
+  ],
+  "summary_en": "Audit app screens for complete empty-state coverage (first-run, cleared, filtered-empty, error-empty), compile bilingual EN/ZH copy matrices, and render zero-CDN HTML previews.",
+  "summary_zh": "审计应用各页面的空态覆盖率（首次使用、清空态、筛选无结果、错误空态），编译双语文案矩阵并渲染零 CDN HTML 预览卡片。",
+  "homepage": "https://superai.fan/plugins/ui-empty-states",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-empty-states",
+  "zero_trust_verified": true
+}

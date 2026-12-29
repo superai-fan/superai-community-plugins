@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-query-expand",
+  "slug": "rag-query-expand",
+  "name_en": "Offline Query Decomposition & HyDE Spec",
+  "name_zh": "离线查询拆解同义扩展与子问题规划器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "query-decomposition",
+    "query-expansion",
+    "hyde-template",
+    "multi-hop-rag",
+    "synonym-lexicon",
+    "查询拆解",
+    "同义扩展",
+    "多跳检索",
+    "HyDE规划",
+    "检索增强"
+  ],
+  "summary_en": "Decompose multi-hop questions into atomic sub-queries, expand domain synonyms from custom lexicons, draft HyDE templates, and build merged retrieval plans.",
+  "summary_zh": "将多跳复杂问题拆解为原子子查询，结合领域词库进行同义扩展、生成 HyDE 模板并编排合并检索计划。",
+  "homepage": "https://superai.fan/plugins/rag-query-expand",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-query-expand",
+  "zero_trust_verified": true
+}

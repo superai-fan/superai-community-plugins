@@ -1,0 +1,32 @@
+{
+  "id": "superai-rag-chunk-overlap",
+  "slug": "rag-chunk-overlap",
+  "name_en": "Chunk-Boundary Sentence-Split Integrity",
+  "name_zh": "文档切片断句完整性与上下文丢失审计器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rag-chunking",
+    "chunk-integrity",
+    "overlap-audit",
+    "sentence-split",
+    "context-loss",
+    "RAG切片",
+    "断句完整性",
+    "重叠率审计",
+    "代码块截断",
+    "检索增强"
+  ],
+  "summary_en": "Audit pre-chunked RAG corpora for mid-sentence, mid-table, and mid-code-fence splits, tiny orphan chunks, and overlap redundancy ratios.",
+  "summary_zh": "审计预切片 RAG 语料中的断句、表格截断、代码块腰斩、碎片孤儿块以及相邻切片重叠冗余率。",
+  "homepage": "https://superai.fan/plugins/rag-chunk-overlap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/rag-chunk-overlap",
+  "zero_trust_verified": true
+}

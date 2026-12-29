@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-disk-budget",
+  "slug": "wsl-disk-budget",
+  "name_en": "WSL Virtual-Disk & Cache Cleanup Planner",
+  "name_zh": "WSL 虚拟磁盘膨胀与缓存清理规划器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "vhdx",
+    "disk-budget",
+    "cache-cleanup",
+    "compaction",
+    "storage-audit",
+    "虚拟磁盘",
+    "缓存清理",
+    "空间压缩",
+    "配额预算"
+  ],
+  "summary_en": "Analyzes WSL directory-size snapshots offline to classify regenerable caches, estimate VHDX compaction headroom, flag budget breaches, and emit safe dry-run cleanup plans.",
+  "summary_zh": "离线分析 WSL 目录体积快照，识别可再生缓存、估算 VHDX 空间压缩余量、检测配额超限并生成安全演练清理计划。",
+  "homepage": "https://superai.fan/plugins/wsl-disk-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-disk-budget",
+  "zero_trust_verified": true
+}

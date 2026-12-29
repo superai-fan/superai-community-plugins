@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-env-map",
+  "slug": "wsl-path-env-map",
+  "name_en": "Cross-OS Tool-Root & XDG Path Policy Map",
+  "name_zh": "跨系统 XDG 目录与缓存路径策略映射器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "xdg-dirs",
+    "cache-policy",
+    "tool-roots",
+    "wsl-interop",
+    "path-collisions",
+    "XDG目录映射",
+    "缓存路径策略",
+    "跨系统目录",
+    "路径冲突检测",
+    "WSL互操作"
+  ],
+  "summary_en": "Maps logical config, cache, data, state, and runtime directories onto portable POSIX XDG and cross-OS forward-slash roots while detecting mount drift, collisions, and mixed-separator risks.",
+  "summary_zh": "将逻辑上的配置、缓存、数据、状态与运行时目录映射为可移植的 POSIX XDG 与跨系统正斜杠根目录，检测挂载漂移、目录冲突与分隔符混用风险。",
+  "homepage": "https://superai.fan/plugins/wsl-path-env-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-env-map",
+  "zero_trust_verified": true
+}

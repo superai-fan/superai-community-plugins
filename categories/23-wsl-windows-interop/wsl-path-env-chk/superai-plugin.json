@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-env-chk",
+  "slug": "wsl-path-env-chk",
+  "name_en": "Cross-OS PYTHONPATH & Virtualenv Auditor",
+  "name_zh": "跨系统 Python 虚拟环境与模块路径审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pythonpath",
+    "virtualenv-audit",
+    "stdlib-shadowing",
+    "wsl-interop",
+    "sys-path-qa",
+    "虚拟环境审计",
+    "模块路径检查",
+    "标准库遮蔽",
+    "跨系统Python",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits declarative Python virtualenv, sys.path, and PYTHONPATH snapshots across host and WSL runtimes to detect cross-OS venv contamination, DrvFs imports, duplicates, and stdlib shadowing.",
+  "summary_zh": "审计宿主机与 WSL 环境下的声明式 Python 虚拟环境、sys.path 与 PYTHONPATH 快照，检测跨系统 venv 污染、DrvFs 导入、重复项与标准库模块遮蔽。",
+  "homepage": "https://superai.fan/plugins/wsl-path-env-chk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-env-chk",
+  "zero_trust_verified": true
+}

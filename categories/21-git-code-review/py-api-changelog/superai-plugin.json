@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-api-changelog",
+  "slug": "py-api-changelog",
+  "name_en": "Python AST Public-API Release Notes Gen",
+  "name_zh": "Python AST 公共接口变更日志生成器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "api-changelog",
+    "release-notes",
+    "python-ast",
+    "semver",
+    "public-api",
+    "接口变更日志",
+    "发版说明",
+    "公共API",
+    "AST对比",
+    "语义化版本"
+  ],
+  "summary_en": "AST-diff two Python package snapshots to generate structured Markdown release notes categorized into Added, Changed, Deprecated, and Removed public API sections.",
+  "summary_zh": "通过 AST 对比前后两版 Python 包快照，自动生成分为 Added/Changed/Deprecated/Removed 的公共 API 变更日志。",
+  "homepage": "https://superai.fan/plugins/py-api-changelog",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-api-changelog",
+  "zero_trust_verified": true
+}

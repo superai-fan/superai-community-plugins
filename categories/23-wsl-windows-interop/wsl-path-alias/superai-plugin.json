@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-alias",
+  "slug": "wsl-path-alias",
+  "name_en": "Cross-OS Project Root & Bookmark Registry",
+  "name_zh": "跨系统项目根目录与书签映射管理器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "bookmarks",
+    "project-roots",
+    "path-alias",
+    "interop",
+    "项目书签",
+    "路径映射",
+    "跨系统导航",
+    "别名注册表"
+  ],
+  "summary_en": "Maps logical project aliases across host forward-slash and WSL /mnt paths, audits collisions and invalid names, resolves cross-OS equivalents, and emits POSIX exports.",
+  "summary_zh": "将逻辑项目别名统一映射到宿主机正斜杠路径与 WSL /mnt 路径，审计冲突与非法命名、解析跨系统等价路径并生成 POSIX 导出。",
+  "homepage": "https://superai.fan/plugins/wsl-path-alias",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-alias",
+  "zero_trust_verified": true
+}

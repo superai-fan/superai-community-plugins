@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-func-sig-lint",
+  "slug": "py-func-sig-lint",
+  "name_en": "Python Signature, Keyword-Only & Args QA",
+  "name_zh": "Python 函数签名参数过多与仅关键字审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "function-signature",
+    "keyword-only",
+    "python-ast",
+    "api-ergonomics",
+    "函数签名",
+    "参数审计",
+    "布尔陷阱",
+    "可变默认值"
+  ],
+  "summary_en": "AST-audits Python function and method signatures for excessive parameters, consecutive boolean flags, mutable default arguments, missing return annotations, and keyword-only ergonomics.",
+  "summary_zh": "基于纯 AST 审计 Python 函数与方法签名中的参数过多、连续布尔标志位、可变默认参数、缺少返回类型及仅关键字参数规范。",
+  "homepage": "https://superai.fan/plugins/py-func-sig-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-func-sig-lint",
+  "zero_trust_verified": true
+}

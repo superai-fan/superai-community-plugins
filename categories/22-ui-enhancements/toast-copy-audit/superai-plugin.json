@@ -1,0 +1,32 @@
+{
+  "id": "superai-toast-copy-audit",
+  "slug": "toast-copy-audit",
+  "name_en": "System Feedback, Toast & Banner Copy QA",
+  "name_zh": "提示条与横幅微文案清晰度审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "toast-copy",
+    "banner-ux",
+    "microcopy-audit",
+    "reading-time",
+    "undo-ux",
+    "feedback-ui",
+    "提示条文案",
+    "横幅审计",
+    "阅读时长",
+    "撤销提示"
+  ],
+  "summary_en": "Audit toast, banner, and inline-alert microcopy for length limits, EN/CJK reading-time sufficiency, undo affordances, severity consistency, and optimal surface selection.",
+  "summary_zh": "审计提示条、横幅与行内告警微文案的长度限制、中英文阅读时长充足性、撤销入口缺失与严重等级一致性，并推荐最佳展示容器。",
+  "homepage": "https://superai.fan/plugins/toast-copy-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/toast-copy-audit",
+  "zero_trust_verified": true
+}

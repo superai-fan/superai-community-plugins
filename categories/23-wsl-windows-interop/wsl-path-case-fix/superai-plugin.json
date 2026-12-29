@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-case-fix",
+  "slug": "wsl-path-case-fix",
+  "name_en": "Cross-OS Import & Path Case Mismatch QA",
+  "name_zh": "跨系统源码导入路径大小写失配审计器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "case-mismatch",
+    "import-audit",
+    "wsl-interop",
+    "linux-case-rules",
+    "path-hygiene",
+    "导入大小写审计",
+    "跨系统导入",
+    "路径失配检测",
+    "Linux大小写",
+    "WSL互操作"
+  ],
+  "summary_en": "Audits Python and JavaScript/TypeScript relative imports and file references against repository file manifests to catch Linux case-sensitivity breakages and propose exact-case fixes.",
+  "summary_zh": "对照仓库文件清单审计 Python 与 JS/TS 的相对导入和文件引用路径，捕获在 Linux/WSL 下因大小写失配导致的运行失败并生成精确修复建议。",
+  "homepage": "https://superai.fan/plugins/wsl-path-case-fix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-case-fix",
+  "zero_trust_verified": true
+}

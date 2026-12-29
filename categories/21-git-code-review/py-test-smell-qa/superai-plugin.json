@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-test-smell-qa",
+  "slug": "py-test-smell-qa",
+  "name_en": "Pytest Suite Smell & Assertion AST Audit",
+  "name_zh": "Pytest 测试坏味道与弱断言 AST 审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pytest",
+    "test-smell",
+    "python-ast",
+    "test-quality",
+    "测试坏味道",
+    "弱断言审计",
+    "静态检查",
+    "质量治理"
+  ],
+  "summary_en": "AST-audits pytest source code for assertion-free tests, trivial assert True checks, broad exception catches, magic sleeps, duplicate test names, and skip/xfail debt.",
+  "summary_zh": "基于纯 AST 静态审计 pytest 测试源码中的无断言空测、弱断言 assert True、宽泛异常捕获、硬编码 sleep、重名测试与 skip/xfail 债务。",
+  "homepage": "https://superai.fan/plugins/py-test-smell-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-test-smell-qa",
+  "zero_trust_verified": true
+}

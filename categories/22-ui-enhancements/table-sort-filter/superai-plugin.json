@@ -1,0 +1,32 @@
+{
+  "id": "superai-table-sort-filter",
+  "slug": "table-sort-filter",
+  "name_en": "Multi-Column Table Query & Facet Engine",
+  "name_zh": "多列数据表排序筛选与分面统计引擎",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "data-table",
+    "table-query",
+    "multi-sort",
+    "facets",
+    "pagination",
+    "filtering",
+    "表格筛选",
+    "多列排序",
+    "分面统计",
+    "分页窗口"
+  ],
+  "summary_en": "Pure-stdlib multi-column table filtering, typed sorting, full-text search, pagination windowing, and categorical facet counting engine for UI data grids.",
+  "summary_zh": "纯标准库实现的多列数据表筛选、类型化排序、全文检索、分页窗口计算与分面统计引擎，适用于前端数据网格视图。",
+  "homepage": "https://superai.fan/plugins/table-sort-filter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/table-sort-filter",
+  "zero_trust_verified": true
+}

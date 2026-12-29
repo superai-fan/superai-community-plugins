@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-mount-matrix",
+  "slug": "wsl-mount-matrix",
+  "name_en": "Cross-OS Volume, Bind & Symlink Policy Map",
+  "name_zh": "跨系统卷挂载与符号链接策略矩阵器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "mounts",
+    "bind-mount",
+    "volume-policy",
+    "read-only",
+    "symlink",
+    "卷挂载",
+    "权限策略",
+    "只读安全",
+    "跨系统映射"
+  ],
+  "summary_en": "Validates declarative container and WSL mount tables for read-only safety, overlapping targets, slow /mnt binds, writable system paths, and symlink policy flags.",
+  "summary_zh": "校验声明式容器与 WSL 挂载表中的只读安全性、目标路径重叠、低效 /mnt 绑定挂载、可写敏感路径及符号链接策略标记。",
+  "homepage": "https://superai.fan/plugins/wsl-mount-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-mount-matrix",
+  "zero_trust_verified": true
+}

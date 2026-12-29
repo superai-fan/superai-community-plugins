@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-env-profile",
+  "slug": "wsl-env-profile",
+  "name_en": "Portable Shell & Prompt Config Generator",
+  "name_zh": "跨平台精简终端环境与提示符生成器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "shell-profile",
+    "posix-zsh",
+    "prompt-config",
+    "wsl-interop",
+    "quoting-safety",
+    "终端环境配置",
+    "提示符生成",
+    "跨平台Shell",
+    "引号安全审计",
+    "WSL互操作"
+  ],
+  "summary_en": "Generates clean, minimal POSIX and Zsh shell profile snippets from declarative tool, alias, PATH, and prompt specifications while enforcing single-quote safety and rejecting risky command patterns.",
+  "summary_zh": "基于声明式工具、别名、PATH 与提示符配置生成精简的 POSIX 与 Zsh 终端环境片段，强制单引号转义安全并拦截高危命令写法。",
+  "homepage": "https://superai.fan/plugins/wsl-env-profile",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-env-profile",
+  "zero_trust_verified": true
+}

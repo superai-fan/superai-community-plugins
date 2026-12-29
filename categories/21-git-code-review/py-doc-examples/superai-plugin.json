@@ -1,0 +1,30 @@
+{
+  "id": "superai-py-doc-examples",
+  "slug": "py-doc-examples",
+  "name_en": "Python Docstring Doctest & Example Linter",
+  "name_zh": "Python 文档示例语法与一致性静态审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "docstring",
+    "doctest",
+    "python-ast",
+    "code-example",
+    "文档示例",
+    "静态审计",
+    "语法检查",
+    "符号一致性"
+  ],
+  "summary_en": "Extracts >>> doctest and fenced Python examples from module docstrings, AST-parses snippets for syntax errors without executing code, and checks referenced symbol consistency.",
+  "summary_zh": "从 Python 文档字符串中提取 >>> doctest 与代码块示例，基于纯 AST 静态解析检查语法错误及引用符号一致性（零代码执行）。",
+  "homepage": "https://superai.fan/plugins/py-doc-examples",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-doc-examples",
+  "zero_trust_verified": true
+}

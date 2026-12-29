@@ -1,0 +1,32 @@
+{
+  "id": "superai-review-sla-metric",
+  "slug": "review-sla-metric",
+  "name_en": "PR Cycle-Time, Bottleneck & Review SLA Board",
+  "name_zh": "代码评审周期与瓶颈 SLA 看板",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "review-sla",
+    "cycle-time",
+    "pr-metrics",
+    "gini-balance",
+    "bottleneck",
+    "评审周期",
+    "SLA看板",
+    "瓶颈分析",
+    "负载公平度",
+    "吞吐统计"
+  ],
+  "summary_en": "Compute PR time-to-first-review, review rounds, p50/p90 merge latency, SLA breach rates, reviewer load Gini inequality, and team bottleneck breakdowns.",
+  "summary_zh": "计算 PR 首次评审耗时、评审轮次、p50/p90 合入延迟、SLA 违约率、评审负载基尼系数与环节瓶颈拆解。",
+  "homepage": "https://superai.fan/plugins/review-sla-metric",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/review-sla-metric",
+  "zero_trust_verified": true
+}

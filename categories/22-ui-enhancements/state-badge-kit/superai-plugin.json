@@ -1,0 +1,32 @@
+{
+  "id": "superai-state-badge-kit",
+  "slug": "state-badge-kit",
+  "name_en": "Semantic Status Pill, Tag & Stepper SVG Kit",
+  "name_zh": "语义状态徽章与步骤条组件套件",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "status-badge",
+    "progress-stepper",
+    "kpi-pill",
+    "svg-components",
+    "wcag-contrast",
+    "ui-kit",
+    "状态徽章",
+    "进度步骤条",
+    "指标变化标签",
+    "对比度校验"
+  ],
+  "summary_en": "Generate accessible zero-CDN HTML and inline SVG status badges, progress steppers, and KPI delta pills with built-in WCAG 2.1 luminance contrast verification.",
+  "summary_zh": "生成零 CDN 的无障碍 HTML 与内联 SVG 状态徽章、进度步骤条及 KPI 变化标签，内置 WCAG 2.1 对比度校验与极性语义配色。",
+  "homepage": "https://superai.fan/plugins/state-badge-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/state-badge-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-distro-matrix",
+  "slug": "wsl-distro-matrix",
+  "name_en": "Multi-Distro Toolchain & Runtime Parity Matrix",
+  "name_zh": "多发行版工具链与运行时一致性矩阵",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "multi-distro",
+    "toolchain",
+    "version-skew",
+    "runtime-parity",
+    "matrix",
+    "工具链矩阵",
+    "版本一致性",
+    "多发行版",
+    "环境对齐"
+  ],
+  "summary_en": "Compares tool and runtime versions (Python, Node, Git, Go, Rust) across WSL distros and host snapshots, flags major/minor skew, checks policy pins, and renders parity tables.",
+  "summary_zh": "对比多发行版 WSL 与宿主机之间的工具链与运行时版本（Python/Node/Git/Go/Rust），识别主次版本漂移、校验版本约束并输出一致性矩阵表。",
+  "homepage": "https://superai.fan/plugins/wsl-distro-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-distro-matrix",
+  "zero_trust_verified": true
+}

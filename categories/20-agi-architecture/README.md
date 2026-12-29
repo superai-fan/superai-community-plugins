@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/20-agi-architecture/`).
 
-- **Official Category ID**: `agi-architecture`
-- **Live Plugins in This Category**: `62` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `agi-architecture`
+- **Live Plugins / 收录插件数**: `93` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (62)
+## Included Plugins / 本分类插件清单 (93)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`agent-budget-sched`](./agent-budget-sched/) | 多智能体预算与时延调度器 / Multi-Agent Token & Time Budget Scheduler | `cloud_mcp` | `MIT` | 基于 DAG 关键路径的多智能体预算调度器，支持 Token 与时延预算分配、优先级抢占并发模拟以及早停检查点与降级方案规划。 |
 | [`agent-cost-guard`](./agent-cost-guard/) | 单会话 Token 与费用预算实时台账器 / Per-Session Token & Dollar Budget Ledger | `cloud_mcp` | `MIT` | 实时记录单会话输入、输出与缓存命中 Token 消耗，按模型单价核算费用并执行预警与硬熔断门控。 |
@@ -72,3 +72,34 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`prompt-json-diff`](./prompt-json-diff/) | 大模型结构化输出 Schema 演进兼容审计器 / Structured Output Schema Evolution QA | `cloud_mcp` | `MIT` | 对比新旧两版结构化输出 JSON Schema，识别破坏性与非破坏性变更、提示词复杂度增量、SemVer 升级建议及消费方迁移清单。 |
 | [`prompt-json-schema`](./prompt-json-schema/) | 提示词输出指令与 JSON Schema 对齐器 / Prompt-to-JSON-Schema Output Contract QA | `cloud_mcp` | `MIT` | 校验提示词自然语言输出指令与附带的 JSON Schema 在字段名、必填项、枚举值与类型约束上是否一一对齐。 |
 | [`prompt-lang-check`](./prompt-lang-check/) | 多语言提示词指令对齐与语义漂移检查器 / Multilingual Prompt Parity & Alignment QA | `cloud_mcp` | `MIT` | 对比中英日等多语言提示词变体的占位符、数值、JSON 键名、条目数、约束词对齐与长度膨胀率。 |
+| [`prompt-lint-rules`](./prompt-lint-rules/) | 提示词矛盾指令与冗余膨胀静态审计器 / Prompt Clarity, Contradiction & Bloat QA | `cloud_mcp` | `MIT` | 静态审计系统与任务提示词中的相互矛盾指令、重复句子、模糊形容词、缺失输出格式说明与 Token 冗余膨胀。 |
+| [`prompt-token-diff`](./prompt-token-diff/) | 提示词修改 Token 增量与缓存失效审计器 / Prompt Edit Token-Delta & Cache-Break QA | `cloud_mcp` | `MIT` | 对比 v1 与 v2 系统提示词，精确定位前缀缓存失效的字符与 Token 偏移位置，量化 Token 增减并测算缓存击穿成本。 |
+| [`prompt-token-pack`](./prompt-token-pack/) | 多文档 RAG 提示词动态配额分配器 / Multi-Document RAG Prompt Budget Slicer | `cloud_mcp` | `MIT` | 在系统指令、用户问题、历史对话与检索文档之间执行比例或注水式 Token 配额分配，并输出完整裁剪回执。 |
+| [`prompt-var-linter`](./prompt-var-linter/) | 提示词模板变量与槽位契约质检器 / Prompt Template Variable & Schema Linter | `cloud_mcp` | `MIT` | 审计 {{var}} 与 {var} 提示词模板中的未声明/未使用变量、未转义花括号与缺失默认值问题，自动生成输入 JSON Schem |
+| [`prompt-var-safety`](./prompt-var-safety/) | 提示词模板插槽类型校验与边界清洗器 / Template Slot Typing & Boundary Sanitizer | `cloud_mcp` | `MIT` | 对照类型化插槽模式校验提示词模板运行时变量，执行长度上限、枚举检查与定界符逃逸清洗，防止结构越界。 |
+| [`rag-bm25-tuner`](./rag-bm25-tuner/) | BM25 参数 k1/b 与停用词离线调优器 / BM25 k1/b Parameter & Stopword Tuner | `cloud_mcp` | `MIT` | 在离线标注查询-文档语料上对 BM25 的 (k1, b) 超参数与停用词策略执行网格搜索，输出 MRR、NDCG@k 与 Recall |
+| [`rag-chunk-overlap`](./rag-chunk-overlap/) | 文档切片断句完整性与上下文丢失审计器 / Chunk-Boundary Sentence-Split Integrity | `cloud_mcp` | `MIT` | 审计预切片 RAG 语料中的断句、表格截断、代码块腰斩、碎片孤儿块以及相邻切片重叠冗余率。 |
+| [`rag-chunk-stats`](./rag-chunk-stats/) | 语料切片长度分布与词汇覆盖剖析器 / Corpus Chunk Length & Vocabulary Profiler | `cloud_mcp` | `MIT` | 剖析 RAG 语料切片的 Token/字符分位分布、直方图、异常过长或过短块、词型丰富度（TTR）、中英占比及空白噪声切片。 |
+| [`rag-chunk-tuner`](./rag-chunk-tuner/) | RAG 切片策略与检索调优器 / RAG Chunking & Retrieval Quality Tuner | `cloud_mcp` | `MIT` | 对比定长、按句、按标题与滑动窗口 RAG 切片策略，量化 Token 方差、边界完整性与重叠率，并在样本查询上评测 TF-IDF rec |
+| [`rag-citation-map`](./rag-citation-map/) | 回答句子与检索源对齐矩阵生成器 / Sentence-to-Source Alignment Matrix Lab | `cloud_mcp` | `MIT` | 通过 TF-IDF 与词法重叠将回答中的每一句话映射到最匹配的检索源切片，输出覆盖矩阵并标记无依据句子。 |
+| [`rag-context-order`](./rag-context-order/) | 防中间遗忘检索上下文重排优化器 / Lost-in-the-Middle Context Reorderer | `cloud_mcp` | `MIT` | 将已排序的 RAG 切片重排为两端高相关、中间低相关的 U 型布局以缓解中间遗忘，并保留原始排名溯源与注意力暴露度评分。 |
+| [`rag-dedup-chunks`](./rag-dedup-chunks/) | 检索语料近似重复片段去重清洗器 / Near-Duplicate Corpus Chunk Deduplicator | `cloud_mcp` | `MIT` | 利用词/中文 Shingle 与确定性 MinHash + Jaccard 相似度检测并合并 RAG 语料中的近似重复切片，同时完整保留 |
+| [`rag-doc-freshness`](./rag-doc-freshness/) | 知识库文档时效性与过期内容审计器 / Knowledge-Base Staleness & Expiry Auditor | `cloud_mcp` | `MIT` | 按文档年龄、审校周期、废弃产品引用与检索流量审计知识库清单，按风险优先级生成重索引与内容更新队列。 |
+| [`rag-eval-triad`](./rag-eval-triad/) | RAG 忠实度相关性与上下文覆盖评测器 / RAG Faithfulness, Relevance & Context QA | `cloud_mcp` | `MIT` | 离线 RAG 三元组评测器，基于词法、n-gram 与数值重叠量化忠实度、回答相关性及上下文精确率/召回率，并标注支撑证据片段。 |
+| [`rag-filter-plan`](./rag-filter-plan/) | RAG 元数据过滤条件与混合检索下推规划器 / RAG Metadata Filter & Pushdown Planner | `cloud_mcp` | `MIT` | 校验结构化 RAG 元数据过滤条件 AST，基于语料统计估算选择率并规划预过滤、后过滤或混合下推执行策略。 |
+| [`rag-hybrid-ranker`](./rag-hybrid-ranker/) | BM25 与向量检索 RRF 混合重排实验室 / BM25 + Dense Score RRF Hybrid Fusion Lab | `cloud_mcp` | `MIT` | 实现 BM25 与向量得分的倒数排名融合（RRF）、加权 Min-Max / Z-Score 融合、MMR 多样性重排以及 NDCG@k |
+| [`rag-hybrid-split`](./rag-hybrid-split/) | 父子层级文档切片与索引映射器 / Parent-Child Hierarchical Document Chunker | `cloud_mcp` | `MIT` | 生成关联的父级上下文块与子级检索小块，保留完整标题路径、字符偏移量与 Token 预算，支持命中子块后按需回溯扩展父块。 |
+| [`rag-index-budget`](./rag-index-budget/) | 向量索引内存占用召回与分片预算器 / Vector Index Memory, Latency & Recall Lab | `cloud_mcp` | `MIT` | 估算 Flat、IVF-PQ 与 HNSW 向量索引的内存占用、分片数量、量化压缩收益以及召回率-延迟权衡点。 |
+| [`rag-query-expand`](./rag-query-expand/) | 离线查询拆解同义扩展与子问题规划器 / Offline Query Decomposition & HyDE Spec | `cloud_mcp` | `MIT` | 将多跳复杂问题拆解为原子子查询，结合领域词库进行同义扩展、生成 HyDE 模板并编排合并检索计划。 |
+| [`rag-rerank-eval`](./rag-rerank-eval/) | 检索 Top-K 截断与相关性阈值调优器 / Retrieval Top-K Cutoff & Threshold Tuner | `cloud_mcp` | `MIT` | 在标注检索日志上扫描相似度阈值与 Top-K 截断组合，计算精确率/召回率/F1 曲线、冗余上下文 Token 开销并推荐最优工作点。 |
+| [`react-trace-score`](./react-trace-score/) | ReAct 推理行动轨迹质量评分器 / ReAct Thought-Action-Observation Grader | `cloud_mcp` | `MIT` | 对 ReAct 思考-行动-观察轨迹进行多维评分，检测观察证据支撑度、重复工具调用、幻觉工具名、未验证结论与步数效率并输出体检报告。 |
+| [`schema-align-eval`](./schema-align-eval/) | 结构化输出 Schema 一致性评测实验室 / Structured Output JSON-Schema Conformance Lab | `cloud_mcp` | `MIT` | 批量评测大模型结构化输出与 JSON Schema 规则的一致性，计算完全通过率、字段级精确率与召回率、解析失败统计及错误类型分类报告。 |
+| [`self-reflect-loop`](./self-reflect-loop/) | 自我反思迭代环 / Self-Reflect Loop | `cloud_mcp` | `MIT` | 草稿-批判-修订自我反思迭代引擎，内置加权量规闸门、收敛与平台期检测、文本差异追踪及最大步数预算保护。 |
+| [`skill-router-lint`](./skill-router-lint/) | 多技能触发词与路由冲突审计器 / Multi-Skill Trigger & Collision Auditor | `cloud_mcp` | `MIT` | 审计技能与插件的 intent_tags 触发词注册表，检测精确冲突、同义词重叠、未覆盖用户意图并估算路由精确率。 |
+| [`task-decomp-tree`](./task-decomp-tree/) | 任务分解树构建器 / Task Decomp Tree | `cloud_mcp` | `MIT` | 目标到子任务的 HTN 分解树构建器，校验依赖关系、检测循环与孤儿节点、计算关键路径与工时汇总，并导出 Markdown 大纲与 Mer |
+| [`tool-latency-sim`](./tool-latency-sim/) | 串行与并行智能体工具链延迟模拟器 / Sequential vs Parallel Agent Latency Model | `cloud_mcp` | `MIT` | 对比串行与 DAG 并行智能体工具链执行耗时，计算重试长尾 p50/p95 估计、关键路径与理论加速比。 |
+| [`tool-output-trim`](./tool-output-trim/) | 超大工具返回结果智能截断与保结构压缩器 / Large Tool-Result Truncator & Summarizer | `cloud_mcp` | `MIT` | 面向超大 JSON、数组、表格与日志工具返回结果的保结构智能截断器，保留关键字段、首尾样本、计数与省略提示。 |
+| [`tool-route-bench`](./tool-route-bench/) | 意图到工具路由准确率评测基准器 / Intent-to-Tool Router Accuracy Benchmarker | `cloud_mcp` | `MIT` | 在标注查询集上评测关键词、BM25 与 TF-IDF 意图到工具路由策略，输出 Top-1/Top-K 准确率、MRR、混淆矩阵与语义重 |
+| [`tool-sandbox-policy`](./tool-sandbox-policy/) | 智能体工具权限与沙箱策略引擎 / Agent Tool Capability & Sandbox Planner | `cloud_mcp` | `MIT` | 评估智能体工具的最小权限能力范围，检测多步工具链的污点传播与提权风险，生成人机协同审批清单，并对比策略变更引起的权限膨胀。 |
+| [`tool-schema-comp`](./tool-schema-comp/) | MCP 工具清单描述精简与省 Token 器 / MCP Tool Catalog Token-Footprint Compressor | `cloud_mcp` | `MIT` | 统计 MCP 工具清单的 JSON Schema Token 开销，无损精简冗长描述与冗余元数据，并自动校验压缩前后参数契约完全一致。 |
+| [`world-state-planner`](./world-state-planner/) | 目标导向行动规划器 GOAP / STRIPS / GOAP Goal-State Action Planner | `cloud_mcp` | `MIT` | 纯标准库实现的 STRIPS / GOAP 符号行动规划器，支持带前置条件、增删效果与代价的 A*/BFS 搜索、动态重规划对比与 Me |

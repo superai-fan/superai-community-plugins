@@ -1,0 +1,32 @@
+{
+  "id": "superai-table-spark-html",
+  "slug": "table-spark-html",
+  "name_en": "Data Table with Inline SVG Sparklines",
+  "name_zh": "内嵌迷你趋势图的高密数据表渲染器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sparkline",
+    "data-table",
+    "inline-svg",
+    "zero-cdn",
+    "status-badges",
+    "dense-ui",
+    "迷你趋势图",
+    "高密数据表",
+    "内嵌SVG",
+    "状态徽章"
+  ],
+  "summary_en": "Compiles multi-row metric series into zero-CDN accessible HTML tables featuring inline SVG trend sparklines, delta indicators, summary stats, and conditional status badges.",
+  "summary_zh": "将多行指标时序数据编译为零外部 CDN 的无障碍 HTML 数据表，内嵌纯 SVG 迷你趋势图、涨跌变化指示器、统计摘要及条件状态徽章。",
+  "homepage": "https://superai.fan/plugins/table-spark-html",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/table-spark-html",
+  "zero_trust_verified": true
+}

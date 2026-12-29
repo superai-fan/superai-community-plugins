@@ -1,0 +1,32 @@
+{
+  "id": "superai-py-sec-ast-lint",
+  "slug": "py-sec-ast-lint",
+  "name_en": "Python AST Safe-Coding Hygiene Linter",
+  "name_zh": "Python 安全编码静态 AST 审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "safe-coding",
+    "python-ast",
+    "static-linter",
+    "code-hygiene",
+    "weak-hash",
+    "安全编码",
+    "静态审计",
+    "代码卫生",
+    "弱哈希检测",
+    "AST检查"
+  ],
+  "summary_en": "Pure-AST Python safe-coding linter detecting bare except handlers, mutable default arguments, shadowed builtins, star imports, production asserts, and weak hash calls.",
+  "summary_zh": "基于 Python AST 检测裸 except、可变默认参数、遮蔽内置名、星号通配导入、生产 assert 与弱哈希算法调用。",
+  "homepage": "https://superai.fan/plugins/py-sec-ast-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/py-sec-ast-lint",
+  "zero_trust_verified": true
+}

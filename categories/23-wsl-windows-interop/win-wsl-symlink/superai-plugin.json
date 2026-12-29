@@ -1,0 +1,32 @@
+{
+  "id": "superai-win-wsl-symlink",
+  "slug": "win-wsl-symlink",
+  "name_en": "Cross-OS Symlink & Junction Manifest QA",
+  "name_zh": "跨系统符号链接与目录联接清单质检器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wsl",
+    "windows",
+    "symlink",
+    "junction",
+    "reparse-point",
+    "link-audit",
+    "符号链接",
+    "目录联接",
+    "循环检测",
+    "跨系统清单"
+  ],
+  "summary_en": "Audits declarative symlink and directory-junction manifests for cycles, broken relative targets, repo-boundary escapes, cross-FS hops, and duplicate link sources.",
+  "summary_zh": "审计声明式符号链接与目录联接清单中的循环引用、失效相对目标、越界逃逸、跨文件系统跳转及重复链接源。",
+  "homepage": "https://superai.fan/plugins/win-wsl-symlink",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/win-wsl-symlink",
+  "zero_trust_verified": true
+}

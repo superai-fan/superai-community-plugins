@@ -1,0 +1,32 @@
+{
+  "id": "superai-tool-output-trim",
+  "slug": "tool-output-trim",
+  "name_en": "Large Tool-Result Truncator & Summarizer",
+  "name_zh": "超大工具返回结果智能截断与保结构压缩器",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "output-truncation",
+    "context-budget",
+    "json-compaction",
+    "log-sampling",
+    "tool-results",
+    "输出截断",
+    "保结构压缩",
+    "上下文预算",
+    "日志抽样",
+    "工具结果"
+  ],
+  "summary_en": "Structure-aware truncator for oversized JSON, list, table, and log tool outputs preserving keys, head/tail samples, counts, and clear omission markers.",
+  "summary_zh": "面向超大 JSON、数组、表格与日志工具返回结果的保结构智能截断器，保留关键字段、首尾样本、计数与省略提示。",
+  "homepage": "https://superai.fan/plugins/tool-output-trim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/tool-output-trim",
+  "zero_trust_verified": true
+}

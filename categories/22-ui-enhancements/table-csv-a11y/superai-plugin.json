@@ -1,0 +1,32 @@
+{
+  "id": "superai-table-csv-a11y",
+  "slug": "table-csv-a11y",
+  "name_en": "Accessible HTML Data Table & Scope Compiler",
+  "name_zh": "无障碍 HTML 数据表与作用域编译器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "html-table",
+    "csv-to-html",
+    "wcag",
+    "accessibility",
+    "aria-sort",
+    "table-scope",
+    "无障碍表格",
+    "CSV转HTML",
+    "表头作用域",
+    "数据表审计"
+  ],
+  "summary_en": "Compile CSV and JSON datasets into WCAG-compliant zero-CDN HTML5 tables with captions, col/row scopes, aria-sort headers, numeric alignment, and run static table accessibility audits.",
+  "summary_zh": "将 CSV 与 JSON 数据编译为符合 WCAG 规范的零 CDN HTML5 表格，支持标题、行列 scope、aria-sort、数值右对齐，并提供静态无障碍审计。",
+  "homepage": "https://superai.fan/plugins/table-csv-a11y",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/table-csv-a11y",
+  "zero_trust_verified": true
+}

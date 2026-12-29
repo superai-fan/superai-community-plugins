@@ -1,0 +1,32 @@
+{
+  "id": "superai-wsl-path-escape",
+  "slug": "wsl-path-escape",
+  "name_en": "Cross-Shell Path Quoting & Argv Escaper",
+  "name_zh": "跨终端路径引号转义与参数安全封装器",
+  "version": "1.0.0",
+  "category": "wsl-windows-interop",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "path-quoting",
+    "argv-escaping",
+    "shlex-safety",
+    "wsl-interop",
+    "unicode-paths",
+    "路径引号转义",
+    "参数安全封装",
+    "跨终端转义",
+    "Unicode路径",
+    "WSL互操作"
+  ],
+  "summary_en": "Quotes and validates paths containing spaces, unicode characters, and shell metacharacters safely for POSIX shlex and cross-OS JSON argv arrays without risky string interpolation.",
+  "summary_zh": "对包含空格、Unicode 字符与 Shell 元字符的路径进行安全引用与校验，生成兼容 POSIX shlex 与跨系统 JSON argv 数组的安全参数封装。",
+  "homepage": "https://superai.fan/plugins/wsl-path-escape",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/23-wsl-windows-interop/wsl-path-escape",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-schema-align-eval",
+  "slug": "schema-align-eval",
+  "name_en": "Structured Output JSON-Schema Conformance Lab",
+  "name_zh": "结构化输出 Schema 一致性评测实验室",
+  "version": "1.0.0",
+  "category": "agi-architecture",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "structured-output",
+    "schema-conformance",
+    "field-precision",
+    "error-taxonomy",
+    "batch-grading",
+    "结构化输出",
+    "契约评测",
+    "字段准确率",
+    "错误分类",
+    "Schema验证"
+  ],
+  "summary_en": "Batch-grades LLM structured outputs against JSON Schema Draft rules, computing exact conformance rate, field-level precision and recall, parse failures, and an error taxonomy report.",
+  "summary_zh": "批量评测大模型结构化输出与 JSON Schema 规则的一致性，计算完全通过率、字段级精确率与召回率、解析失败统计及错误类型分类报告。",
+  "homepage": "https://superai.fan/plugins/schema-align-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/20-agi-architecture/schema-align-eval",
+  "zero_trust_verified": true
+}

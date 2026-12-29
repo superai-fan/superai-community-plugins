@@ -1,0 +1,32 @@
+{
+  "id": "superai-ui-density-audit",
+  "slug": "ui-density-audit",
+  "name_en": "Dashboard Information-Density & Clutter QA",
+  "name_zh": "仪表盘信息密度与视觉拥挤度审计器",
+  "version": "1.0.0",
+  "category": "ui-enhancements",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dashboard-ux",
+    "information-density",
+    "visual-clutter",
+    "whitespace-ratio",
+    "kpi-design",
+    "ui-audit",
+    "信息密度审计",
+    "视觉拥挤度",
+    "仪表盘排版",
+    "留白比例评估"
+  ],
+  "summary_en": "Evaluates dashboard screen widget specs by counting KPIs, chart series, competing CTAs, text density, and whitespace ratios to flag overloaded views and recommend progressive disclosure.",
+  "summary_zh": "评估仪表盘屏幕组件规格，统计 KPI 数量、图表序列、竞争性主按钮与留白比例，识别信息过载页面并输出渐进式披露瘦身建议。",
+  "homepage": "https://superai.fan/plugins/ui-density-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/22-ui-enhancements/ui-density-audit",
+  "zero_trust_verified": true
+}

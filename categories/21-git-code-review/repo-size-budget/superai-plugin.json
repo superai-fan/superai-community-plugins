@@ -1,0 +1,30 @@
+{
+  "id": "superai-repo-size-budget",
+  "slug": "repo-size-budget",
+  "name_en": "Repo Bloat, Large-Blob & LFS Policy Audit",
+  "name_zh": "仓库大文件膨胀与 LFS 策略审计器",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "repo-size",
+    "git-lfs",
+    "large-blob",
+    "bloat-audit",
+    "仓库体积",
+    "大文件治理",
+    "LFS策略",
+    "构建产物检查"
+  ],
+  "summary_en": "Audits repository file-size manifests against soft/hard budgets, flags oversized blobs and tracked build artifacts, and outputs .gitattributes LFS and .gitignore recommendations.",
+  "summary_zh": "基于仓库文件体积清单校验体积预算，识别超大二进制文件与误提交构建产物，并生成 Git LFS 与 .gitignore 治理规则建议。",
+  "homepage": "https://superai.fan/plugins/repo-size-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/21-git-code-review/repo-size-budget",
+  "zero_trust_verified": true
+}
