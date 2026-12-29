@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-spark-table",
+  "slug": "svg-spark-table",
+  "name_en": "SVG Dashboard Spark Table Forge",
+  "name_zh": "SVG 仪表盘指标表与迷你图生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dashboard",
+    "sparkline",
+    "kpi-table",
+    "bullet-chart",
+    "svg",
+    "指标看板",
+    "迷你趋势图",
+    "数据可视化"
+  ],
+  "summary_en": "Pure-Python accessible dashboard metric table SVG generator rendering aligned KPI rows with inline sparklines, bullet-target bars, delta badges, trend arrows, and dark/light themes.",
+  "summary_zh": "纯 Python 无障碍仪表盘指标表 SVG 生成插件，支持对齐 KPI 行、内联迷你趋势图、子弹目标条、环比徽章、趋势箭头与明暗主题切换。",
+  "homepage": "https://superai.fan/plugins/svg-spark-table",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-spark-table",
+  "zero_trust_verified": true
+}

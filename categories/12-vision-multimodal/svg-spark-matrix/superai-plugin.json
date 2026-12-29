@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-spark-matrix",
+  "slug": "svg-spark-matrix",
+  "name_en": "SVG Small-Multiples Spark Grid",
+  "name_zh": "SVG 小多图迷你折线矩阵",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "small-multiples",
+    "trellis-grid",
+    "sparkline-matrix",
+    "anomaly-markers",
+    "小多图SVG",
+    "迷你折线矩阵",
+    "分面仪表盘",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python small-multiples trellis and sparkline grid SVG generator with aligned shared or per-facet scales, min/max endpoint dots, z-score anomaly rings, and accessible tooltip titles.",
+  "summary_zh": "纯 Python 小多图分面与迷你折线矩阵 SVG 生成插件，支持统一/独立纵轴缩放、极值点标记、异常值高亮环、涨跌幅角标与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-spark-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-spark-matrix",
+  "zero_trust_verified": true
+}

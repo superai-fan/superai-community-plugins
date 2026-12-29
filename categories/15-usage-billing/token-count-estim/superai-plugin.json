@@ -1,0 +1,30 @@
+{
+  "id": "superai-token-count-estim",
+  "slug": "token-count-estim",
+  "name_en": "Token Count Estimator",
+  "name_zh": "离线 Token 估算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tokenizer",
+    "bpe",
+    "context-window",
+    "cjk",
+    "messages",
+    "estimation",
+    "Token估算",
+    "上下文窗口"
+  ],
+  "summary_en": "Pure-Python bilingual CJK, Latin, code, and JSON approximate tokenizer with heuristic BPE-style estimation, message-array overhead counting, and context-window fit checking.",
+  "summary_zh": "纯 Python 离线双语（中英文、代码、JSON）近似分词估算器，支持消息数组协议开销计算与上下文窗口容量校验，无需下载任何模型词表。",
+  "homepage": "https://superai.fan/plugins/token-count-estim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-count-estim",
+  "zero_trust_verified": true
+}

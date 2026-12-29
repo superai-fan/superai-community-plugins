@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-radar-polygon",
+  "slug": "svg-radar-polygon",
+  "name_en": "Radar & Spider Chart SVG Forge",
+  "name_zh": "多维雷达图归一化与 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "radar-chart",
+    "spider-chart",
+    "svg",
+    "comparison",
+    "visualization",
+    "雷达图",
+    "多维对比",
+    "能力画像"
+  ],
+  "summary_en": "Pure-Python multi-series normalized radar and spider chart SVG generator featuring concentric grid rings, spoke axes, semi-transparent polygons, polygon-area metrics, profile deltas, and legends.",
+  "summary_zh": "纯 Python 多序列归一化雷达图/蛛网图 SVG 生成插件，支持同心网格环、辐射坐标轴、半透明多边形、面积占比评分、维度差异对比与图例。",
+  "homepage": "https://superai.fan/plugins/svg-radar-polygon",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-radar-polygon",
+  "zero_trust_verified": true
+}

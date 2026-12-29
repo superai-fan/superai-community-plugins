@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-smith-chart",
+  "slug": "svg-smith-chart",
+  "name_en": "SVG Smith & Nyquist Chart",
+  "name_zh": "SVG 史密斯圆图与奈奎斯特图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "smith-chart",
+    "nyquist-plot",
+    "rf-impedance",
+    "vswr-gamma",
+    "史密斯圆图",
+    "奈奎斯特图",
+    "反射系数",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python RF normalized impedance Smith chart and Nyquist polar phase-magnitude SVG generator with constant-R/X circles, VSWR, return loss, gamma transforms, and tooltip titles.",
+  "summary_zh": "纯 Python 射频归一化阻抗史密斯圆图与奈奎斯特极坐标图 SVG 生成插件，支持等电阻圆/等电抗弧网格、反射系数双向换算、驻波比与回波损耗分析及明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-smith-chart",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-smith-chart",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-rfc-adr-studio",
+  "slug": "rfc-adr-studio",
+  "name_en": "RFC & ADR Architecture Decision Studio",
+  "name_zh": "RFC 与架构决策记录工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc",
+    "adr",
+    "architecture",
+    "mermaid",
+    "decision-log",
+    "lifecycle",
+    "架构决策",
+    "文档校验",
+    "依赖图",
+    "目录索引"
+  ],
+  "summary_en": "Validate ADR and RFC Markdown frontmatter and sections, enforce lifecycle state transitions, build cross-checked Markdown decision indexes, and render Mermaid dependency graphs.",
+  "summary_zh": "校验 ADR 与 RFC 文档前置元数据及章节结构，约束生命周期状态流转，生成带引用一致性检查的目录索引与 Mermaid 依赖关系图。",
+  "homepage": "https://superai.fan/plugins/rfc-adr-studio",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/rfc-adr-studio",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-schema-lint",
+  "slug": "webhook-schema-lint",
+  "name_en": "Webhook Event Schema Linter",
+  "name_zh": "Webhook 事件契约校验器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "schema",
+    "envelope",
+    "event-contract",
+    "breaking-change",
+    "事件契约",
+    "格式校验",
+    "破坏性变更"
+  ],
+  "summary_en": "Webhook event-envelope and payload schema linter enforcing event_id, type, timestamp, version, and idempotency invariants, detecting breaking schema diffs, and generating sample test envelopes.",
+  "summary_zh": "Webhook 事件信封与载荷契约校验器，检查 event_id、类型命名、时间戳、版本与幂等键约束，识别版本间破坏性变更并生成标准测试信封。",
+  "homepage": "https://superai.fan/plugins/webhook-schema-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-schema-lint",
+  "zero_trust_verified": true
+}

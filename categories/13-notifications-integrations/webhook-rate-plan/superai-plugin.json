@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-rate-plan",
+  "slug": "webhook-rate-plan",
+  "name_en": "Outbound Webhook Concurrency & Queue Planner",
+  "name_zh": "出站 Webhook 并发队列与限流规划器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "concurrency",
+    "queue",
+    "rate-limit",
+    "并发队列",
+    "限流规划",
+    "工作池",
+    "多租户隔离"
+  ],
+  "summary_en": "Size outbound webhook worker pools, allocate multi-tenant concurrency caps fairly, simulate delivery queues across traffic spikes with retry amplification, and plan burst backoff policies.",
+  "summary_zh": "测算出站 Webhook 工作池规模与队列缓冲深度，公平分配多租户并发配额，仿真突发流量与重试放大下的排队积压，并生成限流退避策略建议。",
+  "homepage": "https://superai.fan/plugins/webhook-rate-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-rate-plan",
+  "zero_trust_verified": true
+}

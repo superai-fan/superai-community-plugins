@@ -1,0 +1,32 @@
+{
+  "id": "superai-spec-glossary-xref",
+  "slug": "spec-glossary-xref",
+  "name_en": "Auto-Cross-Reference Technical Spec Linker",
+  "name_zh": "技术文档术语自动内链与索引生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "glossary",
+    "cross-reference",
+    "markdown",
+    "index",
+    "technical-spec",
+    "术语表",
+    "自动内链",
+    "文档索引",
+    "歧义检测",
+    "技术规范"
+  ],
+  "summary_en": "Injects first-occurrence glossary links into Markdown while skipping headings, code fences, and existing links, detects ambiguous aliases, and emits a back-of-doc index.",
+  "summary_zh": "在技术文档首次出现的术语上自动注入内链（跳过标题、代码块和已有链接），检测别名歧义并生成文末术语索引。",
+  "homepage": "https://superai.fan/plugins/spec-glossary-xref",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/spec-glossary-xref",
+  "zero_trust_verified": true
+}

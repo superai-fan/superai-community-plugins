@@ -1,0 +1,31 @@
+{
+  "id": "superai-token-tier-audit",
+  "slug": "token-tier-audit",
+  "name_en": "Model Downgrade & Prompt-Routing Savings",
+  "name_zh": "模型降档路由与分级省费审计引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "model-routing",
+    "token-savings",
+    "tier-downgrade",
+    "cost-optimization",
+    "quality-risk",
+    "模型降档",
+    "分级路由",
+    "省费审计",
+    "令牌成本"
+  ],
+  "summary_en": "Audits LLM request complexity logs to estimate cost savings from downgrading simple traffic from flagship to standard or flash tiers within explicit quality-risk bounds.",
+  "summary_zh": "分析大模型请求复杂度与令牌日志，在可控质量风险上限内测算将简单流量从旗舰模型降档至标准或轻量档位的节省空间。",
+  "homepage": "https://superai.fan/plugins/token-tier-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-tier-audit",
+  "zero_trust_verified": true
+}

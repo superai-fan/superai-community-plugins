@@ -1,0 +1,30 @@
+{
+  "id": "superai-team-handoff-log",
+  "slug": "team-handoff-log",
+  "name_en": "Team Handoff Log Tracker",
+  "name_zh": "班次交接清单与SLA跟踪器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "shift-handoff-log",
+    "ack-sla-tracker",
+    "oncall-checklist",
+    "handover-lag",
+    "recurring-alerts",
+    "readiness-score",
+    "班次交接清单",
+    "告警确认SLA"
+  ],
+  "summary_en": "Offline shift-handoff checklist and acknowledgment SLA tracker that validates required handover fields, measures ack lag and unacked alerts, detects recurring issues, scores readiness, and exports Markdown logs.",
+  "summary_zh": "离线班次交接清单与确认 SLA 跟踪器，支持校验必填交接项、统计未确认告警与交接延迟、识别重复故障、评估接班就绪度及导出 Markdown 日志。",
+  "homepage": "https://superai.fan/plugins/team-handoff-log",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/team-handoff-log",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-spark-horizon",
+  "slug": "svg-spark-horizon",
+  "name_en": "SVG Horizon Chart",
+  "name_zh": "SVG 地平线多带时序图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "horizon-chart",
+    "dense-timeseries",
+    "folded-bands",
+    "dashboard-svg",
+    "地平线图SVG",
+    "多带时序图",
+    "紧凑仪表盘",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python multi-band horizon chart SVG generator for dense time-series dashboards: mirrored positive/negative folding, stacked opacity intensity bands, anomaly flags, and tooltip titles.",
+  "summary_zh": "纯 Python 多带地平线时序图 SVG 生成插件，支持正负镜像折叠、多层透明度色带叠加、异常峰谷检测、紧凑多行仪表盘与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-spark-horizon",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-spark-horizon",
+  "zero_trust_verified": true
+}

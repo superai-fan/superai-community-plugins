@@ -1,0 +1,30 @@
+{
+  "id": "superai-scim-bulk-ops",
+  "slug": "scim-bulk-ops",
+  "name_en": "SCIM Bulk Ops Validator",
+  "name_zh": "SCIM 2.0 批量操作校验器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "scim-bulk-ops",
+    "rfc7644-validator",
+    "bulkid-dependency",
+    "cycle-detection",
+    "rollback-planner",
+    "identity-provisioning",
+    "SCIM批量校验",
+    "依赖环检测"
+  ],
+  "summary_en": "Offline RFC 7644 SCIM 2.0 Bulk request validator that checks operation and payload caps, resolves bulkId dependency order, detects circular references, plans partial-failure rollbacks, and renders Markdown reports.",
+  "summary_zh": "离线 RFC 7644 SCIM 2.0 批量请求校验器，支持校验操作数与体积上限、解析 bulkId 依赖拓扑顺序、检测循环引用、规划部分失败回滚步骤及导出 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/scim-bulk-ops",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/scim-bulk-ops",
+  "zero_trust_verified": true
+}

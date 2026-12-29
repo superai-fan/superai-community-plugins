@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-retry-sim",
+  "slug": "webhook-retry-sim",
+  "name_en": "Webhook Delivery & Retry Backoff Simulator",
+  "name_zh": "Webhook 投递与重试退避模拟器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "retry",
+    "backoff",
+    "dlq",
+    "重试退避",
+    "死信队列",
+    "幂等去重",
+    "投递SLA"
+  ],
+  "summary_en": "Simulate webhook exponential backoff with jitter strategies, plan DLQ and circuit-breaker thresholds, test idempotency-key deduplication windows, and estimate delivery SLA attainment.",
+  "summary_zh": "模拟 Webhook 指数退避与抖动重试策略、规划死信队列与熔断阈值、校验幂等键去重窗口，并估算端到端投递成功率与 SLA 达成率。",
+  "homepage": "https://superai.fan/plugins/webhook-retry-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-retry-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-heatmap-grid",
+  "slug": "svg-heatmap-grid",
+  "name_en": "GitHub-Style Contribution & Activity SVG",
+  "name_zh": "贡献热力网格与日历活动纯 SVG 引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "heatmap",
+    "calendar",
+    "svg",
+    "contribution-grid",
+    "activity-chart",
+    "热力图",
+    "贡献网格",
+    "日历活动",
+    "纯SVG",
+    "可视化"
+  ],
+  "summary_en": "Renders calendar contribution heatmaps and row-by-column activity matrices as crisp zero-CDN SVGs with adaptive color ramps and accessible title tooltips.",
+  "summary_zh": "将日期活动计数与二维矩阵数据渲染为零外部依赖的纯 SVG 贡献热力网格，支持自适应色阶、tooltip 提示与暗亮双主题。",
+  "homepage": "https://superai.fan/plugins/svg-heatmap-grid",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-heatmap-grid",
+  "zero_trust_verified": true
+}

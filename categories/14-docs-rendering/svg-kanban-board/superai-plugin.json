@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-kanban-board",
+  "slug": "svg-kanban-board",
+  "name_en": "Sprint Kanban & Milestone Board SVG Engine",
+  "name_zh": "敏捷看板与冲刺泳道纯 SVG 渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "kanban",
+    "svg",
+    "sprint",
+    "wip-limit",
+    "roadmap",
+    "敏捷看板",
+    "冲刺泳道",
+    "纯SVG",
+    "在制品限制",
+    "里程碑"
+  ],
+  "summary_en": "Compiles column, card, and WIP-limit JSON sprint boards into zero-CDN SVG diagrams, Markdown summaries, and bottleneck audit reports.",
+  "summary_zh": "将包含列、卡片与在制品上限的 JSON 敏捷看板编译为零外部依赖 SVG 泳道图、Markdown 摘要及阻塞瓶颈审计报告。",
+  "homepage": "https://superai.fan/plugins/svg-kanban-board",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-kanban-board",
+  "zero_trust_verified": true
+}

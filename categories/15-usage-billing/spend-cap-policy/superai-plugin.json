@@ -1,0 +1,32 @@
+{
+  "id": "superai-spend-cap-policy",
+  "slug": "spend-cap-policy",
+  "name_en": "Org/Project AI Spend Cap & Approval Policy",
+  "name_zh": "组织与项目级 AI 消费限额策略引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spend-cap",
+    "budget-policy",
+    "velocity-throttle",
+    "override-approval",
+    "finops-guardrail",
+    "消费限额",
+    "预算策略",
+    "速率限流",
+    "超额审批",
+    "耗尽预测"
+  ],
+  "summary_en": "Evaluates multi-level org, team, and project soft and hard AI spend caps, daily velocity throttles, temporary override approvals, and projected budget exhaustion dates.",
+  "summary_zh": "评估组织、团队与项目多级软/硬消费限额、日消耗速率节流、临时超额审批与预计预算耗尽日期，输出可执行的放行与拦截裁决。",
+  "homepage": "https://superai.fan/plugins/spend-cap-policy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/spend-cap-policy",
+  "zero_trust_verified": true
+}

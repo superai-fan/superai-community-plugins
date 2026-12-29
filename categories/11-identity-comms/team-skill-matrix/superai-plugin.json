@@ -1,0 +1,30 @@
+{
+  "id": "superai-team-skill-matrix",
+  "slug": "team-skill-matrix",
+  "name_en": "Team Skill Matrix Analyzer",
+  "name_zh": "团队技能矩阵与巴士系数分析器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "team-skill-matrix",
+    "bus-factor-audit",
+    "spof-skills",
+    "crosstraining-plan",
+    "primary-backup-depth",
+    "capability-coverage",
+    "团队技能矩阵",
+    "巴士系数审计"
+  ],
+  "summary_en": "Offline team skills and bus-factor matrix analyzer that measures primary/backup depth, flags single-point-of-failure skills, recommends mentor-learner cross-training pairs, diffs matrix revisions, and renders Markdown tables.",
+  "summary_zh": "离线团队技能矩阵与巴士系数分析器，评估主备熟练深度、识别单点风险技能、推荐导师与结对交叉培训组合、对比矩阵版本差异及导出 Markdown 表格。",
+  "homepage": "https://superai.fan/plugins/team-skill-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/team-skill-matrix",
+  "zero_trust_verified": true
+}

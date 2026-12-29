@@ -1,0 +1,32 @@
+{
+  "id": "superai-spec-open-qs-log",
+  "slug": "spec-open-qs-log",
+  "name_en": "Design Doc Open-Questions & Signoff Log",
+  "name_zh": "技术方案待决问题与签审台账引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc",
+    "design-doc",
+    "open-questions",
+    "signoff",
+    "tracker",
+    "待决问题",
+    "技术方案",
+    "签审门禁",
+    "责任人",
+    "决策日志"
+  ],
+  "summary_en": "Extracts [OPEN], [TBD], and [DECISION] markers across RFC drafts, tracks owners and deadlines, blocks signoff on unresolved P0 items, and builds status tables.",
+  "summary_zh": "扫描技术方案与 RFC 草案中的 [OPEN]/[TBD]/[DECISION] 标记，追踪负责人与截止日期，拦截未闭环 P0 项并生成签审状态表。",
+  "homepage": "https://superai.fan/plugins/spec-open-qs-log",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/spec-open-qs-log",
+  "zero_trust_verified": true
+}

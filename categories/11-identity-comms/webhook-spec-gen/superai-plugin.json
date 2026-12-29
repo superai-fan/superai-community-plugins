@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-spec-gen",
+  "slug": "webhook-spec-gen",
+  "name_en": "Webhook Spec Generator",
+  "name_zh": "Webhook 事件规范生成器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook-spec-builder",
+    "asyncapi-lite",
+    "event-catalog",
+    "retry-contract",
+    "sample-payload-gen",
+    "webhook-schema-diff",
+    "Webhook规范生成",
+    "事件契约校验"
+  ],
+  "summary_en": "Offline webhook event-catalog and AsyncAPI-lite spec builder and validator that checks event schemas, signature headers, and retry contracts, generates sample payloads, diffs versions, and renders Markdown docs.",
+  "summary_zh": "离线 Webhook 事件目录与轻量 AsyncAPI 规范构建校验器，支持校验事件模式、签名头与重试契约、生成示例载荷、对比规范版本差异及导出 Markdown 文档。",
+  "homepage": "https://superai.fan/plugins/webhook-spec-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-spec-gen",
+  "zero_trust_verified": true
+}

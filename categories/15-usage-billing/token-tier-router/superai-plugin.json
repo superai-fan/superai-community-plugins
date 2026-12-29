@@ -1,0 +1,32 @@
+{
+  "id": "superai-token-tier-router",
+  "slug": "token-tier-router",
+  "name_en": "Budget-Aware Model Tier Routing Planner",
+  "name_zh": "预算感知多档模型路由规划器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "model-routing",
+    "tier-router",
+    "budget-control",
+    "pareto-savings",
+    "cost-quality",
+    "模型路由",
+    "预算控制",
+    "档位调度",
+    "帕累托优化",
+    "成本质量"
+  ],
+  "summary_en": "Scores task complexity against quality floors and remaining budget to assign requests across nano, mid, and flagship model tiers, emitting Pareto savings summaries and routing rules.",
+  "summary_zh": "结合任务复杂度、质量底线与剩余预算将请求路由至轻量、中档与旗舰模型档位，输出帕累托节省摘要与可执行路由策略。",
+  "homepage": "https://superai.fan/plugins/token-tier-router",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-tier-router",
+  "zero_trust_verified": true
+}

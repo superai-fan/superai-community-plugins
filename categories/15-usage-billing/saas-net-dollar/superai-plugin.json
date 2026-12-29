@@ -1,0 +1,31 @@
+{
+  "id": "superai-saas-net-dollar",
+  "slug": "saas-net-dollar",
+  "name_en": "NRR, GRR & Cohort Expansion/Contraction Lab",
+  "name_zh": "净收入留存 NRR/GRR 与队列扩张分析器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "nrr-grr",
+    "net-dollar-retention",
+    "cohort-expansion",
+    "saas-metrics",
+    "quick-ratio",
+    "净收入留存",
+    "总收入留存",
+    "增购扩张",
+    "流失分析"
+  ],
+  "summary_en": "Decimal-exact SaaS revenue retention engine calculating Gross Revenue Retention (GRR), Net Revenue Retention (NRR), expansion/contraction/churn bridges, and Quick Ratio across cohorts.",
+  "summary_zh": "基于 Decimal 精确定点运算计算 SaaS 总收入留存（GRR）、净收入留存（NRR）、增购/缩减/流失变动桥及 SaaS 速动比率。",
+  "homepage": "https://superai.fan/plugins/saas-net-dollar",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/saas-net-dollar",
+  "zero_trust_verified": true
+}

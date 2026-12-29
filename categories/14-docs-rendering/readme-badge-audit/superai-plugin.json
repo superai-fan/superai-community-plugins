@@ -1,0 +1,32 @@
+{
+  "id": "superai-readme-badge-audit",
+  "slug": "readme-badge-audit",
+  "name_en": "Open-Source README Structure & Quality QA",
+  "name_zh": "开源项目 README 结构与完整度体检器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "readme",
+    "open-source",
+    "docs-qa",
+    "badges",
+    "link-check",
+    "bilingual",
+    "项目说明",
+    "文档体检",
+    "完整度评分",
+    "占位符检测"
+  ],
+  "summary_en": "Score open-source README completeness across install, usage, API, testing, license, and bilingual sections, detect broken relative links and stale placeholders, and generate clean skeletons.",
+  "summary_zh": "评估开源项目 README 在安装、用法、API、测试、协议及双语覆盖方面的完整度，检测失效相对链接与遗留占位符，并生成规范的双语 README 骨架。",
+  "homepage": "https://superai.fan/plugins/readme-badge-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/readme-badge-audit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-sub-proration-eng",
+  "slug": "sub-proration-eng",
+  "name_en": "Mid-Cycle Upgrade/Downgrade Proration",
+  "name_zh": "计费周期中升降配按秒折算引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "proration",
+    "subscription-billing",
+    "decimal-exact",
+    "upgrade-credit",
+    "invoice-lines",
+    "按秒折算",
+    "升降配计费",
+    "周期折算",
+    "账单明细"
+  ],
+  "summary_en": "Decimal-exact mid-cycle subscription proration engine handling tier upgrades, downgrades, seat changes, unused-time credits, and audit-ready invoice line generation.",
+  "summary_zh": "基于 Decimal 精确定点运算的计费周期中升降配按秒折算引擎，支持档位切换、席位增减、剩余时间抵扣及可审计发票明细生成。",
+  "homepage": "https://superai.fan/plugins/sub-proration-eng",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/sub-proration-eng",
+  "zero_trust_verified": true
+}

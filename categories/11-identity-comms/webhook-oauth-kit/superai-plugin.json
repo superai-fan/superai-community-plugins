@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-oauth-kit",
+  "slug": "webhook-oauth-kit",
+  "name_en": "Webhook Subscription Lifecycle",
+  "name_zh": "Webhook 订阅状态机与握手校验",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "oauth",
+    "lifecycle",
+    "handshake",
+    "state-machine",
+    "订阅生命周期",
+    "挑战握手",
+    "续期检查"
+  ],
+  "summary_en": "Webhook subscription lifecycle and challenge-handshake state-machine validator verifying transitions, constant-time challenge tokens, OAuth refresh windows, disabled states, and resubscribe checklists.",
+  "summary_zh": "Webhook 订阅生命周期与挑战握手状态机校验器，验证状态流转合法性、恒定时间挑战值核对、OAuth 续期窗口及失效订阅恢复清单生成。",
+  "homepage": "https://superai.fan/plugins/webhook-oauth-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-oauth-kit",
+  "zero_trust_verified": true
+}

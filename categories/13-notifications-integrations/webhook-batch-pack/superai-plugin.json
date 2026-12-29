@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-batch-pack",
+  "slug": "webhook-batch-pack",
+  "name_en": "Webhook Event Batching & Byte-Cap Packer",
+  "name_zh": "Webhook 批量事件合包与体积上限封包器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "batching",
+    "payload-packing",
+    "byte-limit",
+    "批量合包",
+    "体积上限",
+    "分区保序",
+    "投递优化"
+  ],
+  "summary_en": "Packs outbound webhook event streams offline into byte-cap and count-cap batches while preserving partition ordering, isolating oversized events, and reporting HTTP call savings.",
+  "summary_zh": "离线将出站 Webhook 事件流按字节与条数上限打包为批次，保持分区键顺序、隔离超大事件并测算 HTTP 调用削减比例。",
+  "homepage": "https://superai.fan/plugins/webhook-batch-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-batch-pack",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-tiered-price-calc",
+  "slug": "tiered-price-calc",
+  "name_en": "SaaS Graduated, Volume & Hybrid Pricing Engine",
+  "name_zh": "阶梯/打包/混合计费定价引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tiered-pricing",
+    "graduated-billing",
+    "volume-pricing",
+    "proration",
+    "overage-invoicing",
+    "阶梯定价",
+    "打包计费",
+    "混合计费",
+    "按日折算",
+    "税额舍入"
+  ],
+  "summary_en": "Calculates graduated, volume, stairstep, and hybrid overage SaaS invoices using exact Decimal math, with mid-cycle proration, coupon discounts, tax rounding, and tier migration previews.",
+  "summary_zh": "基于精确 Decimal 计算阶梯、总量、打包与混合超额计费账单，支持周期中按日折算、优惠券、税额舍入及套餐升降级费用预览。",
+  "homepage": "https://superai.fan/plugins/tiered-price-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/tiered-price-calc",
+  "zero_trust_verified": true
+}

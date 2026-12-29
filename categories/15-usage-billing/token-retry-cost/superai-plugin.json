@@ -1,0 +1,31 @@
+{
+  "id": "superai-token-retry-cost",
+  "slug": "token-retry-cost",
+  "name_en": "API Error-Retry Cost Amplification Model",
+  "name_zh": "接口重试放大效应与无效成本测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retry-amplification",
+    "api-errors",
+    "agent-loops",
+    "finops",
+    "cost-per-task",
+    "重试放大",
+    "无效成本",
+    "限流重试",
+    "任务成本"
+  ],
+  "summary_en": "Models how 429/5xx retries, timeout re-sends, and agent self-correction loops amplify effective token cost-per-completed-task and quantifies savings from backoff and circuit breakers.",
+  "summary_zh": "量化 429/5xx 重试、超时重发与智能体自纠错循环对单任务真实令牌成本的放大倍数，并评估退避限流与熔断器的止损收益。",
+  "homepage": "https://superai.fan/plugins/token-retry-cost",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-retry-cost",
+  "zero_trust_verified": true
+}

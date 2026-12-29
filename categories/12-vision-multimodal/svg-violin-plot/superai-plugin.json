@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-violin-plot",
+  "slug": "svg-violin-plot",
+  "name_en": "SVG Violin Distribution Plot",
+  "name_zh": "SVG 小提琴分布图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "violin-plot",
+    "kde-distribution",
+    "iqr-median",
+    "multi-group-svg",
+    "小提琴图SVG",
+    "核密度分布",
+    "四分位距",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible multi-group violin distribution plot SVG generator with mirrored Gaussian KDE curves, median/IQR markers, mean diamonds, dark/light themes, and tooltip titles.",
+  "summary_zh": "纯 Python 无障碍多分组小提琴分布图 SVG 生成插件，支持对称高斯核密度曲线、中位数与四分位距标记、均值菱形、组间分布对比与明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-violin-plot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-violin-plot",
+  "zero_trust_verified": true
+}

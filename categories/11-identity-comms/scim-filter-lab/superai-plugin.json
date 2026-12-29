@@ -1,0 +1,30 @@
+{
+  "id": "superai-scim-filter-lab",
+  "slug": "scim-filter-lab",
+  "name_en": "SCIM 2.0 Filter Lab",
+  "name_zh": "SCIM 2.0 过滤表达式引擎",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "scim",
+    "rfc7644",
+    "filter-parser",
+    "valuepath",
+    "directory",
+    "过滤表达式",
+    "目录检索",
+    "身份查询"
+  ],
+  "summary_en": "RFC 7644 SCIM 2.0 filter expression parser, validator, and evaluator supporting eq/ne/co/sw/ew/pr/gt/ge/lt/le, boolean logic, parentheses, dotted paths, and valuePath over user/group records.",
+  "summary_zh": "RFC 7644 SCIM 2.0 过滤表达式解析、校验与求值引擎，支持 eq/ne/co/sw/ew/pr/gt/ge/lt/le、逻辑组合、括号分组、点号路径与 valuePath 数组过滤。",
+  "homepage": "https://superai.fan/plugins/scim-filter-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/scim-filter-lab",
+  "zero_trust_verified": true
+}

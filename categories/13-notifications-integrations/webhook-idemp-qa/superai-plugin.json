@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-idemp-qa",
+  "slug": "webhook-idemp-qa",
+  "name_en": "Webhook Idempotency & Ordering Test Lab",
+  "name_zh": "Webhook 幂等键与乱序投递测试实验室",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "idempotency",
+    "ordering",
+    "deduplication",
+    "幂等测试",
+    "乱序投递",
+    "状态收敛",
+    "事件重放"
+  ],
+  "summary_en": "Simulates duplicate, delayed, and out-of-order webhook deliveries offline to verify idempotency-store invariants, sequence watermark guards, and final state convergence.",
+  "summary_zh": "离线模拟重复、延迟与乱序 Webhook 投递场景，验证幂等去重存储不变式、序列水位线保护及最终状态收敛性。",
+  "homepage": "https://superai.fan/plugins/webhook-idemp-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-idemp-qa",
+  "zero_trust_verified": true
+}

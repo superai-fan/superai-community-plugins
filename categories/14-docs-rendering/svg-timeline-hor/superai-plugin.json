@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-timeline-hor",
+  "slug": "svg-timeline-hor",
+  "name_en": "Horizontal Product Roadmap SVG Renderer",
+  "name_zh": "产品路线图与版本里程碑横向 SVG 渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "roadmap",
+    "timeline",
+    "svg",
+    "milestones",
+    "product-planning",
+    "产品路线图",
+    "横向时间轴",
+    "里程碑",
+    "纯SVG",
+    "季度规划"
+  ],
+  "summary_en": "Renders horizontal multi-quarter, multi-lane product roadmaps with milestone diamonds, status colors, and dark/light themes as zero-CDN SVG.",
+  "summary_zh": "将多季度、多泳道的产品规划与里程碑 JSON 渲染为零外部依赖的横向纯 SVG 路线图，支持状态配色、暗亮双主题与 Markdown 摘要。",
+  "homepage": "https://superai.fan/plugins/svg-timeline-hor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-timeline-hor",
+  "zero_trust_verified": true
+}

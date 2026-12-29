@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-funnel-chart",
+  "slug": "svg-funnel-chart",
+  "name_en": "Conversion Funnel & Cohort Flow SVG Lab",
+  "name_zh": "转化漏斗与阶段流失纯 SVG 渲染工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "funnel",
+    "svg",
+    "conversion",
+    "analytics",
+    "cohort",
+    "转化漏斗",
+    "阶段流失",
+    "纯SVG",
+    "数据可视化",
+    "对比分析"
+  ],
+  "summary_en": "Renders crisp zero-CDN SVG horizontal and stepped conversion funnels with stage drop-off percentages, cohort comparisons, and dark/light themes.",
+  "summary_zh": "将阶段转化数据渲染为零外部依赖的纯 SVG 漏斗图（水平/阶梯双布局），自动计算留存与流失率并支持暗亮双主题与双组对比。",
+  "homepage": "https://superai.fan/plugins/svg-funnel-chart",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-funnel-chart",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-status-rss-parse",
+  "slug": "status-rss-parse",
+  "name_en": "Multi-Vendor Status Feed Aggregator QA",
+  "name_zh": "多供应商服务状态源聚合与故障摘要器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "status-page",
+    "rss-atom",
+    "incident-feed",
+    "xml-parser",
+    "状态页聚合",
+    "故障摘要",
+    "订阅解析",
+    "供应商监控"
+  ],
+  "summary_en": "Pure-stdlib XML RSS and Atom status-feed parser that normalizes multi-vendor outage statuses, deduplicates incident IDs, and builds consolidated status boards using RFC 2606 links.",
+  "summary_zh": "纯标准库 XML RSS/Atom 状态源解析器，归一化多供应商故障状态等级、去重事件 ID 并生成汇总状态看板。",
+  "homepage": "https://superai.fan/plugins/status-rss-parse",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/status-rss-parse",
+  "zero_trust_verified": true
+}

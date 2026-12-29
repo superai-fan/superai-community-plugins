@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-radar-chart",
+  "slug": "svg-radar-chart",
+  "name_en": "Multi-Axis Spider / Radar Chart SVG Lab",
+  "name_zh": "多维能力雷达图与对比多边形纯 SVG 工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "radar-chart",
+    "spider-chart",
+    "svg",
+    "comparison",
+    "visualization",
+    "雷达图",
+    "多维对比",
+    "能力评估",
+    "纯SVG",
+    "可视化"
+  ],
+  "summary_en": "Renders normalized multi-series radar and spider charts as crisp zero-CDN SVGs with concentric grid rings, axis labels, overlapping polygons, and legends.",
+  "summary_zh": "将多维指标与多系列对比数据渲染为零外部依赖的纯 SVG 雷达图/蛛网图，支持同心网格环、半透明多边形、图例与暗亮双主题。",
+  "homepage": "https://superai.fan/plugins/svg-radar-chart",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-radar-chart",
+  "zero_trust_verified": true
+}

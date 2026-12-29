@@ -1,0 +1,32 @@
+{
+  "id": "superai-seat-tier-forecast",
+  "slug": "seat-tier-forecast",
+  "name_en": "Headcount Growth & SaaS Spend Forecaster",
+  "name_zh": "团队扩容与 SaaS 订阅支出预测器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "saas-forecast",
+    "headcount-growth",
+    "seat-budget",
+    "annual-prepay",
+    "tier-cliff",
+    "团队扩容",
+    "席位预测",
+    "年付折扣",
+    "预算波动",
+    "订阅支出"
+  ],
+  "summary_en": "Forecasts 12-to-24 month multi-tier SaaS license spend under hiring curves, annual prepay discounts, step-tier pricing cliffs, and optimistic/pessimistic variance bands.",
+  "summary_zh": "基于招聘扩容曲线、年付预缴折扣与阶梯跃升阈值预测 12–24 个月多档位 SaaS 席位支出，并输出保守与激进预算波动区间。",
+  "homepage": "https://superai.fan/plugins/seat-tier-forecast",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/seat-tier-forecast",
+  "zero_trust_verified": true
+}

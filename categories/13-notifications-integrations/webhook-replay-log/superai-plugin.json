@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-replay-log",
+  "slug": "webhook-replay-log",
+  "name_en": "Dead-Letter Webhook Replay & Batch Planner",
+  "name_zh": "死信 Webhook 重放与批次节流规划器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "dlq",
+    "replay",
+    "batching",
+    "死信重放",
+    "批次节流",
+    "保序重放",
+    "幂等校验"
+  ],
+  "summary_en": "Filter and deduplicate failed webhook event logs, plan rate-capped ordered replay batches, audit receiver idempotency TTL safety, and emit SHA-256 checksummed replay manifests.",
+  "summary_zh": "筛选并去重失败的 Webhook 投递日志，规划按序限速的死信重放批次，审计接收端幂等键 TTL 窗口安全性，并生成带 SHA-256 校验和的重放清单。",
+  "homepage": "https://superai.fan/plugins/webhook-replay-log",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-replay-log",
+  "zero_trust_verified": true
+}

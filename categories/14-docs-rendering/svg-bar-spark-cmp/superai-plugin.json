@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-bar-spark-cmp",
+  "slug": "svg-bar-spark-cmp",
+  "name_en": "Bullet Chart & Target-Benchmark SVG Lab",
+  "name_zh": "子弹图与目标达成对比纯 SVG 工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "bullet-chart",
+    "svg",
+    "kpi",
+    "benchmark",
+    "dashboard",
+    "子弹图",
+    "目标达成",
+    "纯SVG",
+    "KPI对比",
+    "数据可视化"
+  ],
+  "summary_en": "Renders Stephen-Few bullet charts with poor/satisfactory/good bands, actual bars, and target markers as crisp zero-CDN SVGs plus KPI attainment reports.",
+  "summary_zh": "将指标实际值、目标值与三档定性区间渲染为零外部依赖的纯 SVG 子弹图，支持暗亮双主题、达成率计算与 Markdown 对比报表。",
+  "homepage": "https://superai.fan/plugins/svg-bar-spark-cmp",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-bar-spark-cmp",
+  "zero_trust_verified": true
+}

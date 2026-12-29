@@ -1,0 +1,32 @@
+{
+  "id": "superai-resume-jd-matcher",
+  "slug": "resume-jd-matcher",
+  "name_en": "Bilingual JD Skill-Gap & Keyword Matcher",
+  "name_zh": "双语岗位需求与能力匹配度分析器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "resume",
+    "job-description",
+    "skill-gap",
+    "keyword-match",
+    "bilingual",
+    "career",
+    "简历匹配",
+    "岗位需求",
+    "技能缺口",
+    "学习清单"
+  ],
+  "summary_en": "Extract bilingual EN/ZH skills from resumes and job descriptions, score must-have versus nice-to-have requirement coverage, and generate prioritized skill-gap study checklists in Markdown.",
+  "summary_zh": "从双语简历与岗位描述中抽取技能关键词，按必备与加分项权重计算匹配度得分，并生成按优先级排序的技能缺口补齐学习清单 Markdown 报告。",
+  "homepage": "https://superai.fan/plugins/resume-jd-matcher",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/resume-jd-matcher",
+  "zero_trust_verified": true
+}

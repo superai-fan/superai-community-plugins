@@ -1,0 +1,32 @@
+{
+  "id": "superai-table-diff-render",
+  "slug": "table-diff-render",
+  "name_en": "Tabular Dataset Row/Cell Diff HTML Renderer",
+  "name_zh": "表格数据行列级差异高亮渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "table-diff",
+    "csv-diff",
+    "json-diff",
+    "html-report",
+    "data-audit",
+    "reconciliation",
+    "表格对比",
+    "差异高亮",
+    "数据核对",
+    "变更报告"
+  ],
+  "summary_en": "Match CSV or JSON table rows by primary key, compute column and cell-level diffs with numeric deltas, and render summary statistics, Markdown tables, or zero-CDN HTML diff reports.",
+  "summary_zh": "按主键匹配 CSV 或 JSON 表格行，计算列增删与单元格级差异（含数值变化量），并输出统计摘要、Markdown 差异表与零外链高亮 HTML 报告。",
+  "homepage": "https://superai.fan/plugins/table-diff-render",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/table-diff-render",
+  "zero_trust_verified": true
+}

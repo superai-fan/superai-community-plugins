@@ -1,0 +1,32 @@
+{
+  "id": "superai-unit-econ-margin",
+  "slug": "unit-econ-margin",
+  "name_en": "AI SaaS Unit Economics & Margin Modeler",
+  "name_zh": "AI 产品单位经济与毛利测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "unit-economics",
+    "gross-margin",
+    "ai-cogs",
+    "saas-pricing",
+    "break-even",
+    "单位经济",
+    "毛利率",
+    "成本核算",
+    "定价敏感性",
+    "盈亏平衡"
+  ],
+  "summary_en": "Computes per-task and per-user AI COGS across prompt, completion, embedding, and tool calls, evaluates gross margin sensitivity by plan tier, and solves break-even pricing.",
+  "summary_zh": "核算 AI 产品在输入/输出 Token、向量与工具调用维度的单任务与单用户成本，评估多套餐毛利率敏感性并求解盈亏平衡定价。",
+  "homepage": "https://superai.fan/plugins/unit-econ-margin",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/unit-econ-margin",
+  "zero_trust_verified": true
+}

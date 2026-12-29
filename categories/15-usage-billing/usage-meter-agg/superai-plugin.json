@@ -1,0 +1,32 @@
+{
+  "id": "superai-usage-meter-agg",
+  "slug": "usage-meter-agg",
+  "name_en": "Idempotent Usage Metering & Rollup Engine",
+  "name_zh": "幂等用量计量事件聚合与封账引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "usage-metering",
+    "idempotency",
+    "billing-rollup",
+    "late-events",
+    "aggregation",
+    "用量计量",
+    "幂等去重",
+    "小时聚合",
+    "迟到事件",
+    "封账汇总"
+  ],
+  "summary_en": "Aggregates metered billing events using sum, max, unique_count, and last reducers with idempotency-key deduplication, late-arrival watermark handling, and hourly or daily rollups.",
+  "summary_zh": "支持 sum、max、unique_count 与 last 口径聚合用量计量事件，内置幂等键去重、迟到事件水位处理与小时/天级封账汇总。",
+  "homepage": "https://superai.fan/plugins/usage-meter-agg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/usage-meter-agg",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-smtp-bounce-triage",
+  "slug": "smtp-bounce-triage",
+  "name_en": "SMTP Bounce & DSN Triage",
+  "name_zh": "SMTP 退信与 DSN 分类器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "smtp",
+    "dsn",
+    "bounce",
+    "deliverability",
+    "suppression",
+    "退信分类",
+    "邮件送达",
+    "抑制名单"
+  ],
+  "summary_en": "SMTP DSN and bounce status code classifier (RFC 3463 4.x.x/5.x.x) distinguishing hard, soft, policy, mailbox-full, and auth-block bounces with suppression decisions and deliverability metrics.",
+  "summary_zh": "SMTP DSN 与退信状态码分类工具（RFC 3463 4.x.x/5.x.x），识别硬退信、软退信、策略拦截、邮箱已满与认证拒绝，提供抑制名单决策与送达率健康指标。",
+  "homepage": "https://superai.fan/plugins/smtp-bounce-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/smtp-bounce-triage",
+  "zero_trust_verified": true
+}

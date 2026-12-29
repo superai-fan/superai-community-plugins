@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-schema-map",
+  "slug": "webhook-schema-map",
+  "name_en": "Cross-Platform Event Payload Mapper",
+  "name_zh": "跨平台事件载荷字段映射编译器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "schema-mapping",
+    "payload",
+    "etl",
+    "载荷映射",
+    "字段转换",
+    "事件路由",
+    "跨平台集成"
+  ],
+  "summary_en": "Declaratively map source webhook JSON payloads into target event schemas with dot-path extraction, safe transforms, default fallbacks, missing-field linting, and draft mapping inference.",
+  "summary_zh": "通过声明式点路径映射规则将源 Webhook JSON 转换为目标事件结构，支持安全字段变换、默认值回退、缺失字段审计与映射草稿自动推断。",
+  "homepage": "https://superai.fan/plugins/webhook-schema-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-schema-map",
+  "zero_trust_verified": true
+}

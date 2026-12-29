@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-qq-plot",
+  "slug": "svg-qq-plot",
+  "name_en": "SVG Q-Q & P-P Normality Plot",
+  "name_zh": "SVG Q-Q 与 P-P 正态概率图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "qq-plot",
+    "pp-plot",
+    "normality-check",
+    "confidence-envelope",
+    "QQ正态图",
+    "PP概率图",
+    "正态性检验",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python statistical Q-Q and P-P normality probability-plot SVG generator with theoretical quantiles, OLS reference line, 95% confidence envelope, skewness/kurtosis stats, and tooltip titles.",
+  "summary_zh": "纯 Python 统计 Q-Q 与 P-P 正态概率图 SVG 生成插件，支持理论正态分位数求解、最小二乘参考线、95% 置信包络带、偏度峰度诊断与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-qq-plot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-qq-plot",
+  "zero_trust_verified": true
+}

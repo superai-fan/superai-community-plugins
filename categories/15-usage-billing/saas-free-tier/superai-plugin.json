@@ -1,0 +1,31 @@
+{
+  "id": "superai-saas-free-tier",
+  "slug": "saas-free-tier",
+  "name_en": "Freemium Conversion & Free-Tier COGS Sim",
+  "name_zh": "免费版获客成本与付费转化平衡模拟器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "freemium-model",
+    "free-tier-cogs",
+    "conversion-rate",
+    "abuse-caps",
+    "finops",
+    "免费版成本",
+    "转化率模拟",
+    "限额策略",
+    "毛利平衡"
+  ],
+  "summary_en": "Models free-tier AI and compute COGS, paid conversion rates, ARPU, and abuse-cap thresholds to identify sustainable freemium break-even curves and margin-safe quota limits.",
+  "summary_zh": "模拟免费版 AI 与算力直接成本、付费转化率、客单价及防滥用配额上限，求解可持续的盈亏平衡曲线与毛利安全阈值。",
+  "homepage": "https://superai.fan/plugins/saas-free-tier",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/saas-free-tier",
+  "zero_trust_verified": true
+}

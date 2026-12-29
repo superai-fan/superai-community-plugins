@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-stream-graph",
+  "slug": "svg-stream-graph",
+  "name_en": "SVG Streamgraph",
+  "name_zh": "SVG 主题河流图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "streamgraph",
+    "stacked-area",
+    "bezier-ribbons",
+    "centered-silhouette",
+    "主题河流图",
+    "堆叠面积图",
+    "平滑丝带",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible centered-silhouette streamgraph and stacked-area SVG generator with smooth Bezier ribbons, wiggle/zero/expand baselines, leader transitions, and legends.",
+  "summary_zh": "纯 Python 无障碍中心对称主题河流图与堆叠面积图 SVG 生成插件，支持平滑贝塞尔丝带、Silhouette/Wiggle/Zero/Expand 基线、主导序列切换统计与明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-stream-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-stream-graph",
+  "zero_trust_verified": true
+}

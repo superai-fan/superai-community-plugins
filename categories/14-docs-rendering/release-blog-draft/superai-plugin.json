@@ -1,0 +1,32 @@
+{
+  "id": "superai-release-blog-draft",
+  "slug": "release-blog-draft",
+  "name_en": "Changelog to Bilingual Release Blog Studio",
+  "name_zh": "变更日志转双语发版博客工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "release-blog",
+    "changelog",
+    "bilingual",
+    "social-thread",
+    "html-post",
+    "launch-notes",
+    "发版博客",
+    "双语公告",
+    "迁移提示",
+    "社媒串文"
+  ],
+  "summary_en": "Transform structured release notes into polished bilingual EN/ZH blog drafts, highlight cards, breaking-change migration callouts, social thread snippets, and zero-CDN HTML posts.",
+  "summary_zh": "将结构化变更日志转化为精炼的中英文双语发版博客草稿、亮点卡片、破坏性变更迁移提示、字数受控的社媒串文以及零外链 HTML 发布文章。",
+  "homepage": "https://superai.fan/plugins/release-blog-draft",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/release-blog-draft",
+  "zero_trust_verified": true
+}

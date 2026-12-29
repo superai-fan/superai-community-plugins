@@ -1,0 +1,32 @@
+{
+  "id": "superai-sop-runbook-lint",
+  "slug": "sop-runbook-lint",
+  "name_en": "Runbook & SOP Completeness Auditor",
+  "name_zh": "运维手册与 SOP 规范质检器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "runbook",
+    "sop",
+    "sre",
+    "operations",
+    "markdown-lint",
+    "checklist",
+    "运维手册",
+    "回滚步骤",
+    "规范质检",
+    "清单导出"
+  ],
+  "summary_en": "Audit Markdown runbooks and SOPs for prerequisites, rollback steps, verification checks, stale review dates, and broken internal anchors, then export executable JSON checklists.",
+  "summary_zh": "质检 Markdown 运维手册与 SOP 的前置条件、回滚步骤、验收核查项、复审日期新鲜度与内部失效锚点，并导出可执行的 JSON 检查清单。",
+  "homepage": "https://superai.fan/plugins/sop-runbook-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/sop-runbook-lint",
+  "zero_trust_verified": true
+}

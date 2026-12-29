@@ -1,0 +1,32 @@
+{
+  "id": "superai-report-chart-svg",
+  "slug": "report-chart-svg",
+  "name_en": "Pure-SVG Data Report Chart Engine",
+  "name_zh": "纯 SVG 数据报表图表引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg",
+    "charts",
+    "data-visualization",
+    "reporting",
+    "dashboard",
+    "bar-line-donut",
+    "数据报表",
+    "图表渲染",
+    "矢量图",
+    "暗色主题"
+  ],
+  "summary_en": "Render crisp, accessible, zero-dependency pure SVG charts—bar, grouped bar, line, area, donut, and scatter—with nice-tick axis scaling, legends, data labels, and light or dark themes.",
+  "summary_zh": "零依赖纯 Python 渲染高质量 SVG 数据图表，支持柱状图、分组柱状图、折线图、面积图、环形图与散点图，含智能刻度缩放、图例与明暗主题。",
+  "homepage": "https://superai.fan/plugins/report-chart-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/report-chart-svg",
+  "zero_trust_verified": true
+}

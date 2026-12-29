@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-pyramid-chart",
+  "slug": "svg-pyramid-chart",
+  "name_en": "SVG Pyramid & Mirror Bar",
+  "name_zh": "SVG 金字塔与镜像对比图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pyramid-chart",
+    "diverging-bar",
+    "population-pyramid",
+    "cohort-balance",
+    "金字塔图SVG",
+    "镜像柱状图",
+    "人群结构对比",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible population/cohort pyramid and diverging mirror-bar chart SVG generator with centered axis labels, balance delta markers, skew detection, and dark/light themes.",
+  "summary_zh": "纯 Python 无障碍人群/群组金字塔与双向镜像柱状图 SVG 生成插件，支持居中类别轴、左右均衡差值、偏态检测、百分比模式与明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-pyramid-chart",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-pyramid-chart",
+  "zero_trust_verified": true
+}

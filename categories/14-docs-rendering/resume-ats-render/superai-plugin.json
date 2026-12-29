@@ -1,0 +1,30 @@
+{
+  "id": "superai-resume-ats-render",
+  "slug": "resume-ats-render",
+  "name_en": "Resume ATS Renderer",
+  "name_zh": "简历校验与 ATS 渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "resume",
+    "ats",
+    "json-resume",
+    "html-print",
+    "bilingual",
+    "简历",
+    "关键词匹配",
+    "求职"
+  ],
+  "summary_en": "Validate JSON Resume documents, score ATS keyword match against job descriptions, check completeness, and render bilingual Markdown or print-ready self-contained HTML.",
+  "summary_zh": "校验 JSON Resume 结构并评分完整度、对比职位描述计算 ATS 关键词匹配度，渲染中英双语 Markdown 与可打印独立 HTML 简历。",
+  "homepage": "https://superai.fan/plugins/resume-ats-render",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/resume-ats-render",
+  "zero_trust_verified": true
+}

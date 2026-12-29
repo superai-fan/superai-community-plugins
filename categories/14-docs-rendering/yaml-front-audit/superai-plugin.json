@@ -1,0 +1,32 @@
+{
+  "id": "superai-yaml-front-audit",
+  "slug": "yaml-front-audit",
+  "name_en": "Docs Frontmatter & Metadata Schema Linter",
+  "name_zh": "文档 Frontmatter 元数据规范审计器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "frontmatter",
+    "yaml",
+    "metadata",
+    "docs-lint",
+    "slug-check",
+    "index-json",
+    "前置元数据",
+    "规范审计",
+    "标签统计",
+    "索引生成"
+  ],
+  "summary_en": "Parse YAML-subset Markdown frontmatter without external dependencies, validate required fields, dates, tags, and draft flags, detect duplicate slugs, and emit normalized index JSON.",
+  "summary_zh": "零依赖解析 Markdown 的 YAML 子集 Frontmatter，校验必填字段、日期格式、标签数量与草稿状态，检测重复 slug 并导出规范化索引 JSON。",
+  "homepage": "https://superai.fan/plugins/yaml-front-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/yaml-front-audit",
+  "zero_trust_verified": true
+}

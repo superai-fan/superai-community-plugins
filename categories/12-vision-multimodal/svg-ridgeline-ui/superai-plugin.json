@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-ridgeline-ui",
+  "slug": "svg-ridgeline-ui",
+  "name_en": "SVG Ridgeline Joyplot",
+  "name_zh": "SVG 山脊分布重叠图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ridgeline-plot",
+    "joyplot-svg",
+    "overlapping-kde",
+    "distribution-ridge",
+    "山脊图SVG",
+    "重叠分布图",
+    "核密度曲线",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible multi-series ridgeline/joyplot overlapping distribution SVG generator with Gaussian KDE or binned curves, baseline overlap control, fill ramps, and tooltip titles.",
+  "summary_zh": "纯 Python 无障碍多序列山脊分布重叠图 SVG 生成插件，支持高斯核密度与分箱双模式、基线重叠比例控制、渐变填充色阶、中位数标记与明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-ridgeline-ui",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-ridgeline-ui",
+  "zero_trust_verified": true
+}

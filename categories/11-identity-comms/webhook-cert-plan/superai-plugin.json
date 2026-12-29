@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-cert-plan",
+  "slug": "webhook-cert-plan",
+  "name_en": "Webhook mTLS Cert Planner",
+  "name_zh": "Webhook mTLS 证书轮换规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mtls",
+    "webhook",
+    "certificate",
+    "rotation",
+    "zero-downtime",
+    "证书轮换",
+    "双向认证",
+    "到期预警"
+  ],
+  "summary_en": "mTLS and webhook client-certificate rotation planner tracking expiry timelines, validating dual-cert overlap windows, detecting CA/SAN mismatches, and emitting zero-downtime rollover schedules.",
+  "summary_zh": "mTLS 与 Webhook 客户端证书轮换规划工具，追踪到期时间线、校验双证重叠窗口、检测 CA 链与 SAN 不匹配，并输出零停机平滑切换排期。",
+  "homepage": "https://superai.fan/plugins/webhook-cert-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-cert-plan",
+  "zero_trust_verified": true
+}

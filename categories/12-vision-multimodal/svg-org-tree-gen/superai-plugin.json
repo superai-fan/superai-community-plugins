@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-org-tree-gen",
+  "slug": "svg-org-tree-gen",
+  "name_en": "Tidy Org-Chart & Tree SVG Forge",
+  "name_zh": "组织架构树与决策树 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "org-chart",
+    "tree-layout",
+    "decision-tree",
+    "svg",
+    "hierarchy",
+    "组织架构图",
+    "决策树",
+    "层级布局"
+  ],
+  "summary_en": "Pure-Python Reingold-Tilford-lite tidy-tree layout engine and accessible SVG generator for org charts and decision trees with orthogonal connectors, collapsible-depth badges, breadcrumbs, and span metrics.",
+  "summary_zh": "纯 Python 整洁树布局（Reingold-Tilford-lite）与组织架构图/决策树 SVG 生成插件，支持正交折线连接、可折叠深度徽章、路径面包屑与管理跨度统计。",
+  "homepage": "https://superai.fan/plugins/svg-org-tree-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-org-tree-gen",
+  "zero_trust_verified": true
+}

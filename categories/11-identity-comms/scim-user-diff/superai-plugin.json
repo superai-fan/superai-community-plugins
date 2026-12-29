@@ -1,0 +1,30 @@
+{
+  "id": "superai-scim-user-diff",
+  "slug": "scim-user-diff",
+  "name_en": "SCIM 2.0 Provisioning Differ",
+  "name_zh": "SCIM 2.0 账户同步差异器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "scim",
+    "provisioning",
+    "identity-sync",
+    "patch-op",
+    "directory",
+    "账户同步",
+    "身份置备",
+    "批量熔断"
+  ],
+  "summary_en": "SCIM 2.0 user and group provisioning validator and sync differ computing create/update/suspend/deprovision plans, enforcing max-delete circuit breakers, and emitting RFC 7644 PatchOp payloads.",
+  "summary_zh": "SCIM 2.0 用户与用户组置备校验与同步差异工具，计算新增/更新/停用/注销计划，支持批量删除安全熔断并生成 RFC 7644 PatchOp 补丁指令。",
+  "homepage": "https://superai.fan/plugins/scim-user-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/scim-user-diff",
+  "zero_trust_verified": true
+}

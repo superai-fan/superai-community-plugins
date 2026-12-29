@@ -1,0 +1,32 @@
+{
+  "id": "superai-slide-deck-compiler",
+  "slug": "slide-deck-compiler",
+  "name_en": "Markdown Slide Deck Compiler",
+  "name_zh": "Markdown 演示文稿编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "slides",
+    "presentation",
+    "html-deck",
+    "speaker-notes",
+    "linter",
+    "演示文稿",
+    "幻灯片",
+    "演讲备注",
+    "排版检查"
+  ],
+  "summary_en": "Build self-contained zero-CDN HTML slide decks from Markdown with frontmatter, speaker notes, and two-column layouts, plus automated talk-time estimation and slide density linting.",
+  "summary_zh": "将带前置元数据、演讲者备注与双栏布局的 Markdown 编译为零外链独立 HTML 演示文稿，并提供演讲时长估算与内容密度检查。",
+  "homepage": "https://superai.fan/plugins/slide-deck-compiler",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/slide-deck-compiler",
+  "zero_trust_verified": true
+}

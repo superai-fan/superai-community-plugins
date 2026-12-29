@@ -1,0 +1,30 @@
+{
+  "id": "superai-timeline-gantt-svg",
+  "slug": "timeline-gantt-svg",
+  "name_en": "Timeline & Gantt SVG Forge",
+  "name_zh": "项目甘特图与时间轴 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gantt",
+    "timeline",
+    "svg",
+    "schedule",
+    "milestone",
+    "甘特图",
+    "时间轴",
+    "排期可视化"
+  ],
+  "summary_en": "Pure-Python project timeline and Gantt chart SVG generator that validates task schedules, detects dependency violations and overlaps, shifts plans, exports CSV, and emits accessible dark/light SVG charts.",
+  "summary_zh": "纯 Python 项目时间轴与甘特图 SVG 生成插件，支持排期依赖冲突检测、重叠审查、进度填充、里程碑菱形、今日标记线、日程平移及 CSV 导出。",
+  "homepage": "https://superai.fan/plugins/timeline-gantt-svg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/timeline-gantt-svg",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-timezone-roster-qa",
+  "slug": "timezone-roster-qa",
+  "name_en": "Follow-the-Sun Roster QA",
+  "name_zh": "跨时区日不落交接分析器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "follow-the-sun",
+    "timezone",
+    "handoff",
+    "holidays",
+    "equity",
+    "日不落值班",
+    "时区交接",
+    "假日冲突"
+  ],
+  "summary_en": "Follow-the-sun distributed team handoff optimizer computing working-hour overlap matrices, handoff lag gaps, inconvenient-hour equity, and regional holiday collision alerts.",
+  "summary_zh": "分布式团队日不落交接分析与优化工具，计算跨时区办公时间重叠矩阵、交接空窗期、非舒适时段公平性指标及区域节假日冲突预警。",
+  "homepage": "https://superai.fan/plugins/timezone-roster-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/timezone-roster-qa",
+  "zero_trust_verified": true
+}

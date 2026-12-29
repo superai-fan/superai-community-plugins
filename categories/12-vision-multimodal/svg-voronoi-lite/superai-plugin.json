@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-voronoi-lite",
+  "slug": "svg-voronoi-lite",
+  "name_en": "Voronoi Partition SVG Forge",
+  "name_zh": "泰森多边形 Voronoi 分区 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "voronoi",
+    "geometry",
+    "lloyd-relaxation",
+    "partition",
+    "svg",
+    "泰森多边形",
+    "空间分区",
+    "几何可视化"
+  ],
+  "summary_en": "Pure-Python bounded 2D Voronoi nearest-site partition generator using exact half-plane clipping, Lloyd centroidal relaxation, nearest-site queries, uniformity stats, and accessible dark/light SVG output.",
+  "summary_zh": "纯 Python 有界二维 Voronoi 泰森多边形分区插件，基于半平面裁剪求解精确单元顶点，支持 Lloyd 质心松弛、最近站点查询、面积均匀性统计与无障碍 SVG 渲染。",
+  "homepage": "https://superai.fan/plugins/svg-voronoi-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-voronoi-lite",
+  "zero_trust_verified": true
+}

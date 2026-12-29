@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-dlq-triage",
+  "slug": "webhook-dlq-triage",
+  "name_en": "Webhook Dead-Letter Failure Clusterer",
+  "name_zh": "Webhook 死信错误聚类与根因归因器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "dlq",
+    "triage",
+    "root-cause",
+    "死信聚类",
+    "错误归因",
+    "毒丸识别",
+    "恢复建议"
+  ],
+  "summary_en": "Cluster dead-letter webhook failures by endpoint host, HTTP status, and normalized error signature, separating transient outages from poison pills and emitting prioritized Markdown triage reports.",
+  "summary_zh": "按目标主机、HTTP 状态码与归一化错误指纹聚类死信 Webhook 故障，区分瞬时抖动与毒丸载荷，并生成带优先级的 Markdown 分诊报告。",
+  "homepage": "https://superai.fan/plugins/webhook-dlq-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-dlq-triage",
+  "zero_trust_verified": true
+}

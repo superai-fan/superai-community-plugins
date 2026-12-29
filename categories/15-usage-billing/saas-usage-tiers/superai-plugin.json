@@ -1,0 +1,31 @@
+{
+  "id": "superai-saas-usage-tiers",
+  "slug": "saas-usage-tiers",
+  "name_en": "Usage-Based vs Seat-Based Pricing Modeler",
+  "name_zh": "按量计费与按席位混合定价对比建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "saas-pricing",
+    "usage-based",
+    "hybrid-pricing",
+    "seat-tiers",
+    "revenue-model",
+    "按量计费",
+    "席位定价",
+    "混合计费",
+    "收益建模"
+  ],
+  "summary_en": "Compares pure seat-based, pure usage-based, and base-plus-overage hybrid pricing across customer usage distributions (p25/p50/p90) with revenue stability and margin metrics.",
+  "summary_zh": "对比纯席位、纯按量及保底加超额混合三种定价方案，基于客户用量分位分布（P25/P50/P90）评估总收入、毛利率与稳定性。",
+  "homepage": "https://superai.fan/plugins/saas-usage-tiers",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/saas-usage-tiers",
+  "zero_trust_verified": true
+}

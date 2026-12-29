@@ -1,0 +1,30 @@
+{
+  "id": "superai-status-page-gen",
+  "slug": "status-page-gen",
+  "name_en": "Incident Status Page & RSS Builder",
+  "name_zh": "服务状态页与订阅源生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "status-page",
+    "rss",
+    "atom",
+    "sla",
+    "服务状态页",
+    "订阅源",
+    "可用率",
+    "故障公告"
+  ],
+  "summary_en": "Generate zero-CDN HTML status pages, JSON health summaries, Atom and RSS incident feeds, and 30/90-day SLA nines availability reports using safe RFC 2606 links only.",
+  "summary_zh": "生成零外部 CDN 的 HTML 服务状态页、JSON 健康摘要、Atom/RSS 故障订阅源以及 30/90 天 SLA 可用率报告（仅使用 RFC 2606 示例链接）。",
+  "homepage": "https://superai.fan/plugins/status-page-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/status-page-gen",
+  "zero_trust_verified": true
+}

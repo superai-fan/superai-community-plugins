@@ -1,0 +1,32 @@
+{
+  "id": "superai-tech-spec-scorer",
+  "slug": "tech-spec-scorer",
+  "name_en": "Engineering Design Doc & RFC Quality Scorer",
+  "name_zh": "技术方案与设计文档完整度评分器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "design-doc",
+    "rfc",
+    "tech-spec",
+    "rubric",
+    "architecture-review",
+    "completeness",
+    "技术方案",
+    "设计文档",
+    "评审打分",
+    "缺口清单"
+  ],
+  "summary_en": "Score engineering design docs and RFCs across goals, non-goals, alternatives, security, rollout, rollback, and observability with gap lists, revision diffs, and tailored templates.",
+  "summary_zh": "从目标、非目标、备选方案、安全隐私、灰度发布、回滚策略与可观测性等维度为技术方案和 RFC 评分，输出缺口清单、修订对比与分场景模板。",
+  "homepage": "https://superai.fan/plugins/tech-spec-scorer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/tech-spec-scorer",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-runbook-drill-gen",
+  "slug": "runbook-drill-gen",
+  "name_en": "GameDay Chaos Drill & Tabletop Script Kit",
+  "name_zh": "演练剧本与故障桌面推演生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "gameday",
+    "tabletop",
+    "chaos-drill",
+    "sre",
+    "incident-response",
+    "debrief",
+    "故障演练",
+    "桌面推演",
+    "演练剧本",
+    "复盘评分"
+  ],
+  "summary_en": "Compile service dependency specs into GameDay tabletop exercise scripts, time-boxed fault inject timelines, observer verification checklists, and scored post-drill debrief reports.",
+  "summary_zh": "将服务架构与依赖清单编译为 GameDay 故障桌面推演剧本、按分钟编排的故障注入时间轴、观察员检查清单以及可量化的演练复盘评分报告。",
+  "homepage": "https://superai.fan/plugins/runbook-drill-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/runbook-drill-gen",
+  "zero_trust_verified": true
+}

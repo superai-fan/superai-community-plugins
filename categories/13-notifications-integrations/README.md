@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/13-notifications-integrations/`).
 
-- **Official Category ID**: `notifications-integrations`
-- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `notifications-integrations`
+- **Live Plugins / 收录插件数**: `74` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (50)
+## Included Plugins / 本分类插件清单 (74)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`alert-dedup-sim`](./alert-dedup-sim/) | 告警风暴聚合窗口与冷却抑制模拟器 / Alert Storm Aggregation & Cooldown Sim | `cloud_mcp` | `MIT` | 离线回放告警风暴事件流，对比聚合等待窗口、冷却抑制期与重复提醒间隔，量化告警降噪比与响应延迟权衡。 |
 | [`alert-fatigue-kpi`](./alert-fatigue-kpi/) | 告警噪音率与可操作性度量看板 / On-Call Alert Noise & Actionability KPI | `cloud_mcp` | `MIT` | 计算值班告警疲劳度核心 KPI，包含自动恢复率、响应率、噪音占比、非工作时间集中度、服务分布基尼系数以及每周治理目标。 |
@@ -60,3 +60,27 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`rss-opml-curator`](./rss-opml-curator/) | OPML 订阅源列表去重分类与合并器 / OPML Feed List Validator, Deduper & Merger | `cloud_mcp` | `MIT` | 基于纯标准库 XML 离线解析、校验、去重并合并多份 OPML 2.0 订阅源列表，检测不安全 HTTP 与缺失标题，并导出整洁的 OP |
 | [`shift-handoff-log`](./shift-handoff-log/) | 跨班次值班交接日志生成器 / Follow-the-Sun On-Call Handoff Builder | `cloud_mcp` | `MIT` | 汇总未关闭故障、待处理告警、生效静默与维护窗口，生成跨班次值班交接包、交接期内到期静默预警、连续性评分及 Markdown 简报。 |
 | [`sla-deadline-watch`](./sla-deadline-watch/) | SLA 截止期限监控器 / SLA Deadline Watch | `cloud_mcp` | `MIT` | 支持工作时间与节假日排除的 SLA 截止期限倒计时计算器，提供燃尽率风险分级与里程碑升级通知计划生成。 |
+| [`sla-error-budget`](./sla-error-budget/) | SLO 错误预算消耗速率告警建模器 / SLO Error-Budget Burn-Rate Alert Modeler | `cloud_mcp` | `MIT` | 构建 1h/6h/3d 多窗口多消耗速率 SLO 告警模型，计算事件数与分钟级错误预算、判定寻呼/工单告警触发状态，并预测错误预算耗尽时 |
+| [`sla-window-calc`](./sla-window-calc/) | 工作日节假日 SLA 计时与超时计算引擎 / Business-Hours & Holiday SLA Clock Engine | `cloud_mcp` | `MIT` | 离线计算跨时区工作日历、自定义节假日与挂起暂停区间内的 SLA 有效耗时，推算截止时间并识别超时违约风险。 |
+| [`standup-pulse-sync`](./standup-pulse-sync/) | 异步站会与进度同步器 / Async Standup & OKR Pulse Sync | `cloud_mcp` | `MIT` | 解析多人异步站会更新、自动识别重复与跨人阻塞、评估团队速度与交付风险、关联工单与 OKR，并生成结构化周报汇总 Markdown。 |
+| [`status-banner-kit`](./status-banner-kit/) | 应用内公告横幅与降级提示组件套件 / In-App Banner & Outage Notice HTML Kit | `cloud_mcp` | `MIT` | 将故障、维护、警告与信息公告规格编译为无障碍、零外部 CDN 的应用内 HTML/CSS 横幅组件，内置关闭规则、ARIA live 角 |
+| [`status-page-gen`](./status-page-gen/) | 服务状态页与订阅源生成器 / Incident Status Page & RSS Builder | `cloud_mcp` | `MIT` | 生成零外部 CDN 的 HTML 服务状态页、JSON 健康摘要、Atom/RSS 故障订阅源以及 30/90 天 SLA 可用率报告（ |
+| [`status-rss-parse`](./status-rss-parse/) | 多供应商服务状态源聚合与故障摘要器 / Multi-Vendor Status Feed Aggregator QA | `cloud_mcp` | `MIT` | 纯标准库 XML RSS/Atom 状态源解析器，归一化多供应商故障状态等级、去重事件 ID 并生成汇总状态看板。 |
+| [`status-sla-report`](./status-sla-report/) | 月度可用性统计与 SLA 赔付报表引擎 / Monthly Uptime & SLA Credit Report Engine | `cloud_mcp` | `MIT` | 汇总月度各服务故障停机区间，自动扣除重叠的计划维护窗口，计算 SLA 可用率与阶梯赔付比例，并输出中英文双语 Markdown 报表。 |
+| [`task-alert-hub`](./task-alert-hub/) | 任务告警路由中心 / Task Alert Hub | `local_bridge` | `MIT` | 纯标准库任务完成告警路由器，支持免打扰时段抑制、级别升级规则、去重限流窗口及结构化通知载荷格式化，无系统弹窗或外发调用。 |
+| [`webhook-batch-pack`](./webhook-batch-pack/) | Webhook 批量事件合包与体积上限封包器 / Webhook Event Batching & Byte-Cap Packer | `cloud_mcp` | `MIT` | 离线将出站 Webhook 事件流按字节与条数上限打包为批次，保持分区键顺序、隔离超大事件并测算 HTTP 调用削减比例。 |
+| [`webhook-contract`](./webhook-contract/) | 事件驱动 Webhook 契约兼容性门禁 / Event-Driven Webhook Schema Version Gate | `cloud_mcp` | `MIT` | 比对不同版本的 Webhook 事件信封 Schema，执行向后/向前/完全兼容性门禁检查，校验实际载荷并生成含 SemVer 建议的废 |
+| [`webhook-dlq-triage`](./webhook-dlq-triage/) | Webhook 死信错误聚类与根因归因器 / Webhook Dead-Letter Failure Clusterer | `cloud_mcp` | `MIT` | 按目标主机、HTTP 状态码与归一化错误指纹聚类死信 Webhook 故障，区分瞬时抖动与毒丸载荷，并生成带优先级的 Markdown  |
+| [`webhook-event-cat`](./webhook-event-cat/) | Webhook 事件目录与订阅文档生成器 / Webhook Event Catalog & Sample Doc Gen | `cloud_mcp` | `MIT` | 离线将声明式 Webhook 事件注册表编译为可检索的双语 Markdown 与零外部依赖 HTML 订阅目录，含载荷示例、重试请求头及 |
+| [`webhook-fanout-sim`](./webhook-fanout-sim/) | 事件扇出分发与背压模拟器 / Event Fan-Out & Backpressure Simulator | `cloud_mcp` | `MIT` | 建模一对多事件扇出分发队列，识别慢消费者队头阻塞风险，仿真过载熔断丢弃策略，并量化主题分区的尾延迟放大效应。 |
+| [`webhook-filter-qa`](./webhook-filter-qa/) | Webhook 事件过滤与订阅规则审计器 / Webhook Event Filter & Subscription Rule QA | `cloud_mcp` | `MIT` | 离线审计 Webhook 事件订阅过滤规则，结合事件目录识别过宽通配符、零命中死规则、重复订阅及规则重叠问题。 |
+| [`webhook-hmac-rot`](./webhook-hmac-rot/) | 零停机 Webhook 密钥轮转窗口模拟器 / Zero-Downtime Webhook Secret Rotation Sim | `cloud_mcp` | `MIT` | 离线模拟多消费端灰度期间的双活 HMAC-SHA256 Webhook 密钥轮转窗口，校验验签通过与拒绝状态转移、割接安全性及回滚就绪度 |
+| [`webhook-idemp-qa`](./webhook-idemp-qa/) | Webhook 幂等键与乱序投递测试实验室 / Webhook Idempotency & Ordering Test Lab | `cloud_mcp` | `MIT` | 离线模拟重复、延迟与乱序 Webhook 投递场景，验证幂等去重存储不变式、序列水位线保护及最终状态收敛性。 |
+| [`webhook-payload-gen`](./webhook-payload-gen/) | 多场景 Webhook 测试事件样本生成器 / Sample Event & Webhook Fixture Generator | `cloud_mcp` | `MIT` | 为订单、支付、PR、发布、告警与用户生命周期六大场景生成可复现的 Webhook 测试事件夹具，附带 Schema 元数据与安全的 RF |
+| [`webhook-rate-plan`](./webhook-rate-plan/) | 出站 Webhook 并发队列与限流规划器 / Outbound Webhook Concurrency & Queue Planner | `cloud_mcp` | `MIT` | 测算出站 Webhook 工作池规模与队列缓冲深度，公平分配多租户并发配额，仿真突发流量与重试放大下的排队积压，并生成限流退避策略建议。 |
+| [`webhook-replay-log`](./webhook-replay-log/) | 死信 Webhook 重放与批次节流规划器 / Dead-Letter Webhook Replay & Batch Planner | `cloud_mcp` | `MIT` | 筛选并去重失败的 Webhook 投递日志，规划按序限速的死信重放批次，审计接收端幂等键 TTL 窗口安全性，并生成带 SHA-256  |
+| [`webhook-retry-hdr`](./webhook-retry-hdr/) | Retry-After 与限流响应头解析规划器 / Retry-After & Rate-Limit Header Parser | `cloud_mcp` | `MIT` | 离线解析 Retry-After（秒数与 HTTP-date）、RateLimit-* 与 X-RateLimit-* 响应头，生成安全 |
+| [`webhook-retry-sim`](./webhook-retry-sim/) | Webhook 投递与重试退避模拟器 / Webhook Delivery & Retry Backoff Simulator | `cloud_mcp` | `MIT` | 模拟 Webhook 指数退避与抖动重试策略、规划死信队列与熔断阈值、校验幂等键去重窗口，并估算端到端投递成功率与 SLA 达成率。 |
+| [`webhook-schema-doc`](./webhook-schema-doc/) | Webhook Schema 转双语事件文档生成器 / JSON-Schema to Bilingual Event Payload MD | `cloud_mcp` | `MIT` | 离线将 Webhook JSON Schema 编译为双语 Markdown 与零外部依赖 HTML 文档，含嵌套字段表、必填标记及自动 |
+| [`webhook-schema-map`](./webhook-schema-map/) | 跨平台事件载荷字段映射编译器 / Cross-Platform Event Payload Mapper | `cloud_mcp` | `MIT` | 通过声明式点路径映射规则将源 Webhook JSON 转换为目标事件结构，支持安全字段变换、默认值回退、缺失字段审计与映射草稿自动推断 |
+| [`webhook-sig-verify`](./webhook-sig-verify/) | Webhook 签名验签与防重放套件 / Webhook Signature & Replay Guard Kit | `cloud_mcp` | `MIT` | 提供基于常量时间比对的 HMAC-SHA256 时间戳 Webhook 签名与验签、双密钥轮换测试、重放 Nonce 窗口检测以及规范化 |

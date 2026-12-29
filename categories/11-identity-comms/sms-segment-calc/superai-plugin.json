@@ -1,0 +1,30 @@
+{
+  "id": "superai-sms-segment-calc",
+  "slug": "sms-segment-calc",
+  "name_en": "SMS Segment Calculator",
+  "name_zh": "短信编码与分段计费计算器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sms-segment-calc",
+    "gsm7-encoding",
+    "ucs2-utf16",
+    "multipart-sms",
+    "emoji-cost-trap",
+    "sms-campaign-cost",
+    "短信分段计算",
+    "GSM7编码检测"
+  ],
+  "summary_en": "Offline GSM-7 vs UCS-2/UTF-16 SMS encoding and multipart segment calculator that detects smart-quote and emoji expansion traps, suggests GSM-7 transliterations, and estimates campaign send cost.",
+  "summary_zh": "离线 GSM-7 与 UCS-2/UTF-16 短信编码及长短信分段计算器，支持识别弯引号与表情符号扩容陷阱、生成 GSM-7 替换建议及批量群发成本测算。",
+  "homepage": "https://superai.fan/plugins/sms-segment-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/sms-segment-calc",
+  "zero_trust_verified": true
+}

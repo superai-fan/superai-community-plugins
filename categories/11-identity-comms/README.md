@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/11-identity-comms/`).
 
-- **Official Category ID**: `identity-comms`
-- **Live Plugins in This Category**: `50` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `identity-comms`
+- **Live Plugins / 收录插件数**: `75` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (50)
+## Included Plugins / 本分类插件清单 (75)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`acl-matrix-planner`](./acl-matrix-planner/) | ACL/RBAC 访问控制规划器 / ACL & RBAC Matrix Planner | `cloud_mcp` | `MIT` | 分层 RBAC/ABAC 访问控制矩阵分析与最小权限规划工具，支持拒绝优先裁决、冗余与遮蔽授权检测、职责分离（SoD）冲突检查、策略差异 |
 | [`calendar-ics-diff`](./calendar-ics-diff/) | ICS 日历快照差异对比器 / Calendar ICS Snapshot Differ | `local_bridge` | `MIT` | 离线纯标准库 RFC 5545 .ics 日历快照差异对比器，识别新增、取消、改期、标题或地点变更及参会人变动事件，并生成简洁变更日志。 |
@@ -60,3 +60,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`role-access-review`](./role-access-review/) | 权限定期复核与认证规划器 / Role Access Review Planner | `cloud_mcp` | `MIT` | 离线 SOC2/ISO27001 定期权限复核活动规划器，支持识别闲置与高危授权、分配独立复核人、跟踪认证 SLA 进度、生成完成度仪表 |
 | [`roster-fairness-qa`](./roster-fairness-qa/) | 轮班与审校公平性审计器 / Roster Fairness Auditor | `cloud_mcp` | `MIT` | 值班、轮换与代码审校分配公平性审计工具，计算基尼系数与 Jain 公平指数、周末节假日均衡度、连续排班告警及最小调换优化建议。 |
 | [`saml-meta-audit`](./saml-meta-audit/) | SAML 2.0 元数据审计器 / SAML 2.0 Metadata Auditor | `cloud_mcp` | `MIT` | 离线 SAML 2.0 IdP/SP XML 元数据解析与安全审计工具，校验 entityID、ACS/SLO 绑定、HTTPS 端点、 |
+| [`scim-bulk-ops`](./scim-bulk-ops/) | SCIM 2.0 批量操作校验器 / SCIM Bulk Ops Validator | `cloud_mcp` | `MIT` | 离线 RFC 7644 SCIM 2.0 批量请求校验器，支持校验操作数与体积上限、解析 bulkId 依赖拓扑顺序、检测循环引用、规划 |
+| [`scim-filter-lab`](./scim-filter-lab/) | SCIM 2.0 过滤表达式引擎 / SCIM 2.0 Filter Lab | `cloud_mcp` | `MIT` | RFC 7644 SCIM 2.0 过滤表达式解析、校验与求值引擎，支持 eq/ne/co/sw/ew/pr/gt/ge/lt/le、逻 |
+| [`scim-user-diff`](./scim-user-diff/) | SCIM 2.0 账户同步差异器 / SCIM 2.0 Provisioning Differ | `cloud_mcp` | `MIT` | SCIM 2.0 用户与用户组置备校验与同步差异工具，计算新增/更新/停用/注销计划，支持批量删除安全熔断并生成 RFC 7644 Pa |
+| [`slack-block-lint`](./slack-block-lint/) | 富文本交互卡片校验器 / Interactive Block Card Linter | `cloud_mcp` | `MIT` | 富文本交互消息卡片（Block-Kit 风格）JSON 校验器，检查块数量、字符上限、action_id 唯一性、回退文本与图片 alt |
+| [`slack-digest-opt`](./slack-digest-opt/) | 团队频道通知降噪与摘要优化器 / Chat Digest Noise Optimizer | `cloud_mcp` | `MIT` | 离线团队聊天频道通知摘要与降噪预算优化器，支持机器人消息聚类、线程折叠节省测算、静默时段控制、告警疲劳评分及分批摘要排期。 |
+| [`sms-segment-calc`](./sms-segment-calc/) | 短信编码与分段计费计算器 / SMS Segment Calculator | `cloud_mcp` | `MIT` | 离线 GSM-7 与 UCS-2/UTF-16 短信编码及长短信分段计算器，支持识别弯引号与表情符号扩容陷阱、生成 GSM-7 替换建议 |
+| [`smtp-bounce-triage`](./smtp-bounce-triage/) | SMTP 退信与 DSN 分类器 / SMTP Bounce & DSN Triage | `cloud_mcp` | `MIT` | SMTP DSN 与退信状态码分类工具（RFC 3463 4.x.x/5.x.x），识别硬退信、软退信、策略拦截、邮箱已满与认证拒绝，提 |
+| [`status-page-composer`](./status-page-composer/) | 状态页通告与 SLA 计算器 / Status Page Composer & SLA Kit | `cloud_mcp` | `MIT` | 故障状态页通告编排与 SLA 可用性计算工具，支持多阶段故障时间线、N 个 9 可用率与错误预算消耗计算，以及无外链的 Markdown |
+| [`team-handoff-log`](./team-handoff-log/) | 班次交接清单与SLA跟踪器 / Team Handoff Log Tracker | `cloud_mcp` | `MIT` | 离线班次交接清单与确认 SLA 跟踪器，支持校验必填交接项、统计未确认告警与交接延迟、识别重复故障、评估接班就绪度及导出 Markdow |
+| [`team-oncall-roster`](./team-oncall-roster/) | 团队值班排班与升级链 / Team On-Call Roster | `cloud_mcp` | `MIT` | 支持时区的团队值班轮班排班工具，提供日/周轮转、节假日覆盖与换班冲突检查、多级告警升级链构建以及 Markdown/ICS 日历导出。 |
+| [`team-pto-coverage`](./team-pto-coverage/) | 休假重叠与技能覆盖分析器 / Team PTO Coverage Analyzer | `cloud_mcp` | `MIT` | 离线休假重叠与专业技能覆盖分析器，支持按技能与班次校验最低在岗人数、识别单点风险日期、规划无冲突审批顺序及导出 Markdown 覆盖报 |
+| [`team-shift-swap`](./team-shift-swap/) | 团队换班公平性与休息校验 / Team Shift Swap Validator | `cloud_mcp` | `MIT` | 值班与客服换班公平性及休息间隔校验工具，检查连续值班疲劳、最小休息时长、周末节假日均衡度与交接时区舒适度，并推荐无冲突换班方案。 |
+| [`team-skill-matrix`](./team-skill-matrix/) | 团队技能矩阵与巴士系数分析器 / Team Skill Matrix Analyzer | `cloud_mcp` | `MIT` | 离线团队技能矩阵与巴士系数分析器，评估主备熟练深度、识别单点风险技能、推荐导师与结对交叉培训组合、对比矩阵版本差异及导出 Markdow |
+| [`timezone-roster-qa`](./timezone-roster-qa/) | 跨时区日不落交接分析器 / Follow-the-Sun Roster QA | `cloud_mcp` | `MIT` | 分布式团队日不落交接分析与优化工具，计算跨时区办公时间重叠矩阵、交接空窗期、非舒适时段公平性指标及区域节假日冲突预警。 |
+| [`vcard-ics-bridge`](./vcard-ics-bridge/) | vCard 与 iCalendar 通信桥 / vCard & iCalendar Bridge | `local_bridge` | `MIT` | 纯标准库 vCard（VCF 3.0/4.0）与 iCalendar（ICS）解析校验工具，支持 RRULE 重复日程展开、会议时间冲突 |
+| [`webhook-ack-sla`](./webhook-ack-sla/) | Webhook 确认延迟与风暴审计器 / Webhook Ack SLA Auditor | `cloud_mcp` | `MIT` | 离线 Webhook 接收端 SLA 与 p99 确认延迟审计器，支持识别慢同步处理器、仿真重试风暴放大系数、估算异步队列解耦收益及预测 |
+| [`webhook-cert-plan`](./webhook-cert-plan/) | Webhook mTLS 证书轮换规划器 / Webhook mTLS Cert Planner | `cloud_mcp` | `MIT` | mTLS 与 Webhook 客户端证书轮换规划工具，追踪到期时间线、校验双证重叠窗口、检测 CA 链与 SAN 不匹配，并输出零停机平 |
+| [`webhook-dlq-replay`](./webhook-dlq-replay/) | Webhook 死信分桶与重放规划器 / Webhook DLQ Replay Planner | `cloud_mcp` | `MIT` | 离线 Webhook 死信队列分桶与选择性重放规划器，支持按状态码/端点/时间窗聚合、过期事件过滤、因果键保序、限流分批重放计划及 Ma |
+| [`webhook-dlq-report`](./webhook-dlq-report/) | Webhook 投递可靠性评分卡 / Webhook Delivery Scorecard | `cloud_mcp` | `MIT` | Webhook 投递可靠性与 HTTP 状态评分卡，按端点聚合 2xx/3xx/4xx/5xx/超时/TLS 结果、计算 SLO 可用率 |
+| [`webhook-hmac-test`](./webhook-hmac-test/) | Webhook 签名测试向量生成器 / Webhook HMAC Test Vector Suite | `local_bridge` | `MIT` | 离线 Webhook 集成契约测试向量生成器，基于演示密钥构建覆盖合法、篡改、过期、重放、异常请求头及双密钥轮换场景的标准 HMAC 测 |
+| [`webhook-oauth-kit`](./webhook-oauth-kit/) | Webhook 订阅状态机与握手校验 / Webhook Subscription Lifecycle | `cloud_mcp` | `MIT` | Webhook 订阅生命周期与挑战握手状态机校验器，验证状态流转合法性、恒定时间挑战值核对、OAuth 续期窗口及失效订阅恢复清单生成。 |
+| [`webhook-replay-sim`](./webhook-replay-sim/) | Webhook 重放与积压模拟器 / Webhook Replay Simulator | `cloud_mcp` | `MIT` | Webhook 故障积压回放与死信重放模拟器，支持突发流量排空估算、速率上限、分区保序、幂等去重、指数退避重试及恢复 SLA 达标评估。 |
+| [`webhook-schema-lint`](./webhook-schema-lint/) | Webhook 事件契约校验器 / Webhook Event Schema Linter | `cloud_mcp` | `MIT` | Webhook 事件信封与载荷契约校验器，检查 event_id、类型命名、时间戳、版本与幂等键约束，识别版本间破坏性变更并生成标准测试 |
+| [`webhook-sig-kit`](./webhook-sig-kit/) | Webhook 签名验签工具包 / Webhook Signature Kit | `local_bridge` | `MIT` | 离线 Webhook HMAC 签名验签工具包，支持恒定时间 sha256/sha512 验签、时间戳防重放窗口、多格式签名头、双密钥轮 |
+| [`webhook-spec-gen`](./webhook-spec-gen/) | Webhook 事件规范生成器 / Webhook Spec Generator | `cloud_mcp` | `MIT` | 离线 Webhook 事件目录与轻量 AsyncAPI 规范构建校验器，支持校验事件模式、签名头与重试契约、生成示例载荷、对比规范版本差 |

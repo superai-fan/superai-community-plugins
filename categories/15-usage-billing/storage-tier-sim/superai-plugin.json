@@ -1,0 +1,32 @@
+{
+  "id": "superai-storage-tier-sim",
+  "slug": "storage-tier-sim",
+  "name_en": "Hot/Warm/Cold Data Lifecycle Cost Simulator",
+  "name_zh": "冷热分层存储生命周期成本模拟器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hot-warm-cold",
+    "storage-lifecycle",
+    "early-deletion",
+    "retrieval-fee",
+    "transition-days",
+    "冷热分层",
+    "生命周期",
+    "提前删除费",
+    "取回费用",
+    "转存策略"
+  ],
+  "summary_en": "Models hot, warm, and cold object storage transitions with retrieval fees, minimum-duration commitments, and early-deletion penalties to find optimal transition-day thresholds.",
+  "summary_zh": "建模热、温、冷三层对象存储的年龄转存、数据取回费、最低留存期与提前删除惩罚，求解最优生命周期转存天数。",
+  "homepage": "https://superai.fan/plugins/storage-tier-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/storage-tier-sim",
+  "zero_trust_verified": true
+}

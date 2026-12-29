@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-path-simplify",
+  "slug": "svg-path-simplify",
+  "name_en": "SVG Path Simplifier",
+  "name_zh": "SVG 路径简化优化器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "svg-path",
+    "rdp-simplify",
+    "polyline-optimizer",
+    "path-quantize",
+    "SVG路径简化",
+    "道格拉斯普克",
+    "矢量压缩",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python SVG path polyline/polygon optimizer: parses M/L/H/V/Z commands, runs Ramer-Douglas-Peucker simplification, compacts precision/relative syntax, measures bbox/area, and renders diff SVGs.",
+  "summary_zh": "纯 Python SVG 路径折线/多边形优化插件：解析 M/L/H/V/Z 指令、执行道格拉斯-普克简化、紧凑量化与相对坐标压缩、计算包围盒/长度/面积并生成前后对比 SVG。",
+  "homepage": "https://superai.fan/plugins/svg-path-simplify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-path-simplify",
+  "zero_trust_verified": true
+}

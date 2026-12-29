@@ -1,0 +1,32 @@
+{
+  "id": "superai-saas-seat-auditor",
+  "slug": "saas-seat-auditor",
+  "name_en": "SaaS Seat Utilization & Renewal Auditor",
+  "name_zh": "SaaS 席位利用率与续费审计器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "saas-audit",
+    "seat-utilization",
+    "license-optimization",
+    "renewal-savings",
+    "tool-consolidation",
+    "席位审计",
+    "续费优化",
+    "许可证治理",
+    "冗余软件",
+    "降本模型"
+  ],
+  "summary_en": "Detects dormant and inactive SaaS seats, recommends license tier downgrades, identifies overlapping tool stacks for consolidation, and models annual renewal savings.",
+  "summary_zh": "检测休眠与低活跃 SaaS 席位，给出档位降级建议，识别功能重叠工具并测算年度续费节省与整合收益。",
+  "homepage": "https://superai.fan/plugins/saas-seat-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/saas-seat-auditor",
+  "zero_trust_verified": true
+}

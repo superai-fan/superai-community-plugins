@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-sunburst-gen",
+  "slug": "svg-sunburst-gen",
+  "name_en": "Radial Sunburst Chart SVG Forge",
+  "name_zh": "径向旭日图层级 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sunburst",
+    "radial-chart",
+    "hierarchy",
+    "svg",
+    "arc-layout",
+    "旭日图",
+    "层级占比",
+    "径向可视化"
+  ],
+  "summary_en": "Pure-Python hierarchical radial sunburst chart SVG generator rendering multi-ring proportional arcs, center KPI summary, depth-faded group palettes, branch pruning, and accessible tooltips.",
+  "summary_zh": "纯 Python 径向层级旭日图 SVG 生成插件，支持多环比例圆弧、中心总计摘要、层级透明度渐隐、小分支合并、图例与无障碍提示。",
+  "homepage": "https://superai.fan/plugins/svg-sunburst-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-sunburst-gen",
+  "zero_trust_verified": true
+}

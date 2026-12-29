@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-step-chart",
+  "slug": "svg-step-chart",
+  "name_en": "SVG Step-Line SLA Chart",
+  "name_zh": "SVG 阶梯状态与 SLA 图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "step-chart",
+    "stairstep-svg",
+    "sla-outage",
+    "state-transitions",
+    "阶梯折线图",
+    "状态切换图",
+    "SLA停机区间",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python step-line and stairstep KPI/SLA state-transition SVG generator supporting step-after/before/mid modes, threshold bands, outage shading, time-weighted averages, and tooltip titles.",
+  "summary_zh": "纯 Python 阶梯折线与 KPI/SLA 状态切换 SVG 生成插件，支持 step-after/before/mid 模式、阈值参考带、停机区间阴影、时间加权均值与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-step-chart",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-step-chart",
+  "zero_trust_verified": true
+}

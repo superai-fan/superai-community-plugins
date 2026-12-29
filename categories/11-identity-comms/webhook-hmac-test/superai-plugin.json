@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-hmac-test",
+  "slug": "webhook-hmac-test",
+  "name_en": "Webhook HMAC Test Vector Suite",
+  "name_zh": "Webhook 签名测试向量生成器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook-test-vectors",
+    "hmac-contract-testing",
+    "anti-replay-suite",
+    "key-rotation-tests",
+    "signature-verification",
+    "tamper-detection",
+    "Webhook测试向量",
+    "签名契约测试"
+  ],
+  "summary_en": "Offline webhook integration contract test-vector generator that builds canonical HMAC-SHA256/SHA512 suites covering valid, tampered, expired, replayed, wrong-header, and rotated-key scenarios using demo keys.",
+  "summary_zh": "离线 Webhook 集成契约测试向量生成器，基于演示密钥构建覆盖合法、篡改、过期、重放、异常请求头及双密钥轮换场景的标准 HMAC 测试用例与评分工具。",
+  "homepage": "https://superai.fan/plugins/webhook-hmac-test",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-hmac-test",
+  "zero_trust_verified": true
+}

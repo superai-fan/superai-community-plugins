@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-fanout-sim",
+  "slug": "webhook-fanout-sim",
+  "name_en": "Event Fan-Out & Backpressure Simulator",
+  "name_zh": "事件扇出分发与背压模拟器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fanout",
+    "backpressure",
+    "pubsub",
+    "webhook",
+    "扇出分发",
+    "背压模拟",
+    "慢消费隔离",
+    "分区扩缩"
+  ],
+  "summary_en": "Model 1-to-N event fan-out queues, detect slow-consumer head-of-line blocking, simulate load-shedding circuit breakers, and quantify tail-latency amplification across topic partitions.",
+  "summary_zh": "建模一对多事件扇出分发队列，识别慢消费者队头阻塞风险，仿真过载熔断丢弃策略，并量化主题分区的尾延迟放大效应。",
+  "homepage": "https://superai.fan/plugins/webhook-fanout-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-fanout-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-sig-kit",
+  "slug": "webhook-sig-kit",
+  "name_en": "Webhook Signature Kit",
+  "name_zh": "Webhook 签名验签工具包",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "hmac",
+    "signature",
+    "anti-replay",
+    "key-rotation",
+    "签名验签",
+    "防重放",
+    "密钥轮换"
+  ],
+  "summary_en": "Offline webhook HMAC signature toolkit supporting constant-time sha256/sha512 verification, timestamp anti-replay windows, multi-scheme headers, dual-key rotation, and test vector generation.",
+  "summary_zh": "离线 Webhook HMAC 签名验签工具包，支持恒定时间 sha256/sha512 验签、时间戳防重放窗口、多格式签名头、双密钥轮换校验及标准测试向量生成。",
+  "homepage": "https://superai.fan/plugins/webhook-sig-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-sig-kit",
+  "zero_trust_verified": true
+}

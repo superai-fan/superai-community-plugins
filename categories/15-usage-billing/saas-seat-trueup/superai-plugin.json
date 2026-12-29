@@ -1,0 +1,31 @@
+{
+  "id": "superai-saas-seat-trueup",
+  "slug": "saas-seat-trueup",
+  "name_en": "Annual Enterprise Seat True-Up Calculator",
+  "name_zh": "企业年付超额席位补差与阶梯核算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "seat-trueup",
+    "enterprise-billing",
+    "decimal-exact",
+    "high-water-mark",
+    "rebates",
+    "席位补差",
+    "年付清算",
+    "高水位计费",
+    "阶梯返利"
+  ],
+  "summary_en": "Decimal-exact quarterly and annual enterprise seat true-up calculator supporting high-water-mark vs average-monthly billing, tiered unit rates, volume rebates, and credit memos.",
+  "summary_zh": "基于 Decimal 精确定点运算的企业年付/季付席位补差核算器，支持高水位线与月均席位计费、阶梯单价、返利折让与贷项凭证生成。",
+  "homepage": "https://superai.fan/plugins/saas-seat-trueup",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/saas-seat-trueup",
+  "zero_trust_verified": true
+}

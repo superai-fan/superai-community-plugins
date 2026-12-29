@@ -1,0 +1,32 @@
+{
+  "id": "superai-mermaid-lint-fix",
+  "slug": "mermaid-lint-fix",
+  "name_en": "Mermaid Diagram Syntax & Layout Linter",
+  "name_zh": "Mermaid 图表语法校验与精修器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mermaid",
+    "diagram",
+    "flowchart",
+    "linter",
+    "autofix",
+    "markdown",
+    "流程图",
+    "语法校验",
+    "自动修复",
+    "图谱分析"
+  ],
+  "summary_en": "Parse and lint Mermaid flowchart, sequence, state, and ER diagrams for unquoted labels, unclosed blocks, reserved IDs, and unreachable nodes, with deterministic syntax autofixing.",
+  "summary_zh": "解析并校验 Mermaid 流程图、时序图、状态图与 ER 图，检测未加引号特殊字符、未闭合块、保留字节点与不可达节点，并提供确定性自动修复。",
+  "homepage": "https://superai.fan/plugins/mermaid-lint-fix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/mermaid-lint-fix",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-saas-overage-sim",
+  "slug": "saas-overage-sim",
+  "name_en": "Metered Overage, Soft-Cap & Grace Modeler",
+  "name_zh": "超额计费软顶与宽限期收益模拟器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "overage-billing",
+    "soft-cap",
+    "grace-period",
+    "bill-shock",
+    "saas-revenue",
+    "超额计费",
+    "软顶策略",
+    "宽限期",
+    "账单冲击"
+  ],
+  "summary_en": "Models metered overage billing, soft-cap upgrade conversion, and grace-period waiver trade-offs across skewed customer usage curves to balance revenue capture and bill-shock risk.",
+  "summary_zh": "在偏态客户用量分布下模拟按量超额计费、软顶升档转化与宽限期豁免策略，量化收益增长、流失风险与账单冲击平衡点。",
+  "homepage": "https://superai.fan/plugins/saas-overage-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/saas-overage-sim",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-token-cache-sim",
+  "slug": "token-cache-sim",
+  "name_en": "Prefix Cache TTL & Hit-Rate Cost Simulator",
+  "name_zh": "提示词前缀缓存 TTL 与省费模拟器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-caching",
+    "cache-ttl",
+    "hit-rate",
+    "prefix-cache",
+    "cost-simulator",
+    "前缀缓存",
+    "TTL策略",
+    "命中率仿真",
+    "写入溢价",
+    "省费估算"
+  ],
+  "summary_en": "Simulates prompt prefix cache TTL policies (5m, 1h, custom) over request arrival traces, balancing cache-write surcharges against read discounts to quantify net hit rates and USD savings.",
+  "summary_zh": "基于请求到达时间序列仿真 5 分钟、1 小时及自定义前缀缓存 TTL 策略，权衡写入溢价与读取折扣，计算净命中率与实际省费金额。",
+  "homepage": "https://superai.fan/plugins/token-cache-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-cache-sim",
+  "zero_trust_verified": true
+}

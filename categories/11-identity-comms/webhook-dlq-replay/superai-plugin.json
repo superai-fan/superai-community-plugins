@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-dlq-replay",
+  "slug": "webhook-dlq-replay",
+  "name_en": "Webhook DLQ Replay Planner",
+  "name_zh": "Webhook 死信分桶与重放规划器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook-dlq-replay",
+    "dead-letter-bucket",
+    "selective-replay",
+    "causal-ordering",
+    "stale-event-filter",
+    "retry-batch-plan",
+    "死信队列重放",
+    "因果序批处理"
+  ],
+  "summary_en": "Offline webhook dead-letter queue bucketizer and selective-replay planner that groups failures by HTTP status, endpoint, and time window, filters stale events, orders causal keys, and builds throttled batch plans.",
+  "summary_zh": "离线 Webhook 死信队列分桶与选择性重放规划器，支持按状态码/端点/时间窗聚合、过期事件过滤、因果键保序、限流分批重放计划及 Markdown 报告导出。",
+  "homepage": "https://superai.fan/plugins/webhook-dlq-replay",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-dlq-replay",
+  "zero_trust_verified": true
+}

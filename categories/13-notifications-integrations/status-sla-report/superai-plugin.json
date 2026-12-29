@@ -1,0 +1,30 @@
+{
+  "id": "superai-status-sla-report",
+  "slug": "status-sla-report",
+  "name_en": "Monthly Uptime & SLA Credit Report Engine",
+  "name_zh": "月度可用性统计与 SLA 赔付报表引擎",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla",
+    "uptime",
+    "credits",
+    "monthly-report",
+    "可用性统计",
+    "SLA赔付",
+    "停机扣除",
+    "月度报表"
+  ],
+  "summary_en": "Aggregate monthly service downtime intervals, subtract overlapping scheduled maintenance windows, compute SLA nines uptime and tiered credit liability, and render bilingual Markdown reports.",
+  "summary_zh": "汇总月度各服务故障停机区间，自动扣除重叠的计划维护窗口，计算 SLA 可用率与阶梯赔付比例，并输出中英文双语 Markdown 报表。",
+  "homepage": "https://superai.fan/plugins/status-sla-report",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/status-sla-report",
+  "zero_trust_verified": true
+}

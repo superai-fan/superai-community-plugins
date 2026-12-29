@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-polar-area",
+  "slug": "svg-polar-area",
+  "name_en": "SVG Polar Area Rose Chart",
+  "name_zh": "SVG 南丁格尔玫瑰图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "polar-area",
+    "nightingale-rose",
+    "radial-sectors",
+    "coxcomb-chart",
+    "南丁格尔玫瑰图",
+    "极坐标面积图",
+    "径向扇区",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible Nightingale rose and polar-area radial sector chart SVG generator with area-proportional or linear radius scaling, concentric grids, labels, and tooltip titles.",
+  "summary_zh": "纯 Python 无障碍南丁格尔玫瑰与极坐标面积图 SVG 生成插件，支持等角径向扇区、面积平方根/线性缩放、同心参考网格、双期对比与明暗主题渲染。",
+  "homepage": "https://superai.fan/plugins/svg-polar-area",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-polar-area",
+  "zero_trust_verified": true
+}

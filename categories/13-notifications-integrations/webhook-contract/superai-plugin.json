@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-contract",
+  "slug": "webhook-contract",
+  "name_en": "Event-Driven Webhook Schema Version Gate",
+  "name_zh": "事件驱动 Webhook 契约兼容性门禁",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "schema",
+    "compatibility",
+    "semver",
+    "契约门禁",
+    "兼容性校验",
+    "版本演进",
+    "废弃通知"
+  ],
+  "summary_en": "Diff webhook event envelope schemas across versions, enforce backward/forward/full compatibility gates, validate concrete event payloads, and generate deprecation notice timelines with SemVer advice.",
+  "summary_zh": "比对不同版本的 Webhook 事件信封 Schema，执行向后/向前/完全兼容性门禁检查，校验实际载荷并生成含 SemVer 建议的废弃迁移通知。",
+  "homepage": "https://superai.fan/plugins/webhook-contract",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-contract",
+  "zero_trust_verified": true
+}

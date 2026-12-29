@@ -1,0 +1,30 @@
+{
+  "id": "superai-team-oncall-roster",
+  "slug": "team-oncall-roster",
+  "name_en": "Team On-Call Roster",
+  "name_zh": "团队值班排班与升级链",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "oncall",
+    "schedule",
+    "rotation",
+    "escalation",
+    "ics-calendar",
+    "值班排班",
+    "换班覆盖",
+    "告警升级"
+  ],
+  "summary_en": "Timezone-aware rotating on-call schedule generator (daily or weekly) with holiday overrides, shift swap resolution, escalation chain builder, and Markdown/ICS export.",
+  "summary_zh": "支持时区的团队值班轮班排班工具，提供日/周轮转、节假日覆盖与换班冲突检查、多级告警升级链构建以及 Markdown/ICS 日历导出。",
+  "homepage": "https://superai.fan/plugins/team-oncall-roster",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/team-oncall-roster",
+  "zero_trust_verified": true
+}

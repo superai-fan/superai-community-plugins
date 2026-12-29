@@ -1,0 +1,32 @@
+{
+  "id": "superai-task-alert-hub",
+  "slug": "task-alert-hub",
+  "name_en": "Task Alert Hub",
+  "name_zh": "任务告警路由中心",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "alert-routing",
+    "quiet-hours",
+    "escalation",
+    "deduplication",
+    "notification-payload",
+    "任务告警",
+    "免打扰时段",
+    "告警升级",
+    "去重限流",
+    "通知格式化"
+  ],
+  "summary_en": "Pure-stdlib task-completion alert router with quiet-hours suppression, severity escalation rules, dedup/throttle windows, and structured notification payload formatters.",
+  "summary_zh": "纯标准库任务完成告警路由器，支持免打扰时段抑制、级别升级规则、去重限流窗口及结构化通知载荷格式化，无系统弹窗或外发调用。",
+  "homepage": "https://superai.fan/plugins/task-alert-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/task-alert-hub",
+  "zero_trust_verified": true
+}

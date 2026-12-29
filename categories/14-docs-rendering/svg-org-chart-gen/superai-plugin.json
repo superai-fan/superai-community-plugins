@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-org-chart-gen",
+  "slug": "svg-org-chart-gen",
+  "name_en": "Team & Service Ownership Tree SVG Engine",
+  "name_zh": "组织与服务归属树状图纯 SVG 引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "org-chart",
+    "tree-layout",
+    "svg",
+    "service-ownership",
+    "hierarchy",
+    "diagram",
+    "组织架构图",
+    "服务归属",
+    "树状图",
+    "矢量图"
+  ],
+  "summary_en": "Compute tidy hierarchical tree layouts from team or service-ownership JSON, audit span of control and depth balance, and render crisp zero-CDN pure-SVG org charts in light or dark themes.",
+  "summary_zh": "基于团队或服务归属 JSON 自动计算整洁的层级树布局，审计管理幅度、层级深度与缺失负责人，并渲染支持明暗主题的零外链纯 SVG 组织与归属树状图。",
+  "homepage": "https://superai.fan/plugins/svg-org-chart-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-org-chart-gen",
+  "zero_trust_verified": true
+}

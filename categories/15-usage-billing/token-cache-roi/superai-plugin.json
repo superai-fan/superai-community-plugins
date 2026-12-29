@@ -1,0 +1,31 @@
+{
+  "id": "superai-token-cache-roi",
+  "slug": "token-cache-roi",
+  "name_en": "System Prompt Caching Break-Even Modeler",
+  "name_zh": "系统提示词缓存盈亏平衡测算建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "prompt-caching",
+    "cache-roi",
+    "break-even",
+    "ttl-tuning",
+    "finops",
+    "提示词缓存",
+    "盈亏平衡",
+    "TTL调优",
+    "令牌省费"
+  ],
+  "summary_en": "Solves exact reuse-count break-even thresholds for LLM prompt caching across write premiums, read discounts, TTL windows, and shared prefix lengths with sensitivity tables.",
+  "summary_zh": "综合缓存写入溢价、命中折扣、TTL 存活窗口与共享前缀长度，精确求解系统提示词缓存的回本复用次数与敏感性收益矩阵。",
+  "homepage": "https://superai.fan/plugins/token-cache-roi",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-cache-roi",
+  "zero_trust_verified": true
+}

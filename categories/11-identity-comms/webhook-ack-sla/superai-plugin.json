@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-ack-sla",
+  "slug": "webhook-ack-sla",
+  "name_en": "Webhook Ack SLA Auditor",
+  "name_zh": "Webhook 确认延迟与风暴审计器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook-ack-sla",
+    "p99-latency-audit",
+    "retry-storm-sim",
+    "async-queue-offload",
+    "burst-drop-model",
+    "receiver-health",
+    "确认延迟审计",
+    "重试风暴仿真"
+  ],
+  "summary_en": "Offline webhook receiver SLA and p99 ack-latency auditor that detects slow synchronous handlers, simulates retry-storm amplification, estimates async queue-offload gains, and predicts burst drop rates.",
+  "summary_zh": "离线 Webhook 接收端 SLA 与 p99 确认延迟审计器，支持识别慢同步处理器、仿真重试风暴放大系数、估算异步队列解耦收益及预测突发丢包率。",
+  "homepage": "https://superai.fan/plugins/webhook-ack-sla",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-ack-sla",
+  "zero_trust_verified": true
+}

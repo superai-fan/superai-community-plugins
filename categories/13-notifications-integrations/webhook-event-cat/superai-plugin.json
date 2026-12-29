@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-event-cat",
+  "slug": "webhook-event-cat",
+  "name_en": "Webhook Event Catalog & Sample Doc Gen",
+  "name_zh": "Webhook 事件目录与订阅文档生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "event-catalog",
+    "api-docs",
+    "html-generator",
+    "事件目录",
+    "订阅文档",
+    "载荷示例",
+    "版本标签"
+  ],
+  "summary_en": "Compiles declarative webhook event registries offline into searchable bilingual Markdown and zero-CDN HTML subscription catalogs with payload samples, retry headers, and deprecation tags.",
+  "summary_zh": "离线将声明式 Webhook 事件注册表编译为可检索的双语 Markdown 与零外部依赖 HTML 订阅目录，含载荷示例、重试请求头及版本弃用标签。",
+  "homepage": "https://superai.fan/plugins/webhook-event-cat",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-event-cat",
+  "zero_trust_verified": true
+}

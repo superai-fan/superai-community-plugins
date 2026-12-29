@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-replay-sim",
+  "slug": "webhook-replay-sim",
+  "name_en": "Webhook Replay Simulator",
+  "name_zh": "Webhook 重放与积压模拟器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "replay",
+    "dead-letter",
+    "backoff",
+    "idempotency",
+    "积压回放",
+    "死信队列",
+    "退避重试"
+  ],
+  "summary_en": "Webhook outage catch-up and dead-letter replay simulator modeling backlog bursts, rate caps, partition FIFO ordering, idempotency deduplication, exponential retries, and SLA recovery stats.",
+  "summary_zh": "Webhook 故障积压回放与死信重放模拟器，支持突发流量排空估算、速率上限、分区保序、幂等去重、指数退避重试及恢复 SLA 达标评估。",
+  "homepage": "https://superai.fan/plugins/webhook-replay-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-replay-sim",
+  "zero_trust_verified": true
+}

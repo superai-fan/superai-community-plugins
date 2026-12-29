@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-treemap-gen",
+  "slug": "svg-treemap-gen",
+  "name_en": "Squarified Treemap SVG Generator",
+  "name_zh": "矩形树图布局求解与 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "treemap",
+    "squarified",
+    "hierarchy",
+    "svg",
+    "visualization",
+    "矩形树图",
+    "层级可视化",
+    "占比图"
+  ],
+  "summary_en": "Pure-Python squarified treemap layout solver and accessible hierarchical SVG generator with group coloring, aspect-ratio benchmarks, label-fit suppression, tail grouping, and tooltips.",
+  "summary_zh": "纯 Python 平方化矩形树图（Squarified Treemap）布局求解与 SVG 生成插件，支持分组配色、长宽比对比、小框文字自动隐藏、长尾合并及无障碍提示。",
+  "homepage": "https://superai.fan/plugins/svg-treemap-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-treemap-gen",
+  "zero_trust_verified": true
+}

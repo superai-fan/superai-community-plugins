@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/12-vision-multimodal/`).
 
-- **Official Category ID**: `vision-multimodal`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `vision-multimodal`
+- **Live Plugins / 收录插件数**: `77` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (77)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`ascii-canvas-studio`](./ascii-canvas-studio/) | ASCII/Unicode 终端图表与排版工坊 / ASCII & Unicode Canvas Studio | `cloud_mcp` | `MIT` | 纯 Python ASCII/Unicode 终端图形与排版插件，支持框图流程、CJK 双宽对齐表格、迷你趋势图、进度条、树状视图与甘特 |
 | [`bezier-motion-lab`](./bezier-motion-lab/) | 贝塞尔缓动与弹簧动效曲线实验室 / Bezier & Spring Motion Lab | `cloud_mcp` | `MIT` | 纯 Python CSS/SVG 三次贝塞尔缓动与阻尼弹簧曲线工具包，支持曲线采样、过冲与单调性分类、关键帧与 CSS linear() |
@@ -62,3 +62,28 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`svg-lorenz-curve`](./svg-lorenz-curve/) | SVG 洛伦兹曲线与基尼系数 / SVG Lorenz Curve & Gini | `cloud_mcp` | `MIT` | 纯 Python 洛伦兹不平等曲线与基尼系数 SVG 生成插件，支持绝对平等对角线、基尼阴影面积、多群组叠加对比、胡佛指数、帕尔马比率与 |
 | [`svg-marimekko-gen`](./svg-marimekko-gen/) | 马赛克变宽堆叠图 SVG 生成器 / Marimekko Mosaic Chart SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 马赛克图/变宽堆叠柱状图 SVG 生成插件，支持列宽按总量比例分配、段内占比、皮尔逊独立性残差分析、小块文字抑制及无障 |
 | [`svg-matrix-plot`](./svg-matrix-plot/) | SVG 相关与混淆矩阵图 / SVG Matrix Plot | `cloud_mcp` | `MIT` | 纯 Python 相关性与混淆矩阵 SVG 生成插件，支持发散/顺序热力色阶、单元数值标注、对角线高亮框、精确率与召回率边际栏及明暗主题 |
+| [`svg-network-force`](./svg-network-force/) | 力导向网络拓扑与社区聚类 SVG 生成器 / Force-Directed Network SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 确定性 Fruchterman-Reingold 力导向图布局与节点连线 SVG 生成插件，支持标签传播社区聚类、度数 |
+| [`svg-org-tree-gen`](./svg-org-tree-gen/) | 组织架构树与决策树 SVG 生成器 / Tidy Org-Chart & Tree SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 整洁树布局（Reingold-Tilford-lite）与组织架构图/决策树 SVG 生成插件，支持正交折线连接、可折 |
+| [`svg-parallel-coord`](./svg-parallel-coord/) | SVG 平行坐标图 / SVG Parallel Coordinates | `cloud_mcp` | `MIT` | 纯 Python 无障碍平行坐标图 SVG 生成插件，支持多维轴归一化、群组筛选高亮、相邻轴相关性重排、明暗主题图例与悬停提示，零外部依 |
+| [`svg-path-simplify`](./svg-path-simplify/) | SVG 路径简化优化器 / SVG Path Simplifier | `cloud_mcp` | `MIT` | 纯 Python SVG 路径折线/多边形优化插件：解析 M/L/H/V/Z 指令、执行道格拉斯-普克简化、紧凑量化与相对坐标压缩、计算 |
+| [`svg-polar-area`](./svg-polar-area/) | SVG 南丁格尔玫瑰图 / SVG Polar Area Rose Chart | `cloud_mcp` | `MIT` | 纯 Python 无障碍南丁格尔玫瑰与极坐标面积图 SVG 生成插件，支持等角径向扇区、面积平方根/线性缩放、同心参考网格、双期对比与明 |
+| [`svg-pyramid-chart`](./svg-pyramid-chart/) | SVG 金字塔与镜像对比图 / SVG Pyramid & Mirror Bar | `cloud_mcp` | `MIT` | 纯 Python 无障碍人群/群组金字塔与双向镜像柱状图 SVG 生成插件，支持居中类别轴、左右均衡差值、偏态检测、百分比模式与明暗主题 |
+| [`svg-qq-plot`](./svg-qq-plot/) | SVG Q-Q 与 P-P 正态概率图 / SVG Q-Q & P-P Normality Plot | `cloud_mcp` | `MIT` | 纯 Python 统计 Q-Q 与 P-P 正态概率图 SVG 生成插件，支持理论正态分位数求解、最小二乘参考线、95% 置信包络带、偏 |
+| [`svg-radar-polygon`](./svg-radar-polygon/) | 多维雷达图归一化与 SVG 生成器 / Radar & Spider Chart SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 多序列归一化雷达图/蛛网图 SVG 生成插件，支持同心网格环、辐射坐标轴、半透明多边形、面积占比评分、维度差异对比与图 |
+| [`svg-ridgeline-ui`](./svg-ridgeline-ui/) | SVG 山脊分布重叠图 / SVG Ridgeline Joyplot | `cloud_mcp` | `MIT` | 纯 Python 无障碍多序列山脊分布重叠图 SVG 生成插件，支持高斯核密度与分箱双模式、基线重叠比例控制、渐变填充色阶、中位数标记与 |
+| [`svg-sequence-gen`](./svg-sequence-gen/) | UML 时序图 DSL 解析与 SVG 生成器 / UML Sequence Diagram SVG Generator | `cloud_mcp` | `MIT` | 纯 Python UML 时序图 DSL 解析与无障碍 SVG 生成插件，支持参与者、生命线、同步/异步/返回箭头、激活条、alt/lo |
+| [`svg-smith-chart`](./svg-smith-chart/) | SVG 史密斯圆图与奈奎斯特图 / SVG Smith & Nyquist Chart | `cloud_mcp` | `MIT` | 纯 Python 射频归一化阻抗史密斯圆图与奈奎斯特极坐标图 SVG 生成插件，支持等电阻圆/等电抗弧网格、反射系数双向换算、驻波比与回 |
+| [`svg-spark-horizon`](./svg-spark-horizon/) | SVG 地平线多带时序图 / SVG Horizon Chart | `cloud_mcp` | `MIT` | 纯 Python 多带地平线时序图 SVG 生成插件，支持正负镜像折叠、多层透明度色带叠加、异常峰谷检测、紧凑多行仪表盘与明暗主题无障碍 |
+| [`svg-spark-matrix`](./svg-spark-matrix/) | SVG 小多图迷你折线矩阵 / SVG Small-Multiples Spark Grid | `cloud_mcp` | `MIT` | 纯 Python 小多图分面与迷你折线矩阵 SVG 生成插件，支持统一/独立纵轴缩放、极值点标记、异常值高亮环、涨跌幅角标与明暗主题无障 |
+| [`svg-spark-table`](./svg-spark-table/) | SVG 仪表盘指标表与迷你图生成器 / SVG Dashboard Spark Table Forge | `cloud_mcp` | `MIT` | 纯 Python 无障碍仪表盘指标表 SVG 生成插件，支持对齐 KPI 行、内联迷你趋势图、子弹目标条、环比徽章、趋势箭头与明暗主题切 |
+| [`svg-step-chart`](./svg-step-chart/) | SVG 阶梯状态与 SLA 图 / SVG Step-Line SLA Chart | `cloud_mcp` | `MIT` | 纯 Python 阶梯折线与 KPI/SLA 状态切换 SVG 生成插件，支持 step-after/before/mid 模式、阈值参 |
+| [`svg-stream-graph`](./svg-stream-graph/) | SVG 主题河流图 / SVG Streamgraph | `cloud_mcp` | `MIT` | 纯 Python 无障碍中心对称主题河流图与堆叠面积图 SVG 生成插件，支持平滑贝塞尔丝带、Silhouette/Wiggle/Zer |
+| [`svg-sunburst-gen`](./svg-sunburst-gen/) | 径向旭日图层级 SVG 生成器 / Radial Sunburst Chart SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 径向层级旭日图 SVG 生成插件，支持多环比例圆弧、中心总计摘要、层级透明度渐隐、小分支合并、图例与无障碍提示。 |
+| [`svg-ternary-plot`](./svg-ternary-plot/) | SVG 三元相图 / SVG Ternary Simplex Plot | `cloud_mcp` | `MIT` | 纯 Python 三元单纯形混合三角散点图 SVG 生成插件，支持重心坐标归一化投影、网格参考线、分组质心计算、主导角点分类、图例与明暗 |
+| [`svg-timeline-arc`](./svg-timeline-arc/) | 时序弧线关系图 SVG 生成器 / Curved Arc Diagram SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 弯曲弧线图 SVG 生成插件，面向有序事件、依赖与交叉引用可视化，支持跨度比例弧高、度数缩放节点、线性重排减跨度及无障 |
+| [`svg-treemap-gen`](./svg-treemap-gen/) | 矩形树图布局求解与 SVG 生成器 / Squarified Treemap SVG Generator | `cloud_mcp` | `MIT` | 纯 Python 平方化矩形树图（Squarified Treemap）布局求解与 SVG 生成插件，支持分组配色、长宽比对比、小框文字 |
+| [`svg-upset-plot`](./svg-upset-plot/) | SVG UpSet 多集合交集矩阵图 / SVG UpSet Intersection Matrix | `cloud_mcp` | `MIT` | 纯 Python UpSet 多集合交集矩阵图 SVG 生成插件，支持 2–8 集合精确互斥交集分解、二值点阵连线、边际集合柱状图、独占 |
+| [`svg-violin-plot`](./svg-violin-plot/) | SVG 小提琴分布图 / SVG Violin Distribution Plot | `cloud_mcp` | `MIT` | 纯 Python 无障碍多分组小提琴分布图 SVG 生成插件，支持对称高斯核密度曲线、中位数与四分位距标记、均值菱形、组间分布对比与明暗 |
+| [`svg-voronoi-lite`](./svg-voronoi-lite/) | 泰森多边形 Voronoi 分区 SVG 生成器 / Voronoi Partition SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 有界二维 Voronoi 泰森多边形分区插件，基于半平面裁剪求解精确单元顶点，支持 Lloyd 质心松弛、最近站点查询 |
+| [`timeline-gantt-svg`](./timeline-gantt-svg/) | 项目甘特图与时间轴 SVG 生成器 / Timeline & Gantt SVG Forge | `cloud_mcp` | `MIT` | 纯 Python 项目时间轴与甘特图 SVG 生成插件，支持排期依赖冲突检测、重叠审查、进度填充、里程碑菱形、今日标记线、日程平移及 C |
+| [`wireframe-spec-ui`](./wireframe-spec-ui/) | 声明式 UI 线框图 SVG 编译器 / UI Wireframe Spec Compiler | `cloud_mcp` | `MIT` | 纯 Python 声明式 JSON UI 线框图编译器，基于 12 栏网格生成导航栏、侧边栏、卡片、表格、表单、按钮与图表占位 SVG  |

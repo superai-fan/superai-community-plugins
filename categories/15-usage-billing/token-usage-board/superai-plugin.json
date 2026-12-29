@@ -1,0 +1,30 @@
+{
+  "id": "superai-token-usage-board",
+  "slug": "token-usage-board",
+  "name_en": "Token Usage Board",
+  "name_zh": "Token 用量看板引擎",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tokens",
+    "usage",
+    "ledger",
+    "dashboard",
+    "svg",
+    "billing",
+    "用量统计",
+    "看板"
+  ],
+  "summary_en": "Local token consumption ledger tracking input, output, cached, and reasoning tokens with daily, weekly, model, and project rollups, anomaly detection, and Markdown/SVG bar-chart dashboards.",
+  "summary_zh": "本地 Token 消耗台账引擎，统计输入、输出、缓存与推理 Token，支持按天/按周/按模型/按项目汇总、趋势与异常检测，并输出 Markdown 与内联 SVG 柱状图看板。",
+  "homepage": "https://superai.fan/plugins/token-usage-board",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-usage-board",
+  "zero_trust_verified": true
+}

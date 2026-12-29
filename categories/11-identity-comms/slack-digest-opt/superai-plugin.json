@@ -1,0 +1,30 @@
+{
+  "id": "superai-slack-digest-opt",
+  "slug": "slack-digest-opt",
+  "name_en": "Chat Digest Noise Optimizer",
+  "name_zh": "团队频道通知降噪与摘要优化器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "chat-noise-budget",
+    "digest-batching",
+    "bot-grouping",
+    "thread-rollup",
+    "alert-fatigue",
+    "channel-hygiene",
+    "频道通知降噪",
+    "摘要合并优化"
+  ],
+  "summary_en": "Offline team chat-channel notification digest and noise-budget optimizer that groups bot chatter, models thread-rollup savings, respects quiet hours, scores alert fatigue, and plans batched digests.",
+  "summary_zh": "离线团队聊天频道通知摘要与降噪预算优化器，支持机器人消息聚类、线程折叠节省测算、静默时段控制、告警疲劳评分及分批摘要排期。",
+  "homepage": "https://superai.fan/plugins/slack-digest-opt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/slack-digest-opt",
+  "zero_trust_verified": true
+}

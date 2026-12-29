@@ -1,0 +1,32 @@
+{
+  "id": "superai-token-quota-split",
+  "slug": "token-quota-split",
+  "name_en": "Multi-Tenant Token Quota Allocator",
+  "name_zh": "多租户 Token 配额切分与借调器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multi-tenant",
+    "quota-allocation",
+    "fair-share",
+    "burst-borrowing",
+    "starvation-audit",
+    "多租户配额",
+    "公平共享",
+    "弹性借调",
+    "保底额度",
+    "饥饿检测"
+  ],
+  "summary_en": "Allocates shared RPM, TPM, and dollar quota pools across tenants using weighted fair-share, guaranteed floors, and elastic burst borrowing, with starvation and fairness auditing.",
+  "summary_zh": "采用加权公平共享、保底配额与弹性借调策略在多租户间切分 RPM/TPM 与预算池，并审计饥饿风险与分配公平性。",
+  "homepage": "https://superai.fan/plugins/token-quota-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-quota-split",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "superai-slides-outline-qa",
+  "slug": "slides-outline-qa",
+  "name_en": "Executive Presentation Storyline & Arc QA",
+  "name_zh": "高管汇报 PPT 逻辑主线与页数质检器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "presentation",
+    "storyline",
+    "scqa",
+    "pyramid-principle",
+    "slides-qa",
+    "pacing",
+    "高管汇报",
+    "逻辑主线",
+    "金字塔原理",
+    "演示质检"
+  ],
+  "summary_en": "Audit executive slide outlines against SCQA and Pyramid principles for action-title clarity, narrative completeness, bullet density, and time-per-slide pacing, plus generate outline templates.",
+  "summary_zh": "按 SCQA 与金字塔原理审计高管汇报 PPT 大纲，检查结论式标题、逻辑闭环完整性、要点密度与单页时长分配，并生成多场景汇报大纲模板。",
+  "homepage": "https://superai.fan/plugins/slides-outline-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/slides-outline-qa",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-sequence-gen",
+  "slug": "svg-sequence-gen",
+  "name_en": "UML Sequence Diagram SVG Generator",
+  "name_zh": "UML 时序图 DSL 解析与 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "uml",
+    "sequence-diagram",
+    "svg",
+    "architecture",
+    "dsl",
+    "时序图",
+    "交互图",
+    "SVG渲染"
+  ],
+  "summary_en": "Pure-Python UML sequence-diagram DSL parser and accessible SVG generator rendering participants, lifelines, sync/async/return arrows, activation bars, alt/loop/opt frames, and notes in dark/light themes.",
+  "summary_zh": "纯 Python UML 时序图 DSL 解析与无障碍 SVG 生成插件，支持参与者、生命线、同步/异步/返回箭头、激活条、alt/loop/opt 组合框与备注渲染。",
+  "homepage": "https://superai.fan/plugins/svg-sequence-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-sequence-gen",
+  "zero_trust_verified": true
+}

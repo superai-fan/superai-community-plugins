@@ -1,0 +1,32 @@
+{
+  "id": "superai-token-budget-sim",
+  "slug": "token-budget-sim",
+  "name_en": "Multi-User Monthly Token Pool Simulator",
+  "name_zh": "多用户月度 Token 额度池消费模拟器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "token-pool",
+    "monte-carlo",
+    "rollover-policy",
+    "budget-sim",
+    "soft-warning",
+    "额度池模拟",
+    "蒙特卡洛",
+    "结转策略",
+    "突发需求",
+    "超额概率"
+  ],
+  "summary_en": "Runs deterministic Monte Carlo simulations of shared multi-user monthly token pools under bursty demand, evaluating rollover policies, soft-warning triggers, and exhaustion probabilities.",
+  "summary_zh": "对多用户共享月度 Token 额度池执行确定性蒙特卡洛仿真，评估突发需求下的结转策略、软告警触发率与额度耗尽概率。",
+  "homepage": "https://superai.fan/plugins/token-budget-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-budget-sim",
+  "zero_trust_verified": true
+}

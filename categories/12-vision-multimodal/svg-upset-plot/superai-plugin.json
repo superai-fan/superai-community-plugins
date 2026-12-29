@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-upset-plot",
+  "slug": "svg-upset-plot",
+  "name_en": "SVG UpSet Intersection Matrix",
+  "name_zh": "SVG UpSet 多集合交集矩阵图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "upset-plot",
+    "multi-set-matrix",
+    "intersection-bars",
+    "set-exclusivity",
+    "UpSet交集图",
+    "多集合分析",
+    "二值点阵",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python UpSet multi-set intersection-matrix SVG generator with sorted intersection size bars, binary membership dot-matrix, marginal set totals, exclusivity stats, and tooltip titles.",
+  "summary_zh": "纯 Python UpSet 多集合交集矩阵图 SVG 生成插件，支持 2–8 集合精确互斥交集分解、二值点阵连线、边际集合柱状图、独占度分析与明暗主题无障碍渲染。",
+  "homepage": "https://superai.fan/plugins/svg-upset-plot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-upset-plot",
+  "zero_trust_verified": true
+}

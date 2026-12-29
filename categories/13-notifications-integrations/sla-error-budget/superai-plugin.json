@@ -1,0 +1,30 @@
+{
+  "id": "superai-sla-error-budget",
+  "slug": "sla-error-budget",
+  "name_en": "SLO Error-Budget Burn-Rate Alert Modeler",
+  "name_zh": "SLO 错误预算消耗速率告警建模器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slo",
+    "error-budget",
+    "burn-rate",
+    "alerting",
+    "错误预算",
+    "消耗速率",
+    "多窗口告警",
+    "发布冻结"
+  ],
+  "summary_en": "Model multi-window multi-burn-rate SLO alerts (1h/6h/3d), compute error-budget allowances in events and minutes, evaluate firing page/ticket thresholds, and project budget exhaustion dates.",
+  "summary_zh": "构建 1h/6h/3d 多窗口多消耗速率 SLO 告警模型，计算事件数与分钟级错误预算、判定寻呼/工单告警触发状态，并预测错误预算耗尽时间。",
+  "homepage": "https://superai.fan/plugins/sla-error-budget",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/sla-error-budget",
+  "zero_trust_verified": true
+}

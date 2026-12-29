@@ -1,0 +1,32 @@
+{
+  "id": "superai-wiki-orphan-graph",
+  "slug": "wiki-orphan-graph",
+  "name_en": "Docs Knowledge Graph & Orphan Page Finder",
+  "name_zh": "文档知识图谱与孤岛页面排查器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wiki",
+    "knowledge-graph",
+    "pagerank",
+    "orphan-pages",
+    "mermaid",
+    "sitemap",
+    "知识图谱",
+    "孤岛页面",
+    "内链权重",
+    "站点地图"
+  ],
+  "summary_en": "Build internal link graphs across Markdown and WikiLink pages, rank hub pages with pure-Python PageRank, identify unreachable orphans and dead-end stubs, and render Mermaid sitemaps.",
+  "summary_zh": "解析 Markdown 与 WikiLink 内链构建文档知识图谱，使用纯 Python PageRank 计算核心枢纽页，排查不可达孤岛页与死胡同短页，并渲染 Mermaid 站点地图。",
+  "homepage": "https://superai.fan/plugins/wiki-orphan-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/wiki-orphan-graph",
+  "zero_trust_verified": true
+}

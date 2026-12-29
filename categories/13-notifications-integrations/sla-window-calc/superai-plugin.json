@@ -1,0 +1,30 @@
+{
+  "id": "superai-sla-window-calc",
+  "slug": "sla-window-calc",
+  "name_en": "Business-Hours & Holiday SLA Clock Engine",
+  "name_zh": "工作日节假日 SLA 计时与超时计算引擎",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla",
+    "business-hours",
+    "holiday-calendar",
+    "timezone",
+    "SLA计时",
+    "工作日历",
+    "节假日",
+    "超时审计"
+  ],
+  "summary_en": "Computes elapsed business-hours SLA durations across timezone schedules, custom holiday calendars, and pause intervals offline, projecting target deadlines and flagging breach risks.",
+  "summary_zh": "离线计算跨时区工作日历、自定义节假日与挂起暂停区间内的 SLA 有效耗时，推算截止时间并识别超时违约风险。",
+  "homepage": "https://superai.fan/plugins/sla-window-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/sla-window-calc",
+  "zero_trust_verified": true
+}

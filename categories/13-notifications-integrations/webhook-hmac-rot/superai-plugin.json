@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-hmac-rot",
+  "slug": "webhook-hmac-rot",
+  "name_en": "Zero-Downtime Webhook Secret Rotation Sim",
+  "name_zh": "零停机 Webhook 密钥轮转窗口模拟器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "hmac-sha256",
+    "secret-rotation",
+    "zero-downtime",
+    "密钥轮转",
+    "签名验证",
+    "灰度发布",
+    "割接审计"
+  ],
+  "summary_en": "Simulates dual-active HMAC-SHA256 webhook secret rotation windows across overlapping consumer rollouts, verifying accept/reject transitions, cutover safety, and rollback readiness offline.",
+  "summary_zh": "离线模拟多消费端灰度期间的双活 HMAC-SHA256 Webhook 密钥轮转窗口，校验验签通过与拒绝状态转移、割接安全性及回滚就绪度。",
+  "homepage": "https://superai.fan/plugins/webhook-hmac-rot",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-hmac-rot",
+  "zero_trust_verified": true
+}

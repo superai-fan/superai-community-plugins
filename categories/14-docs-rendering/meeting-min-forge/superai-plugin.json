@@ -1,0 +1,32 @@
+{
+  "id": "superai-meeting-min-forge",
+  "slug": "meeting-min-forge",
+  "name_en": "Structured Meeting Minutes & Action Compiler",
+  "name_zh": "结构化会议纪要与待办行动编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "meeting-minutes",
+    "action-items",
+    "decisions",
+    "reminders",
+    "markdown",
+    "productivity",
+    "会议纪要",
+    "待办清单",
+    "决议提取",
+    "跟进提醒"
+  ],
+  "summary_en": "Parse raw meeting notes into structured decisions, owner-assigned action items, due dates, and open questions, audit ownerless or overdue tasks, and export Markdown minutes or reminder packs.",
+  "summary_zh": "将原始会议笔记解析为决议、负责人待办事项、截止日期与待确认问题，核查无主或逾期任务，并导出结构化 Markdown 纪要与按人分组的跟进提醒清单。",
+  "homepage": "https://superai.fan/plugins/meeting-min-forge",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/meeting-min-forge",
+  "zero_trust_verified": true
+}

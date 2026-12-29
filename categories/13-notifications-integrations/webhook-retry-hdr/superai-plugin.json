@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-retry-hdr",
+  "slug": "webhook-retry-hdr",
+  "name_en": "Retry-After & Rate-Limit Header Parser",
+  "name_zh": "Retry-After 与限流响应头解析规划器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retry-after",
+    "rate-limit",
+    "http-headers",
+    "backoff",
+    "限流响应头",
+    "退避策略",
+    "突发配额",
+    "重试规划"
+  ],
+  "summary_en": "Parses Retry-After (delta-seconds and HTTP-date), RateLimit-*, and X-RateLimit-* response headers offline into safe retry backoff schedules and burst pacing budgets.",
+  "summary_zh": "离线解析 Retry-After（秒数与 HTTP-date）、RateLimit-* 与 X-RateLimit-* 响应头，生成安全的重试退避计划与突发配额节奏。",
+  "homepage": "https://superai.fan/plugins/webhook-retry-hdr",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-retry-hdr",
+  "zero_trust_verified": true
+}

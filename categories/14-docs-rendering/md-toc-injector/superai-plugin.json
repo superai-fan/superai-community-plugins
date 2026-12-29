@@ -1,0 +1,32 @@
+{
+  "id": "superai-md-toc-injector",
+  "slug": "md-toc-injector",
+  "name_en": "GFM Table-of-Contents Generator & Checker",
+  "name_zh": "GFM 文档目录自动生成与一致性校验器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "toc",
+    "gfm-slug",
+    "table-of-contents",
+    "anchor-check",
+    "docs-automation",
+    "目录生成",
+    "锚点校验",
+    "文档同步",
+    "中英文标题"
+  ],
+  "summary_en": "Generate deterministic GFM slugged Table of Contents blocks honoring code fences and CJK headings, detect TOC drift and duplicate anchors, and inject updated TOC blocks cleanly.",
+  "summary_zh": "生成确定性的 GFM 风格 Markdown 目录块（兼容中英文标题并跳过代码块），检测已有目录与正文标题的漂移偏差及重复锚点，并支持无损注入与更新。",
+  "homepage": "https://superai.fan/plugins/md-toc-injector",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/md-toc-injector",
+  "zero_trust_verified": true
+}

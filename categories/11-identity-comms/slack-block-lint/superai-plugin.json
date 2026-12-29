@@ -1,0 +1,30 @@
+{
+  "id": "superai-slack-block-lint",
+  "slug": "slack-block-lint",
+  "name_en": "Interactive Block Card Linter",
+  "name_zh": "富文本交互卡片校验器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "block-kit",
+    "message-card",
+    "accessibility",
+    "chatops",
+    "validation",
+    "消息卡片",
+    "无障碍校验",
+    "字符限制"
+  ],
+  "summary_en": "Rich interactive message card (Block-Kit-style) JSON linter enforcing block counts, character limits, unique action_ids, fallback text, image alt accessibility, and fallback generation.",
+  "summary_zh": "富文本交互消息卡片（Block-Kit 风格）JSON 校验器，检查块数量、字符上限、action_id 唯一性、回退文本与图片 alt 无障碍要求，并自动生成纯文本摘要。",
+  "homepage": "https://superai.fan/plugins/slack-block-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/slack-block-lint",
+  "zero_trust_verified": true
+}

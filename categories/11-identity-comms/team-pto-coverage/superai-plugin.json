@@ -1,0 +1,30 @@
+{
+  "id": "superai-team-pto-coverage",
+  "slug": "team-pto-coverage",
+  "name_en": "Team PTO Coverage Analyzer",
+  "name_zh": "休假重叠与技能覆盖分析器",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pto-overlap-check",
+    "staffing-coverage",
+    "skill-matrix-audit",
+    "spof-date-detector",
+    "leave-approval-plan",
+    "shift-minimums",
+    "休假重叠分析",
+    "技能覆盖校验"
+  ],
+  "summary_en": "Offline leave/PTO overlap and specialty-coverage analyzer that checks minimum staffing per skill and shift, flags single-point-of-failure dates, plans conflict-free approval order, and renders Markdown reports.",
+  "summary_zh": "离线休假重叠与专业技能覆盖分析器，支持按技能与班次校验最低在岗人数、识别单点风险日期、规划无冲突审批顺序及导出 Markdown 覆盖报告。",
+  "homepage": "https://superai.fan/plugins/team-pto-coverage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/team-pto-coverage",
+  "zero_trust_verified": true
+}

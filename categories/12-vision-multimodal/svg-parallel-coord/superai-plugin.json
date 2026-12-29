@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-parallel-coord",
+  "slug": "svg-parallel-coord",
+  "name_en": "SVG Parallel Coordinates",
+  "name_zh": "SVG 平行坐标图",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "parallel-coordinates",
+    "multivariate-svg",
+    "cohort-highlight",
+    "axis-normalization",
+    "平行坐标图",
+    "多维数据可视化",
+    "群组高亮",
+    "无障碍SVG"
+  ],
+  "summary_en": "Pure-Python accessible parallel-coordinates SVG generator with axis normalization, cohort filtering, adjacent-axis correlation sorting, dark/light themes, legends, and tooltip titles.",
+  "summary_zh": "纯 Python 无障碍平行坐标图 SVG 生成插件，支持多维轴归一化、群组筛选高亮、相邻轴相关性重排、明暗主题图例与悬停提示，零外部依赖与脚本标签。",
+  "homepage": "https://superai.fan/plugins/svg-parallel-coord",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-parallel-coord",
+  "zero_trust_verified": true
+}

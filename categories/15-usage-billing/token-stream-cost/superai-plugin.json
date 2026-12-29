@@ -1,0 +1,31 @@
+{
+  "id": "superai-token-stream-cost",
+  "slug": "token-stream-cost",
+  "name_en": "Streaming Chunk Overhead & Output Modeler",
+  "name_zh": "流式输出长度分布与长尾成本建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "streaming-cost",
+    "tail-tokens",
+    "ttft-latency",
+    "abort-savings",
+    "finops",
+    "流式输出",
+    "长尾成本",
+    "中止节省",
+    "令牌分布"
+  ],
+  "summary_en": "Models LLM streaming output-token length distributions (lognormal and empirical percentiles) comparing mean vs p95/p99 tail costs, SSE framing overhead, TTFT, and client-abort savings.",
+  "summary_zh": "基于对数正态与经验分位分布建模大模型流式输出长度，对比均值与 P95/P99 长尾成本、SSE 分帧开销、首字延迟及提前中止节省空间。",
+  "homepage": "https://superai.fan/plugins/token-stream-cost",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/token-stream-cost",
+  "zero_trust_verified": true
+}

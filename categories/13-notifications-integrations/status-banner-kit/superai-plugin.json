@@ -1,0 +1,30 @@
+{
+  "id": "superai-status-banner-kit",
+  "slug": "status-banner-kit",
+  "name_en": "In-App Banner & Outage Notice HTML Kit",
+  "name_zh": "应用内公告横幅与降级提示组件套件",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "banner",
+    "outage",
+    "a11y",
+    "html",
+    "公告横幅",
+    "降级提示",
+    "无障碍",
+    "深色模式"
+  ],
+  "summary_en": "Compile outage, maintenance, warning, and info announcement specs into accessible zero-CDN HTML/CSS in-app banners with dismiss rules, ARIA live roles, and light/dark-mode parity.",
+  "summary_zh": "将故障、维护、警告与信息公告规格编译为无障碍、零外部 CDN 的应用内 HTML/CSS 横幅组件，内置关闭规则、ARIA live 角色与深浅色主题适配。",
+  "homepage": "https://superai.fan/plugins/status-banner-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/status-banner-kit",
+  "zero_trust_verified": true
+}

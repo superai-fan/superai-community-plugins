@@ -1,0 +1,31 @@
+{
+  "id": "superai-saas-annual-disc",
+  "slug": "saas-annual-disc",
+  "name_en": "Monthly vs Annual Prepay Cashflow Modeler",
+  "name_zh": "月付与年付折扣现金流与留存测算器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "annual-discount",
+    "prepay-cashflow",
+    "ltv-cac",
+    "saas-retention",
+    "finops",
+    "年付折扣",
+    "预付现金流",
+    "留存测算",
+    "生命周期价值"
+  ],
+  "summary_en": "Models upfront prepay cashflow, churn-adjusted LTV, net present value, and optimal annual-plan discount percentages across customer segments comparing monthly vs annual billing.",
+  "summary_zh": "对比月付与年付预缴定价方案，量化前期现金流回笼、流失调整后 LTV、折现净现值及不同客群的最优年付折扣率。",
+  "homepage": "https://superai.fan/plugins/saas-annual-disc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/saas-annual-disc",
+  "zero_trust_verified": true
+}

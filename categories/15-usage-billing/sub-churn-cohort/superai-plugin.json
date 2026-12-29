@@ -1,0 +1,32 @@
+{
+  "id": "superai-sub-churn-cohort",
+  "slug": "sub-churn-cohort",
+  "name_en": "SaaS MRR, NRR & Cohort Retention Modeler",
+  "name_zh": "SaaS 留存队列与净收入留存建模器",
+  "version": "1.0.0",
+  "category": "usage-billing",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cohort-retention",
+    "mrr-waterfall",
+    "nrr-grr",
+    "saas-churn",
+    "ltv-cac",
+    "留存队列",
+    "净收入留存",
+    "MRR瀑布",
+    "流失分析",
+    "回本周期"
+  ],
+  "summary_en": "Builds monthly cohort retention matrices, MRR new/expansion/contraction/churn waterfalls, NRR and GRR metrics, and LTV/CAC payback tables for subscription businesses.",
+  "summary_zh": "构建月度留存队列矩阵、新增/增购/缩减/流失 MRR 瀑布流、NRR/GRR 指标与 LTV/CAC 回本周期分析表。",
+  "homepage": "https://superai.fan/plugins/sub-churn-cohort",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/15-usage-billing/sub-churn-cohort",
+  "zero_trust_verified": true
+}

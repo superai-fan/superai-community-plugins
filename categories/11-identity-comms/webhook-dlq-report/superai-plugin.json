@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-dlq-report",
+  "slug": "webhook-dlq-report",
+  "name_en": "Webhook Delivery Scorecard",
+  "name_zh": "Webhook 投递可靠性评分卡",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "reliability",
+    "slo",
+    "dlq",
+    "scorecard",
+    "投递监控",
+    "可靠性评分",
+    "熔断建议"
+  ],
+  "summary_en": "Webhook delivery reliability and HTTP status scorecard aggregating 2xx/3xx/4xx/5xx/timeout/TLS outcomes per endpoint, computing SLO nines, ranking flaky targets, and recommending retry tuning.",
+  "summary_zh": "Webhook 投递可靠性与 HTTP 状态评分卡，按端点聚合 2xx/3xx/4xx/5xx/超时/TLS 结果、计算 SLO 可用率与 P95 延迟、排序波动端点并推荐熔断与重试调整。",
+  "homepage": "https://superai.fan/plugins/webhook-dlq-report",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/webhook-dlq-report",
+  "zero_trust_verified": true
+}

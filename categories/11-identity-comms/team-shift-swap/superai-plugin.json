@@ -1,0 +1,30 @@
+{
+  "id": "superai-team-shift-swap",
+  "slug": "team-shift-swap",
+  "name_en": "Team Shift Swap Validator",
+  "name_zh": "团队换班公平性与休息校验",
+  "version": "1.0.0",
+  "category": "identity-comms",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "shift-swap",
+    "on-call",
+    "fairness",
+    "rest-gap",
+    "scheduling",
+    "换班校验",
+    "公平性",
+    "休息间隔"
+  ],
+  "summary_en": "On-call and support shift-swap fairness and rest-gap validator checking consecutive-day fatigue, minimum rest hours, weekend/holiday equity, timezone handoffs, and proposing conflict-free swaps.",
+  "summary_zh": "值班与客服换班公平性及休息间隔校验工具，检查连续值班疲劳、最小休息时长、周末节假日均衡度与交接时区舒适度，并推荐无冲突换班方案。",
+  "homepage": "https://superai.fan/plugins/team-shift-swap",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/11-identity-comms/team-shift-swap",
+  "zero_trust_verified": true
+}

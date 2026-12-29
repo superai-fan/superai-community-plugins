@@ -1,0 +1,32 @@
+{
+  "id": "superai-openapi-doc-render",
+  "slug": "openapi-doc-render",
+  "name_en": "OpenAPI Spec & SDK Doc Renderer",
+  "name_zh": "OpenAPI 接口文档与示例渲染器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openapi",
+    "swagger",
+    "api-docs",
+    "sdk-snippets",
+    "breaking-changes",
+    "html-docs",
+    "接口文档",
+    "代码示例",
+    "契约校验",
+    "变更对比"
+  ],
+  "summary_en": "Validate OpenAPI 3.x specifications, render Markdown and zero-CDN HTML API documentation, generate Python and TypeScript client snippets, and detect breaking changes between spec versions.",
+  "summary_zh": "校验 OpenAPI 3.x 接口规范，渲染 Markdown 与零外链 HTML 文档，生成 Python/TypeScript 调用示例并对比版本间的破坏性变更。",
+  "homepage": "https://superai.fan/plugins/openapi-doc-render",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/openapi-doc-render",
+  "zero_trust_verified": true
+}

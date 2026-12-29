@@ -1,0 +1,32 @@
+{
+  "id": "superai-table-pivot-md",
+  "slug": "table-pivot-md",
+  "name_en": "Multi-Dimension Pivot & Rollup MD Compiler",
+  "name_zh": "多维数据透视与汇总 Markdown 编译器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pivot-table",
+    "markdown",
+    "rollup",
+    "aggregation",
+    "cjk-align",
+    "数据透视",
+    "汇总报表",
+    "多维聚合",
+    "表格渲染",
+    "HTML表格"
+  ],
+  "summary_en": "Computes row-by-column pivot aggregations (sum, avg, count, min, max) with subtotals, percent-of-total, and CJK-width-aligned Markdown or zero-CDN HTML tables.",
+  "summary_zh": "对结构化记录执行行列多维透视聚合（求和、均值、计数、最值），自动计算小计与占比并输出 CJK 等宽对齐 Markdown 或零依赖 HTML 表格。",
+  "homepage": "https://superai.fan/plugins/table-pivot-md",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/table-pivot-md",
+  "zero_trust_verified": true
+}

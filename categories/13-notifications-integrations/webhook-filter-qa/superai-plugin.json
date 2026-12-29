@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-filter-qa",
+  "slug": "webhook-filter-qa",
+  "name_en": "Webhook Event Filter & Subscription Rule QA",
+  "name_zh": "Webhook 事件过滤与订阅规则审计器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "event-filter",
+    "subscription",
+    "glob-audit",
+    "事件过滤",
+    "订阅审计",
+    "规则重叠",
+    "通配检查"
+  ],
+  "summary_en": "Evaluates webhook event subscription filters offline against event catalogs to catch overly broad wildcards, dead rules matching zero events, duplicate subscriptions, and overlap noise.",
+  "summary_zh": "离线审计 Webhook 事件订阅过滤规则，结合事件目录识别过宽通配符、零命中死规则、重复订阅及规则重叠问题。",
+  "homepage": "https://superai.fan/plugins/webhook-filter-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-filter-qa",
+  "zero_trust_verified": true
+}

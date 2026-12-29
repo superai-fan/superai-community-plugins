@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-venn-matrix",
+  "slug": "svg-venn-matrix",
+  "name_en": "Venn, Euler & Feature-Matrix SVG Lab",
+  "name_zh": "韦恩图与功能对比矩阵纯 SVG 工坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "venn-diagram",
+    "svg",
+    "comparison-matrix",
+    "feature-table",
+    "html",
+    "韦恩图",
+    "功能对比矩阵",
+    "纯SVG",
+    "集合交并",
+    "无障碍表格"
+  ],
+  "summary_en": "Renders 2-set and 3-set Venn diagrams and check/cross feature comparison matrices as standalone zero-CDN SVGs and accessible HTML tables.",
+  "summary_zh": "将集合交并数据与产品功能对比表渲染为零外部依赖的 2/3 集合纯 SVG 韦恩图及无障碍 HTML 对比矩阵。",
+  "homepage": "https://superai.fan/plugins/svg-venn-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-venn-matrix",
+  "zero_trust_verified": true
+}

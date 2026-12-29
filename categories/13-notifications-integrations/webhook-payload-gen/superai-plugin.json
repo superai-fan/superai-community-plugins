@@ -1,0 +1,30 @@
+{
+  "id": "superai-webhook-payload-gen",
+  "slug": "webhook-payload-gen",
+  "name_en": "Sample Event & Webhook Fixture Generator",
+  "name_zh": "多场景 Webhook 测试事件样本生成器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "fixtures",
+    "testing",
+    "events",
+    "测试样本",
+    "事件模拟",
+    "契约夹具",
+    "集成调试"
+  ],
+  "summary_en": "Generate deterministic, realistic webhook event fixtures for order, payment, pull-request, deploy, alert, and user-lifecycle scenarios with schema metadata and safe RFC 2606 callback URLs.",
+  "summary_zh": "为订单、支付、PR、发布、告警与用户生命周期六大场景生成可复现的 Webhook 测试事件夹具，附带 Schema 元数据与安全的 RFC 2606 示例回调链接。",
+  "homepage": "https://superai.fan/plugins/webhook-payload-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/webhook-payload-gen",
+  "zero_trust_verified": true
+}

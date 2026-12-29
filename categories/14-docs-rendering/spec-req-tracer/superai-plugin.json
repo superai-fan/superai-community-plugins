@@ -1,0 +1,32 @@
+{
+  "id": "superai-spec-req-tracer",
+  "slug": "spec-req-tracer",
+  "name_en": "PRD-to-Test Requirement Traceability Matrix",
+  "name_zh": "需求到测试用例追溯矩阵引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "traceability",
+    "prd",
+    "requirements",
+    "qa-matrix",
+    "test-coverage",
+    "html-report",
+    "需求追溯",
+    "覆盖矩阵",
+    "孤儿用例",
+    "质量审计"
+  ],
+  "summary_en": "Cross-link PRD requirements with design sections, API endpoints, and test IDs, audit uncovered and orphan artifacts with priority-weighted metrics, and render Markdown or zero-CDN HTML matrices.",
+  "summary_zh": "将 PRD 需求与设计章节、API 接口及测试用例 ID 交叉关联，审计未覆盖需求与孤儿产物并计算优先级加权覆盖率，输出 Markdown 或零外链 HTML 追溯矩阵。",
+  "homepage": "https://superai.fan/plugins/spec-req-tracer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/spec-req-tracer",
+  "zero_trust_verified": true
+}

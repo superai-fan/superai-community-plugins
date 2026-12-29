@@ -1,0 +1,30 @@
+{
+  "id": "superai-standup-pulse-sync",
+  "slug": "standup-pulse-sync",
+  "name_en": "Async Standup & OKR Pulse Sync",
+  "name_zh": "异步站会与进度同步器",
+  "version": "1.0.0",
+  "category": "notifications-integrations",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "standup",
+    "okr",
+    "blocker",
+    "pulse",
+    "异步站会",
+    "进度同步",
+    "阻塞识别",
+    "周报汇总"
+  ],
+  "summary_en": "Parse multi-member async standup updates, detect recurring blockers, score team velocity and delivery risk, cross-link tickets and OKRs, and generate structured weekly rollup Markdown reports.",
+  "summary_zh": "解析多人异步站会更新、自动识别重复与跨人阻塞、评估团队速度与交付风险、关联工单与 OKR，并生成结构化周报汇总 Markdown。",
+  "homepage": "https://superai.fan/plugins/standup-pulse-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/13-notifications-integrations/standup-pulse-sync",
+  "zero_trust_verified": true
+}

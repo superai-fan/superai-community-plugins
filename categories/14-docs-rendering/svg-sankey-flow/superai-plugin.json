@@ -1,0 +1,32 @@
+{
+  "id": "superai-svg-sankey-flow",
+  "slug": "svg-sankey-flow",
+  "name_en": "Proportional Sankey Flow SVG Engine",
+  "name_zh": "比例桑基流向图纯 SVG 渲染引擎",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sankey",
+    "flow-diagram",
+    "svg",
+    "visualization",
+    "data-flow",
+    "桑基图",
+    "流向图",
+    "纯SVG",
+    "守恒校验",
+    "占比可视化"
+  ],
+  "summary_en": "Validates weighted directed flow networks for conservation balance and renders crisp zero-CDN SVG Sankey diagrams with smooth cubic-Bezier ribbons and tooltips.",
+  "summary_zh": "校验加权有向流网络的节点守恒性，并将其渲染为零外部依赖的纯 SVG 桑基图，支持平滑贝塞尔流带、悬浮提示与暗亮双主题。",
+  "homepage": "https://superai.fan/plugins/svg-sankey-flow",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/svg-sankey-flow",
+  "zero_trust_verified": true
+}

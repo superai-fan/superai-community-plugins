@@ -1,0 +1,30 @@
+{
+  "id": "superai-svg-network-force",
+  "slug": "svg-network-force",
+  "name_en": "Force-Directed Network SVG Forge",
+  "name_zh": "力导向网络拓扑与社区聚类 SVG 生成器",
+  "version": "1.0.0",
+  "category": "vision-multimodal",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "force-layout",
+    "network-graph",
+    "fruchterman-reingold",
+    "clustering",
+    "svg",
+    "力导向图",
+    "网络拓扑",
+    "社区聚类"
+  ],
+  "summary_en": "Pure-Python deterministic Fruchterman-Reingold force-directed graph layout and accessible node-link SVG generator with label-propagation clustering, degree sizing, network density, and tooltips.",
+  "summary_zh": "纯 Python 确定性 Fruchterman-Reingold 力导向图布局与节点连线 SVG 生成插件，支持标签传播社区聚类、度数缩放节点、网络密度与聚集系数分析及无障碍 SVG 输出。",
+  "homepage": "https://superai.fan/plugins/svg-network-force",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/12-vision-multimodal/svg-network-force",
+  "zero_trust_verified": true
+}

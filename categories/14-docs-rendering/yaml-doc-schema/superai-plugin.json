@@ -1,0 +1,32 @@
+{
+  "id": "superai-yaml-doc-schema",
+  "slug": "yaml-doc-schema",
+  "name_en": "YAML Config to Reference Docs Generator",
+  "name_zh": "YAML 配置转参考文档生成器",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "yaml",
+    "config-docs",
+    "reference-table",
+    "env-vars",
+    "markdown",
+    "html-docs",
+    "配置文档",
+    "参数说明",
+    "环境变量",
+    "模板生成"
+  ],
+  "summary_en": "Parse YAML-subset configuration templates with doc comments into Markdown and zero-CDN HTML reference tables, inferred types, default values, and environment-variable template mappings.",
+  "summary_zh": "解析带注释说明的 YAML 子集配置模板，自动提取字段路径、类型与默认值，生成 Markdown/零外链 HTML 参考文档及环境变量映射模板。",
+  "homepage": "https://superai.fan/plugins/yaml-doc-schema",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/14-docs-rendering/yaml-doc-schema",
+  "zero_trust_verified": true
+}
