@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-tag-graph",
+  "slug": "registry-tag-graph",
+  "name_en": "Registry Tag Graph",
+  "name_zh": "注册表标签共现图谱器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tag-graph",
+    "co-occurrence",
+    "bundle-cluster",
+    "orphan-tags",
+    "plugin-recommend",
+    "标签图谱",
+    "共现分析",
+    "孤立标签"
+  ],
+  "summary_en": "Catalog intent_tags co-occurrence network analyzer that computes tag affinity, recommends related plugins, detects orphan tags, and clusters bundle themes.",
+  "summary_zh": "插件目录 intent_tags 标签共现网络分析工具，用于计算标签亲和度、推荐相关插件、识别孤立或近义标签并聚类套装主题。",
+  "homepage": "https://superai.fan/plugins/registry-tag-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-tag-graph",
+  "zero_trust_verified": true
+}

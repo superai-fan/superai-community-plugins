@@ -1,0 +1,30 @@
+{
+  "id": "superai-support-macro-kit",
+  "slug": "support-macro-kit",
+  "name_en": "Support Macro Kit",
+  "name_zh": "客服话术宏匹配与校验器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "support-macros",
+    "canned-replies",
+    "templates",
+    "deflection",
+    "variables",
+    "客服话术",
+    "快捷回复",
+    "变量校验"
+  ],
+  "summary_en": "Match customer queries to the best canned support macros using bilingual TF-IDF and keyword scoring, validate and render {{var}} bindings, audit overlapping or stale macros, and score deflection fit.",
+  "summary_zh": "使用双语 TF-IDF 与关键词评分将客户提问匹配到最佳快捷回复宏，校验并渲染 {{var}} 占位符绑定，排查重复或过期话术并评估分流契合度。",
+  "homepage": "https://superai.fan/plugins/support-macro-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/support-macro-kit",
+  "zero_trust_verified": true
+}

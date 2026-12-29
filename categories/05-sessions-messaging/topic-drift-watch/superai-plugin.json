@@ -1,0 +1,30 @@
+{
+  "id": "superai-topic-drift-watch",
+  "slug": "topic-drift-watch",
+  "name_en": "Topic Drift Watch",
+  "name_zh": "对话跑题与目标偏移监控器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "topic-drift",
+    "coherence",
+    "goal-anchor",
+    "off-topic",
+    "tfidf",
+    "话题偏移",
+    "跑题检测",
+    "目标锚定"
+  ],
+  "summary_en": "Monitor multi-turn conversations for drift away from the original objective using rolling bilingual TF-IDF similarity, detect off-topic excursion spans, score coherence, and emit refocusing prompts.",
+  "summary_zh": "基于滚动双语 TF-IDF 相似度监控多轮对话相对初始目标的偏移程度，识别连续跑题区间，计算连贯度评分并生成拉回主线的引导提示。",
+  "homepage": "https://superai.fan/plugins/topic-drift-watch",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/topic-drift-watch",
+  "zero_trust_verified": true
+}

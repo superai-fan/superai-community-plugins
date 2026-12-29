@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-trust-graph",
+  "slug": "plugin-trust-graph",
+  "name_en": "Plugin Trust Graph",
+  "name_zh": "插件信任图谱分析器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "trust-graph",
+    "web-of-trust",
+    "blast-radius",
+    "transitive-trust",
+    "supply-chain",
+    "信任图谱",
+    "传递信任",
+    "爆炸半径"
+  ],
+  "summary_en": "Publisher-verifier-dependency web-of-trust graph analyzer that propagates transitive trust scores, detects unverified root paths, and computes compromise blast radius.",
+  "summary_zh": "面向发布者、验证者与依赖链的插件信任图谱分析工具，用于传递信任评分、识别未验证根路径与计算节点失陷爆炸半径。",
+  "homepage": "https://superai.fan/plugins/plugin-trust-graph",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-trust-graph",
+  "zero_trust_verified": true
+}

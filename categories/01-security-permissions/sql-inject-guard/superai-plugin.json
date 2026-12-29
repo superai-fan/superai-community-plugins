@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-inject-guard",
+  "slug": "sql-inject-guard",
+  "name_en": "SQL Parameterization & Injection Guard",
+  "name_zh": "SQL 参数化与注入风险守卫",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql-injection",
+    "parameterization",
+    "ast-audit",
+    "sast",
+    "taint-analysis",
+    "SQL安全",
+    "参数化查询",
+    "代码审计"
+  ],
+  "summary_en": "Defensive Python AST and SQL snippet scanner detecting f-string, percent-formatting, .format(), and string-concatenation SQL construction inside query calls, ranking risk severity, and suggesting bound-parameter rewrites.",
+  "summary_zh": "防御性 Python AST 与 SQL 片段审计插件，识别查询调用中的 f-string、百分号格式化、.format() 与字符串拼接风险，输出严重度评级与参数化绑定改写建议。",
+  "homepage": "https://superai.fan/plugins/sql-inject-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/sql-inject-guard",
+  "zero_trust_verified": true
+}

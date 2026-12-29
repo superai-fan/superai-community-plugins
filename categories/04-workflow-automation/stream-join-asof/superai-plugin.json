@@ -1,0 +1,30 @@
+{
+  "id": "superai-stream-join-asof",
+  "slug": "stream-join-asof",
+  "name_en": "Temporal AS-OF Stream Join",
+  "name_zh": "时序AS-OF流连接引擎",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "asof-join",
+    "temporal-join",
+    "event-enrichment",
+    "tolerance",
+    "time-series",
+    "AS-OF连接",
+    "时序对齐",
+    "事件补全"
+  ],
+  "summary_en": "Pure-stdlib temporal AS-OF event-stream join engine supporting backward, forward, and nearest matching within configurable time tolerances, plus match-rate and lag profiling.",
+  "summary_zh": "纯标准库时序 AS-OF 事件流连接引擎，支持 backward、forward 与 nearest 三种对齐模式及容差限制，并提供匹配率、滞后分布与连接配置审计。",
+  "homepage": "https://superai.fan/plugins/stream-join-asof",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/stream-join-asof",
+  "zero_trust_verified": true
+}

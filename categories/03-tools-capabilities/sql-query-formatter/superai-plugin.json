@@ -1,0 +1,30 @@
+{
+  "id": "superai-sql-query-formatter",
+  "slug": "sql-query-formatter",
+  "name_en": "SQL Query Formatter & Linter",
+  "name_zh": "离线 SQL 格式化与审查器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sql",
+    "formatter",
+    "linter",
+    "postgres",
+    "mysql",
+    "sqlite",
+    "SQL格式化",
+    "语法审查"
+  ],
+  "summary_en": "Offline SQL lexer, formatter, minifier, anti-pattern linter, dialect checker for postgres/mysql/sqlite, and table/column reference extractor with comment preservation.",
+  "summary_zh": "离线 SQL 词法分析、格式化、压缩与反模式审查工具，支持 PostgreSQL/MySQL/SQLite 方言检测、注释保留、CTE/JOIN/CASE 对齐与表列引用提取。",
+  "homepage": "https://superai.fan/plugins/sql-query-formatter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/sql-query-formatter",
+  "zero_trust_verified": true
+}

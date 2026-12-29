@@ -1,0 +1,30 @@
+{
+  "id": "superai-trie-prefix-kit",
+  "slug": "trie-prefix-kit",
+  "name_en": "Trie & Multi-Pattern Matcher",
+  "name_zh": "Trie 前缀树与多模式匹配器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "trie",
+    "aho-corasick",
+    "prefix",
+    "multi-pattern",
+    "keyword-scan",
+    "前缀补全",
+    "多模式匹配",
+    "敏感词掩码"
+  ],
+  "summary_en": "Pure-Python Trie prefix-autocomplete and Aho-Corasick multi-pattern keyword scanner supporting weighted top-K suggestions, single-pass span matching, longest common prefix, and masking or highlighting.",
+  "summary_zh": "纯 Python Trie 前缀自动补全与 Aho-Corasick 多模式关键词扫描器，支持加权 Top-K 补全、单遍区间匹配、最长公共前缀与安全掩码/高亮替换。",
+  "homepage": "https://superai.fan/plugins/trie-prefix-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/trie-prefix-kit",
+  "zero_trust_verified": true
+}

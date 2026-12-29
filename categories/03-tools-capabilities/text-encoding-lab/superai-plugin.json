@@ -1,0 +1,30 @@
+{
+  "id": "superai-text-encoding-lab",
+  "slug": "text-encoding-lab",
+  "name_en": "Text Encoding & Unicode Lab",
+  "name_zh": "文本编码与 Unicode 工作台",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "unicode",
+    "encoding",
+    "utf8",
+    "mojibake",
+    "escaping",
+    "编码转换",
+    "乱码检测",
+    "字符分析"
+  ],
+  "summary_en": "Character encoding, Unicode, and escaping workbench inspecting codepoints, UTF-8/16 bytes, NFC/NFD/NFKC/NFKD normalization, mojibake, confusables, invisible chars, and URL/HTML/JSON/CSV/punycode escapes.",
+  "summary_zh": "字符编码、Unicode 与转义工作台，支持码点与字节分析、NFC/NFD/NFKC/NFKD 规范化、乱码检测与修复、混排易混淆字符与不可见字符审计以及 URL/HTML/JSON/CSV/Punycode 编解码。",
+  "homepage": "https://superai.fan/plugins/text-encoding-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/text-encoding-lab",
+  "zero_trust_verified": true
+}

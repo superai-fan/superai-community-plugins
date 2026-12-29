@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-gc-plan",
+  "slug": "registry-gc-plan",
+  "name_en": "Registry Artifact GC Planner",
+  "name_zh": "注册表产物垃圾回收规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "garbage-collection",
+    "retention",
+    "orphan",
+    "artifacts",
+    "cleanup",
+    "垃圾回收",
+    "保留策略",
+    "空间回收"
+  ],
+  "summary_en": "Offline registry artifact garbage-collection and retention planner applying keep-last-N, age, and protected-channel rules, spotting orphan blobs, and verifying deletion safety guards.",
+  "summary_zh": "离线插件注册表产物垃圾回收与保留策略规划器，支持按最新 N 版、保留天数与受保护渠道筛选清理项、识别孤立块并校验安全护栏。",
+  "homepage": "https://superai.fan/plugins/registry-gc-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-gc-plan",
+  "zero_trust_verified": true
+}

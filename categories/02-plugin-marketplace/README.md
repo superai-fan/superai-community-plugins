@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/02-plugin-marketplace/`).
 
-- **Official Category ID**: `plugin-marketplace`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `plugin-marketplace`
+- **Live Plugins / 收录插件数**: `78` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (78)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`alias-route-planner`](./alias-route-planner/) | 插件意图标签冲突与路由规划器 / Alias & Intent Route Planner | `hybrid` | `MIT` | 插件意图标签冲突分析与动态路由消歧器，计算标签重叠矩阵、检测高歧义查询、推荐差异化双语标签并评估 Top-K 路由准确率。 |
 | [`bundle-manifest-qa`](./bundle-manifest-qa/) | 多插件发布包预审门禁器 / Bundle Release Gate QA | `local_bridge` | `MIT` | 多插件发布包预审门禁器，校验 SHA-256 完整性摘要、SPDX 协议合规分布、分类均衡度、能力重叠项并签发确定性发布检查证书。 |
@@ -59,6 +59,32 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`plugin-sandbox-cfg`](./plugin-sandbox-cfg/) | 插件沙箱隔离配置器 / Plugin Sandbox Config Builder | `local_bridge` | `MIT` | 插件隔离与沙箱能力配置构建校验器，声明文件读写范围、环境变量白名单、资源与超时上限及零联网护栏，识别过度授权配置。 |
 | [`plugin-sat-solver`](./plugin-sat-solver/) | 插件安装约束求解器 / Plugin SAT Solver | `cloud_mcp` | `MIT` | 纯 Python DPLL SAT 插件安装约束求解器，支持功能开关、平台限制与互斥冲突解析、不可满足核心定位与最小变更集计算。 |
 | [`plugin-sbom-merge`](./plugin-sbom-merge/) | 插件目录SBOM聚合器 / Plugin SBOM Merger | `local_bridge` | `MIT` | 跨插件注册表 CycloneDX 精简版物料清单聚合工具，合并插件清单与标准库依赖形成统一目录 SBOM 并支持快照差异与协议统计。 |
-| [`plugin-scaffold-gen`](./plugin-scaffold-gen/) | 插件脚手架生成器 / Plugin Scaffold Generator | `local_bridge` | `MIT` | 净室 SuperAI/MCP/DSH 插件脚手架生成器，一键产出合规清单、MIT 许可证、双语文档、源码与 pytest 测试。 |
+| [`plugin-scaffold-gen`](./plugin-scaffold-gen/) | 插件脚手架生成器 / Plugin Scaffold Generator | `local_bridge` | `MIT` | 净室 SuperAI / MCP 插件脚手架生成器，一键产出合规清单、MIT 许可证、双语文档、源码与 pytest 测试。 |
 | [`plugin-sig-policy`](./plugin-sig-policy/) | 插件签名门禁评估器 / Plugin Signing Policy | `local_bridge` | `MIT` | 注册表 M-of-N 维护者签名阈值策略评估工具，基于纯元数据检查密钥轮换期限、吊销签名者与构建来源仲裁。 |
 | [`plugin-sig-verify`](./plugin-sig-verify/) | 插件树摘要与防篡改校验器 / Plugin Tree Digest Verifier | `local_bridge` | `MIT` | 离线插件包 SHA-256 树清单生成与防篡改校验器，对归一化相对路径逐文件计算摘要、识别增删改文件并签发确定性发布回执。 |
+| [`plugin-slo-report`](./plugin-slo-report/) | 插件可靠性与 SLO 报告器 / Plugin SLO Report | `cloud_mcp` | `MIT` | 插件市场可靠性与 SLO 评分报告器，汇总调用、错误、超时与 p99 延迟指标，计算可用性等级、错误预算消耗、可靠性分层与展示徽章。 |
+| [`plugin-sunset-hub`](./plugin-sunset-hub/) | 插件下线与迁移看板 / Plugin Sunset Hub | `cloud_mcp` | `MIT` | 插件市场下线与 EOL 管理看板，跟踪宽限期、替代插件重定向链、用户迁移进度、归档门禁并输出双语状态报告。 |
+| [`plugin-tag-taxonomy`](./plugin-tag-taxonomy/) | 插件意图标签体系与同义词审计器 / Plugin Tag Taxonomy Auditor | `cloud_mcp` | `MIT` | 插件市场意图标签规范化与同义词聚类审计器，识别标签不足或过于泛化的插件，评估分类关键词覆盖度并给出优化建议。 |
+| [`plugin-test-audit`](./plugin-test-audit/) | 插件测试质量审计器 / Plugin Test Auditor | `local_bridge` | `MIT` | 多插件 pytest 测试套件密度与质量指标汇总工具，统计测试与代码比、断言数量、跳过用例、CLI 覆盖情况及回归风险等级。 |
+| [`plugin-trust-graph`](./plugin-trust-graph/) | 插件信任图谱分析器 / Plugin Trust Graph | `local_bridge` | `MIT` | 面向发布者、验证者与依赖链的插件信任图谱分析工具，用于传递信任评分、识别未验证根路径与计算节点失陷爆炸半径。 |
+| [`plugin-usage-cohort`](./plugin-usage-cohort/) | 插件留存与活跃队列分析器 / Plugin Usage Cohort Analyzer | `cloud_mcp` | `MIT` | 插件使用留存与队列流失分析器，基于聚合计数计算 D1/D7/D30 留存矩阵、DAU/MAU 粘性、激活漏斗转化与流失风险排序。 |
+| [`plugin-usage-meter`](./plugin-usage-meter/) | 插件用量计量与计费聚合器 / Plugin Usage Meter & Billing | `cloud_mcp` | `MIT` | 插件调用用量计量与分级计费聚合器，按租户与插件汇总调用次数、字节量、计算单元与 p95 延迟，识别超额用量并生成明细账单。 |
+| [`plugin-version-map`](./plugin-version-map/) | 插件版本矩阵规划器 / Plugin Version Map | `cloud_mcp` | `MIT` | 面向 SuperAI、MCP 与 SuperAI 多宿主的运行时版本支持矩阵与 LTS 规划工具，用于识别 EOL 宿主依赖、升级跨度与 |
+| [`registry-audit-log`](./registry-audit-log/) | 注册表审计账本校验器 / Registry Audit Log | `local_bridge` | `MIT` | 只追加插件注册表发布、撤回与转移审计账本校验工具，提供 SHA-256 哈希链验证、批量撤回与归属跳变告警及时间点状态回放。 |
+| [`registry-diff-sync`](./registry-diff-sync/) | 插件注册表差异与同步器 / Registry Diff & Sync Planner | `local_bridge` | `MIT` | 离线插件注册表索引差异与同步规划器，校验索引不变量、检测标识冲突、对比快照升级与分类变动并生成双语更新日志。 |
+| [`registry-gc-plan`](./registry-gc-plan/) | 注册表产物垃圾回收规划器 / Registry Artifact GC Planner | `local_bridge` | `MIT` | 离线插件注册表产物垃圾回收与保留策略规划器，支持按最新 N 版、保留天数与受保护渠道筛选清理项、识别孤立块并校验安全护栏。 |
+| [`registry-policy-qa`](./registry-policy-qa/) | 插件市场治理策略门禁器 / Registry Governance Policy Gate | `cloud_mcp` | `MIT` | 声明式插件市场治理策略门禁器，校验开源协议白名单、代码量与测试下限、执行模式、双语覆盖率、分类上限与豁免到期状态。 |
+| [`registry-quota-sim`](./registry-quota-sim/) | 注册表容量配额模拟器 / Registry Quota Simulator | `cloud_mcp` | `MIT` | 插件市场存储、流量与检索索引容量规划工具，用于预测插件规模增长、镜像副本占用、索引内存及配额档位余量告警。 |
+| [`registry-shard-idx`](./registry-shard-idx/) | 插件注册表倒排检索与分片器 / Registry Shard & Search Index | `local_bridge` | `MIT` | 离线插件注册表倒排检索与分片引擎，支持中英双语前缀/双字词索引、多维分面过滤分页、前缀补全及确定性哈希分片。 |
+| [`registry-sla-plan`](./registry-sla-plan/) | 注册表SLA容量规划器 / Registry SLA Planner | `cloud_mcp` | `MIT` | 面向多区插件注册表的可用性 SLA、镜像容灾切换、CDN 缓存 TTL 优化与应急值班容量规划工具。 |
+| [`registry-stats-hub`](./registry-stats-hub/) | 注册表目录统计分析中心 / Registry Analytics Stats Hub | `local_bridge` | `MIT` | 插件市场目录统计分析中心，计算分类均衡基尼系数、执行模式多样性熵、代码量与测试分布并识别待补齐的薄弱分类。 |
+| [`registry-tag-graph`](./registry-tag-graph/) | 注册表标签共现图谱器 / Registry Tag Graph | `cloud_mcp` | `MIT` | 插件目录 intent_tags 标签共现网络分析工具，用于计算标签亲和度、推荐相关插件、识别孤立或近义标签并聚类套装主题。 |
+| [`release-note-i18n`](./release-note-i18n/) | 双语发布说明对齐校验器 / Bilingual Release Note Checker | `local_bridge` | `MIT` | 中英双语发布说明对齐校验与排版工具，核对章节、条目、版本号、破坏性标记与术语表一致性并生成并排双语发布文本。 |
+| [`semver-release-plan`](./semver-release-plan/) | 语义化版本发布规划器 / SemVer Release Planner | `local_bridge` | `MIT` | 离线 SemVer 2.0.0 发布规划与约定式提交版本号计算器，支持预发布标签、版本范围求值及结构化发布说明与升级警告生成。 |
+| [`skill-front-linter`](./skill-front-linter/) | SKILL.md 前置元数据检查器 / SKILL.md Frontmatter Linter | `local_bridge` | `MIT` | 离线 SKILL.md 前置元数据与结构检查器，校验 YAML 子集字段、触发描述、章节完整性、代码块闭合、相对链接、可发现性评分与自动 |
+| [`tier-bundle-pack`](./tier-bundle-pack/) | 角色插件合集打包器 / Role Bundle Pack Builder | `cloud_mcp` | `MIT` | 精选插件新手包构建器，按 dev/ops/sec/creator 角色组装合集、检测标签重叠与缺失依赖、均衡执行模式并输出安装清单。 |
+| [`tool-alias-audit`](./tool-alias-audit/) | 跨插件工具命名空间审计器 / MCP Tool Alias Auditor | `cloud_mcp` | `MIT` | 跨插件 MCP 工具命名空间冲突审计器，检测跨插件重名与近似工具名、校验 snake_case 命名规范并生成无冲突命名空间别名映射表。 |
+| [`tool-compat-matrix`](./tool-compat-matrix/) | 跨宿主工具兼容矩阵评估器 / Tool Compatibility Matrix | `hybrid` | `MIT` | 跨宿主插件兼容矩阵评估器，覆盖 superai、mcp、SuperAI 与 skill_md 规范，校验协议声明与运行模式匹配性、Pyt |
+| [`tool-doc-drift-chk`](./tool-doc-drift-chk/) | 工具规范与文档漂移检测器 / Tool Doc Drift Checker | `local_bridge` | `MIT` | 检测插件 TOOL_SPEC 声明与 README/SKILL 文档工具表及命令行示例间的漂移，识别未文档化工具、过时名称、必填参数不一 |
+| [`tool-schema-stats`](./tool-schema-stats/) | 工具规范复杂度分析器 / Tool Schema Stats | `local_bridge` | `MIT` | 跨注册表 MCP TOOL_SPEC 工具规范复杂度与卫生度分析工具，统计嵌套深度、必填比例、枚举数量、令牌占用与命名规范。 |
+| [`trust-badge-audit`](./trust-badge-audit/) | 零信任徽章认证审计器 / Trust Badge Compliance Auditor | `local_bridge` | `MIT` | 零信任合规徽章评估器，综合清单、许可、纯标准库、测试、代码量与审计信号评定 platinum/gold/silver/pending 等 |

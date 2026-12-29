@@ -1,0 +1,30 @@
+{
+  "id": "superai-rfp-bid-extract",
+  "slug": "rfp-bid-extract",
+  "name_en": "RFP Bid Extract",
+  "name_zh": "招标需求与应标矩阵提取",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfp-extract",
+    "compliance-matrix",
+    "must-should-may",
+    "bid-readiness",
+    "section-refs",
+    "招标提取",
+    "应标矩阵",
+    "合规评分"
+  ],
+  "summary_en": "Extract MUST/SHOULD/MAY requirements from RFP and RFI documents with section references, build owner-assigned compliance matrices, and compute bid-readiness scores.",
+  "summary_zh": "从 RFP/RFI 招标与咨询文档中提取 MUST/SHOULD/MAY 条款及章节编号，生成带负责人的应标合规矩阵并评估投标就绪度。",
+  "homepage": "https://superai.fan/plugins/rfp-bid-extract",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/rfp-bid-extract",
+  "zero_trust_verified": true
+}

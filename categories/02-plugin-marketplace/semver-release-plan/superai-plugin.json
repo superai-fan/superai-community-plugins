@@ -1,0 +1,30 @@
+{
+  "id": "superai-semver-release-plan",
+  "slug": "semver-release-plan",
+  "name_en": "SemVer Release Planner",
+  "name_zh": "语义化版本发布规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "semver",
+    "release",
+    "changelog",
+    "versioning",
+    "conventional-commits",
+    "版本规划",
+    "语义化版本",
+    "发布说明"
+  ],
+  "summary_en": "Offline SemVer 2.0.0 release planner and conventional-commit version bumper with prerelease tags, version range evaluation, and structured release note generation.",
+  "summary_zh": "离线 SemVer 2.0.0 发布规划与约定式提交版本号计算器，支持预发布标签、版本范围求值及结构化发布说明与升级警告生成。",
+  "homepage": "https://superai.fan/plugins/semver-release-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/semver-release-plan",
+  "zero_trust_verified": true
+}

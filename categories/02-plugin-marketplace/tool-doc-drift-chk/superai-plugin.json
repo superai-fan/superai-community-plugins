@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-doc-drift-chk",
+  "slug": "tool-doc-drift-chk",
+  "name_en": "Tool Doc Drift Checker",
+  "name_zh": "工具规范与文档漂移检测器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "doc-drift",
+    "tool-spec",
+    "readme",
+    "skill-md",
+    "sync-score",
+    "文档漂移",
+    "契约一致",
+    "文档校验"
+  ],
+  "summary_en": "Detects drift between plugin TOOL_SPEC schemas and README/SKILL Markdown tables or CLI examples, checking undocumented tools, stale names, mismatched required params, and sync score.",
+  "summary_zh": "检测插件 TOOL_SPEC 声明与 README/SKILL 文档工具表及命令行示例间的漂移，识别未文档化工具、过时名称、必填参数不一致并计算同步评分。",
+  "homepage": "https://superai.fan/plugins/tool-doc-drift-chk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/tool-doc-drift-chk",
+  "zero_trust_verified": true
+}

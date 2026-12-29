@@ -1,0 +1,30 @@
+{
+  "id": "superai-sbom-vuln-triage",
+  "slug": "sbom-vuln-triage",
+  "name_en": "SBOM Vulnerability Triage & VEX Evaluator",
+  "name_zh": "SBOM 漏洞分诊与 VEX 评估器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sbom",
+    "vex",
+    "vulnerability-triage",
+    "reachability",
+    "sla-exposure",
+    "漏洞分诊",
+    "可达性分析",
+    "供应链安全"
+  ],
+  "summary_en": "Offline VEX evaluator and SBOM reachability triage tool: merge affected/not_affected/fixed statements, suppress non-reachable advisories, and compute SLA exposure.",
+  "summary_zh": "离线 VEX 评估与 SBOM 可达性分诊工具：合并 affected/not_affected/fixed 声明，抑制不可达通告，并计算 SLA 暴露与逾期风险。",
+  "homepage": "https://superai.fan/plugins/sbom-vuln-triage",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/sbom-vuln-triage",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-tsv-align-format",
+  "slug": "tsv-align-format",
+  "name_en": "CJK-Aware Table Formatter",
+  "name_zh": "CJK 对齐表格格式化与转换器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "table",
+    "cjk-width",
+    "markdown",
+    "tsv",
+    "formatter",
+    "表格对齐",
+    "中文宽字符",
+    "格式转换"
+  ],
+  "summary_en": "CJK-aware tabular formatter and converter across JSON, CSV, TSV, and Markdown tables with East-Asian double-width alignment, numeric right-alignment, sorting, cell wrapping, and box/compact styles.",
+  "summary_zh": "感知中文宽字符的表格格式化与转换工具，支持 JSON/CSV/TSV/Markdown 互转、东亚双宽对齐、数值右对齐、排序、单元格折行与线框/紧凑样式输出。",
+  "homepage": "https://superai.fan/plugins/tsv-align-format",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/tsv-align-format",
+  "zero_trust_verified": true
+}

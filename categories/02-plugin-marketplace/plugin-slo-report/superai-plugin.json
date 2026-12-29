@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-slo-report",
+  "slug": "plugin-slo-report",
+  "name_en": "Plugin SLO Report",
+  "name_zh": "插件可靠性与 SLO 报告器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slo",
+    "reliability",
+    "error-budget",
+    "uptime",
+    "scorecard",
+    "可靠性",
+    "错误预算",
+    "可用性评级"
+  ],
+  "summary_en": "Marketplace plugin reliability scorecard aggregating invocation, error, timeout, and p99 latency stats to compute availability nines, error-budget burn, tiers, and listing badges.",
+  "summary_zh": "插件市场可靠性与 SLO 评分报告器，汇总调用、错误、超时与 p99 延迟指标，计算可用性等级、错误预算消耗、可靠性分层与展示徽章。",
+  "homepage": "https://superai.fan/plugins/plugin-slo-report",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-slo-report",
+  "zero_trust_verified": true
+}

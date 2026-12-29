@@ -1,0 +1,31 @@
+{
+  "id": "superai-workflow-lint-check",
+  "slug": "workflow-lint-check",
+  "name_en": "Workflow Graph Linter",
+  "name_zh": "声明式工作流图检查器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "workflow-lint",
+    "ci-cd",
+    "dag-validation",
+    "action-pinning",
+    "io-contracts",
+    "工作流检查",
+    "环依赖检测",
+    "动作锁定",
+    "工作流自动化"
+  ],
+  "summary_en": "Declarative workflow and CI graph linter detecting unreachable steps, circular needs dependencies, missing timeout and retry caps, duplicate step IDs, unpinned action references, and unused inputs/outputs with a readiness score.",
+  "summary_zh": "声明式工作流与 CI 图检查器，识别不可达步骤、循环 needs 依赖、缺失超时与重试上限、重复步骤 ID、未锁定动作引用及未使用输入输出，并给出就绪度评分。",
+  "homepage": "https://superai.fan/plugins/workflow-lint-check",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/workflow-lint-check",
+  "zero_trust_verified": true
+}

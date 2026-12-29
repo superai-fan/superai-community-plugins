@@ -1,0 +1,30 @@
+{
+  "id": "superai-secret-leak-guard",
+  "slug": "secret-leak-guard",
+  "name_en": "Secret Leak Guard",
+  "name_zh": "密钥泄露防护器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "security",
+    "secret-scanning",
+    "redaction",
+    "entropy",
+    "dlp",
+    "密钥检测",
+    "脱敏",
+    "防泄露"
+  ],
+  "summary_en": "Shannon entropy and token prefix scanner with safe redaction for prompts, git diffs, and configuration files before sharing or model submission.",
+  "summary_zh": "基于香农熵与令牌前缀的密钥扫描与脱敏工具，用于提示词、代码差异和配置文件的泄露防护。",
+  "homepage": "https://superai.fan/plugins/secret-leak-guard",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/secret-leak-guard",
+  "zero_trust_verified": true
+}

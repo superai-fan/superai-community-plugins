@@ -1,0 +1,30 @@
+{
+  "id": "superai-rfc-debate-tally",
+  "slug": "rfc-debate-tally",
+  "name_en": "RFC Debate Tally",
+  "name_zh": "RFC评审立场与共识统计",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rfc-tally",
+    "adr-consensus",
+    "stakeholder-stance",
+    "objections-check",
+    "quorum-verdict",
+    "RFC评审",
+    "立场统计",
+    "异议核查"
+  ],
+  "summary_en": "Analyze RFC and ADR review threads: map stakeholder stances (+1/0/-1/concern), track unresolved objections, verify quorum rules, and compute consensus verdicts.",
+  "summary_zh": "分析 RFC/ADR 评审讨论串，映射各方立场（支持/中立/反对/顾虑），追踪未决异议、校验法定人数规则并输出共识裁决。",
+  "homepage": "https://superai.fan/plugins/rfc-debate-tally",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/rfc-debate-tally",
+  "zero_trust_verified": true
+}

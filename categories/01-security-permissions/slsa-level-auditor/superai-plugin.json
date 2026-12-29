@@ -1,0 +1,30 @@
+{
+  "id": "superai-slsa-level-auditor",
+  "slug": "slsa-level-auditor",
+  "name_en": "SLSA v1.0 Supply-Chain Level Auditor",
+  "name_zh": "SLSA v1.0 供应链等级审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slsa",
+    "supply-chain",
+    "provenance",
+    "hermetic-build",
+    "attestation",
+    "供应链安全",
+    "溯源签名",
+    "构建隔离"
+  ],
+  "summary_en": "SLSA v1.0 supply-chain level (L0-L4) evaluator for build-pipeline specs, verifying hermeticity, provenance, isolation, and source-review controls with a gap roadmap.",
+  "summary_zh": "面向构建流水线规范的 SLSA v1.0 供应链等级（L0-L4）评估器：核验密封性、溯源签名、隔离与代码评审要求并输出升级路线图。",
+  "homepage": "https://superai.fan/plugins/slsa-level-auditor",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/slsa-level-auditor",
+  "zero_trust_verified": true
+}

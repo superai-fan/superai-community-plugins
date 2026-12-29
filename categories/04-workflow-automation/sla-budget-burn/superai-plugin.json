@@ -1,0 +1,30 @@
+{
+  "id": "superai-sla-budget-burn",
+  "slug": "sla-budget-burn",
+  "name_en": "SLO Error-Budget Burn Engine",
+  "name_zh": "SLO错误预算燃烧率计算器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "error-budget",
+    "burn-rate",
+    "slo-alerting",
+    "sre",
+    "freeze-gate",
+    "错误预算",
+    "燃烧率告警",
+    "发布冻结"
+  ],
+  "summary_en": "Pure-stdlib SRE multi-window multi-burn-rate error-budget calculator. Evaluate 1h/6h/3d burn alerts, exhaustion ETAs, freeze-gate triggers, recovery windows, and SLO policy audits.",
+  "summary_zh": "纯标准库 SRE 多窗口多燃烧率错误预算计算器，支持 1h/6h/3d 燃烧告警判定、预算耗尽 ETA、发布冻结门禁、恢复周期估算及 SLO 策略审计。",
+  "homepage": "https://superai.fan/plugins/sla-budget-burn",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/sla-budget-burn",
+  "zero_trust_verified": true
+}

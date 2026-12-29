@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-sunset-hub",
+  "slug": "plugin-sunset-hub",
+  "name_en": "Plugin Sunset Hub",
+  "name_zh": "插件下线与迁移看板",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sunset",
+    "eol",
+    "deprecation",
+    "migration",
+    "redirect",
+    "下线管理",
+    "生命周期",
+    "迁移进度"
+  ],
+  "summary_en": "Marketplace plugin EOL and sunset dashboard tracking grace windows, redirect chains, consumer migration progress, archive readiness gates, and bilingual status reports.",
+  "summary_zh": "插件市场下线与 EOL 管理看板，跟踪宽限期、替代插件重定向链、用户迁移进度、归档门禁并输出双语状态报告。",
+  "homepage": "https://superai.fan/plugins/plugin-sunset-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-sunset-hub",
+  "zero_trust_verified": true
+}

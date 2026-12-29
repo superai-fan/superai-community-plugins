@@ -1,0 +1,30 @@
+{
+  "id": "superai-threat-cvss-calc",
+  "slug": "threat-cvss-calc",
+  "name_en": "CVSS v3.1 & EPSS Triage Calculator",
+  "name_zh": "CVSS v3.1 与 EPSS 风险优先级计算器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cvss",
+    "epss",
+    "vulnerability-triage",
+    "patch-sla",
+    "risk-scoring",
+    "漏洞评级",
+    "修复优先级",
+    "风险量化"
+  ],
+  "summary_en": "Pure-math CVSS v3.1 vector parser and Base/Temporal/Environmental scorer with FIRST Roundup precision, severity bands, vector comparison, and EPSS-weighted patch-SLA triage prioritization.",
+  "summary_zh": "纯数学 CVSS v3.1 向量解析与基础/时间/环境三维评分插件，严格实现 FIRST Roundup 舍入与严重度分级，并结合 EPSS 概率输出修复 SLA 优先级分诊。",
+  "homepage": "https://superai.fan/plugins/threat-cvss-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/threat-cvss-calc",
+  "zero_trust_verified": true
+}

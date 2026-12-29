@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/04-workflow-automation/`).
 
-- **Official Category ID**: `workflow-automation`
-- **Live Plugins in This Category**: `53` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `workflow-automation`
+- **Live Plugins / 收录插件数**: `79` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (53)
+## Included Plugins / 本分类插件清单 (79)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`airflow-dag-lint`](./airflow-dag-lint/) | Airflow DAG配置审计器 / Airflow DAG Config Linter | `local_bridge` | `MIT` | 纯标准库离线 Airflow 风格 Python/JSON DAG 配置审计器，检测缺失 catchup=False、owner/ret |
 | [`approval-gate-flow`](./approval-gate-flow/) | 多级审批门控引擎 / Approval Gate Flow Engine | `cloud_mcp` | `MIT` | 多级人工审批门控策略引擎，支持串行/并行/法定人数审批规则、超时升级计时、委托与利益冲突校验（申请人不可自批）及确定性哈希链审计日志。 |
@@ -62,4 +62,30 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`raft-term-sim`](./raft-term-sim/) | Raft共识任期仿真器 / Raft Consensus Term Simulator | `hybrid` | `MIT` | 纯标准库 Raft 风格分布式共识仿真器，模拟领导者选举、任期递增、多数派投票、日志复制、网络分区与愈合时间线，并审计法定人数安全性。 |
 | [`rate-adaptive-aimd`](./rate-adaptive-aimd/) | 自适应AIMD并发限流仿真器 / Adaptive AIMD Rate Controller | `hybrid` | `MIT` | 纯标准库 AIMD 与 Vegas-lite 自适应并发限流控制器仿真器，支持回放延迟与错误轨迹、跟踪窗口探测与退避、对比吞吐量与 p9 |
 | [`rate-plan-packer`](./rate-plan-packer/) | 多租户限流与配额容量规划器 / Multi-Tenant Rate Plan Packer | `cloud_mcp` | `MIT` | 多租户 API 速率套餐与配额容量规划器，支持突发与持续 QPS 评估、滑动积分池模拟、最大最小公平调度防吵闹邻居、集群余量计算及套餐升 |
+| [`rate-shaper-token`](./rate-shaper-token/) | 流量整形算法对比模拟器 / Traffic Shaper Comparator | `cloud_mcp` | `MIT` | 流量整形算法对比模拟器，支持在同一突发到达序列上仿真令牌桶、漏桶与 GCRA 算法，量化放行率、延迟率、丢弃率与出口平滑度。 |
+| [`retry-circuit-flow`](./retry-circuit-flow/) | 重试熔断限流模拟器 / Retry & Circuit Breaker Flow | `hybrid` | `MIT` | 离线弹性策略模拟与计算插件，支持指数/线性/去相关抖动退避计划、确定性熔断器状态机推演、令牌桶与滑动窗口限流模拟及 SLA 重试预算分析 |
+| [`rule-decision-table`](./rule-decision-table/) | DMN 规则决策表引擎 / Rule Decision Table Engine | `cloud_mcp` | `MIT` | 受 DMN 启发的规则决策表引擎，支持多种类型条件与命中策略（first/collect/priority/unique），可检测不可达 |
+| [`saga-choreo-lint`](./saga-choreo-lint/) | Saga编舞事件流审计器 / Saga Choreography Flow Linter | `cloud_mcp` | `MIT` | 纯标准库 Saga 编舞与编排事件流分析器，检测孤立事件、循环触发、缺失补偿处理器、重复订阅竞态，并评估架构就绪度与推荐模式。 |
+| [`saga-compensate-sim`](./saga-compensate-sim/) | 分布式 Saga 补偿模拟器 / Saga Compensation Simulator | `hybrid` | `MIT` | 分布式 Saga 编排与补偿回滚模拟器，支持正向步骤与逆序补偿推演、故障注入、枢轴步骤语义、幂等性审计、全步骤故障矩阵分析与确定性审计时 |
+| [`saga-deadlock-chk`](./saga-deadlock-chk/) | 分布式等待图死锁检测器 / Wait-For Deadlock Detector | `local_bridge` | `MIT` | 分布式等待图死锁检测器，识别并发工作流中的锁循环依赖、选择最低代价中止牺牲者、发现加锁顺序冲突并推荐全局规范锁序。 |
+| [`saga-idemp-audit`](./saga-idemp-audit/) | Saga幂等性与副作用审计器 / Saga Idempotency Auditor | `local_bridge` | `MIT` | 纯标准库 Saga 步骤顺序、外部副作用、枢纽事务与补偿动作幂等性静态审计器，识别不安全重试、位置错误的不可逆步骤与补偿缺口。 |
+| [`saga-state-verify`](./saga-state-verify/) | 工作流状态机与Petri网验证器 / FSM & Petri-Net Workflow Verifier | `cloud_mcp` | `MIT` | 纯标准库有限状态机与轻量 Petri 网工作流验证器，检测状态可达性、死锁、活锁、不可达终态、有界性及安全不变式。 |
+| [`saga-timeout-calc`](./saga-timeout-calc/) | 级联超时预算计算器 / Cascade Timeout Budget Calculator | `cloud_mcp` | `MIT` | 纯标准库级联微服务超时预算计算器，支持调用树截止时间传播、重试放大倍数估算、对冲请求截断计算、扇出风险评估与超时配置审计。 |
+| [`sla-budget-burn`](./sla-budget-burn/) | SLO错误预算燃烧率计算器 / SLO Error-Budget Burn Engine | `cloud_mcp` | `MIT` | 纯标准库 SRE 多窗口多燃烧率错误预算计算器，支持 1h/6h/3d 燃烧告警判定、预算耗尽 ETA、发布冻结门禁、恢复周期估算及 S |
+| [`sla-escalation-eng`](./sla-escalation-eng/) | SLA 计时与升级策略引擎 / SLA & Escalation Engine | `cloud_mcp` | `MIT` | SLA/SLO 计时与升级策略评估引擎，支持工作时间与 7x24 违约倒计时、预警/严重阈值判断、多级升级路由、策略体检及工单积压合规率 |
+| [`state-diff-replay`](./state-diff-replay/) | 事件溯源状态回放模拟器 / Event State Replay Simulator | `local_bridge` | `MIT` | 事件溯源状态归约与快照时光回溯模拟器，支持有序领域事件应用、快照恢复与压缩、版本差异对比、单调版本与不变量校验及审计回放日志导出。 |
+| [`state-machine-flow`](./state-machine-flow/) | 状态机流转引擎 / State Machine Flow | `cloud_mcp` | `MIT` | 声明式有限状态机编译器与执行器，支持安全守卫条件、上下文更新、流转审计日志与 Mermaid 状态图导出。 |
+| [`step-sla-profiler`](./step-sla-profiler/) | 工作流步骤延迟与瓶颈剖析器 / Workflow Step SLA Profiler | `cloud_mcp` | `MIT` | 多步骤工作流延迟剖析器，聚合步骤 P50/P95/P99 耗时、识别尾延迟拖尾节点、基于阿姆达尔定律计算串并行加速上限并支持基线与候选性 |
+| [`stream-dedup-ttl`](./stream-dedup-ttl/) | 流式去重TTL窗口仿真器 / Stream Deduplicator TTL Lab | `local_bridge` | `MIT` | 纯标准库滑动窗口事件去重仿真器，模拟哈希/时间环 TTL 存储、迟到重复漏检曲线、内存占用、淘汰抖动并审计去重策略配置。 |
+| [`stream-join-asof`](./stream-join-asof/) | 时序AS-OF流连接引擎 / Temporal AS-OF Stream Join | `cloud_mcp` | `MIT` | 纯标准库时序 AS-OF 事件流连接引擎，支持 backward、forward 与 nearest 三种对齐模式及容差限制，并提供匹配 |
+| [`stream-top-k`](./stream-top-k/) | 流式高频Top-K重击者分析器 / Streaming Heavy-Hitters Top-K | `local_bridge` | `MIT` | 纯标准库流式高频 Top-K 重击者分析器，实现 Space-Saving 与 Misra-Gries 算法，在有界内存下追踪热点项、计 |
+| [`stream-watermark`](./stream-watermark/) | 流式水位线与窗口仿真器 / Watermark & Window Simulator | `cloud_mcp` | `MIT` | 纯标准库流处理水位线与允许迟到时间仿真器，模拟事件时间与处理时间偏斜、滚动窗口触发、迟到数据丢弃、触发延迟与活跃窗口缓冲占用。 |
 | [`superai-desktop-control`](./superai-desktop-control/) | SuperAI 桌面自动化操控编排器 / SuperAI Desktop Control | `local_bridge` | `MIT` | 净室声明式桌面自动化宏编译器，内置高分屏 DPI 坐标映射、敏感窗口/高危快捷键二次确认护栏及零副作用干跑模拟。 |
+| [`token-lease-lock`](./token-lease-lock/) | 分布式租约与围栏令牌模拟器 / Lease Lock & Fencing Simulator | `hybrid` | `MIT` | 分布式租约与围栏令牌竞争模拟器，建模时钟偏移下的获取、续约、过期、接管与写入事件，识别陈旧写入脑裂隐患并校验围栏令牌不变量。 |
+| [`token-ring-sched`](./token-ring-sched/) | 一致性哈希环对比器 / Consistent Hash Ring Comparator | `local_bridge` | `MIT` | 纯标准库一致性哈希对比器，涵盖 Ketama 虚拟节点环、Jump Consistent Hash 与 Rendezvous HRW，评 |
+| [`two-phase-commit`](./two-phase-commit/) | 两阶段提交协议仿真器 / Two-Phase Commit Simulator | `hybrid` | `MIT` | 纯标准库分布式两阶段提交（2PC）与推定中止仿真器，回放 prepare/vote/commit/abort 日志，模拟协调者崩溃恢复、 |
+| [`webhook-event-hub`](./webhook-event-hub/) | Webhook 事件中心 / Webhook Event Hub | `cloud_mcp` | `MIT` | 离线 HMAC-SHA256 Webhook 事件中心，支持防重放时间窗校验、通配符主题路由、JSON 路径载荷转换与死信队列管理。 |
+| [`webhook-retry-plan`](./webhook-retry-plan/) | Webhook 重试队列规划器 / Webhook Retry & Queue Planner | `cloud_mcp` | `MIT` | Webhook 投递队列与重试策略规划器，支持抖动指数退避计划、死信阈值、按端点限速、顺序保序约束模拟以及预期延迟与丢弃率分析。 |
+| [`workflow-dag-diff`](./workflow-dag-diff/) | 工作流 DAG 版本差异分析器 / Workflow DAG Revision Differ | `local_bridge` | `MIT` | 工作流 DAG 版本差异分析器，对比 v1 与 v2 步骤图的增删与重连边、重算关键路径变化、识别新增串行瓶颈并输出向后兼容性判定。 |
+| [`workflow-lint-check`](./workflow-lint-check/) | 声明式工作流图检查器 / Workflow Graph Linter | `cloud_mcp` | `MIT` | 声明式工作流与 CI 图检查器，识别不可达步骤、循环 needs 依赖、缺失超时与重试上限、重复步骤 ID、未锁定动作引用及未使用输入输 |
+| [`workflow-mutex-sim`](./workflow-mutex-sim/) | 工作流并发原语仿真器 / Concurrency Primitive Simulator | `hybrid` | `MIT` | 纯标准库工作流并发原语仿真器，支持屏障、信号量与读写锁交错执行模拟，分析读写饥饿、公平性策略、加锁顺序安全性与临界区时间线。 |

@@ -1,0 +1,31 @@
+{
+  "id": "superai-saga-compensate-sim",
+  "slug": "saga-compensate-sim",
+  "name_en": "Saga Compensation Simulator",
+  "name_zh": "分布式 Saga 补偿模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "saga",
+    "compensation",
+    "rollback",
+    "distributed-tx",
+    "idempotency",
+    "分布式事务",
+    "补偿回滚",
+    "幂等审计",
+    "工作流自动化"
+  ],
+  "summary_en": "Distributed Saga orchestration and compensation simulator supporting ordered forward/rollback execution, failure injection, pivot-step semantics, idempotency audits, failure-matrix analysis, and deterministic audit timelines.",
+  "summary_zh": "分布式 Saga 编排与补偿回滚模拟器，支持正向步骤与逆序补偿推演、故障注入、枢轴步骤语义、幂等性审计、全步骤故障矩阵分析与确定性审计时间线。",
+  "homepage": "https://superai.fan/plugins/saga-compensate-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/saga-compensate-sim",
+  "zero_trust_verified": true
+}

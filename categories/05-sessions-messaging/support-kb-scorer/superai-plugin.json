@@ -1,0 +1,30 @@
+{
+  "id": "superai-support-kb-scorer",
+  "slug": "support-kb-scorer",
+  "name_en": "Support KB Scorer",
+  "name_zh": "客服工单知识库评分",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "support-kb",
+    "resolution-clarity",
+    "kb-backlog",
+    "repeat-questions",
+    "doc-gap-roi",
+    "知识库缺口",
+    "解答清晰度",
+    "文档优先级"
+  ],
+  "summary_en": "Score resolved support threads for KB readiness (root cause, steps, verification), detect repeat undocumented questions, and prioritize a knowledge-base authoring backlog.",
+  "summary_zh": "评估已解决客服工单的知识库沉淀质量（根因、步骤、验证），识别高频未文档化问题并输出按收益排序的 KB 补齐清单。",
+  "homepage": "https://superai.fan/plugins/support-kb-scorer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/support-kb-scorer",
+  "zero_trust_verified": true
+}

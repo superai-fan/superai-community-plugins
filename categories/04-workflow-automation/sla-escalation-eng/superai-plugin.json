@@ -1,0 +1,31 @@
+{
+  "id": "superai-sla-escalation-eng",
+  "slug": "sla-escalation-eng",
+  "name_en": "SLA & Escalation Engine",
+  "name_zh": "SLA 计时与升级策略引擎",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla",
+    "slo",
+    "escalation",
+    "business-hours",
+    "incident-ops",
+    "SLA计时",
+    "升级策略",
+    "工单合规",
+    "工作流自动化"
+  ],
+  "summary_en": "SLA/SLO timer and escalation policy evaluator supporting business-hour and 24x7 breach countdowns, warning/critical threshold tracking, multi-tier escalation routing, policy audits, and ticket backlog compliance simulations.",
+  "summary_zh": "SLA/SLO 计时与升级策略评估引擎，支持工作时间与 7x24 违约倒计时、预警/严重阈值判断、多级升级路由、策略体检及工单积压合规率模拟。",
+  "homepage": "https://superai.fan/plugins/sla-escalation-eng",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/sla-escalation-eng",
+  "zero_trust_verified": true
+}

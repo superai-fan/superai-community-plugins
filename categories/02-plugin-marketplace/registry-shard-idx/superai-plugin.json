@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-shard-idx",
+  "slug": "registry-shard-idx",
+  "name_en": "Registry Shard & Search Index",
+  "name_zh": "插件注册表倒排检索与分片器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "search-index",
+    "inverted-index",
+    "facets",
+    "pagination",
+    "registry",
+    "倒排索引",
+    "分面检索",
+    "插件搜索"
+  ],
+  "summary_en": "Offline plugin registry inverted search index and facet engine with prefix/bigram indexing, multi-facet filtered pagination, autocomplete, and deterministic hash sharding.",
+  "summary_zh": "离线插件注册表倒排检索与分片引擎，支持中英双语前缀/双字词索引、多维分面过滤分页、前缀补全及确定性哈希分片。",
+  "homepage": "https://superai.fan/plugins/registry-shard-idx",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-shard-idx",
+  "zero_trust_verified": true
+}

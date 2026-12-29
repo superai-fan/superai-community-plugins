@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-stats-hub",
+  "slug": "registry-stats-hub",
+  "name_en": "Registry Analytics Stats Hub",
+  "name_zh": "注册表目录统计分析中心",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "analytics",
+    "gini",
+    "distribution",
+    "catalog-stats",
+    "coverage",
+    "目录统计",
+    "均衡指数",
+    "覆盖分析"
+  ],
+  "summary_en": "Marketplace catalog analytics rollup computing category balance Gini coefficient, execution-mode entropy mix, LOC/test distributions, and underserved category recommendations.",
+  "summary_zh": "插件市场目录统计分析中心，计算分类均衡基尼系数、执行模式多样性熵、代码量与测试分布并识别待补齐的薄弱分类。",
+  "homepage": "https://superai.fan/plugins/registry-stats-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-stats-hub",
+  "zero_trust_verified": true
+}

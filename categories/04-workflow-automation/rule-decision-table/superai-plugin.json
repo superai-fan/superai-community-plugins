@@ -1,0 +1,31 @@
+{
+  "id": "superai-rule-decision-table",
+  "slug": "rule-decision-table",
+  "name_en": "Rule Decision Table Engine",
+  "name_zh": "DMN 规则决策表引擎",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "decision-table",
+    "dmn",
+    "rules-engine",
+    "hit-policy",
+    "automation",
+    "决策表",
+    "规则引擎",
+    "冲突检测",
+    "工作流自动化"
+  ],
+  "summary_en": "DMN-inspired decision table engine supporting typed conditions (eq, neq, gt, gte, lt, lte, in, between, regex, any), hit policies (first, collect, priority, unique), conflict/shadowing detection, and rule firing trace explanations.",
+  "summary_zh": "受 DMN 启发的规则决策表引擎，支持多种类型条件与命中策略（first/collect/priority/unique），可检测不可达与冲突规则并输出逐步触发解释追踪。",
+  "homepage": "https://superai.fan/plugins/rule-decision-table",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/rule-decision-table",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-survey-open-coder",
+  "slug": "survey-open-coder",
+  "name_en": "Survey Open Coder",
+  "name_zh": "开放问答编码标记器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "open-coding",
+    "survey-codebook",
+    "theme-matrix",
+    "saturation-check",
+    "cohen-kappa",
+    "开放题编码",
+    "主题共现",
+    "信度系数"
+  ],
+  "summary_en": "Tag open-ended survey and chat responses against a qualitative codebook; compute multi-label theme co-occurrence matrices, saturation curves, and inter-coder Cohen's kappa.",
+  "summary_zh": "基于定性编码本对开放式问卷与对话反馈进行多标签打标，计算主题共现矩阵、饱和度曲线与编码员间 Cohen Kappa 信度。",
+  "homepage": "https://superai.fan/plugins/survey-open-coder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/survey-open-coder",
+  "zero_trust_verified": true
+}

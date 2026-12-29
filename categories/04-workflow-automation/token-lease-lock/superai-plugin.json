@@ -1,0 +1,31 @@
+{
+  "id": "superai-token-lease-lock",
+  "slug": "token-lease-lock",
+  "name_en": "Lease Lock & Fencing Simulator",
+  "name_zh": "分布式租约与围栏令牌模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "distributed-lock",
+    "lease",
+    "fencing-token",
+    "split-brain",
+    "clock-skew",
+    "分布式锁",
+    "租约续期",
+    "围栏令牌",
+    "工作流自动化"
+  ],
+  "summary_en": "Distributed lease and fencing-token contention simulator modeling acquire, renew, expire, takeover, and write events under clock skew, detecting stale-writer split-brain hazards and verifying fencing invariants.",
+  "summary_zh": "分布式租约与围栏令牌竞争模拟器，建模时钟偏移下的获取、续约、过期、接管与写入事件，识别陈旧写入脑裂隐患并校验围栏令牌不变量。",
+  "homepage": "https://superai.fan/plugins/token-lease-lock",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/token-lease-lock",
+  "zero_trust_verified": true
+}

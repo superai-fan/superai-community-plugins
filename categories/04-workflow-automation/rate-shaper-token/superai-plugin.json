@@ -1,0 +1,31 @@
+{
+  "id": "superai-rate-shaper-token",
+  "slug": "rate-shaper-token",
+  "name_en": "Traffic Shaper Comparator",
+  "name_zh": "流量整形算法对比模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "traffic-shaping",
+    "token-bucket",
+    "leaky-bucket",
+    "gcra",
+    "smoothness",
+    "流量整形",
+    "令牌桶",
+    "漏桶GCRA",
+    "工作流自动化"
+  ],
+  "summary_en": "Traffic-shaping algorithm comparator simulating Token-Bucket, Leaky-Bucket, and GCRA (Generic Cell Rate Algorithm) over bursty arrival traces, measuring allowed, delayed, and dropped rates plus egress smoothness.",
+  "summary_zh": "流量整形算法对比模拟器，支持在同一突发到达序列上仿真令牌桶、漏桶与 GCRA 算法，量化放行率、延迟率、丢弃率与出口平滑度。",
+  "homepage": "https://superai.fan/plugins/rate-shaper-token",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/rate-shaper-token",
+  "zero_trust_verified": true
+}

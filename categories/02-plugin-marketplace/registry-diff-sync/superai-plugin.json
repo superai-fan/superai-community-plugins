@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-diff-sync",
+  "slug": "registry-diff-sync",
+  "name_en": "Registry Diff & Sync Planner",
+  "name_zh": "插件注册表差异与同步器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "registry",
+    "index-diff",
+    "changelog",
+    "collision",
+    "sync",
+    "注册表差异",
+    "索引校验",
+    "更新日志"
+  ],
+  "summary_en": "Offline plugin registry index validator, slug collision detector, snapshot differ, bilingual changelog generator, and ordered sync planner.",
+  "summary_zh": "离线插件注册表索引差异与同步规划器，校验索引不变量、检测标识冲突、对比快照升级与分类变动并生成双语更新日志。",
+  "homepage": "https://superai.fan/plugins/registry-diff-sync",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-diff-sync",
+  "zero_trust_verified": true
+}

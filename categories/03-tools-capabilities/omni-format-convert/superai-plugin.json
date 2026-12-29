@@ -1,0 +1,32 @@
+{
+  "id": "superai-omni-format-convert",
+  "slug": "omni-format-convert",
+  "name_en": "Omni Format Convert",
+  "name_zh": "全能格式互转器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "format",
+    "convert",
+    "json",
+    "csv",
+    "yaml",
+    "toml",
+    "xml",
+    "markdown",
+    "格式转换",
+    "数据互转"
+  ],
+  "summary_en": "Bidirectional offline converter for JSON, CSV, TSV, INI, XML, simple YAML/TOML, and Markdown tables using Python stdlib.",
+  "summary_zh": "基于 Python 标准库的双向离线格式转换工具，支持 JSON、CSV、TSV、INI、XML、简易 YAML/TOML 及 Markdown 表格。",
+  "homepage": "https://superai.fan/plugins/omni-format-convert",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/omni-format-convert",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-thread-sla-tracker",
+  "slug": "thread-sla-tracker",
+  "name_en": "Thread SLA Tracker",
+  "name_zh": "会话响应 SLA 追踪器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla",
+    "first-response",
+    "business-hours",
+    "countdown",
+    "breach",
+    "会话SLA",
+    "首响时间",
+    "超时预警"
+  ],
+  "summary_en": "Compute conversation first-response, next-reply, and resolution SLA elapsed times across 24x7 or business-hour calendars with pause windows, flag at-risk or breached threads, and emit team SLA scorecards.",
+  "summary_zh": "按 7x24 或工作时间日历（支持暂停窗口与节假日）计算会话首响、下一次回复与解决耗时，标记临近超时与违约会话并输出团队 SLA 评分卡。",
+  "homepage": "https://superai.fan/plugins/thread-sla-tracker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/thread-sla-tracker",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-threat-attack-tree",
+  "slug": "threat-attack-tree",
+  "name_en": "Attack Tree AND/OR Gate Analyzer",
+  "name_zh": "攻击树与或门分析器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "attack-tree",
+    "threat-modeling",
+    "min-cut-set",
+    "risk-roi",
+    "security-defense",
+    "攻击树",
+    "威胁建模",
+    "最小割集"
+  ],
+  "summary_en": "Attack-tree AND/OR gate analyzer computing root compromise probability, minimum cut sets of defender controls, cost-weighted ROI mitigation ranking, and Markdown tree summaries.",
+  "summary_zh": "攻击树与/或门分析工具：计算根节点失陷概率、防御最小割集、按成本加权的缓解措施 ROI 排序与 Markdown 树状摘要。",
+  "homepage": "https://superai.fan/plugins/threat-attack-tree",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/threat-attack-tree",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-schema-stats",
+  "slug": "tool-schema-stats",
+  "name_en": "Tool Schema Stats",
+  "name_zh": "工具规范复杂度分析器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tool-schema",
+    "mcp-stats",
+    "token-footprint",
+    "nesting-depth",
+    "naming-lint",
+    "规范统计",
+    "令牌预算",
+    "命名检查"
+  ],
+  "summary_en": "Cross-registry MCP TOOL_SPEC schema complexity and hygiene analyzer measuring nesting depth, required ratios, enum counts, token footprint, and naming conventions.",
+  "summary_zh": "跨注册表 MCP TOOL_SPEC 工具规范复杂度与卫生度分析工具，统计嵌套深度、必填比例、枚举数量、令牌占用与命名规范。",
+  "homepage": "https://superai.fan/plugins/tool-schema-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/tool-schema-stats",
+  "zero_trust_verified": true
+}

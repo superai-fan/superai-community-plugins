@@ -1,0 +1,30 @@
+{
+  "id": "superai-supply-chain-score",
+  "slug": "supply-chain-score",
+  "name_en": "OpenSSF-Style Supply-Chain Hygiene Scorer",
+  "name_zh": "供应链安全卫生评分器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "openssf",
+    "scorecard",
+    "supply-chain",
+    "branch-protection",
+    "dependency-pinning",
+    "供应链评分",
+    "仓库卫生",
+    "安全加固"
+  ],
+  "summary_en": "OpenSSF-Scorecard-inspired repository security hygiene scorer from metadata dicts covering branch protection, pinned actions, lockfiles, security policy, SAST, fuzzing, and roadmap.",
+  "summary_zh": "受 OpenSSF Scorecard 启发的仓库供应链安全卫生评分器：基于元数据评估分支保护、Action 锁定、锁文件、安全策略、SAST 与模糊测试并生成路线图。",
+  "homepage": "https://superai.fan/plugins/supply-chain-score",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/supply-chain-score",
+  "zero_trust_verified": true
+}

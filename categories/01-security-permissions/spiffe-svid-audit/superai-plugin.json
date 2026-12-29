@@ -1,0 +1,30 @@
+{
+  "id": "superai-spiffe-svid-audit",
+  "slug": "spiffe-svid-audit",
+  "name_en": "SPIFFE/SPIRE SVID & Selector Auditor",
+  "name_zh": "SPIFFE/SPIRE SVID 与选择器审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spiffe",
+    "spire",
+    "svid",
+    "workload-attestation",
+    "trust-domain",
+    "工作负载身份",
+    "信任域",
+    "轮换审计"
+  ],
+  "summary_en": "SPIFFE/SPIRE trust-domain URI syntax, workload-attestation selector, and X.509/JWT-SVID rotation-window auditor operating purely on metadata with zero private keys.",
+  "summary_zh": "SPIFFE/SPIRE 信任域 URI 语法、工作负载证明选择器与 X.509/JWT-SVID 轮换窗口审计器，仅处理元数据，不接触私钥。",
+  "homepage": "https://superai.fan/plugins/spiffe-svid-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/spiffe-svid-audit",
+  "zero_trust_verified": true
+}

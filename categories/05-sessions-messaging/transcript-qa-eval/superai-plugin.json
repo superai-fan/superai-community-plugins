@@ -1,0 +1,30 @@
+{
+  "id": "superai-transcript-qa-eval",
+  "slug": "transcript-qa-eval",
+  "name_en": "Transcript QA Evaluator",
+  "name_zh": "会话质检评分器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "qa-evaluation",
+    "rubric",
+    "transcript",
+    "latency",
+    "escalation",
+    "会话质检",
+    "质量评分",
+    "回复延迟"
+  ],
+  "summary_en": "Evaluate multi-turn bilingual transcripts across turn balance, unresolved questions, n-gram repetition loops, hedging density, guideline adherence, escalation signals, and latency percentiles with coaching reports.",
+  "summary_zh": "对双语多轮会话进行质检评分，涵盖轮次平衡、未解答问题、n-gram 重复循环、模糊措辞密度、规范遵循、升级信号与响应延迟分位统计，并生成可执行的改进建议报告。",
+  "homepage": "https://superai.fan/plugins/transcript-qa-eval",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/transcript-qa-eval",
+  "zero_trust_verified": true
+}

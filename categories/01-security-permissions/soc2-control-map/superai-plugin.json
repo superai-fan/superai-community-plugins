@@ -1,0 +1,30 @@
+{
+  "id": "superai-soc2-control-map",
+  "slug": "soc2-control-map",
+  "name_en": "SOC 2 Type II Control & Evidence Mapper",
+  "name_zh": "SOC 2 Type II 控制项与证据映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "soc2",
+    "trust-services",
+    "compliance-audit",
+    "evidence-mapping",
+    "audit-readiness",
+    "合规审计",
+    "控制映射",
+    "证据核验"
+  ],
+  "summary_en": "SOC 2 Type II Trust Services Criteria control-to-evidence mapper covering Security, Availability, Confidentiality, Processing Integrity, and Privacy with stale-review detection.",
+  "summary_zh": "SOC 2 Type II 信任服务准则控制项与证据映射工具：覆盖安全、可用性、机密性、处理完整性与隐私五大维度，识别缺失证据、过期评审并输出就绪度评分。",
+  "homepage": "https://superai.fan/plugins/soc2-control-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/soc2-control-map",
+  "zero_trust_verified": true
+}

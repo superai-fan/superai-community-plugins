@@ -1,0 +1,30 @@
+{
+  "id": "superai-spline-interp-kit",
+  "slug": "spline-interp-kit",
+  "name_en": "Spline Interp Kit",
+  "name_zh": "样条插值曲线工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "spline",
+    "interpolation",
+    "cubic-spline",
+    "pchip",
+    "catmull-rom",
+    "样条插值",
+    "曲线拟合",
+    "数值积分"
+  ],
+  "summary_en": "Pure-Python 1D curve interpolation toolkit supporting natural and clamped cubic splines, monotone PCHIP, Catmull-Rom, and linear resampling with analytical derivatives and definite integrals.",
+  "summary_zh": "纯 Python 一维曲线插值工具箱，支持自然/夹持三次样条、保单调 PCHIP、Catmull-Rom 与线性重采样，并可精确计算导数与定积分。",
+  "homepage": "https://superai.fan/plugins/spline-interp-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/spline-interp-kit",
+  "zero_trust_verified": true
+}

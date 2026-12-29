@@ -1,0 +1,30 @@
+{
+  "id": "superai-simplex-assign-opt",
+  "slug": "simplex-assign-opt",
+  "name_en": "Simplex Assign Opt",
+  "name_zh": "二分匹配与指派优化器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "hungarian",
+    "assignment",
+    "gale-shapley",
+    "stable-matching",
+    "bottleneck",
+    "匈牙利算法",
+    "稳定匹配",
+    "指派问题"
+  ],
+  "summary_en": "Pure-Python bipartite assignment and matching solver: Hungarian/Kuhn-Munkres min-cost and max-profit assignment, Gale-Shapley stable matching with stability verification, and linear bottleneck assignment.",
+  "summary_zh": "纯 Python 二分图指派与匹配求解器：实现匈牙利/Kuhn-Munkres 最小成本与最大收益指派、Gale-Shapley 稳定匹配与稳定性校验，以及瓶颈最小最大指派。",
+  "homepage": "https://superai.fan/plugins/simplex-assign-opt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/simplex-assign-opt",
+  "zero_trust_verified": true
+}

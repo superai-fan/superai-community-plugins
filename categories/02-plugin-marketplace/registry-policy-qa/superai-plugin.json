@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-policy-qa",
+  "slug": "registry-policy-qa",
+  "name_en": "Registry Governance Policy Gate",
+  "name_zh": "插件市场治理策略门禁器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "governance",
+    "policy-gate",
+    "waiver",
+    "marketplace",
+    "compliance",
+    "治理策略",
+    "策略门禁",
+    "豁免管理"
+  ],
+  "summary_en": "Declarative marketplace governance policy gate enforcing license allowlists, LOC and test bounds, execution modes, bilingual coverage, category caps, and expiring exception waivers.",
+  "summary_zh": "声明式插件市场治理策略门禁器，校验开源协议白名单、代码量与测试下限、执行模式、双语覆盖率、分类上限与豁免到期状态。",
+  "homepage": "https://superai.fan/plugins/registry-policy-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-policy-qa",
+  "zero_trust_verified": true
+}

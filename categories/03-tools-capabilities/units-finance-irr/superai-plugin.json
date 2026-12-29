@@ -1,0 +1,30 @@
+{
+  "id": "superai-units-finance-irr",
+  "slug": "units-finance-irr",
+  "name_en": "Units Finance IRR",
+  "name_zh": "金融投资与收益计算器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "npv-irr",
+    "xirr",
+    "sharpe-ratio",
+    "bond-duration",
+    "kelly-criterion",
+    "净现值",
+    "内部收益率",
+    "组合风险"
+  ],
+  "summary_en": "Pure-Python financial and portfolio math kit: NPV, IRR, irregular-date XIRR, CAGR, Sharpe/Sortino ratios, max drawdown, Kelly fraction sizing, and bond YTM/duration/convexity.",
+  "summary_zh": "纯 Python 金融与投资组合数学工具箱：支持 NPV、IRR、不定期日期 XIRR、年化复合增长率 CAGR、夏普/索提诺比率、最大回撤、凯利仓位以及债券 YTM/久期/凸性。",
+  "homepage": "https://superai.fan/plugins/units-finance-irr",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/units-finance-irr",
+  "zero_trust_verified": true
+}

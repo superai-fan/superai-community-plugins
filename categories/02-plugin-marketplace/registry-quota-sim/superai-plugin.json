@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-quota-sim",
+  "slug": "registry-quota-sim",
+  "name_en": "Registry Quota Simulator",
+  "name_zh": "注册表容量配额模拟器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "capacity-plan",
+    "quota-sim",
+    "storage-growth",
+    "index-ram",
+    "egress-model",
+    "容量规划",
+    "配额模拟",
+    "镜像存储"
+  ],
+  "summary_en": "Marketplace storage, egress, and search-index capacity planner that projects plugin count growth, mirror footprint, index RAM, and tier headroom alerts.",
+  "summary_zh": "插件市场存储、流量与检索索引容量规划工具，用于预测插件规模增长、镜像副本占用、索引内存及配额档位余量告警。",
+  "homepage": "https://superai.fan/plugins/registry-quota-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-quota-sim",
+  "zero_trust_verified": true
+}

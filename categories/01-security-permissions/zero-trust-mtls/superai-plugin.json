@@ -1,0 +1,30 @@
+{
+  "id": "superai-zero-trust-mtls",
+  "slug": "zero-trust-mtls",
+  "name_en": "Zero-Trust mTLS Identity & Rotation Auditor",
+  "name_zh": "零信任 mTLS 身份与轮换审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mtls",
+    "spiffe",
+    "zero-trust",
+    "san-policy",
+    "cert-rotation",
+    "双向认证",
+    "零信任身份",
+    "证书轮换"
+  ],
+  "summary_en": "Offline mTLS peer-identity SAN and SPIFFE-ID policy validator and certificate-rotation overlap auditor operating on parsed metadata dicts with zero raw keys.",
+  "summary_zh": "离线 mTLS 对端身份 SAN/SPIFFE-ID 策略校验与证书轮换重叠期审计工具，仅处理解析后的元数据字典，不接触私钥。",
+  "homepage": "https://superai.fan/plugins/zero-trust-mtls",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/zero-trust-mtls",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-redline-clause-diff",
+  "slug": "redline-clause-diff",
+  "name_en": "Redline Clause Diff",
+  "name_zh": "条款修订红线追踪器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "redline",
+    "contract-diff",
+    "clauses",
+    "negotiation",
+    "approvals",
+    "红线修订",
+    "条款对比",
+    "协商追踪"
+  ],
+  "summary_en": "Track proposed clause edits across contract or spec negotiation threads, classify accepted, rejected, pending, and conflicting revisions, compute word-level diffs, and render clean redline Markdown.",
+  "summary_zh": "追踪合同或规范协商会话中的条款修订提案，分类已接受、已拒绝、待定与冲突修改，计算词级红线差异并输出干净的 Markdown 修订视图。",
+  "homepage": "https://superai.fan/plugins/redline-clause-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/redline-clause-diff",
+  "zero_trust_verified": true
+}

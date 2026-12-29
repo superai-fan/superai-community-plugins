@@ -1,0 +1,31 @@
+{
+  "id": "superai-state-machine-flow",
+  "slug": "state-machine-flow",
+  "name_en": "State Machine Flow",
+  "name_zh": "状态机流转引擎",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "fsm",
+    "state-machine",
+    "workflow",
+    "guards",
+    "mermaid",
+    "状态机",
+    "守卫条件",
+    "审计日志",
+    "状态图"
+  ],
+  "summary_en": "Declarative finite-state machine compiler and runner with safe guard expressions, context mutations, transition audit logs, and Mermaid stateDiagram-v2 export.",
+  "summary_zh": "声明式有限状态机编译器与执行器，支持安全守卫条件、上下文更新、流转审计日志与 Mermaid 状态图导出。",
+  "homepage": "https://superai.fan/plugins/state-machine-flow",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/state-machine-flow",
+  "zero_trust_verified": true
+}

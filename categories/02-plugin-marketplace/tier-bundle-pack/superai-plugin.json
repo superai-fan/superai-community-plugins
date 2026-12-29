@@ -1,0 +1,30 @@
+{
+  "id": "superai-tier-bundle-pack",
+  "slug": "tier-bundle-pack",
+  "name_en": "Role Bundle Pack Builder",
+  "name_zh": "角色插件合集打包器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "starter-pack",
+    "bundle",
+    "curation",
+    "role-pack",
+    "manifest",
+    "新手包",
+    "角色合集",
+    "安装清单"
+  ],
+  "summary_en": "Curated plugin starter-pack builder assembling dev, ops, sec, and creator bundles, auditing overlaps and missing dependencies, balancing modes, and emitting install manifests.",
+  "summary_zh": "精选插件新手包构建器，按 dev/ops/sec/creator 角色组装合集、检测标签重叠与缺失依赖、均衡执行模式并输出安装清单。",
+  "homepage": "https://superai.fan/plugins/tier-bundle-pack",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/tier-bundle-pack",
+  "zero_trust_verified": true
+}

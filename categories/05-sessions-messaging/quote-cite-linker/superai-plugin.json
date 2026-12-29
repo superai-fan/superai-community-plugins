@@ -1,0 +1,30 @@
+{
+  "id": "superai-quote-cite-linker",
+  "slug": "quote-cite-linker",
+  "name_en": "Quote Cite Linker",
+  "name_zh": "引用溯源核验器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "citations",
+    "grounding",
+    "fact-check",
+    "bibliography",
+    "quotes",
+    "引用核验",
+    "溯源匹配",
+    "参考文献"
+  ],
+  "summary_en": "Verify inline assistant citations and quoted claims against source chunks using exact and fuzzy bilingual overlap, flag unsupported claims and broken references, renumber footnotes cleanly, and emit bibliographies.",
+  "summary_zh": "对照源文本块核验助手回答中的引用编号与引文内容，计算精确/模糊匹配覆盖率，标记无依据断言与失效引用，自动重排脚注编号并生成参考文献。",
+  "homepage": "https://superai.fan/plugins/quote-cite-linker",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/quote-cite-linker",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-rle-huffman-codec",
+  "slug": "rle-huffman-codec",
+  "name_en": "RLE, BWT, MTF & Huffman Codec",
+  "name_zh": "RLE / BWT / MTF 与哈夫曼编码器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "huffman",
+    "rle",
+    "bwt",
+    "mtf",
+    "lossless-codec",
+    "哈夫曼编码",
+    "行程编码",
+    "无损压缩"
+  ],
+  "summary_en": "Pure-Python lossless codec workbench implementing Run-Length Encoding, Move-To-Front, Burrows-Wheeler Transform, and canonical Huffman coding with entropy bounds and codebook inspection.",
+  "summary_zh": "纯 Python 无损编码工作台，实现行程编码 (RLE)、前移变换 (MTF)、Burrows-Wheeler 变换 (BWT) 及规范哈夫曼编解码，附带香农熵下界与码表分析。",
+  "homepage": "https://superai.fan/plugins/rle-huffman-codec",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/rle-huffman-codec",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-simplex-integer",
+  "slug": "simplex-integer",
+  "name_en": "Simplex Integer ILP",
+  "name_zh": "整数规划分支定界求解器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "integer-programming",
+    "branch-and-bound",
+    "mip-solver",
+    "binary-ilp",
+    "lp-relaxation",
+    "整数规划",
+    "分支定界",
+    "组合优化"
+  ],
+  "summary_en": "Pure-Python Branch-and-Bound ILP and 0-1 MIP solver: computes LP relaxation bounds via two-phase simplex, tracks node pruning logs, optimality gaps, and verifies constraints.",
+  "summary_zh": "纯 Python 整数规划与 0-1 混合整数规划（MIP）分支定界求解器：基于两阶段单纯形松弛定界，输出剪枝日志、最优间隙及约束核验结果。",
+  "homepage": "https://superai.fan/plugins/simplex-integer",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/simplex-integer",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-speaker-diarize-fmt",
+  "slug": "speaker-diarize-fmt",
+  "name_en": "Speaker Diarization Formatter",
+  "name_zh": "说话人分离与字幕格式化器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "diarization",
+    "subtitles",
+    "vtt",
+    "srt",
+    "talk-time",
+    "说话人分离",
+    "字幕格式化",
+    "发言占比"
+  ],
+  "summary_en": "Parse WebVTT, SRT, and raw speaker-tagged logs; merge consecutive turns within configurable gap thresholds; compute talk-time share and interruption counts; and export clean Markdown, JSON, or SRT outputs.",
+  "summary_zh": "解析 WebVTT、SRT 及原始说话人日志，按静音间隔阈值合并同人连续发言，统计发言时长占比与抢话打断次数，并导出 Markdown、JSON 或 SRT。",
+  "homepage": "https://superai.fan/plugins/speaker-diarize-fmt",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/speaker-diarize-fmt",
+  "zero_trust_verified": true
+}

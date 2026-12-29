@@ -1,0 +1,30 @@
+{
+  "id": "superai-time-series-agg",
+  "slug": "time-series-agg",
+  "name_en": "Time-Series Resampler & Anomaly Kit",
+  "name_zh": "时间序列重采样与异常检测器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "time-series",
+    "resampling",
+    "ohlc",
+    "rolling-avg",
+    "anomaly-detection",
+    "时间序列",
+    "重采样",
+    "尖刺检测"
+  ],
+  "summary_en": "Pure-Python time-series resampler and anomaly detector supporting fixed-window bucketing (mean/sum/min/max/OHLC/p95), forward/linear gap-fill, rolling SMA/EMA, and z-score/MAD spike detection.",
+  "summary_zh": "纯 Python 时间序列重采样与异常检测工具，支持固定窗口分桶聚合（均值/求和/极值/OHLC/P95）、前向与线性缺口插值、滑动 SMA/EMA 以及 Z 分数/MAD 尖刺检测。",
+  "homepage": "https://superai.fan/plugins/time-series-agg",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/time-series-agg",
+  "zero_trust_verified": true
+}

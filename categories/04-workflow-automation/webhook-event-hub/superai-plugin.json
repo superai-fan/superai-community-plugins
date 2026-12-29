@@ -1,0 +1,31 @@
+{
+  "id": "superai-webhook-event-hub",
+  "slug": "webhook-event-hub",
+  "name_en": "Webhook Event Hub",
+  "name_zh": "Webhook 事件中心",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "hmac",
+    "event-router",
+    "jsonpath",
+    "dlq",
+    "事件路由",
+    "签名校验",
+    "载荷转换",
+    "死信队列"
+  ],
+  "summary_en": "Offline HMAC-SHA256 webhook verifier with replay-window checks, wildcard topic routing, JSON path payload transformation, and dead-letter queue management.",
+  "summary_zh": "离线 HMAC-SHA256 Webhook 事件中心，支持防重放时间窗校验、通配符主题路由、JSON 路径载荷转换与死信队列管理。",
+  "homepage": "https://superai.fan/plugins/webhook-event-hub",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/webhook-event-hub",
+  "zero_trust_verified": true
+}

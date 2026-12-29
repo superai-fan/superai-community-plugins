@@ -1,0 +1,30 @@
+{
+  "id": "superai-smart-batch-rename",
+  "slug": "smart-batch-rename",
+  "name_en": "Smart Batch Rename",
+  "name_zh": "智能批量重命名规划器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "rename",
+    "batch",
+    "files",
+    "regex",
+    "undo",
+    "dry-run",
+    "批量重命名",
+    "文件规划"
+  ],
+  "summary_en": "Template, regex, counter, and date batch file rename planner with collision detection, dry-run diff, and reversible undo plan.",
+  "summary_zh": "支持模板、正则、序号与日期的批量文件重命名规划器，内置冲突检测、预演差异对照及可逆撤销方案。",
+  "homepage": "https://superai.fan/plugins/smart-batch-rename",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/smart-batch-rename",
+  "zero_trust_verified": true
+}

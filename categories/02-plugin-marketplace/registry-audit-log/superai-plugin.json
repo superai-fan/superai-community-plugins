@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-audit-log",
+  "slug": "registry-audit-log",
+  "name_en": "Registry Audit Log",
+  "name_zh": "注册表审计账本校验器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audit-ledger",
+    "hash-chain",
+    "mass-yank",
+    "ownership-jump",
+    "state-replay",
+    "审计账本",
+    "哈希链校验",
+    "归属转移"
+  ],
+  "summary_en": "Append-only plugin registry publish, yank, and transfer ledger verifier with SHA-256 hash-chain checks, mass-yank and ownership-jump alerts, and point-in-time replay.",
+  "summary_zh": "只追加插件注册表发布、撤回与转移审计账本校验工具，提供 SHA-256 哈希链验证、批量撤回与归属跳变告警及时间点状态回放。",
+  "homepage": "https://superai.fan/plugins/registry-audit-log",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-audit-log",
+  "zero_trust_verified": true
+}

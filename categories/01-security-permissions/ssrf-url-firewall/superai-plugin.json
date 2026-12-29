@@ -1,0 +1,30 @@
+{
+  "id": "superai-ssrf-url-firewall",
+  "slug": "ssrf-url-firewall",
+  "name_en": "SSRF URL & Hostname Firewall",
+  "name_zh": "SSRF URL 与主机名防火墙",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ssrf",
+    "url-validator",
+    "ip-obfuscation",
+    "allowlist",
+    "egress-guard",
+    "SSRF防护",
+    "出站校验",
+    "URL安全"
+  ],
+  "summary_en": "Offline SSRF URL and hostname validator detecting obfuscated IP encodings (decimal/hex/octal/IPv6-mapped), userinfo spoofing, prohibited schemes, loopback/private/link-local/metadata targets, and evaluating allowlist/denylist egress policies.",
+  "summary_zh": "离线 SSRF URL 与主机名安全校验插件，识别混淆 IP 编码（十进制/十六进制/八进制/IPv6 映射）、用户信息欺骗、危险协议与回环/内网/元数据目标，并执行出站白名单策略评估。",
+  "homepage": "https://superai.fan/plugins/ssrf-url-firewall",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/ssrf-url-firewall",
+  "zero_trust_verified": true
+}

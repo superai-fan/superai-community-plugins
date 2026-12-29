@@ -1,0 +1,30 @@
+{
+  "id": "superai-reply-tone-rewriter",
+  "slug": "reply-tone-rewriter",
+  "name_en": "Reply Tone Rewriter",
+  "name_zh": "回复语气分析与润色器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "tone-analysis",
+    "rewriting",
+    "clarity",
+    "readability",
+    "drafting",
+    "语气分析",
+    "回复润色",
+    "可读性评分"
+  ],
+  "summary_en": "Analyze message drafts for clarity, politeness, assertiveness, conciseness, actionability, jargon, and passive-voice ratio; propose targeted phrase swaps across concise, diplomatic, executive, and friendly tones with drafting rubric checks.",
+  "summary_zh": "离线分析中英文回复草稿的清晰度、礼貌度、坚定度、简洁度、可执行性与术语/被动语态比例，支持简洁、委婉、高管、友好四种语气短语替换与写作规范检查。",
+  "homepage": "https://superai.fan/plugins/reply-tone-rewriter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/reply-tone-rewriter",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-test-audit",
+  "slug": "plugin-test-audit",
+  "name_en": "Plugin Test Auditor",
+  "name_zh": "插件测试质量审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "pytest-audit",
+    "test-density",
+    "assert-quality",
+    "regression-risk",
+    "ast-metrics",
+    "测试审计",
+    "断言密度",
+    "回归风险"
+  ],
+  "summary_en": "Multi-plugin pytest suite density and quality metrics rollup computing test-to-LOC ratios, assertion counts, skip/xfail audits, CLI coverage, and regression risk.",
+  "summary_zh": "多插件 pytest 测试套件密度与质量指标汇总工具，统计测试与代码比、断言数量、跳过用例、CLI 覆盖情况及回归风险等级。",
+  "homepage": "https://superai.fan/plugins/plugin-test-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-test-audit",
+  "zero_trust_verified": true
+}

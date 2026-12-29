@@ -1,0 +1,30 @@
+{
+  "id": "superai-token-revocation-sim",
+  "slug": "token-revocation-sim",
+  "name_en": "Token Revocation Strategy Simulator",
+  "name_zh": "令牌吊销策略模拟器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "token-revocation",
+    "jwt",
+    "bloom-filter",
+    "jti-denylist",
+    "refresh-rotation",
+    "令牌吊销",
+    "会话失效",
+    "安全建模"
+  ],
+  "summary_en": "Token invalidation strategy comparator modeling JTI denylist, Bloom revocation filter, and short-TTL refresh rotation across latency, memory footprint, and exposure window.",
+  "summary_zh": "令牌失效策略对比模拟器：围绕延迟、内存占用与暴露窗口建模 JTI 黑名单、布隆过滤器吊销与短 TTL 刷新轮换。",
+  "homepage": "https://superai.fan/plugins/token-revocation-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/token-revocation-sim",
+  "zero_trust_verified": true
+}

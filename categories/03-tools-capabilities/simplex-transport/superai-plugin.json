@@ -1,0 +1,30 @@
+{
+  "id": "superai-simplex-transport",
+  "slug": "simplex-transport",
+  "name_en": "Simplex Transport Opt",
+  "name_zh": "运输问题最优调配求解器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "transportation",
+    "vogel-vam",
+    "modi-method",
+    "northwest-corner",
+    "operations-research",
+    "运输问题",
+    "表上作业法",
+    "运筹优化"
+  ],
+  "summary_en": "Pure-Python transportation problem optimizer: Northwest-Corner, Least-Cost, and Vogel's Approximation initial feasible plans, plus MODI/stepping-stone optimality improvement and dual potentials.",
+  "summary_zh": "纯 Python 运输问题优化求解器：支持西北角法、最小元素法与 Vogel 逼近法生成初始可行解，并通过 MODI 闭回路优化与位势分析收敛至全局最优调配方案。",
+  "homepage": "https://superai.fan/plugins/simplex-transport",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/simplex-transport",
+  "zero_trust_verified": true
+}

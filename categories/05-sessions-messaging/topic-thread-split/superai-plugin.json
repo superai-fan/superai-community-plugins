@@ -1,0 +1,30 @@
+{
+  "id": "superai-topic-thread-split",
+  "slug": "topic-thread-split",
+  "name_en": "Topic Thread Splitter",
+  "name_zh": "会话话题切分器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "topic-segmentation",
+    "thread-split",
+    "clustering",
+    "tfidf",
+    "transcript",
+    "话题切分",
+    "交错对话",
+    "主题聚类"
+  ],
+  "summary_en": "Segment and cluster multi-turn bilingual transcripts using TF-IDF cosine shift detection, explicit transition cues, interleaved topic clustering, short-fragment merging, and threaded outline export.",
+  "summary_zh": "基于双语 TF-IDF 余弦相似度谷值与显式转场词对多轮会话进行话题切分，支持交错对话主题聚类、短片段合并、关键词标签生成与线程大纲导出。",
+  "homepage": "https://superai.fan/plugins/topic-thread-split",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/topic-thread-split",
+  "zero_trust_verified": true
+}

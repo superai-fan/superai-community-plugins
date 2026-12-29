@@ -1,0 +1,30 @@
+{
+  "id": "superai-waf-rule-audit",
+  "slug": "waf-rule-audit",
+  "name_en": "WAF & Rate-Limit Rule Auditor",
+  "name_zh": "WAF 与限流规则静态审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "waf",
+    "rate-limit",
+    "redos",
+    "rule-audit",
+    "bypass-detection",
+    "WAF审计",
+    "限流策略",
+    "正则回溯"
+  ],
+  "summary_en": "Offline WAF and rate-limit rule-set static auditor detecting shadowed rules, overly broad allow bypasses, ReDoS catastrophic backtracking cues, and weak rate caps, with request-verdict simulation.",
+  "summary_zh": "离线 WAF 与限流规则静态审计插件，检测遮蔽规则、宽泛放行绕过、正则 ReDoS 灾难性回溯风险与弱限流窗口，并支持请求命中模拟。",
+  "homepage": "https://superai.fan/plugins/waf-rule-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/waf-rule-audit",
+  "zero_trust_verified": true
+}

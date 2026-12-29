@@ -1,0 +1,30 @@
+{
+  "id": "superai-survey-likert-calc",
+  "slug": "survey-likert-calc",
+  "name_en": "Survey Likert Calc",
+  "name_zh": "李克特量表与信度分析",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "likert-scale",
+    "cronbach-alpha",
+    "top-2-box",
+    "psychometrics",
+    "straightlining",
+    "李克特量表",
+    "克朗巴赫系数",
+    "调研统计"
+  ],
+  "summary_en": "Analyze 1-5 and 1-7 Likert-scale surveys: compute top-2-box percentages, Cronbach's alpha reliability, group-mean deltas, and straightlining response-bias flags.",
+  "summary_zh": "分析 1-5 与 1-7 李克特量表调研数据，计算 Top-2-Box 占比、Cronbach Alpha 内部一致性系数、分组均值差异及直线作答偏差标记。",
+  "homepage": "https://superai.fan/plugins/survey-likert-calc",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/survey-likert-calc",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-saga-deadlock-chk",
+  "slug": "saga-deadlock-chk",
+  "name_en": "Wait-For Deadlock Detector",
+  "name_zh": "分布式等待图死锁检测器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "deadlock",
+    "wait-for-graph",
+    "lock-ordering",
+    "victim-abort",
+    "concurrency",
+    "死锁检测",
+    "等待图",
+    "锁序规范",
+    "工作流自动化"
+  ],
+  "summary_en": "Distributed wait-for graph deadlock detector spotting lock cycles across concurrent workflows, ranking lowest-cost victim aborts, finding inconsistent lock acquisition orders, and recommending canonical global lock ordering.",
+  "summary_zh": "分布式等待图死锁检测器，识别并发工作流中的锁循环依赖、选择最低代价中止牺牲者、发现加锁顺序冲突并推荐全局规范锁序。",
+  "homepage": "https://superai.fan/plugins/saga-deadlock-chk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/saga-deadlock-chk",
+  "zero_trust_verified": true
+}

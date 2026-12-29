@@ -1,0 +1,30 @@
+{
+  "id": "superai-supply-hash-verify",
+  "slug": "supply-hash-verify",
+  "name_en": "Supply-Chain Hash & SLSA Verifier",
+  "name_zh": "供应链哈希与 SLSA 溯源校验器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "slsa",
+    "sha256",
+    "provenance",
+    "supply-chain",
+    "integrity",
+    "供应链安全",
+    "哈希校验",
+    "发布溯源"
+  ],
+  "summary_en": "Offline release artifact integrity and SLSA-lite provenance verifier computing SHA-256/SHA-512 manifests, detecting missing/extra/tampered artifacts, validating builder and digest matches, and diffing release manifests.",
+  "summary_zh": "离线发布产物完整性与 SLSA-lite 溯源校验插件，支持 SHA-256/SHA-512 校验清单生成与核验、缺失/篡改/多余文件检测、构建者与摘要匹配校验及版本清单对比。",
+  "homepage": "https://superai.fan/plugins/supply-hash-verify",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/supply-hash-verify",
+  "zero_trust_verified": true
+}

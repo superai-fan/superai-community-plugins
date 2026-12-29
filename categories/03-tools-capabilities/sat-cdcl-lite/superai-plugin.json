@@ -1,0 +1,30 @@
+{
+  "id": "superai-sat-cdcl-lite",
+  "slug": "sat-cdcl-lite",
+  "name_en": "SAT & 2-SAT Solver Lite",
+  "name_zh": "布尔可满足性 SAT 求解器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sat-solver",
+    "2-sat",
+    "horn-sat",
+    "dimacs-cnf",
+    "unit-propagation",
+    "布尔可满足性",
+    "合取范式",
+    "逻辑求解"
+  ],
+  "summary_en": "Pure-Python SAT toolkit: linear-time 2-SAT via Kosaraju implication SCCs, Horn-SAT unit propagation, general DPLL CNF solver with DIMACS parser, and greedy local-search MAX-SAT verifier.",
+  "summary_zh": "纯 Python 布尔可满足性（SAT）工具箱：实现 Kosaraju 强连通分量 2-SAT、Horn-SAT 单元传播、支持 DIMACS CNF 解析的通用 DPLL 求解器以及贪心 MAX-SAT 验证。",
+  "homepage": "https://superai.fan/plugins/sat-cdcl-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/sat-cdcl-lite",
+  "zero_trust_verified": true
+}

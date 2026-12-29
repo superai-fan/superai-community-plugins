@@ -1,0 +1,31 @@
+{
+  "id": "superai-unit-fx-calculator",
+  "slug": "unit-fx-calculator",
+  "name_en": "Unit & FX Calculator",
+  "name_zh": "单位汇率安全计算器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "calculator",
+    "math",
+    "ast",
+    "unit",
+    "converter",
+    "currency",
+    "fx",
+    "计算器",
+    "单位换算"
+  ],
+  "summary_en": "Safe AST math calculator, physical unit converter (length, mass, temp, storage, time), and offline reference FX currency converter.",
+  "summary_zh": "基于 AST 的安全数学计算器，支持长度、质量、温度、存储、时间单位换算以及离线参考汇率换算。",
+  "homepage": "https://superai.fan/plugins/unit-fx-calculator",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/unit-fx-calculator",
+  "zero_trust_verified": true
+}

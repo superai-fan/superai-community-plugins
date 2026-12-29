@@ -1,0 +1,30 @@
+{
+  "id": "superai-zero-trust-egress",
+  "slug": "zero-trust-egress",
+  "name_en": "Zero-Trust Egress Policy Auditor",
+  "name_zh": "零信任出站策略审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "zero-trust",
+    "egress-policy",
+    "allowlist",
+    "exfiltration",
+    "dry-run",
+    "零信任",
+    "出站策略",
+    "流量审计"
+  ],
+  "summary_en": "Offline zero-trust outbound egress allowlist policy auditor evaluating destination host/CIDR/port rules, flagging wildcard leaks and metadata-endpoint exposure, executing dry-run flow verdicts, and diffing policy revisions.",
+  "summary_zh": "离线零信任出站白名单策略审计插件，评估目标域名/CIDR/端口规则，识别通配符泄漏与元数据端点暴露，支持模拟流判决与策略版本差异对比。",
+  "homepage": "https://superai.fan/plugins/zero-trust-egress",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/zero-trust-egress",
+  "zero_trust_verified": true
+}

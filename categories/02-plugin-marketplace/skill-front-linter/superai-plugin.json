@@ -1,0 +1,30 @@
+{
+  "id": "superai-skill-front-linter",
+  "slug": "skill-front-linter",
+  "name_en": "SKILL.md Frontmatter Linter",
+  "name_zh": "SKILL.md 前置元数据检查器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "skill-md",
+    "frontmatter",
+    "linter",
+    "yaml",
+    "markdown",
+    "技能规范",
+    "前置元数据",
+    "文档体检"
+  ],
+  "summary_en": "Offline SKILL.md frontmatter and structure linter validating YAML-subset metadata, trigger descriptions, section layout, code fences, relative links, discoverability, and auto-fixes.",
+  "summary_zh": "离线 SKILL.md 前置元数据与结构检查器，校验 YAML 子集字段、触发描述、章节完整性、代码块闭合、相对链接、可发现性评分与自动修复建议。",
+  "homepage": "https://superai.fan/plugins/skill-front-linter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/skill-front-linter",
+  "zero_trust_verified": true
+}

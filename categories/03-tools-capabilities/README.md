@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/03-tools-capabilities/`).
 
-- **Official Category ID**: `tools-capabilities`
-- **Live Plugins in This Category**: `52` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `tools-capabilities`
+- **Live Plugins / 收录插件数**: `78` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (52)
+## Included Plugins / 本分类插件清单 (78)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`automata-dfa-min`](./automata-dfa-min/) | 正则 NFA/DFA 构造与最小化 / Automata DFA Minimizer | `cloud_mcp` | `MIT` | 纯 Python 有限自动机工具箱：支持正则 Thompson 构造 NFA、子集构造转 DFA、Hopcroft 状态最小化、字符串识 |
 | [`base-radix-codec`](./base-radix-codec/) | 多进制与位运算编解码器 / Base & Radix Binary Codec | `cloud_mcp` | `MIT` | 多进制、位掩码与二进制编码工具，支持十进制/十六进制/二进制/八进制/Base32/Base36/Base58/Varint/ZigZa |
@@ -62,3 +62,29 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`monte-carlo-risk`](./monte-carlo-risk/) | 蒙特卡洛风险仿真引擎 / Monte Carlo Risk | `cloud_mcp` | `MIT` | 可复现种子驱动的蒙特卡洛风险仿真引擎：支持正态/对数正态/三角/PERT/泊松分布采样，计算 VaR/CVaR 尾部风险、分位扇形曲线、 |
 | [`ode-rk4-solver`](./ode-rk4-solver/) | RK4 常微分方程数值积分器 / RK4 Numerical ODE Integrator | `cloud_mcp` | `MIT` | 纯 Python 常微分方程数值积分器，实现 Euler、中点法与 RK4 求解经典耦合动力系统及线性矩阵 ODE，支持守恒漂移评估、平 |
 | [`ode-stiff-solver`](./ode-stiff-solver/) | 刚性常微分方程隐式求解器 / Stiff ODE Solver | `cloud_mcp` | `MIT` | 纯 Python 刚性线性 ODE 隐式求解器：实现后向欧拉、梯形法（Crank-Nicolson）与显式欧拉对比，并分析雅可比特征值、 |
+| [`omni-format-convert`](./omni-format-convert/) | 全能格式互转器 / Omni Format Convert | `cloud_mcp` | `MIT` | 基于 Python 标准库的双向离线格式转换工具，支持 JSON、CSV、TSV、INI、XML、简易 YAML/TOML 及 Mark |
+| [`poly-roots-solver`](./poly-roots-solver/) | 多项式代数与求根拟合器 / Polynomial Algebra & Roots Solver | `cloud_mcp` | `MIT` | 纯 Python 多项式代数与数值求解器，支持加减乘除、求导积分、Horner 求值、Durand-Kerner 复数求根、拉格朗日插值 |
+| [`qr-shortlink-kit`](./qr-shortlink-kit/) | 二维码短链工具箱 / QR Shortlink Kit | `cloud_mcp` | `MIT` | 纯 Python 二维码风格矩阵 SVG/ASCII 编码器，并提供确定性 Base62 短码生成与 UTM 营销链接构建功能。 |
+| [`reed-solomon-lite`](./reed-solomon-lite/) | 里德-所罗门与汉明纠错编解码 / Reed-Solomon Lite | `cloud_mcp` | `MIT` | 纯 Python GF(256) 里德-所罗门与汉明(7,4)/SECDED(8,4) 纠错编解码工具：生成校验位、计算伴随式、定位并纠 |
+| [`regex-visual-debug`](./regex-visual-debug/) | 正则可视化调试器 / Regex Visual Debug | `cloud_mcp` | `MIT` | 纯 Python 正则调试工具，提供匹配片段高亮、命名与序号捕获组表格、替换预览及静态 ReDoS 风险评估。 |
+| [`rle-huffman-codec`](./rle-huffman-codec/) | RLE / BWT / MTF 与哈夫曼编码器 / RLE, BWT, MTF & Huffman Codec | `cloud_mcp` | `MIT` | 纯 Python 无损编码工作台，实现行程编码 (RLE)、前移变换 (MTF)、Burrows-Wheeler 变换 (BWT) 及规 |
+| [`sat-cdcl-lite`](./sat-cdcl-lite/) | 布尔可满足性 SAT 求解器 / SAT & 2-SAT Solver Lite | `cloud_mcp` | `MIT` | 纯 Python 布尔可满足性（SAT）工具箱：实现 Kosaraju 强连通分量 2-SAT、Horn-SAT 单元传播、支持 DIM |
+| [`si-prefix-physics`](./si-prefix-physics/) | SI/IEC 单位换算与量纲分析器 / SI/IEC Unit & Dimensional Analyzer | `cloud_mcp` | `MIT` | 科学 SI/IEC 单位换算与量纲分析工具，支持复合单位方程一致性校验、十进制与二进制前缀换算及线性测量不确定度传播计算。 |
+| [`simplex-assign-opt`](./simplex-assign-opt/) | 二分匹配与指派优化器 / Simplex Assign Opt | `cloud_mcp` | `MIT` | 纯 Python 二分图指派与匹配求解器：实现匈牙利/Kuhn-Munkres 最小成本与最大收益指派、Gale-Shapley 稳定匹 |
+| [`simplex-integer`](./simplex-integer/) | 整数规划分支定界求解器 / Simplex Integer ILP | `cloud_mcp` | `MIT` | 纯 Python 整数规划与 0-1 混合整数规划（MIP）分支定界求解器：基于两阶段单纯形松弛定界，输出剪枝日志、最优间隙及约束核验结 |
+| [`simplex-transport`](./simplex-transport/) | 运输问题最优调配求解器 / Simplex Transport Opt | `cloud_mcp` | `MIT` | 纯 Python 运输问题优化求解器：支持西北角法、最小元素法与 Vogel 逼近法生成初始可行解，并通过 MODI 闭回路优化与位势分 |
+| [`smart-batch-rename`](./smart-batch-rename/) | 智能批量重命名规划器 / Smart Batch Rename | `local_bridge` | `MIT` | 支持模板、正则、序号与日期的批量文件重命名规划器，内置冲突检测、预演差异对照及可逆撤销方案。 |
+| [`sparse-matrix-kit`](./sparse-matrix-kit/) | 稀疏矩阵计算工具 / Sparse Matrix Kit | `cloud_mcp` | `MIT` | 纯 Python CSR/COO 稀疏矩阵工具箱：支持稠密/COO/CSR 互转、矩阵向量乘、转置、稀疏矩阵相乘、共轭梯度对称正定求解与 |
+| [`spline-interp-kit`](./spline-interp-kit/) | 样条插值曲线工具 / Spline Interp Kit | `cloud_mcp` | `MIT` | 纯 Python 一维曲线插值工具箱，支持自然/夹持三次样条、保单调 PCHIP、Catmull-Rom 与线性重采样，并可精确计算导数 |
+| [`sql-query-formatter`](./sql-query-formatter/) | 离线 SQL 格式化与审查器 / SQL Query Formatter & Linter | `cloud_mcp` | `MIT` | 离线 SQL 词法分析、格式化、压缩与反模式审查工具，支持 PostgreSQL/MySQL/SQLite 方言检测、注释保留、CTE/ |
+| [`stats-summary-kit`](./stats-summary-kit/) | 描述统计与 A/B 检验工具包 / Stats Summary & A/B Kit | `cloud_mcp` | `MIT` | 纯 Python 描述统计与 A/B 检验工具包，支持分位数、四分位距、偏度/峰度、Tukey/MAD 异常检测、Pearson/Spe |
+| [`template-jinja-lite`](./template-jinja-lite/) | 安全沙盒 Jinja-Lite 模板引擎 / Sandboxed Jinja-Lite Template Engine | `cloud_mcp` | `MIT` | 安全沙盒文本与 Markdown 模板渲染器，支持变量插值、过滤器管道、条件分支、循环迭代、未定义变量审查与模板变量结构提取，零代码注入 |
+| [`text-encoding-lab`](./text-encoding-lab/) | 文本编码与 Unicode 工作台 / Text Encoding & Unicode Lab | `cloud_mcp` | `MIT` | 字符编码、Unicode 与转义工作台，支持码点与字节分析、NFC/NFD/NFKC/NFKD 规范化、乱码检测与修复、混排易混淆字符与 |
+| [`time-series-agg`](./time-series-agg/) | 时间序列重采样与异常检测器 / Time-Series Resampler & Anomaly Kit | `cloud_mcp` | `MIT` | 纯 Python 时间序列重采样与异常检测工具，支持固定窗口分桶聚合（均值/求和/极值/OHLC/P95）、前向与线性缺口插值、滑动 S |
+| [`toml-yaml-ini-kit`](./toml-yaml-ini-kit/) | 多格式配置转换与校验工具 / TOML YAML INI Config Kit | `cloud_mcp` | `MIT` | 纯标准库多格式配置转换与校验工具，支持 TOML、YAML 子集、INI 与 JSON 互转、规范化输出、点号键扁平/还原、Schema |
+| [`trie-prefix-kit`](./trie-prefix-kit/) | Trie 前缀树与多模式匹配器 / Trie & Multi-Pattern Matcher | `cloud_mcp` | `MIT` | 纯 Python Trie 前缀自动补全与 Aho-Corasick 多模式关键词扫描器，支持加权 Top-K 补全、单遍区间匹配、最长 |
+| [`tsv-align-format`](./tsv-align-format/) | CJK 对齐表格格式化与转换器 / CJK-Aware Table Formatter | `cloud_mcp` | `MIT` | 感知中文宽字符的表格格式化与转换工具，支持 JSON/CSV/TSV/Markdown 互转、东亚双宽对齐、数值右对齐、排序、单元格折行 |
+| [`unit-fx-calculator`](./unit-fx-calculator/) | 单位汇率安全计算器 / Unit & FX Calculator | `cloud_mcp` | `MIT` | 基于 AST 的安全数学计算器，支持长度、质量、温度、存储、时间单位换算以及离线参考汇率换算。 |
+| [`units-finance-irr`](./units-finance-irr/) | 金融投资与收益计算器 / Units Finance IRR | `cloud_mcp` | `MIT` | 纯 Python 金融与投资组合数学工具箱：支持 NPV、IRR、不定期日期 XIRR、年化复合增长率 CAGR、夏普/索提诺比率、最大 |
+| [`uuid-ulid-toolkit`](./uuid-ulid-toolkit/) | UUID 与 ULID 生成解析工具包 / UUID & ULID Toolkit | `cloud_mcp` | `MIT` | 纯标准库 UUID (v1/v3/v4/v5/v7) 与 ULID 生成、解析、格式互转及单调性校验工具，支持时间戳提取、URN/Hex |
+| [`wavelet-haar-kit`](./wavelet-haar-kit/) | 小波变换与去噪工具箱 / Wavelet Haar & DB4 Kit | `cloud_mcp` | `MIT` | 纯 Python 一维/二维 Haar 与 Daubechies-4 离散小波变换（DWT/IDWT）工具箱：支持多层分解重构、软/硬阈 |

@@ -1,0 +1,30 @@
+{
+  "id": "superai-saga-choreo-lint",
+  "slug": "saga-choreo-lint",
+  "name_en": "Saga Choreography Flow Linter",
+  "name_zh": "Saga编舞事件流审计器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "choreography",
+    "orchestration",
+    "saga-lint",
+    "orphan-events",
+    "compensation",
+    "事件编舞",
+    "补偿缺失",
+    "循环触发"
+  ],
+  "summary_en": "Pure-stdlib Saga choreography vs orchestration event-flow analyzer. Detect orphan events, cyclic triggers, missing compensation handlers, duplicate subscriber races, and score architecture readiness.",
+  "summary_zh": "纯标准库 Saga 编舞与编排事件流分析器，检测孤立事件、循环触发、缺失补偿处理器、重复订阅竞态，并评估架构就绪度与推荐模式。",
+  "homepage": "https://superai.fan/plugins/saga-choreo-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/saga-choreo-lint",
+  "zero_trust_verified": true
+}

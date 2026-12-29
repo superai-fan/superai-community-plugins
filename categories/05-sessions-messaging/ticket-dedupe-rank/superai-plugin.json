@@ -1,0 +1,30 @@
+{
+  "id": "superai-ticket-dedupe-rank",
+  "slug": "ticket-dedupe-rank",
+  "name_en": "Ticket Dedupe Rank",
+  "name_zh": "工单去重与突发关联",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ticket-dedupe",
+    "incident-burst",
+    "bm25-ranking",
+    "trigram-similarity",
+    "queue-merge",
+    "工单去重",
+    "突发故障",
+    "相似工单"
+  ],
+  "summary_en": "Score support-ticket duplicates using char-trigram Jaccard, BM25 overlap, and exact error-code boosts; detect incident bursts and generate queue merge plans.",
+  "summary_zh": "基于字符三元组、BM25 重叠度与错误码精确加权对客服工单去重排序，识别突发故障波峰并生成队列合并方案。",
+  "homepage": "https://superai.fan/plugins/ticket-dedupe-rank",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/ticket-dedupe-rank",
+  "zero_trust_verified": true
+}

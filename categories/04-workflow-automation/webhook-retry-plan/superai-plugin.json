@@ -1,0 +1,31 @@
+{
+  "id": "superai-webhook-retry-plan",
+  "slug": "webhook-retry-plan",
+  "name_en": "Webhook Retry & Queue Planner",
+  "name_zh": "Webhook 重试队列规划器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "webhook",
+    "retry-queue",
+    "dlq",
+    "rate-cap",
+    "delivery-sla",
+    "回调投递",
+    "重试队列",
+    "死信策略",
+    "工作流自动化"
+  ],
+  "summary_en": "Webhook delivery queue and retry policy planner simulating jittered exponential schedules, dead-letter thresholds, per-endpoint rate caps, ordering guarantees, expected latency, and drop-rate analytics.",
+  "summary_zh": "Webhook 投递队列与重试策略规划器，支持抖动指数退避计划、死信阈值、按端点限速、顺序保序约束模拟以及预期延迟与丢弃率分析。",
+  "homepage": "https://superai.fan/plugins/webhook-retry-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/webhook-retry-plan",
+  "zero_trust_verified": true
+}

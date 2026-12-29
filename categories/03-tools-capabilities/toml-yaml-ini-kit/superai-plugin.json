@@ -1,0 +1,30 @@
+{
+  "id": "superai-toml-yaml-ini-kit",
+  "slug": "toml-yaml-ini-kit",
+  "name_en": "TOML YAML INI Config Kit",
+  "name_zh": "多格式配置转换与校验工具",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "toml",
+    "yaml",
+    "ini",
+    "json",
+    "config",
+    "配置转换",
+    "结构校验",
+    "差异对比"
+  ],
+  "summary_en": "Pure-stdlib configuration converter and validator across TOML, YAML-subset, INI, and JSON supporting round-trip normalization, dotted-key flatten/unflatten, schema checks, and semantic diff.",
+  "summary_zh": "纯标准库多格式配置转换与校验工具，支持 TOML、YAML 子集、INI 与 JSON 互转、规范化输出、点号键扁平/还原、Schema 校验及跨格式语义差异对比。",
+  "homepage": "https://superai.fan/plugins/toml-yaml-ini-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/toml-yaml-ini-kit",
+  "zero_trust_verified": true
+}

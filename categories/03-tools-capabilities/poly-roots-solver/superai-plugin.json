@@ -1,0 +1,30 @@
+{
+  "id": "superai-poly-roots-solver",
+  "slug": "poly-roots-solver",
+  "name_en": "Polynomial Algebra & Roots Solver",
+  "name_zh": "多项式代数与求根拟合器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "polynomial",
+    "roots",
+    "lagrange",
+    "curve-fitting",
+    "horner",
+    "多项式求解",
+    "插值拟合",
+    "微积分"
+  ],
+  "summary_en": "Pure-Python polynomial algebra and numerical solver supporting arithmetic, division, differentiation, integration, Horner evaluation, Durand-Kerner complex roots, Lagrange interpolation, and least-squares fitting.",
+  "summary_zh": "纯 Python 多项式代数与数值求解器，支持加减乘除、求导积分、Horner 求值、Durand-Kerner 复数求根、拉格朗日插值以及最小二乘多项式拟合。",
+  "homepage": "https://superai.fan/plugins/poly-roots-solver",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/poly-roots-solver",
+  "zero_trust_verified": true
+}

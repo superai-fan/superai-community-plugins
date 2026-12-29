@@ -1,0 +1,30 @@
+{
+  "id": "superai-template-jinja-lite",
+  "slug": "template-jinja-lite",
+  "name_en": "Sandboxed Jinja-Lite Template Engine",
+  "name_zh": "安全沙盒 Jinja-Lite 模板引擎",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "template",
+    "jinja",
+    "markdown",
+    "sandbox",
+    "rendering",
+    "模板渲染",
+    "变量提取",
+    "沙盒安全"
+  ],
+  "summary_en": "Safe sandboxed text and Markdown template renderer supporting variables, filter pipelines, if/elif/else conditionals, for loops, undefined-variable linting, and variable schema extraction.",
+  "summary_zh": "安全沙盒文本与 Markdown 模板渲染器，支持变量插值、过滤器管道、条件分支、循环迭代、未定义变量审查与模板变量结构提取，零代码注入风险。",
+  "homepage": "https://superai.fan/plugins/template-jinja-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/template-jinja-lite",
+  "zero_trust_verified": true
+}

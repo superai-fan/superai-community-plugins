@@ -1,0 +1,30 @@
+{
+  "id": "superai-threat-mitre-map",
+  "slug": "threat-mitre-map",
+  "name_en": "MITRE ATT&CK Coverage Mapper",
+  "name_zh": "MITRE 战术技术覆盖率映射器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "mitre-attack",
+    "threat-coverage",
+    "detection-engineering",
+    "gap-analysis",
+    "blue-team",
+    "战术覆盖",
+    "盲区分析",
+    "防守映射"
+  ],
+  "summary_en": "Offline MITRE ATT&CK-inspired tactic and technique coverage mapper linking defensive controls and detections to tactic phases, finding blind spots, weighting risk exposure, comparing snapshots, and exporting Markdown matrices.",
+  "summary_zh": "离线 MITRE ATT&CK 战术技术覆盖率映射插件，将防御控制与检测规则关联到战术阶段，识别盲区、量化风险权重、对比演进快照并导出 Markdown 覆盖矩阵。",
+  "homepage": "https://superai.fan/plugins/threat-mitre-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/threat-mitre-map",
+  "zero_trust_verified": true
+}

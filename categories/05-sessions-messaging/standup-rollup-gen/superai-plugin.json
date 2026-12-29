@@ -1,0 +1,30 @@
+{
+  "id": "superai-standup-rollup-gen",
+  "slug": "standup-rollup-gen",
+  "name_en": "Standup Rollup Generator",
+  "name_zh": "异步站会汇总生成器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "standup",
+    "async-update",
+    "blockers",
+    "dependencies",
+    "rollup",
+    "站会汇总",
+    "阻塞追踪",
+    "跨组依赖"
+  ],
+  "summary_en": "Parse async team standup updates into yesterday/today/blocker sections per contributor, age carried-over blockers across daily snapshots, detect cross-team dependency mentions, and render Markdown rollups.",
+  "summary_zh": "解析团队异步站会消息，按成员提取昨日进展、今日计划与阻塞项，追踪跨日延续阻塞的滞留天数，识别跨团队依赖并输出 Markdown 汇总简报。",
+  "homepage": "https://superai.fan/plugins/standup-rollup-gen",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/standup-rollup-gen",
+  "zero_trust_verified": true
+}

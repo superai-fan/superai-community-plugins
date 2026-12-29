@@ -1,0 +1,30 @@
+{
+  "id": "superai-support-sla-macro",
+  "slug": "support-sla-macro",
+  "name_en": "Support SLA Macro",
+  "name_zh": "客服SLA升级通知模板",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla-macro",
+    "escalation-notice",
+    "apology-draft",
+    "promise-safety",
+    "bilingual-parity",
+    "SLA通知",
+    "致歉模板",
+    "承诺风控"
+  ],
+  "summary_en": "Generate severity- and tier-aware customer escalation notices and apology drafts with promise-safe language checks, compensation eligibility flags, and EN/ZH parity validation.",
+  "summary_zh": "按故障级别与客户等级生成升级通知与致歉草稿，内置过度承诺风控检查、赔付资格标记与中英文双语一致性校验。",
+  "homepage": "https://superai.fan/plugins/support-sla-macro",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/support-sla-macro",
+  "zero_trust_verified": true
+}

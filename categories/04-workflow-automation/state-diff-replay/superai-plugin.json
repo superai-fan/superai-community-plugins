@@ -1,0 +1,31 @@
+{
+  "id": "superai-state-diff-replay",
+  "slug": "state-diff-replay",
+  "name_en": "Event State Replay Simulator",
+  "name_zh": "事件溯源状态回放模拟器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "event-sourcing",
+    "state-replay",
+    "time-travel",
+    "snapshot",
+    "state-diff",
+    "事件溯源",
+    "状态回放",
+    "快照差异",
+    "工作流自动化"
+  ],
+  "summary_en": "Event-sourced state reducer and snapshot time-travel simulator applying ordered domain events, restoring snapshots, diffing state revisions, verifying monotonic versions and invariants, and exporting audit replay logs.",
+  "summary_zh": "事件溯源状态归约与快照时光回溯模拟器，支持有序领域事件应用、快照恢复与压缩、版本差异对比、单调版本与不变量校验及审计回放日志导出。",
+  "homepage": "https://superai.fan/plugins/state-diff-replay",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/state-diff-replay",
+  "zero_trust_verified": true
+}

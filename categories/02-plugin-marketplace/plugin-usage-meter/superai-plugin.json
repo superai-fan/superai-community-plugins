@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-usage-meter",
+  "slug": "plugin-usage-meter",
+  "name_en": "Plugin Usage Meter & Billing",
+  "name_zh": "插件用量计量与计费聚合器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "metering",
+    "billing",
+    "overage",
+    "usage",
+    "invoice",
+    "用量计量",
+    "计费账单",
+    "超额预警"
+  ],
+  "summary_en": "Plugin invocation metering and tier-billing aggregator rolling up calls, bytes, compute units, and p95 latency per tenant, flagging overages, and rendering itemized invoices.",
+  "summary_zh": "插件调用用量计量与分级计费聚合器，按租户与插件汇总调用次数、字节量、计算单元与 p95 延迟，识别超额用量并生成明细账单。",
+  "homepage": "https://superai.fan/plugins/plugin-usage-meter",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-usage-meter",
+  "zero_trust_verified": true
+}

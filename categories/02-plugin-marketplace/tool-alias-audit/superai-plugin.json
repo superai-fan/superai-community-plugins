@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-alias-audit",
+  "slug": "tool-alias-audit",
+  "name_en": "MCP Tool Alias Auditor",
+  "name_zh": "跨插件工具命名空间审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "namespace",
+    "tool-alias",
+    "collision",
+    "naming",
+    "mcp",
+    "命名空间",
+    "工具重名",
+    "别名映射"
+  ],
+  "summary_en": "Cross-plugin MCP tool-name namespace collision auditor detecting duplicate or similar tool names, enforcing snake_case conventions, and generating collision-free namespaced alias maps.",
+  "summary_zh": "跨插件 MCP 工具命名空间冲突审计器，检测跨插件重名与近似工具名、校验 snake_case 命名规范并生成无冲突命名空间别名映射表。",
+  "homepage": "https://superai.fan/plugins/tool-alias-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/tool-alias-audit",
+  "zero_trust_verified": true
+}

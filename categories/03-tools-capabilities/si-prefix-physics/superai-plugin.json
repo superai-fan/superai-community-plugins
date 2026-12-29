@@ -1,0 +1,30 @@
+{
+  "id": "superai-si-prefix-physics",
+  "slug": "si-prefix-physics",
+  "name_en": "SI/IEC Unit & Dimensional Analyzer",
+  "name_zh": "SI/IEC 单位换算与量纲分析器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "units",
+    "si-prefix",
+    "iec",
+    "dimensional-analysis",
+    "uncertainty",
+    "单位换算",
+    "量纲分析",
+    "误差传播"
+  ],
+  "summary_en": "Scientific SI and IEC unit converter and dimensional-analysis checker verifying compound unit equations, converting decimal/binary prefixes, and propagating linear measurement uncertainty bounds.",
+  "summary_zh": "科学 SI/IEC 单位换算与量纲分析工具，支持复合单位方程一致性校验、十进制与二进制前缀换算及线性测量不确定度传播计算。",
+  "homepage": "https://superai.fan/plugins/si-prefix-physics",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/si-prefix-physics",
+  "zero_trust_verified": true
+}

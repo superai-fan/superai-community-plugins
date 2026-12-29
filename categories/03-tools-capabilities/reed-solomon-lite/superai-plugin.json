@@ -1,0 +1,30 @@
+{
+  "id": "superai-reed-solomon-lite",
+  "slug": "reed-solomon-lite",
+  "name_en": "Reed-Solomon Lite",
+  "name_zh": "里德-所罗门与汉明纠错编解码",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "reed-solomon",
+    "gf256",
+    "hamming-code",
+    "secded",
+    "error-correction",
+    "纠错编码",
+    "汉明码",
+    "里德所罗门"
+  ],
+  "summary_en": "Pure-Python GF(256) Reed-Solomon and Hamming(7,4)/SECDED(8,4) error-correction codec: encode parity, compute syndromes, locate/correct bit and byte errors, and simulate burst corruption recovery.",
+  "summary_zh": "纯 Python GF(256) 里德-所罗门与汉明(7,4)/SECDED(8,4) 纠错编解码工具：生成校验位、计算伴随式、定位并纠正比特/字节错误，并支持突发错误恢复仿真。",
+  "homepage": "https://superai.fan/plugins/reed-solomon-lite",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/reed-solomon-lite",
+  "zero_trust_verified": true
+}

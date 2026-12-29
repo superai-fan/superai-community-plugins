@@ -1,0 +1,30 @@
+{
+  "id": "superai-tool-compat-matrix",
+  "slug": "tool-compat-matrix",
+  "name_en": "Tool Compatibility Matrix",
+  "name_zh": "跨宿主工具兼容矩阵评估器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "compatibility",
+    "matrix",
+    "mcp",
+    "SuperAI",
+    "skill-md",
+    "兼容矩阵",
+    "跨宿主",
+    "迁移清单"
+  ],
+  "summary_en": "Cross-host plugin compatibility evaluator across superai, mcp, SuperAI, and skill_md runtimes checking protocol declarations, mode mismatches, Python support, and migration checklists.",
+  "summary_zh": "跨宿主插件兼容矩阵评估器，覆盖 superai、mcp、SuperAI 与 skill_md 规范，校验协议声明与运行模式匹配性、Python 版本支持并生成迁移清单。",
+  "homepage": "https://superai.fan/plugins/tool-compat-matrix",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/tool-compat-matrix",
+  "zero_trust_verified": true
+}

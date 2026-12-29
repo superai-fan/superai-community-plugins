@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-tag-taxonomy",
+  "slug": "plugin-tag-taxonomy",
+  "name_en": "Plugin Tag Taxonomy Auditor",
+  "name_zh": "插件意图标签体系与同义词审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "taxonomy",
+    "intent-tags",
+    "synonyms",
+    "normalization",
+    "catalog",
+    "标签体系",
+    "同义词聚类",
+    "关键词覆盖"
+  ],
+  "summary_en": "Marketplace intent_tags normalizer and synonym-cluster auditor flagging under-tagged or over-generic plugins, computing category keyword coverage, and suggesting tag improvements.",
+  "summary_zh": "插件市场意图标签规范化与同义词聚类审计器，识别标签不足或过于泛化的插件，评估分类关键词覆盖度并给出优化建议。",
+  "homepage": "https://superai.fan/plugins/plugin-tag-taxonomy",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-tag-taxonomy",
+  "zero_trust_verified": true
+}

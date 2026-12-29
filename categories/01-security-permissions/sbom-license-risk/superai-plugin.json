@@ -1,0 +1,30 @@
+{
+  "id": "superai-sbom-license-risk",
+  "slug": "sbom-license-risk",
+  "name_en": "SBOM License Obligation & Conflict Analyzer",
+  "name_zh": "SBOM 许可证义务与冲突分析器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sbom",
+    "license-compliance",
+    "copyleft",
+    "spdx",
+    "obligation-matrix",
+    "许可证合规",
+    "开源义务",
+    "冲突检测"
+  ],
+  "summary_en": "Multi-ecosystem license-obligation conflict analyzer evaluating GPL, AGPL, LGPL, MPL, Apache-2.0, and MIT compatibility across static, dynamic, and SaaS distribution models.",
+  "summary_zh": "跨生态许可证义务与冲突分析器：面向静态链接、动态链接与 SaaS 网络服务模式评估 GPL/AGPL/LGPL/MPL/Apache-2.0/MIT 兼容性并生成整改矩阵。",
+  "homepage": "https://superai.fan/plugins/sbom-license-risk",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/sbom-license-risk",
+  "zero_trust_verified": true
+}

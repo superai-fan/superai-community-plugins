@@ -2,13 +2,13 @@
 
 Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categories/01-security-permissions/`).
 
-- **Official Category ID**: `security-permissions`
-- **Live Plugins in This Category**: `53` (All 6-layer Zero-Trust Audited · MIT / Permissive Open-Source)
-- **Registry Index**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
+- **Official Category ID / 官方分类 ID**: `security-permissions`
+- **Live Plugins / 收录插件数**: `79` (6-Layer Zero-Trust Audited · MIT / Permissive Open-Source)
+- **Official Registry / 总注册中心**: [superai-fan/superai-plugin-registry](https://github.com/superai-fan/superai-plugin-registry)
 
-## Included Plugins (53)
+## Included Plugins / 本分类插件清单 (79)
 
-| Plugin | Name | Mode | License | Summary |
+| Plugin | Name / 名称 | Mode | License | Summary / 简介 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`ai-act-risk-map`](./ai-act-risk-map/) | 欧盟 AI 法案风险分级与治理映射器 / EU AI Act Risk-Tier & Governance Mapper | `cloud_mcp` | `MIT` | 欧盟 AI 法案风险分级器（极低/有限/高风险/禁止）：生成透明度义务、合格评定核查清单并计算加权 AI 治理评分。 |
 | [`api-key-policy-chk`](./api-key-policy-chk/) | API 密钥生命周期与轮换审计器 / API Key Lifecycle & Rotation Auditor | `cloud_mcp` | `MIT` | 离线 API 密钥生命周期与轮换策略审计插件，检查前缀规范、有效期与最大存活时长、权限最小化、归属责任人与长期未用密钥，并生成轮换排期与 |
@@ -62,4 +62,30 @@ Part of **[SuperAI Official Community Plugin Hub](../../README.md)** (`categorie
 | [`rbac-policy-eval`](./rbac-policy-eval/) | RBAC/ABAC 策略评估器 / RBAC/ABAC Policy Evaluator | `cloud_mcp` | `MIT` | 面向智能体与 MCP 工具调用的声明式 RBAC/ABAC 最小权限策略引擎，支持角色继承、条件匹配、策略体检与完整决策链路。 |
 | [`sandbox-cmd-auditor`](./sandbox-cmd-auditor/) | 沙箱命令审计器 / Sandbox Command Auditor | `local_bridge` | `MIT` | 纯标准库 Shell 命令分词与策略审计器，支持白名单规则并输出 safe/warn/block 判定与风险详情。 |
 | [`sast-taint-lite`](./sast-taint-lite/) | Python AST 污点流分析器 / Python AST Taint-Flow Scanner | `local_bridge` | `MIT` | 纯 Python AST 过程内污点追踪插件，跟踪不可信参数经赋值、f-string 与字符串拼接流入高危执行、命令、反序列化与路径接口 |
+| [`sbom-license-risk`](./sbom-license-risk/) | SBOM 许可证义务与冲突分析器 / SBOM License Obligation & Conflict Analyzer | `local_bridge` | `MIT` | 跨生态许可证义务与冲突分析器：面向静态链接、动态链接与 SaaS 网络服务模式评估 GPL/AGPL/LGPL/MPL/Apache-2 |
+| [`sbom-spdx-builder`](./sbom-spdx-builder/) | 离线 SBOM 与 SPDX 构建器 / Offline SBOM & SPDX Builder | `local_bridge` | `MIT` | 离线 SPDX 2.3 与 CycloneDX-lite SBOM 构建插件，支持 Python、Node.js、Rust 清单解析、组 |
+| [`sbom-vuln-triage`](./sbom-vuln-triage/) | SBOM 漏洞分诊与 VEX 评估器 / SBOM Vulnerability Triage & VEX Evaluator | `local_bridge` | `MIT` | 离线 VEX 评估与 SBOM 可达性分诊工具：合并 affected/not_affected/fixed 声明，抑制不可达通告，并计 |
+| [`secret-entropy-lab`](./secret-entropy-lab/) | 凭据熵值与误报调优实验室 / Credential Leak Entropy & FP Tuner | `local_bridge` | `MIT` | 凭据泄露规则误报调优工具：提供香农熵评分、字符集分布画像、占位符启发式识别与上下文白名单评估。 |
+| [`secret-leak-guard`](./secret-leak-guard/) | 密钥泄露防护器 / Secret Leak Guard | `hybrid` | `MIT` | 基于香农熵与令牌前缀的密钥扫描与脱敏工具，用于提示词、代码差异和配置文件的泄露防护。 |
+| [`siem-sigma-lint`](./siem-sigma-lint/) | SIEM Sigma 检测规则审计与匹配器 / SIEM Sigma Rule Linter & Matcher | `local_bridge` | `MIT` | 离线防御性 Sigma-lite 检测规则审计与日志匹配插件，校验 logsource/detection/condition/修饰符， |
+| [`slsa-level-auditor`](./slsa-level-auditor/) | SLSA v1.0 供应链等级审计器 / SLSA v1.0 Supply-Chain Level Auditor | `local_bridge` | `MIT` | 面向构建流水线规范的 SLSA v1.0 供应链等级（L0-L4）评估器：核验密封性、溯源签名、隔离与代码评审要求并输出升级路线图。 |
+| [`soc2-control-map`](./soc2-control-map/) | SOC 2 Type II 控制项与证据映射器 / SOC 2 Type II Control & Evidence Mapper | `cloud_mcp` | `MIT` | SOC 2 Type II 信任服务准则控制项与证据映射工具：覆盖安全、可用性、机密性、处理完整性与隐私五大维度，识别缺失证据、过期评审 |
+| [`spiffe-svid-audit`](./spiffe-svid-audit/) | SPIFFE/SPIRE SVID 与选择器审计器 / SPIFFE/SPIRE SVID & Selector Auditor | `local_bridge` | `MIT` | SPIFFE/SPIRE 信任域 URI 语法、工作负载证明选择器与 X.509/JWT-SVID 轮换窗口审计器，仅处理元数据，不接触 |
+| [`sql-inject-guard`](./sql-inject-guard/) | SQL 参数化与注入风险守卫 / SQL Parameterization & Injection Guard | `local_bridge` | `MIT` | 防御性 Python AST 与 SQL 片段审计插件，识别查询调用中的 f-string、百分号格式化、.format() 与字符串拼 |
+| [`ssdlc-gate-audit`](./ssdlc-gate-audit/) | OWASP SAMM 与 NIST SSDF 安全开发门禁审计器 / OWASP SAMM & NIST SSDF SDLC Gate Auditor | `local_bridge` | `MIT` | OWASP SAMM 与 NIST SSDF 安全开发生命周期成熟度评分与发布门禁审计器：覆盖设计、构建、测试、部署与事件响应五大阶段。 |
+| [`ssh-cert-ca-audit`](./ssh-cert-ca-audit/) | SSH 证书与 CA 策略审计器 / SSH Certificate & CA Policy Auditor | `local_bridge` | `MIT` | 离线 SSH 证书与 CA 策略元数据审计插件，校验主体范围、有效期上限、关键选项（强制命令/来源限制）、危险扩展与密钥算法强度，并输出 |
+| [`ssrf-url-firewall`](./ssrf-url-firewall/) | SSRF URL 与主机名防火墙 / SSRF URL & Hostname Firewall | `cloud_mcp` | `MIT` | 离线 SSRF URL 与主机名安全校验插件，识别混淆 IP 编码（十进制/十六进制/八进制/IPv6 映射）、用户信息欺骗、危险协议与 |
 | [`superai-approval-guard`](./superai-approval-guard/) | SuperAI 自动授权与风险审查引擎 / SuperAI Approval Guard | `local_bridge` | `MIT` | 净室最小权限自动授权审查引擎，基于工作区路径沙盒与高危规则将工具调用分为放行、确认与硬阻断三档。 |
+| [`supply-chain-score`](./supply-chain-score/) | 供应链安全卫生评分器 / OpenSSF-Style Supply-Chain Hygiene Scorer | `cloud_mcp` | `MIT` | 受 OpenSSF Scorecard 启发的仓库供应链安全卫生评分器：基于元数据评估分支保护、Action 锁定、锁文件、安全策略、S |
+| [`supply-hash-verify`](./supply-hash-verify/) | 供应链哈希与 SLSA 溯源校验器 / Supply-Chain Hash & SLSA Verifier | `local_bridge` | `MIT` | 离线发布产物完整性与 SLSA-lite 溯源校验插件，支持 SHA-256/SHA-512 校验清单生成与核验、缺失/篡改/多余文件检 |
+| [`threat-attack-tree`](./threat-attack-tree/) | 攻击树与或门分析器 / Attack Tree AND/OR Gate Analyzer | `cloud_mcp` | `MIT` | 攻击树与/或门分析工具：计算根节点失陷概率、防御最小割集、按成本加权的缓解措施 ROI 排序与 Markdown 树状摘要。 |
+| [`threat-cvss-calc`](./threat-cvss-calc/) | CVSS v3.1 与 EPSS 风险优先级计算器 / CVSS v3.1 & EPSS Triage Calculator | `cloud_mcp` | `MIT` | 纯数学 CVSS v3.1 向量解析与基础/时间/环境三维评分插件，严格实现 FIRST Roundup 舍入与严重度分级，并结合 EP |
+| [`threat-mitre-map`](./threat-mitre-map/) | MITRE 战术技术覆盖率映射器 / MITRE ATT&CK Coverage Mapper | `cloud_mcp` | `MIT` | 离线 MITRE ATT&CK 战术技术覆盖率映射插件，将防御控制与检测规则关联到战术阶段，识别盲区、量化风险权重、对比演进快照并导出  |
+| [`threat-stride-kit`](./threat-stride-kit/) | STRIDE 威胁建模工具箱 / STRIDE Threat Modeling Kit | `cloud_mcp` | `MIT` | 离线 STRIDE 威胁建模引擎，解析组件与数据流架构，沿信任边界自动枚举六类威胁，支持 DREAD 风险评分、缓解措施优先级排序与 M |
+| [`token-revocation-sim`](./token-revocation-sim/) | 令牌吊销策略模拟器 / Token Revocation Strategy Simulator | `cloud_mcp` | `MIT` | 令牌失效策略对比模拟器：围绕延迟、内存占用与暴露窗口建模 JTI 黑名单、布隆过滤器吊销与短 TTL 刷新轮换。 |
+| [`waf-ratelimit-sim`](./waf-ratelimit-sim/) | WAF 限流与机器人突发模拟器 / WAF Rate-Limit & Bot-Burst Simulator | `cloud_mcp` | `MIT` | 滑动窗口与令牌桶 WAF 限流模拟器：回放合成请求轨迹评估机器人拦截率、正常流量误拦率并自动寻优阈值。 |
+| [`waf-rule-audit`](./waf-rule-audit/) | WAF 与限流规则静态审计器 / WAF & Rate-Limit Rule Auditor | `local_bridge` | `MIT` | 离线 WAF 与限流规则静态审计插件，检测遮蔽规则、宽泛放行绕过、正则 ReDoS 灾难性回溯风险与弱限流窗口，并支持请求命中模拟。 |
+| [`zero-trust-egress`](./zero-trust-egress/) | 零信任出站策略审计器 / Zero-Trust Egress Policy Auditor | `local_bridge` | `MIT` | 离线零信任出站白名单策略审计插件，评估目标域名/CIDR/端口规则，识别通配符泄漏与元数据端点暴露，支持模拟流判决与策略版本差异对比。 |
+| [`zero-trust-mtls`](./zero-trust-mtls/) | 零信任 mTLS 身份与轮换审计器 / Zero-Trust mTLS Identity & Rotation Auditor | `local_bridge` | `MIT` | 离线 mTLS 对端身份 SAN/SPIFFE-ID 策略校验与证书轮换重叠期审计工具，仅处理解析后的元数据字典，不接触私钥。 |
+| [`zero-trust-scanner`](./zero-trust-scanner/) | 零信任静态扫描器 / Zero-Trust Scanner | `local_bridge` | `MIT` | 纯标准库 AST 与静态安全扫描器，检测危险 Python 调用、隐蔽双向字符 双向/零宽 Unicode 字符及插件清单零信任策略违规 |
+| [`zt-posture-check`](./zt-posture-check/) | 零信任终端态势评估器 / Zero-Trust Device Posture Evaluator | `cloud_mcp` | `MIT` | 终端与设备零信任态势评估器：综合操作系统补丁滞后、磁盘加密、MFA 绑定、防火墙状态与证书账龄输出 allow/step_up/deny |

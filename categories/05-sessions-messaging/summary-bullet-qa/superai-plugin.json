@@ -1,0 +1,30 @@
+{
+  "id": "superai-summary-bullet-qa",
+  "slug": "summary-bullet-qa",
+  "name_en": "Summary Bullet QA",
+  "name_zh": "摘要保真与遗漏核验器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "summarization",
+    "faithfulness",
+    "omission",
+    "fact-check",
+    "coverage",
+    "摘要核验",
+    "保真度",
+    "遗漏检测"
+  ],
+  "summary_en": "Audit executive summary bullets against source transcripts: detect unsupported numbers, dates, or claims, flag omitted key decisions and action items, and compute precision, recall, and faithfulness scores.",
+  "summary_zh": "对照原始会话核验摘要要点的忠实度与完整性，检测无依据的数字、日期或断言，标记遗漏的关键决策与行动项，并输出精确率、覆盖率与保真分。",
+  "homepage": "https://superai.fan/plugins/summary-bullet-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/summary-bullet-qa",
+  "zero_trust_verified": true
+}

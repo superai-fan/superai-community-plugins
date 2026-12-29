@@ -1,0 +1,30 @@
+{
+  "id": "superai-ssdlc-gate-audit",
+  "slug": "ssdlc-gate-audit",
+  "name_en": "OWASP SAMM & NIST SSDF SDLC Gate Auditor",
+  "name_zh": "OWASP SAMM 与 NIST SSDF 安全开发门禁审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ssdlc",
+    "owasp-samm",
+    "nist-ssdf",
+    "release-gate",
+    "appsec-maturity",
+    "安全开发",
+    "发布门禁",
+    "成熟度评分"
+  ],
+  "summary_en": "OWASP SAMM and NIST SSDF secure-SDLC maturity scorer and release-gate auditor covering design, build, test, deploy, and incident-response practices.",
+  "summary_zh": "OWASP SAMM 与 NIST SSDF 安全开发生命周期成熟度评分与发布门禁审计器：覆盖设计、构建、测试、部署与事件响应五大阶段。",
+  "homepage": "https://superai.fan/plugins/ssdlc-gate-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/ssdlc-gate-audit",
+  "zero_trust_verified": true
+}

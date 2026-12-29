@@ -1,0 +1,30 @@
+{
+  "id": "superai-stream-dedup-ttl",
+  "slug": "stream-dedup-ttl",
+  "name_en": "Stream Deduplicator TTL Lab",
+  "name_zh": "流式去重TTL窗口仿真器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "deduplication",
+    "ttl-window",
+    "event-stream",
+    "eviction",
+    "memory-sizing",
+    "流式去重",
+    "TTL窗口",
+    "淘汰抖动"
+  ],
+  "summary_en": "Pure-stdlib sliding-window event deduplicator simulator. Model hash/ring TTL stores, late duplicate miss curves, memory footprints, eviction churn, and deduplication policy audits.",
+  "summary_zh": "纯标准库滑动窗口事件去重仿真器，模拟哈希/时间环 TTL 存储、迟到重复漏检曲线、内存占用、淘汰抖动并审计去重策略配置。",
+  "homepage": "https://superai.fan/plugins/stream-dedup-ttl",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/stream-dedup-ttl",
+  "zero_trust_verified": true
+}

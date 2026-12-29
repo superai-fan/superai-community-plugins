@@ -1,0 +1,30 @@
+{
+  "id": "superai-sbom-spdx-builder",
+  "slug": "sbom-spdx-builder",
+  "name_en": "Offline SBOM & SPDX Builder",
+  "name_zh": "离线 SBOM 与 SPDX 构建器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sbom",
+    "spdx",
+    "cyclonedx",
+    "license-audit",
+    "supply-chain",
+    "供应链安全",
+    "许可证合规",
+    "依赖清单"
+  ],
+  "summary_en": "Offline SPDX 2.3 and CycloneDX-lite SBOM generator for Python, Node.js, and Rust manifests with component graphs, license compliance gates, PURL/hash generation, and SBOM diffing.",
+  "summary_zh": "离线 SPDX 2.3 与 CycloneDX-lite SBOM 构建插件，支持 Python、Node.js、Rust 清单解析、组件依赖图、许可证合规门禁、PURL/哈希生成与版本差异对比。",
+  "homepage": "https://superai.fan/plugins/sbom-spdx-builder",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/sbom-spdx-builder",
+  "zero_trust_verified": true
+}

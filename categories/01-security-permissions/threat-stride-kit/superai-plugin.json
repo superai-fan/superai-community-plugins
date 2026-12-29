@@ -1,0 +1,30 @@
+{
+  "id": "superai-threat-stride-kit",
+  "slug": "threat-stride-kit",
+  "name_en": "STRIDE Threat Modeling Kit",
+  "name_zh": "STRIDE 威胁建模工具箱",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "stride",
+    "threat-modeling",
+    "dread",
+    "trust-boundary",
+    "appsec",
+    "威胁建模",
+    "安全架构",
+    "风险评估"
+  ],
+  "summary_en": "Offline STRIDE threat modeling engine that parses component and data-flow architectures, enumerates Spoofing/Tampering/Repudiation/InfoDisclosure/DoS/Elevation threats across trust boundaries, scores DREAD risk, prioritizes mitigations, and exports Markdown reports.",
+  "summary_zh": "离线 STRIDE 威胁建模引擎，解析组件与数据流架构，沿信任边界自动枚举六类威胁，支持 DREAD 风险评分、缓解措施优先级排序与 Markdown 威胁报告导出。",
+  "homepage": "https://superai.fan/plugins/threat-stride-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/threat-stride-kit",
+  "zero_trust_verified": true
+}

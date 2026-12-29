@@ -1,0 +1,30 @@
+{
+  "id": "superai-thread-branch-diff",
+  "slug": "thread-branch-diff",
+  "name_en": "Thread Branch Diff",
+  "name_zh": "会话分支差异对比",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "thread-diff",
+    "branch-compare",
+    "shared-prefix",
+    "contradiction-check",
+    "merge-summary",
+    "分支对比",
+    "冲突检测",
+    "合并摘要"
+  ],
+  "summary_en": "Diff diverging conversation or design branches: locate shared prefixes, extract divergent decisions and constraints, flag contradictions, and generate concise merge summaries.",
+  "summary_zh": "对比分叉的对话或设计讨论分支，定位公共前缀、提取分歧决策与约束变更，检测前后矛盾并生成精简合并摘要。",
+  "homepage": "https://superai.fan/plugins/thread-branch-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/thread-branch-diff",
+  "zero_trust_verified": true
+}

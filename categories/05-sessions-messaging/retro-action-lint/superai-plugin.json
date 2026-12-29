@@ -1,0 +1,30 @@
+{
+  "id": "superai-retro-action-lint",
+  "slug": "retro-action-lint",
+  "name_en": "Retro Action Lint",
+  "name_zh": "复盘行动项SMART校验",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "retro-actions",
+    "smart-validator",
+    "postmortem-lint",
+    "action-dedupe",
+    "owner-check",
+    "复盘行动项",
+    "SMART校验",
+    "去重合并"
+  ],
+  "summary_en": "Validate agile retro and postmortem action items against SMART criteria: specificity, measurability, single owner, due date, verification link, and duplicate task detection.",
+  "summary_zh": "按 SMART 原则校验敏捷复盘与事后总结行动项，检查具体性、可衡量指标、单一负责人、截止日期与验证链接并去重。",
+  "homepage": "https://superai.fan/plugins/retro-action-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/retro-action-lint",
+  "zero_trust_verified": true
+}

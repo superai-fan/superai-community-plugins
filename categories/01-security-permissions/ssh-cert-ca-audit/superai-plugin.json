@@ -1,0 +1,30 @@
+{
+  "id": "superai-ssh-cert-ca-audit",
+  "slug": "ssh-cert-ca-audit",
+  "name_en": "SSH Certificate & CA Policy Auditor",
+  "name_zh": "SSH 证书与 CA 策略审计器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ssh-cert",
+    "ca-policy",
+    "principals",
+    "ephemeral-auth",
+    "bastion",
+    "SSH证书",
+    "短期凭据",
+    "CA审计"
+  ],
+  "summary_en": "Offline SSH certificate and CA policy metadata linter validating principals, validity lifetimes, critical options (force-command/source-address), risky extensions, and key algorithms with fleet scoring and baselines.",
+  "summary_zh": "离线 SSH 证书与 CA 策略元数据审计插件，校验主体范围、有效期上限、关键选项（强制命令/来源限制）、危险扩展与密钥算法强度，并输出集群评分与基线。",
+  "homepage": "https://superai.fan/plugins/ssh-cert-ca-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/ssh-cert-ca-audit",
+  "zero_trust_verified": true
+}

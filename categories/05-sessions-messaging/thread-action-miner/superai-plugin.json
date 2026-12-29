@@ -1,0 +1,30 @@
+{
+  "id": "superai-thread-action-miner",
+  "slug": "thread-action-miner",
+  "name_en": "Thread Action Miner",
+  "name_zh": "会话行动项提取器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "action-items",
+    "transcript",
+    "meeting-notes",
+    "decisions",
+    "blockers",
+    "行动项提取",
+    "会议纪要",
+    "待办清单"
+  ],
+  "summary_en": "Extract action items, owners, normalized due dates, decisions, open questions, and blockers from bilingual conversation transcripts, detect unassigned tasks, deduplicate items, and render Markdown/JSON checklists.",
+  "summary_zh": "从双语会议或会话记录中提取行动项、负责人、归一化截止日期、决策结论、待确认问题与阻塞项，支持未指派任务检测、相似项去重及 Markdown/JSON 清单渲染。",
+  "homepage": "https://superai.fan/plugins/thread-action-miner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/thread-action-miner",
+  "zero_trust_verified": true
+}

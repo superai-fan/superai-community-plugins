@@ -1,0 +1,30 @@
+{
+  "id": "superai-registry-sla-plan",
+  "slug": "registry-sla-plan",
+  "name_en": "Registry SLA Planner",
+  "name_zh": "注册表SLA容量规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "sla-planner",
+    "mirror-failover",
+    "cdn-ttl",
+    "error-budget",
+    "oncall-sizing",
+    "可用性规划",
+    "镜像容灾",
+    "值班容量"
+  ],
+  "summary_en": "Marketplace SLA uptime, mirror failover, CDN cache TTL, and incident-response capacity planner for multi-region plugin registries.",
+  "summary_zh": "面向多区插件注册表的可用性 SLA、镜像容灾切换、CDN 缓存 TTL 优化与应急值班容量规划工具。",
+  "homepage": "https://superai.fan/plugins/registry-sla-plan",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/registry-sla-plan",
+  "zero_trust_verified": true
+}

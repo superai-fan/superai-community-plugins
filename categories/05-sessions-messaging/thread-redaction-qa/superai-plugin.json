@@ -1,0 +1,30 @@
+{
+  "id": "superai-thread-redaction-qa",
+  "slug": "thread-redaction-qa",
+  "name_en": "Thread Redaction QA",
+  "name_zh": "脱敏后隐私核验审计",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "redaction-qa",
+    "privacy-audit",
+    "pii-residual",
+    "quasi-identifier",
+    "anonymization",
+    "脱敏核验",
+    "隐私残留",
+    "准标识符"
+  ],
+  "summary_en": "Verify anonymized transcripts after redaction: detect residual email addresses, phone patterns, known names, token fragments, and quasi-identifier re-identification risks.",
+  "summary_zh": "审计脱敏后的对话文本，检测残留邮箱、占位号码、已知姓名、令牌片段及准标识符重识别风险。",
+  "homepage": "https://superai.fan/plugins/thread-redaction-qa",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/thread-redaction-qa",
+  "zero_trust_verified": true
+}

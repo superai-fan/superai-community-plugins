@@ -1,0 +1,31 @@
+{
+  "id": "superai-step-sla-profiler",
+  "slug": "step-sla-profiler",
+  "name_en": "Workflow Step SLA Profiler",
+  "name_zh": "工作流步骤延迟与瓶颈剖析器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "latency-profiler",
+    "sla",
+    "tail-latency",
+    "amdahl",
+    "bottlenecks",
+    "延迟剖析",
+    "尾延迟",
+    "阿姆达尔定律",
+    "工作流自动化"
+  ],
+  "summary_en": "Multi-step workflow latency profiler aggregating step p50/p95/p99 durations, flagging tail-latency stragglers, separating serial versus parallel fractions with Amdahl speedup bounds, and comparing baseline/candidate profiles.",
+  "summary_zh": "多步骤工作流延迟剖析器，聚合步骤 P50/P95/P99 耗时、识别尾延迟拖尾节点、基于阿姆达尔定律计算串并行加速上限并支持基线与候选性能回归对比。",
+  "homepage": "https://superai.fan/plugins/step-sla-profiler",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/step-sla-profiler",
+  "zero_trust_verified": true
+}

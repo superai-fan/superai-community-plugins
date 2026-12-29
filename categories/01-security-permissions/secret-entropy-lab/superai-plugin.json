@@ -1,0 +1,30 @@
+{
+  "id": "superai-secret-entropy-lab",
+  "slug": "secret-entropy-lab",
+  "name_en": "Credential Leak Entropy & FP Tuner",
+  "name_zh": "凭据熵值与误报调优实验室",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "entropy",
+    "secret-scanning",
+    "false-positive",
+    "dlp-tuning",
+    "allowlist",
+    "熵值检测",
+    "凭据扫描",
+    "误报调优"
+  ],
+  "summary_en": "Credential-leak rule false-positive tuner featuring Shannon entropy scoring, character-class profiling, placeholder heuristics, and contextual allowlist evaluation.",
+  "summary_zh": "凭据泄露规则误报调优工具：提供香农熵评分、字符集分布画像、占位符启发式识别与上下文白名单评估。",
+  "homepage": "https://superai.fan/plugins/secret-entropy-lab",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/secret-entropy-lab",
+  "zero_trust_verified": true
+}

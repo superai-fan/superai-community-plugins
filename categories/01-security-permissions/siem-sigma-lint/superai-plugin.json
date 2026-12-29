@@ -1,0 +1,30 @@
+{
+  "id": "superai-siem-sigma-lint",
+  "slug": "siem-sigma-lint",
+  "name_en": "SIEM Sigma Rule Linter & Matcher",
+  "name_zh": "SIEM Sigma 检测规则审计与匹配器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "siem",
+    "sigma",
+    "detection-rule",
+    "log-matching",
+    "soc",
+    "检测工程",
+    "规则审计",
+    "误报评估"
+  ],
+  "summary_en": "Offline defensive Sigma-lite detection rule linter and JSON log event matcher validating logsource/detection/condition/modifiers, safely evaluating boolean conditions, flagging overly broad rules, and estimating false-positive risk.",
+  "summary_zh": "离线防御性 Sigma-lite 检测规则审计与日志匹配插件，校验 logsource/detection/condition/修饰符，安全求值布尔条件，识别宽泛规则并评估误报风险。",
+  "homepage": "https://superai.fan/plugins/siem-sigma-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/siem-sigma-lint",
+  "zero_trust_verified": true
+}

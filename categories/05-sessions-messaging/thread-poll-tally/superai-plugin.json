@@ -1,0 +1,30 @@
+{
+  "id": "superai-thread-poll-tally",
+  "slug": "thread-poll-tally",
+  "name_en": "Thread Poll Tally",
+  "name_zh": "会话投票计票器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "poll",
+    "voting",
+    "tally",
+    "borda",
+    "irv",
+    "投票统计",
+    "排序投票",
+    "共识计票"
+  ],
+  "summary_en": "Extract poll options and ballots from conversation messages, then compute plurality, approval, Borda count, and Instant-Runoff Voting (IRV) winners with tie detection, consensus metrics, and Markdown summaries.",
+  "summary_zh": "从会话消息中解析投票选项与选票，支持简单多数、赞成票、波达计数与即时决胜（IRV）四种计票法，检测平票并输出共识度与汇总报告。",
+  "homepage": "https://superai.fan/plugins/thread-poll-tally",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/thread-poll-tally",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-turn-latency-stats",
+  "slug": "turn-latency-stats",
+  "name_en": "Turn Latency Stats",
+  "name_zh": "流式对话延迟分析器",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "ttft",
+    "tpot",
+    "streaming-latency",
+    "throughput",
+    "sla",
+    "首字延迟",
+    "吞吐统计",
+    "卡顿检测"
+  ],
+  "summary_en": "Analyze streaming chat and LLM turn telemetry: compute TTFT, TPOT/ITL, tokens per second, p50/p90/p95/p99 percentiles, stall and jitter events, SLA breach counts, and side-by-side endpoint comparisons.",
+  "summary_zh": "分析流式对话与模型轮次延迟遥测，计算 TTFT、TPOT/ITL、每秒输出 Token、多档分位数、卡顿抖动事件、SLA 超标次数，并对比两个端点运行表现。",
+  "homepage": "https://superai.fan/plugins/turn-latency-stats",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/turn-latency-stats",
+  "zero_trust_verified": true
+}

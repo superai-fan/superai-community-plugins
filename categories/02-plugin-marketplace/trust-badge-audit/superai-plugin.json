@@ -1,0 +1,30 @@
+{
+  "id": "superai-trust-badge-audit",
+  "slug": "trust-badge-audit",
+  "name_en": "Trust Badge Compliance Auditor",
+  "name_zh": "零信任徽章认证审计器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "trust-badge",
+    "zero-trust",
+    "shield",
+    "verification",
+    "compliance",
+    "信任徽章",
+    "零信任",
+    "认证评级"
+  ],
+  "summary_en": "Zero-trust compliance shield evaluator scoring manifest, license, stdlib, test, LOC, and audit signals into platinum, gold, silver, or pending tiers with SVG-ready badge metadata.",
+  "summary_zh": "零信任合规徽章评估器，综合清单、许可、纯标准库、测试、代码量与审计信号评定 platinum/gold/silver/pending 等级并生成安全 SVG 徽章元数据。",
+  "homepage": "https://superai.fan/plugins/trust-badge-audit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/trust-badge-audit",
+  "zero_trust_verified": true
+}

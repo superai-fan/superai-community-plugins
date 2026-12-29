@@ -1,0 +1,30 @@
+{
+  "id": "superai-wavelet-haar-kit",
+  "slug": "wavelet-haar-kit",
+  "name_en": "Wavelet Haar & DB4 Kit",
+  "name_zh": "小波变换与去噪工具箱",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "wavelet",
+    "haar-dwt",
+    "daubechies-4",
+    "denoising",
+    "energy-compaction",
+    "小波变换",
+    "阈值去噪",
+    "多尺度分析"
+  ],
+  "summary_en": "Pure-Python 1D/2D Haar and Daubechies-4 discrete wavelet transform (DWT/IDWT) toolkit with multi-level decomposition, soft/hard threshold denoising, and energy-compaction statistics.",
+  "summary_zh": "纯 Python 一维/二维 Haar 与 Daubechies-4 离散小波变换（DWT/IDWT）工具箱：支持多层分解重构、软/硬阈值去噪与能量集中度统计。",
+  "homepage": "https://superai.fan/plugins/wavelet-haar-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/wavelet-haar-kit",
+  "zero_trust_verified": true
+}

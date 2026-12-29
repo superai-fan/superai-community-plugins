@@ -1,0 +1,30 @@
+{
+  "id": "superai-release-note-i18n",
+  "slug": "release-note-i18n",
+  "name_en": "Bilingual Release Note Checker",
+  "name_zh": "双语发布说明对齐校验器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "i18n",
+    "release-notes",
+    "bilingual",
+    "parity",
+    "glossary",
+    "双语发布",
+    "译文对齐",
+    "术语一致"
+  ],
+  "summary_en": "Bilingual EN/ZH release-note parity checker and formatter aligning sections, bullets, version tokens, and breaking markers while flagging missing translations and glossary drift.",
+  "summary_zh": "中英双语发布说明对齐校验与排版工具，核对章节、条目、版本号、破坏性标记与术语表一致性并生成并排双语发布文本。",
+  "homepage": "https://superai.fan/plugins/release-note-i18n",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/release-note-i18n",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "superai-zero-trust-scanner",
+  "slug": "zero-trust-scanner",
+  "name_en": "Zero-Trust Scanner",
+  "name_zh": "零信任静态扫描器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "security",
+    "static-analysis",
+    "ast-scanner",
+    "bidi-source",
+    "unicode",
+    "zero-trust",
+    "安全扫描",
+    "代码审计",
+    "零信任"
+  ],
+  "summary_en": "Pure-stdlib AST and static security scanner detecting dangerous Python calls, Unicode bidi-override bidi and zero-width Unicode characters, and plugin manifest policy violations.",
+  "summary_zh": "纯标准库 AST 与静态安全扫描器，检测危险 Python 调用、隐蔽双向字符 双向/零宽 Unicode 字符及插件清单零信任策略违规。",
+  "homepage": "https://superai.fan/plugins/zero-trust-scanner",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/zero-trust-scanner",
+  "zero_trust_verified": true
+}

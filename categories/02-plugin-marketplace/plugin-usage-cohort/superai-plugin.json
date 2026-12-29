@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-usage-cohort",
+  "slug": "plugin-usage-cohort",
+  "name_en": "Plugin Usage Cohort Analyzer",
+  "name_zh": "插件留存与活跃队列分析器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "cohort",
+    "retention",
+    "churn",
+    "analytics",
+    "funnel",
+    "留存分析",
+    "流失预警",
+    "活跃漏斗"
+  ],
+  "summary_en": "Plugin adoption, retention, and cohort churn analyzer computing D1/D7/D30 retention matrices, DAU/MAU stickiness, activation funnels, and churn-risk rankings from aggregate counts.",
+  "summary_zh": "插件使用留存与队列流失分析器，基于聚合计数计算 D1/D7/D30 留存矩阵、DAU/MAU 粘性、激活漏斗转化与流失风险排序。",
+  "homepage": "https://superai.fan/plugins/plugin-usage-cohort",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-usage-cohort",
+  "zero_trust_verified": true
+}

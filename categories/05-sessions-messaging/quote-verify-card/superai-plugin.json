@@ -1,0 +1,30 @@
+{
+  "id": "superai-quote-verify-card",
+  "slug": "quote-verify-card",
+  "name_en": "Quote Verify Card",
+  "name_zh": "引用金句核验卡片",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "quote-verify",
+    "pull-quotes",
+    "ellipsis-fidelity",
+    "span-locking",
+    "attribution-check",
+    "金句提取",
+    "引用核验",
+    "归因校验"
+  ],
+  "summary_en": "Extract pull-quotes and testimonials from transcripts, lock them to exact character spans, verify ellipsis fidelity and speaker attribution, and score card-length fit.",
+  "summary_zh": "从逐字稿中提取金句与客户证言，锁定原文字符区间，校验省略号忠实度与说话人归因，并评估卡片长度适配度。",
+  "homepage": "https://superai.fan/plugins/quote-verify-card",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/quote-verify-card",
+  "zero_trust_verified": true
+}

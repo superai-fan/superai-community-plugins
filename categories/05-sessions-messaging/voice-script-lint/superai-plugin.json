@@ -1,0 +1,30 @@
+{
+  "id": "superai-voice-script-lint",
+  "slug": "voice-script-lint",
+  "name_en": "Voice Script Lint",
+  "name_zh": "口播脚本节奏与清晰度审计",
+  "version": "1.0.0",
+  "category": "sessions-messaging",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "voice-script",
+    "podcast-pacing",
+    "wpm-duration",
+    "breath-length",
+    "visual-cues",
+    "口播脚本",
+    "语速时长",
+    "停顿气口"
+  ],
+  "summary_en": "Audit podcast, video, and webinar spoken scripts: estimate WPM runtime duration, flag overly long breath sentences, check jargon density, and score visual-callout cadence.",
+  "summary_zh": "审计播客、视频与直播口播脚本，估算语速与总时长，识别过长气口长句、术语密度过高与视觉切换提示节奏问题。",
+  "homepage": "https://superai.fan/plugins/voice-script-lint",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/05-sessions-messaging/voice-script-lint",
+  "zero_trust_verified": true
+}

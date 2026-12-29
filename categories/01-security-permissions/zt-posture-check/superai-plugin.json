@@ -1,0 +1,30 @@
+{
+  "id": "superai-zt-posture-check",
+  "slug": "zt-posture-check",
+  "name_en": "Zero-Trust Device Posture Evaluator",
+  "name_zh": "零信任终端态势评估器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "zero-trust",
+    "device-posture",
+    "conditional-access",
+    "endpoint-security",
+    "mfa-binding",
+    "终端态势",
+    "零信任准入",
+    "条件访问"
+  ],
+  "summary_en": "Endpoint and device zero-trust posture evaluator scoring OS patch lag, disk encryption, MFA binding, firewall state, and cert age into allow, step_up, or deny verdicts.",
+  "summary_zh": "终端与设备零信任态势评估器：综合操作系统补丁滞后、磁盘加密、MFA 绑定、防火墙状态与证书账龄输出 allow/step_up/deny 准入裁决。",
+  "homepage": "https://superai.fan/plugins/zt-posture-check",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/zt-posture-check",
+  "zero_trust_verified": true
+}

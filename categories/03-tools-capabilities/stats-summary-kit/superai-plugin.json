@@ -1,0 +1,30 @@
+{
+  "id": "superai-stats-summary-kit",
+  "slug": "stats-summary-kit",
+  "name_en": "Stats Summary & A/B Kit",
+  "name_zh": "描述统计与 A/B 检验工具包",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "statistics",
+    "ab-testing",
+    "percentiles",
+    "outliers",
+    "correlation",
+    "描述统计",
+    "异常检测",
+    "样本量估算"
+  ],
+  "summary_en": "Pure-Python descriptive statistics and A/B testing toolkit computing percentiles, IQR, skew/kurtosis, Tukey/MAD outliers, Pearson/Spearman correlation, Welch t-tests, and sample-size estimates.",
+  "summary_zh": "纯 Python 描述统计与 A/B 检验工具包，支持分位数、四分位距、偏度/峰度、Tukey/MAD 异常检测、Pearson/Spearman 相关性、Welch t 检验及样本量估算。",
+  "homepage": "https://superai.fan/plugins/stats-summary-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/stats-summary-kit",
+  "zero_trust_verified": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "superai-plugin-version-map",
+  "slug": "plugin-version-map",
+  "name_en": "Plugin Version Map",
+  "name_zh": "插件版本矩阵规划器",
+  "version": "1.0.0",
+  "category": "plugin-marketplace",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "version-matrix",
+    "lts-planner",
+    "host-support",
+    "eol-check",
+    "upgrade-gap",
+    "版本矩阵",
+    "长支持规划",
+    "宿主兼容"
+  ],
+  "summary_en": "Multi-host runtime version-support matrix and LTS planner across SuperAI and MCP releases to detect EOL hosts, upgrade gaps, and compatibility windows.",
+  "summary_zh": "面向 SuperAI、MCP 与 SuperAI 多宿主的运行时版本支持矩阵与 LTS 规划工具，用于识别 EOL 宿主依赖、升级跨度与兼容窗口。",
+  "homepage": "https://superai.fan/plugins/plugin-version-map",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/02-plugin-marketplace/plugin-version-map",
+  "zero_trust_verified": true
+}

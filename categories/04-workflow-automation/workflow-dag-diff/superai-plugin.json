@@ -1,0 +1,31 @@
+{
+  "id": "superai-workflow-dag-diff",
+  "slug": "workflow-dag-diff",
+  "name_en": "Workflow DAG Revision Differ",
+  "name_zh": "工作流 DAG 版本差异分析器",
+  "version": "1.0.0",
+  "category": "workflow-automation",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "dag-diff",
+    "workflow-versioning",
+    "critical-path",
+    "regression",
+    "compatibility",
+    "DAG对比",
+    "关键路径变化",
+    "串行瓶颈",
+    "工作流自动化"
+  ],
+  "summary_en": "Workflow DAG revision differ comparing v1 versus v2 step graphs for added, removed, and rewired edges, recomputing critical-path deltas, flagging newly serialized bottlenecks, and emitting backward-compatibility verdicts.",
+  "summary_zh": "工作流 DAG 版本差异分析器，对比 v1 与 v2 步骤图的增删与重连边、重算关键路径变化、识别新增串行瓶颈并输出向后兼容性判定。",
+  "homepage": "https://superai.fan/plugins/workflow-dag-diff",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/04-workflow-automation/workflow-dag-diff",
+  "zero_trust_verified": true
+}

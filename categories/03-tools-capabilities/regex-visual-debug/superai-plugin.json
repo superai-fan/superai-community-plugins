@@ -1,0 +1,30 @@
+{
+  "id": "superai-regex-visual-debug",
+  "slug": "regex-visual-debug",
+  "name_en": "Regex Visual Debug",
+  "name_zh": "正则可视化调试器",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "regex",
+    "debug",
+    "redos",
+    "highlighter",
+    "replace",
+    "pattern",
+    "正则表达式",
+    "调试"
+  ],
+  "summary_en": "Pure-Python regex match span highlighter, named/indexed capture group table, replacement preview, and static ReDoS risk estimator.",
+  "summary_zh": "纯 Python 正则调试工具，提供匹配片段高亮、命名与序号捕获组表格、替换预览及静态 ReDoS 风险评估。",
+  "homepage": "https://superai.fan/plugins/regex-visual-debug",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/regex-visual-debug",
+  "zero_trust_verified": true
+}

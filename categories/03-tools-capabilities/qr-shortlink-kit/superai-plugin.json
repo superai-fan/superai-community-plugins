@@ -1,0 +1,30 @@
+{
+  "id": "superai-qr-shortlink-kit",
+  "slug": "qr-shortlink-kit",
+  "name_en": "QR Shortlink Kit",
+  "name_zh": "二维码短链工具箱",
+  "version": "1.0.0",
+  "category": "tools-capabilities",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "qr",
+    "svg",
+    "shortlink",
+    "base62",
+    "utm",
+    "url",
+    "二维码",
+    "短链接"
+  ],
+  "summary_en": "Pure-Python QR-style 2D matrix SVG and ASCII encoder paired with deterministic Base62 short-code generation and UTM link builder.",
+  "summary_zh": "纯 Python 二维码风格矩阵 SVG/ASCII 编码器，并提供确定性 Base62 短码生成与 UTM 营销链接构建功能。",
+  "homepage": "https://superai.fan/plugins/qr-shortlink-kit",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/03-tools-capabilities/qr-shortlink-kit",
+  "zero_trust_verified": true
+}

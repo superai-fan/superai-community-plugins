@@ -1,0 +1,30 @@
+{
+  "id": "superai-waf-ratelimit-sim",
+  "slug": "waf-ratelimit-sim",
+  "name_en": "WAF Rate-Limit & Bot-Burst Simulator",
+  "name_zh": "WAF 限流与机器人突发模拟器",
+  "version": "1.0.0",
+  "category": "security-permissions",
+  "execution_mode": "cloud_mcp",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "waf",
+    "rate-limiting",
+    "token-bucket",
+    "sliding-window",
+    "bot-mitigation",
+    "流量限流",
+    "突发防护",
+    "误拦评估"
+  ],
+  "summary_en": "Sliding-window and token-bucket WAF abuse and bot-burst simulator replaying synthetic request traces to measure block rate, false-positive rate, and threshold tuning.",
+  "summary_zh": "滑动窗口与令牌桶 WAF 限流模拟器：回放合成请求轨迹评估机器人拦截率、正常流量误拦率并自动寻优阈值。",
+  "homepage": "https://superai.fan/plugins/waf-ratelimit-sim",
+  "repository": "https://github.com/superai-fan/superai-community-plugins/tree/main/categories/01-security-permissions/waf-ratelimit-sim",
+  "zero_trust_verified": true
+}
